@@ -1,0 +1,16 @@
+change,category,symbol_or_base,status,reason,source
+ADDED,STABLECOIN_BASE,XUSD,REGISTERED,StraitsX USD stablecoin; issuer states 1:1 USD redeemability,https://www.straitsx.com/blog-post/xusd-is-now-listed-on-binance
+ADDED,REWARD_BEARING_OR_NONTRANSFERABLE,BFUSD,REGISTERED,"Binance describes BFUSD as a reward-bearing margin asset for Futures, not a plain stablecoin",https://www.binance.com/en/support/announcement/binance-introduces-bfusd-enjoy-zero-fee-at-purchase-and-share-100-000-usdt-in-bonus-apy-and-token-vouchers-ae1cf52d7acb44fd8d01ba73bc6a01fc
+ADDED,DUPLICATE_EXPOSURE,WBETH,REGISTERED,Binance wrapped (liquid-staked) Beacon ETH,https://www.binance.com/en/support/announcement/binance-introduces-wrapped-beacon-eth-wbeth-on-eth-staking-a1197f34d832445db41654ad01f56b4d
+ADDED,DUPLICATE_EXPOSURE,BETH,REGISTERED,Binance ETH 2.0 staking receipt token (superseded by WBETH),https://www.binance.com/en/support/announcement/important-updates-on-beth-and-wbeth-84e6d7df84b04d6180a267385d0a0862
+ADDED,DUPLICATE_EXPOSURE,BNSOL,REGISTERED,Binance Staked SOL liquid-staking token,https://www.binance.com/en/support/announcement/binance-introduces-bnsol-earn-sol-staking-rewards-and-unlock-liquidity-on-solana-de5969a9c20f42088fcf039101370e15
+ADDED,DUPLICATE_EXPOSURE,WBTC,REGISTERED,Wrapped Bitcoin (BitGo-custodied ERC-20),https://blog.bitgo.com/wrapped-btc-launches-with-bitgo-custody-and-full-proof-of-assets-c7fbf21e4a66
+CLEARED,REVIEW,JUPUSDT,CLEARED_AFTER_REVIEW,"Jupiter token; suffix UP is lexical, underlying J is not listed",exclusions_v1.detector_rejected_after_review + archive 2024-01..2026-10
+CLEARED,REVIEW,SYRUPUSDT,CLEARED_AFTER_REVIEW,"Maple SYRUP token; suffix UP is lexical, underlying SYR is not listed",exclusions_v1.detector_rejected_after_review + archive 2025-05..2026-10
+CLEARED,REVIEW,AUDIOUSDT,CLEARED_AFTER_REVIEW,Audius AUDIO token; peg sweep matched substring AUD only; listed since 2020-10 with continuous history,archive 2020-10..2026-10 (reviewer to confirm)
+REVIEW,LEVERAGE_LIKE,BEARUSDT,UNRESOLVED_CLASSIFICATION,no official source or unambiguous listing evidence; fail closed,exclusion_review.csv
+REVIEW,LEVERAGE_LIKE,BULLUSDT,UNRESOLVED_CLASSIFICATION,no official source or unambiguous listing evidence; fail closed,exclusion_review.csv
+REVIEW,PEG_LIKE,RLUSDUSDT,UNRESOLVED_CLASSIFICATION,no official source or unambiguous listing evidence; fail closed,exclusion_review.csv
+REVIEW,PEG_LIKE,RWUSDUSDT,UNRESOLVED_CLASSIFICATION,no official source or unambiguous listing evidence; fail closed,exclusion_review.csv
+REVIEW,PEG_LIKE,USDSOLDUSDT,UNRESOLVED_CLASSIFICATION,no official source or unambiguous listing evidence; fail closed,exclusion_review.csv
+REVIEW,PEG_LIKE,XAUTUSDT,UNRESOLVED_CLASSIFICATION,no official source or unambiguous listing evidence; fail closed,exclusion_review.csv

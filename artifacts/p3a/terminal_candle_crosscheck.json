@@ -1,0 +1,347 @@
+{
+  "files": [
+    {
+      "comparison": {
+        "close": {
+          "aggregate": 0.2244,
+          "match": true,
+          "partial": 0.2244
+        },
+        "high": {
+          "aggregate": 0.3943,
+          "match": true,
+          "partial": 0.3943
+        },
+        "low": {
+          "aggregate": 0.214,
+          "match": true,
+          "partial": 0.214
+        },
+        "open": {
+          "aggregate": 0.2892,
+          "match": true,
+          "partial": 0.2892
+        },
+        "quote_volume": {
+          "aggregate": 7236570.01121,
+          "match": true,
+          "partial": 7236570.01121,
+          "relative_error": 0.0
+        },
+        "taker_buy_base": {
+          "aggregate": 12176034.8,
+          "match": true,
+          "partial": 12176034.8,
+          "relative_error": 0.0
+        },
+        "taker_buy_quote": {
+          "aggregate": 3775335.16799,
+          "match": true,
+          "partial": 3775335.16799,
+          "relative_error": 0.0
+        },
+        "trade_count": {
+          "aggregate": 66240,
+          "match": true,
+          "partial": 66240
+        },
+        "volume": {
+          "aggregate": 23130359.7,
+          "match": true,
+          "partial": 23130359.7,
+          "relative_error": 0.0
+        }
+      },
+      "decision": "ACCEPTED",
+      "file": "ALPACAUSDT-1d-2025-05.zip",
+      "hourly_rows": [
+        {
+          "close": 0.3184,
+          "high": 0.3943,
+          "low": 0.265,
+          "open": 0.2892,
+          "open_time_utc": 1746144000000,
+          "quote_volume": 3966670.19199,
+          "taker_buy_base": 5882992.0,
+          "taker_buy_quote": 2000857.24335,
+          "trade_count": 26379,
+          "volume": 11594496.7
+        },
+        {
+          "close": 0.3077,
+          "high": 0.3387,
+          "low": 0.2636,
+          "open": 0.3163,
+          "open_time_utc": 1746147600000,
+          "quote_volume": 1767370.75121,
+          "taker_buy_base": 2949869.5,
+          "taker_buy_quote": 892893.77841,
+          "trade_count": 19034,
+          "volume": 5842651.6
+        },
+        {
+          "close": 0.2244,
+          "high": 0.32,
+          "low": 0.214,
+          "open": 0.3077,
+          "open_time_utc": 1746151200000,
+          "quote_volume": 1502529.06801,
+          "taker_buy_base": 3343173.3,
+          "taker_buy_quote": 881584.14623,
+          "trade_count": 20827,
+          "volume": 5693211.4
+        }
+      ],
+      "hours_available": 3,
+      "hours_expected": 3,
+      "partial_row": {
+        "close": 0.2244,
+        "close_time_utc": 1746154799999,
+        "duration_ms": 10800000,
+        "exchange_symbol": "ALPACAUSDT",
+        "high": 0.3943,
+        "low": 0.214,
+        "open": 0.2892,
+        "open_time_utc": 1746144000000,
+        "quote_volume": 7236570.01121,
+        "taker_buy_base": 12176034.8,
+        "taker_buy_quote": 3775335.16799,
+        "trade_count": 66240,
+        "volume": 23130359.7
+      },
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT",
+      "terminal_information_available_from_ms": 1745467200000
+    },
+    {
+      "comparison": {
+        "close": {
+          "aggregate": 0.00032,
+          "match": true,
+          "partial": 0.00032
+        },
+        "high": {
+          "aggregate": 0.00041,
+          "match": true,
+          "partial": 0.00041
+        },
+        "low": {
+          "aggregate": 0.00026,
+          "match": true,
+          "partial": 0.00026
+        },
+        "open": {
+          "aggregate": 0.00038,
+          "match": true,
+          "partial": 0.00038
+        },
+        "quote_volume": {
+          "aggregate": 422401.50884,
+          "match": true,
+          "partial": 422401.50884,
+          "relative_error": 0.0
+        },
+        "taker_buy_base": {
+          "aggregate": 629175690.0,
+          "match": true,
+          "partial": 629175690.0,
+          "relative_error": 0.0
+        },
+        "taker_buy_quote": {
+          "aggregate": 206619.62228,
+          "match": true,
+          "partial": 206619.62228,
+          "relative_error": 0.0
+        },
+        "trade_count": {
+          "aggregate": 4591,
+          "match": true,
+          "partial": 4591
+        },
+        "volume": {
+          "aggregate": 1265288960.0,
+          "match": true,
+          "partial": 1265288960.0,
+          "relative_error": 0.0
+        }
+      },
+      "decision": "ACCEPTED",
+      "file": "AMBUSDT-1d-2025-02.zip",
+      "hourly_rows": [
+        {
+          "close": 0.00037,
+          "high": 0.00041,
+          "low": 0.00035,
+          "open": 0.00038,
+          "open_time_utc": 1740355200000,
+          "quote_volume": 102667.73203,
+          "taker_buy_base": 104184004.0,
+          "taker_buy_quote": 40069.24607,
+          "trade_count": 1149,
+          "volume": 270134545.0
+        },
+        {
+          "close": 0.00035,
+          "high": 0.00038,
+          "low": 0.00033,
+          "open": 0.00037,
+          "open_time_utc": 1740358800000,
+          "quote_volume": 78739.41021,
+          "taker_buy_base": 78822388.0,
+          "taker_buy_quote": 28735.73318,
+          "trade_count": 721,
+          "volume": 218313389.0
+        },
+        {
+          "close": 0.00032,
+          "high": 0.00038,
+          "low": 0.00026,
+          "open": 0.00035,
+          "open_time_utc": 1740362400000,
+          "quote_volume": 240994.3666,
+          "taker_buy_base": 446169298.0,
+          "taker_buy_quote": 137814.64303,
+          "trade_count": 2721,
+          "volume": 776841026.0
+        }
+      ],
+      "hours_available": 3,
+      "hours_expected": 3,
+      "partial_row": {
+        "close": 0.00032,
+        "close_time_utc": 1740365999999,
+        "duration_ms": 10800000,
+        "exchange_symbol": "AMBUSDT",
+        "high": 0.00041,
+        "low": 0.00026,
+        "open": 0.00038,
+        "open_time_utc": 1740355200000,
+        "quote_volume": 422401.50884,
+        "taker_buy_base": 629175690.0,
+        "taker_buy_quote": 206619.62228,
+        "trade_count": 4591,
+        "volume": 1265288960.0
+      },
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT",
+      "terminal_information_available_from_ms": 1739775600000
+    },
+    {
+      "comparison": {
+        "close": {
+          "aggregate": 7.03,
+          "match": true,
+          "partial": 7.03
+        },
+        "high": {
+          "aggregate": 7.189,
+          "match": true,
+          "partial": 7.189
+        },
+        "low": {
+          "aggregate": 6.811,
+          "match": true,
+          "partial": 6.811
+        },
+        "open": {
+          "aggregate": 7.181,
+          "match": true,
+          "partial": 7.181
+        },
+        "quote_volume": {
+          "aggregate": 5509023.32154,
+          "match": true,
+          "partial": 5509023.32154,
+          "relative_error": 0.0
+        },
+        "taker_buy_base": {
+          "aggregate": 399214.62,
+          "match": true,
+          "partial": 399214.62,
+          "relative_error": 0.0
+        },
+        "taker_buy_quote": {
+          "aggregate": 2782470.95368,
+          "match": true,
+          "partial": 2782470.95368,
+          "relative_error": 0.0
+        },
+        "trade_count": {
+          "aggregate": 13690,
+          "match": true,
+          "partial": 13690
+        },
+        "volume": {
+          "aggregate": 790670.45,
+          "match": true,
+          "partial": 790670.45,
+          "relative_error": 0.0
+        }
+      },
+      "decision": "ACCEPTED",
+      "file": "RNDRUSDT-1d-2024-07.zip",
+      "hourly_rows": [
+        {
+          "close": 6.957,
+          "high": 7.189,
+          "low": 6.899,
+          "open": 7.181,
+          "open_time_utc": 1721606400000,
+          "quote_volume": 2398925.68617,
+          "taker_buy_base": 140243.71,
+          "taker_buy_quote": 979223.11435,
+          "trade_count": 5552,
+          "volume": 343189.65
+        },
+        {
+          "close": 6.878,
+          "high": 6.973,
+          "low": 6.811,
+          "open": 6.955,
+          "open_time_utc": 1721610000000,
+          "quote_volume": 1432696.87515,
+          "taker_buy_base": 84725.88,
+          "taker_buy_quote": 584432.6442,
+          "trade_count": 3984,
+          "volume": 208007.22
+        },
+        {
+          "close": 7.03,
+          "high": 7.105,
+          "low": 6.843,
+          "open": 6.876,
+          "open_time_utc": 1721613600000,
+          "quote_volume": 1677400.76022,
+          "taker_buy_base": 174245.03,
+          "taker_buy_quote": 1218815.19513,
+          "trade_count": 4154,
+          "volume": 239473.58
+        }
+      ],
+      "hours_available": 3,
+      "hours_expected": 3,
+      "partial_row": {
+        "close": 7.03,
+        "close_time_utc": 1721617199999,
+        "duration_ms": 10800000,
+        "exchange_symbol": "RNDRUSDT",
+        "high": 7.189,
+        "low": 6.811,
+        "open": 7.181,
+        "open_time_utc": 1721606400000,
+        "quote_volume": 5509023.32154,
+        "taker_buy_base": 399214.62,
+        "taker_buy_quote": 2782470.95368,
+        "trade_count": 13690,
+        "volume": 790670.45
+      },
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT",
+      "terminal_information_available_from_ms": 1720593000000
+    }
+  ],
+  "policy": "terminal_candle_policy_v1"
+}

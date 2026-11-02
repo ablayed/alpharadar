@@ -1,0 +1,10 @@
+{
+  "bars_compared": 124,
+  "difference_count": 0,
+  "differences": [],
+  "max_volume_relative_error": 2.2091342019371717e-16,
+  "relative_tolerance": 1e-09,
+  "resampled_without_official": [],
+  "scope": "BTCUSDT/ETHUSDT 1d resampled from 1h vs official 1d, 2024-12 and 2025-01 (partial terminal candles excluded)",
+  "status": "MATCH"
+}

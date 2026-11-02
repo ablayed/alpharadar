@@ -1,0 +1,46 @@
+{
+  "bytes_basis": "listing object sizes; no HEAD requests were issued for the estimate",
+  "catalogue_eligible_usdt_symbols": 694,
+  "downloaded": false,
+  "excluded_or_unresolved_usdt_symbols": 78,
+  "extra_listing_cost": "P3b must list each candidate's 1d prefix once (~694 requests) and count those pages in its own budget",
+  "feedback_into_eligibility": "none; download-set sizing never changes point-in-time rules",
+  "files_1d_for_ranking": {
+    "bytes": 89806359,
+    "files": 31369
+  },
+  "files_1h_for_point_in_time_top_n": {
+    "note": "which symbols ever enter the top-N is unknowable before P3b ranking; the two scenarios assume that many distinct symbols over the whole window",
+    "scenarios": {
+      "high_250_symbols": {
+        "bytes": 428236768,
+        "files": 11300
+      },
+      "low_100_symbols": {
+        "bytes": 171294707,
+        "files": 4520
+      }
+    }
+  },
+  "sampling": {
+    "mean_1d_months_per_symbol": 45.2,
+    "mean_1d_zip_bytes": 1738.9015486725664,
+    "mean_1h_zip_bytes_from_pilot_listings": 36773.05912596401,
+    "method": "evenly spaced sample over the sorted USDT symbol list (excluding pilot symbols); 1d month files and sizes read from the bucket listing",
+    "sampled_symbols": 20
+  },
+  "status": "ESTIMATE",
+  "terminal_candle_crosscheck_1h": {
+    "bytes": 6594088,
+    "files": 174,
+    "fraction": 0.25,
+    "note": "these symbols are also candidates for the 1h top-N set; the files may overlap with the scenarios above, so adding them is an upper bound",
+    "sampled_symbols_whose_1d_archive_ends_over_one_month_before_the_latest": 5,
+    "why": "each symbol whose last 1d archive ends in a partial candle needs the same-month 1h file to reconcile it (terminal_candle_policy_v1)"
+  },
+  "total_estimated_bytes": {
+    "high": 524637215,
+    "low": 267695154
+  },
+  "window": "2018-01 through 2026-10 (latest complete month seen in the sample)"
+}

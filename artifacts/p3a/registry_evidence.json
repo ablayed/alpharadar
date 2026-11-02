@@ -1,0 +1,392 @@
+{
+  "archive_months": {
+    "1INCHDOWNUSDT": [
+      "2021-04",
+      "2021-12"
+    ],
+    "1INCHUPUSDT": [
+      "2021-04",
+      "2021-12"
+    ],
+    "AAVEDOWNUSDT": [
+      "2020-11",
+      "2021-11"
+    ],
+    "AAVEUPUSDT": [
+      "2020-11",
+      "2021-11"
+    ],
+    "ADADOWNUSDT": [
+      "2020-07",
+      "2023-08"
+    ],
+    "ADAUPUSDT": [
+      "2020-07",
+      "2023-08"
+    ],
+    "AEURUSDT": [
+      "2023-12",
+      "2026-07"
+    ],
+    "AUDIOUSDT": [
+      "2020-10",
+      "2026-10"
+    ],
+    "AUDUSDT": [
+      "2020-08",
+      "2023-06"
+    ],
+    "BCHDOWNUSDT": [
+      "2020-10",
+      "2022-01"
+    ],
+    "BCHUPUSDT": [
+      "2020-10",
+      "2022-01"
+    ],
+    "BEARUSDT": [
+      "2020-01",
+      "2020-03"
+    ],
+    "BETHUSDT": [
+      "2023-03",
+      "2023-10"
+    ],
+    "BFUSDUSDT": [
+      "2025-08",
+      "2026-10"
+    ],
+    "BNBBEARUSDT": [
+      "2020-03",
+      "2020-03"
+    ],
+    "BNBBULLUSDT": [
+      "2020-03",
+      "2020-03"
+    ],
+    "BNBDOWNUSDT": [
+      "2020-08",
+      "2024-02"
+    ],
+    "BNBUPUSDT": [
+      "2020-08",
+      "2024-02"
+    ],
+    "BNSOLUSDT": [
+      "2024-10",
+      "2026-10"
+    ],
+    "BTCDOWNUSDT": [
+      "2020-05",
+      "2024-02"
+    ],
+    "BTCUPUSDT": [
+      "2020-05",
+      "2024-02"
+    ],
+    "BULLUSDT": [
+      "2020-01",
+      "2020-03"
+    ],
+    "BUSDUSDT": [
+      "2019-09",
+      "2023-12"
+    ],
+    "DOTDOWNUSDT": [
+      "2020-09",
+      "2022-11"
+    ],
+    "DOTUPUSDT": [
+      "2020-09",
+      "2022-11"
+    ],
+    "EOSBEARUSDT": [
+      "2020-02",
+      "2020-03"
+    ],
+    "EOSBULLUSDT": [
+      "2020-02",
+      "2020-03"
+    ],
+    "EOSDOWNUSDT": [
+      "2020-09",
+      "2021-12"
+    ],
+    "EOSUPUSDT": [
+      "2020-09",
+      "2021-12"
+    ],
+    "ETHBEARUSDT": [
+      "2020-01",
+      "2020-03"
+    ],
+    "ETHBULLUSDT": [
+      "2020-01",
+      "2020-03"
+    ],
+    "ETHDOWNUSDT": [
+      "2020-07",
+      "2024-02"
+    ],
+    "ETHUPUSDT": [
+      "2020-07",
+      "2024-02"
+    ],
+    "EURIUSDT": [
+      "2024-08",
+      "2026-10"
+    ],
+    "EURUSDT": [
+      "2020-01",
+      "2026-10"
+    ],
+    "FDUSDUSDT": [
+      "2023-07",
+      "2026-10"
+    ],
+    "FILDOWNUSDT": [
+      "2020-10",
+      "2022-01"
+    ],
+    "FILUPUSDT": [
+      "2020-10",
+      "2022-01"
+    ],
+    "GBPUSDT": [
+      "2020-07",
+      "2023-12"
+    ],
+    "JUPUSDT": [
+      "2024-01",
+      "2026-10"
+    ],
+    "LINKDOWNUSDT": [
+      "2020-07",
+      "2023-04"
+    ],
+    "LINKUPUSDT": [
+      "2020-07",
+      "2023-04"
+    ],
+    "LTCDOWNUSDT": [
+      "2020-09",
+      "2022-01"
+    ],
+    "LTCUPUSDT": [
+      "2020-09",
+      "2022-01"
+    ],
+    "RLUSDUSDT": [
+      "2026-01",
+      "2026-10"
+    ],
+    "RWUSDUSDT": [
+      "2026-10",
+      "2026-10"
+    ],
+    "SUSDUSDT": [
+      "2020-12",
+      "2022-04"
+    ],
+    "SUSHIDOWNUSDT": [
+      "2020-12",
+      "2021-12"
+    ],
+    "SUSHIUPUSDT": [
+      "2020-12",
+      "2021-12"
+    ],
+    "SXPDOWNUSDT": [
+      "2020-10",
+      "2021-11"
+    ],
+    "SXPUPUSDT": [
+      "2020-10",
+      "2021-11"
+    ],
+    "SYRUPUSDT": [
+      "2025-05",
+      "2026-10"
+    ],
+    "TRXDOWNUSDT": [
+      "2020-09",
+      "2022-11"
+    ],
+    "TRXUPUSDT": [
+      "2020-09",
+      "2022-11"
+    ],
+    "TUSDUSDT": [
+      "2018-05",
+      "2026-10"
+    ],
+    "UNIDOWNUSDT": [
+      "2020-09",
+      "2021-12"
+    ],
+    "UNIUPUSDT": [
+      "2020-09",
+      "2021-12"
+    ],
+    "USD1USDT": [
+      "2025-05",
+      "2026-10"
+    ],
+    "USDCUSDT": [
+      "2018-12",
+      "2026-10"
+    ],
+    "USDEUSDT": [
+      "2025-09",
+      "2026-10"
+    ],
+    "USDPUSDT": [
+      "2021-09",
+      "2026-09"
+    ],
+    "USDSBUSDT": [
+      "2019-06",
+      "2019-09"
+    ],
+    "USDSUSDT": [
+      "2019-02",
+      "2026-10"
+    ],
+    "WBETHUSDT": [
+      "2023-07",
+      "2026-10"
+    ],
+    "WBTCUSDT": [
+      "2023-04",
+      "2026-10"
+    ],
+    "XAUTUSDT": [
+      "2026-03",
+      "2026-10"
+    ],
+    "XLMDOWNUSDT": [
+      "2020-12",
+      "2021-12"
+    ],
+    "XLMUPUSDT": [
+      "2020-12",
+      "2021-12"
+    ],
+    "XRPBEARUSDT": [
+      "2020-02",
+      "2020-03"
+    ],
+    "XRPBULLUSDT": [
+      "2020-02",
+      "2020-03"
+    ],
+    "XRPDOWNUSDT": [
+      "2020-09",
+      "2023-05"
+    ],
+    "XRPUPUSDT": [
+      "2020-09",
+      "2023-05"
+    ],
+    "XTZDOWNUSDT": [
+      "2020-08",
+      "2022-01"
+    ],
+    "XTZUPUSDT": [
+      "2020-08",
+      "2022-01"
+    ],
+    "XUSDUSDT": [
+      "2025-03",
+      "2026-10"
+    ],
+    "YFIDOWNUSDT": [
+      "2020-10",
+      "2021-12"
+    ],
+    "YFIUPUSDT": [
+      "2020-10",
+      "2021-12"
+    ]
+  },
+  "evidence": [
+    {
+      "bytes": 0,
+      "kind": "OFFICIAL_BINANCE",
+      "needles_found": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 202,
+      "subject": "BFUSD",
+      "url": "https://www.binance.com/en/support/announcement/binance-introduces-bfusd-enjoy-zero-fee-at-purchase-and-share-100-000-usdt-in-bonus-apy-and-token-vouchers-ae1cf52d7acb44fd8d01ba73bc6a01fc"
+    },
+    {
+      "bytes": 0,
+      "kind": "OFFICIAL_BINANCE",
+      "needles_found": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 202,
+      "subject": "BFUSD",
+      "url": "https://www.binance.com/en/blog/futures/introducing-bfusd-binances-exclusive-rewardbearing-margin-asset-for-futures-traders-2700326932768419245"
+    },
+    {
+      "bytes": 140423,
+      "kind": "ISSUER",
+      "needles_found": [
+        "XUSD",
+        "1:1"
+      ],
+      "sha256": "9ba8f9b8bbe65db6610a98ffb913c68b89400983c84bed245a96e2f8ff958ca0",
+      "status": 200,
+      "subject": "XUSD",
+      "url": "https://www.straitsx.com/blog-post/xusd-is-now-listed-on-binance"
+    },
+    {
+      "bytes": 0,
+      "kind": "OFFICIAL_BINANCE",
+      "needles_found": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 202,
+      "subject": "WBETH",
+      "url": "https://www.binance.com/en/support/announcement/binance-introduces-wrapped-beacon-eth-wbeth-on-eth-staking-a1197f34d832445db41654ad01f56b4d"
+    },
+    {
+      "bytes": 0,
+      "kind": "OFFICIAL_BINANCE",
+      "needles_found": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 202,
+      "subject": "BETH",
+      "url": "https://www.binance.com/en/support/announcement/important-updates-on-beth-and-wbeth-84e6d7df84b04d6180a267385d0a0862"
+    },
+    {
+      "bytes": 0,
+      "kind": "OFFICIAL_BINANCE",
+      "needles_found": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 202,
+      "subject": "BNSOL",
+      "url": "https://www.binance.com/en/support/announcement/binance-introduces-bnsol-earn-sol-staking-rewards-and-unlock-liquidity-on-solana-de5969a9c20f42088fcf039101370e15"
+    },
+    {
+      "bytes": 200000,
+      "kind": "ISSUER",
+      "needles_found": [],
+      "status": "BODY_CAP_EXCEEDED",
+      "subject": "WBTC",
+      "url": "https://blog.bitgo.com/wrapped-btc-launches-with-bitgo-custody-and-full-proof-of-assets-c7fbf21e4a66"
+    },
+    {
+      "bytes": 5706,
+      "kind": "PRESS",
+      "needles_found": [
+        "leveraged"
+      ],
+      "sha256": "2894dec2d8d2ed677a9c80ade5a29bb6dcbf91623197f5474d6b0f9aff6f119b",
+      "status": 403,
+      "subject": "BULL/BEAR",
+      "url": "https://www.theblock.co/news/markets/2020-03-30-binance-to-delist-ftx-leveraged-tokens-60224"
+    }
+  ],
+  "listing_errors": {},
+  "pages": 78
+}

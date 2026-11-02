@@ -1,0 +1,55 @@
+{
+  "branch": "phase/p3a-historical-foundation",
+  "bytes_downloaded_total": 6765280,
+  "bytes_used_p3a1_registry_cap": 1461272,
+  "catalogue_status": "VERIFIED",
+  "data_pilot_status": "PASSED_WITH_LIMITATIONS",
+  "exclusion_registry_version": "exclusions_v2",
+  "fail_closed_in_force": true,
+  "files_quarantined": 0,
+  "files_verified": 47,
+  "head_sha": "aa14697246e39a52cb8c63e93c62cce21ac01f51",
+  "incomplete_steps": [],
+  "known_failure_unchanged": true,
+  "limitations": [
+    "Pilot only: eight symbols, selected months; the universe demo is PILOT_NOT_SURVIVOR_COMPLETE and is not research evidence.",
+    "Lifecycle table covers four verified P2 cases only; it is not a global lifecycle catalogue.",
+    "Klines carry no spread, depth or price-impact data.",
+    "Rows are UNSCREENED: no Shariah screening is applied or implied.",
+    "7 registry evidence pages could not be retrieved (Binance WAF HTTP 202, size cap or HTTP 403); those entries cite URLs found by search only.",
+    "6 detector-flagged symbols are UNRESOLVED_CLASSIFICATION and ineligible (fail closed) until a human promotes or clears them.",
+    "The 4 known test failures are technical debt and do not block: tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array, tests/unit/test_verdict_gate.py::test_verdict_marks_thin_source_and_horizon_slices_as_insufficient_sample, tests/unit/test_verdict_gate.py::test_verdict_reports_directional_bias_and_ignores_neutral_blended_accuracy, tests/unit/test_verdict_gate.py::test_verdict_returns_insufficient_data_below_global_floor"
+  ],
+  "listing_pages": 124,
+  "p3b_readiness": "READY",
+  "t12_t18_pass": true,
+  "terminal_candle_policy": {
+    "files": {
+      "ALPACAUSDT-1d-2025-05.zip": {
+        "decision": "ACCEPTED",
+        "result": "MATCH",
+        "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+      },
+      "AMBUSDT-1d-2025-02.zip": {
+        "decision": "ACCEPTED",
+        "result": "MATCH",
+        "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+      },
+      "RNDRUSDT-1d-2024-07.zip": {
+        "decision": "ACCEPTED",
+        "result": "MATCH",
+        "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+      }
+    },
+    "version": "terminal_candle_policy_v1"
+  },
+  "tests_after": {
+    "failed": 4,
+    "passed": 294
+  },
+  "tests_before": {
+    "failed": 4,
+    "passed": 286
+  },
+  "unresolved_classification_count": 6
+}

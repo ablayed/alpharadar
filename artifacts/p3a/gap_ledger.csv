@@ -1,0 +1,11 @@
+kind,symbol,interval,open_time_utc_ms,open_time_utc,count,detail,source_file
+INCOMPLETE_GROUP,ALPACAUSDT,1d,1746144000000,2025-05-02T00:00:00Z,21,3 of 24 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,ALPACAUSDT,4h,1746144000000,2025-05-02T00:00:00Z,1,3 of 4 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,AMBUSDT,1d,1740355200000,2025-02-24T00:00:00Z,21,3 of 24 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,AMBUSDT,4h,1740355200000,2025-02-24T00:00:00Z,1,3 of 4 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,FRONTUSDT,1d,1724716800000,2024-08-27T00:00:00Z,21,3 of 24 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,FRONTUSDT,4h,1724716800000,2024-08-27T00:00:00Z,1,3 of 4 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,RENDERUSDT,1d,1721952000000,2024-07-26T00:00:00Z,8,16 of 24 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,RNDRUSDT,1d,1721606400000,2024-07-22T00:00:00Z,21,3 of 24 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,RNDRUSDT,4h,1721606400000,2024-07-22T00:00:00Z,1,3 of 4 1h bars present; bucket not emitted,
+INCOMPLETE_GROUP,SLFUSDT,1d,1724976000000,2024-08-30T00:00:00Z,8,16 of 24 1h bars present; bucket not emitted,

@@ -1,0 +1,443 @@
+{
+  "cleared_after_review": [
+    {
+      "reason": "Jupiter token; suffix UP is lexical, underlying J is not listed",
+      "source": "exclusions_v1.detector_rejected_after_review + archive 2024-01..2026-10",
+      "symbol": "JUPUSDT"
+    },
+    {
+      "reason": "Maple SYRUP token; suffix UP is lexical, underlying SYR is not listed",
+      "source": "exclusions_v1.detector_rejected_after_review + archive 2025-05..2026-10",
+      "symbol": "SYRUPUSDT"
+    },
+    {
+      "reason": "Audius AUDIO token; peg sweep matched substring AUD only; listed since 2020-10 with continuous history",
+      "source": "archive 2020-10..2026-10 (reviewer to confirm)",
+      "symbol": "AUDIOUSDT"
+    }
+  ],
+  "duplicate_exposure": [
+    {
+      "base": "WBETH",
+      "reason": "Binance wrapped (liquid-staked) Beacon ETH",
+      "source": "https://www.binance.com/en/support/announcement/binance-introduces-wrapped-beacon-eth-wbeth-on-eth-staking-a1197f34d832445db41654ad01f56b4d",
+      "source_verification": "URL_FROM_SEARCH_RESULT_ONLY; page not retrieved (fetch status 202)"
+    },
+    {
+      "base": "BETH",
+      "reason": "Binance ETH 2.0 staking receipt token (superseded by WBETH)",
+      "source": "https://www.binance.com/en/support/announcement/important-updates-on-beth-and-wbeth-84e6d7df84b04d6180a267385d0a0862",
+      "source_verification": "URL_FROM_SEARCH_RESULT_ONLY; page not retrieved (fetch status 202)"
+    },
+    {
+      "base": "BNSOL",
+      "reason": "Binance Staked SOL liquid-staking token",
+      "source": "https://www.binance.com/en/support/announcement/binance-introduces-bnsol-earn-sol-staking-rewards-and-unlock-liquidity-on-solana-de5969a9c20f42088fcf039101370e15",
+      "source_verification": "URL_FROM_SEARCH_RESULT_ONLY; page not retrieved (fetch status 202)"
+    },
+    {
+      "base": "WBTC",
+      "reason": "Wrapped Bitcoin (BitGo-custodied ERC-20)",
+      "source": "https://blog.bitgo.com/wrapped-btc-launches-with-bitgo-custody-and-full-proof-of-assets-c7fbf21e4a66",
+      "source_verification": "URL_FROM_SEARCH_RESULT_ONLY; page not retrieved (fetch status BODY_CAP_EXCEEDED)"
+    }
+  ],
+  "fiat_bases": [
+    {
+      "base": "EUR",
+      "source": "fiat currency code; EURUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "GBP",
+      "source": "fiat currency code; GBPUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "AUD",
+      "source": "fiat currency code; AUDUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "TRY",
+      "source": "fiat currency code; TRYUSDT not present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "BRL",
+      "source": "fiat currency code; BRLUSDT not present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    }
+  ],
+  "leveraged_tokens": [
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = 1INCH + DOWN with 1INCHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "1INCHDOWNUSDT",
+      "underlying": "1INCH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = 1INCH + UP with 1INCHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "1INCHUPUSDT",
+      "underlying": "1INCH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = AAVE + DOWN with AAVEUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "AAVEDOWNUSDT",
+      "underlying": "AAVE"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = AAVE + UP with AAVEUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "AAVEUPUSDT",
+      "underlying": "AAVE"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = ADA + DOWN with ADAUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "ADADOWNUSDT",
+      "underlying": "ADA"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = ADA + UP with ADAUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "ADAUPUSDT",
+      "underlying": "ADA"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BCH + DOWN with BCHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BCHDOWNUSDT",
+      "underlying": "BCH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BCH + UP with BCHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BCHUPUSDT",
+      "underlying": "BCH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BNB + BEAR with BNBUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BNBBEARUSDT",
+      "underlying": "BNB"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BNB + BULL with BNBUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BNBBULLUSDT",
+      "underlying": "BNB"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BNB + DOWN with BNBUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BNBDOWNUSDT",
+      "underlying": "BNB"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BNB + UP with BNBUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BNBUPUSDT",
+      "underlying": "BNB"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BTC + DOWN with BTCUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BTCDOWNUSDT",
+      "underlying": "BTC"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = BTC + UP with BTCUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "BTCUPUSDT",
+      "underlying": "BTC"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = DOT + DOWN with DOTUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "DOTDOWNUSDT",
+      "underlying": "DOT"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = DOT + UP with DOTUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "DOTUPUSDT",
+      "underlying": "DOT"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = EOS + BEAR with EOSUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "EOSBEARUSDT",
+      "underlying": "EOS"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = EOS + BULL with EOSUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "EOSBULLUSDT",
+      "underlying": "EOS"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = EOS + DOWN with EOSUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "EOSDOWNUSDT",
+      "underlying": "EOS"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = EOS + UP with EOSUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "EOSUPUSDT",
+      "underlying": "EOS"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = ETH + BEAR with ETHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "ETHBEARUSDT",
+      "underlying": "ETH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = ETH + BULL with ETHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "ETHBULLUSDT",
+      "underlying": "ETH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = ETH + DOWN with ETHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "ETHDOWNUSDT",
+      "underlying": "ETH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = ETH + UP with ETHUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "ETHUPUSDT",
+      "underlying": "ETH"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = FIL + DOWN with FILUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "FILDOWNUSDT",
+      "underlying": "FIL"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = FIL + UP with FILUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "FILUPUSDT",
+      "underlying": "FIL"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = LINK + DOWN with LINKUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "LINKDOWNUSDT",
+      "underlying": "LINK"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = LINK + UP with LINKUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "LINKUPUSDT",
+      "underlying": "LINK"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = LTC + DOWN with LTCUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "LTCDOWNUSDT",
+      "underlying": "LTC"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = LTC + UP with LTCUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "LTCUPUSDT",
+      "underlying": "LTC"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = SUSHI + DOWN with SUSHIUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "SUSHIDOWNUSDT",
+      "underlying": "SUSHI"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = SUSHI + UP with SUSHIUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "SUSHIUPUSDT",
+      "underlying": "SUSHI"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = SXP + DOWN with SXPUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "SXPDOWNUSDT",
+      "underlying": "SXP"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = SXP + UP with SXPUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "SXPUPUSDT",
+      "underlying": "SXP"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = TRX + DOWN with TRXUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "TRXDOWNUSDT",
+      "underlying": "TRX"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = TRX + UP with TRXUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "TRXUPUSDT",
+      "underlying": "TRX"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = UNI + DOWN with UNIUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "UNIDOWNUSDT",
+      "underlying": "UNI"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = UNI + UP with UNIUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "UNIUPUSDT",
+      "underlying": "UNI"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XLM + DOWN with XLMUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XLMDOWNUSDT",
+      "underlying": "XLM"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XLM + UP with XLMUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XLMUPUSDT",
+      "underlying": "XLM"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XRP + BEAR with XRPUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XRPBEARUSDT",
+      "underlying": "XRP"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XRP + BULL with XRPUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XRPBULLUSDT",
+      "underlying": "XRP"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XRP + DOWN with XRPUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XRPDOWNUSDT",
+      "underlying": "XRP"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XRP + UP with XRPUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XRPUPUSDT",
+      "underlying": "XRP"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XTZ + DOWN with XTZUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XTZDOWNUSDT",
+      "underlying": "XTZ"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = XTZ + UP with XTZUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "XTZUPUSDT",
+      "underlying": "XTZ"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = YFI + DOWN with YFIUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "YFIDOWNUSDT",
+      "underlying": "YFI"
+    },
+    {
+      "reviewed_by": "P3a implementer; reviewer to confirm",
+      "source": "data.binance.vision klines listing, catalogue run 2026-11-02: symbol present; base = YFI + UP with YFIUSDT also listed; matches Binance Leveraged Token naming (official retirement notice URL not verified in P3a)",
+      "symbol": "YFIUPUSDT",
+      "underlying": "YFI"
+    }
+  ],
+  "non_usdt_quote": {
+    "allowed_quote": "USDT"
+  },
+  "note": "Exact-symbol registry. Detector matches are review candidates only. Anything flagged and not registered or cleared is UNRESOLVED_CLASSIFICATION and ineligible (fail closed). DUPLICATE_EXPOSURE entries keep their own identity and are never mapped onto an underlying asset.",
+  "review_notes": {
+    "BULLUSDT/BEARUSDT": "archive range 2020-01..2020-03 matches press reports of Binance delisting FTX BULL/BEAR leveraged tokens on 2020-03-31, but no official Binance page was retrieved (press page HTTP 403); left UNRESOLVED (fail closed)."
+  },
+  "reward_bearing_or_nontransferable": [
+    {
+      "additional_source": "https://www.binance.com/en/blog/futures/introducing-bfusd-binances-exclusive-rewardbearing-margin-asset-for-futures-traders-2700326932768419245",
+      "base": "BFUSD",
+      "reason": "Binance describes BFUSD as a reward-bearing margin asset for Futures, not a plain stablecoin",
+      "source": "https://www.binance.com/en/support/announcement/binance-introduces-bfusd-enjoy-zero-fee-at-purchase-and-share-100-000-usdt-in-bonus-apy-and-token-vouchers-ae1cf52d7acb44fd8d01ba73bc6a01fc",
+      "source_verification": "URL_FROM_SEARCH_RESULT_ONLY; page not retrieved (fetch status 202)"
+    }
+  ],
+  "stablecoin_bases": [
+    {
+      "base": "USDC",
+      "source": "USD Coin fiat-backed stablecoin; USDCUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "BUSD",
+      "source": "Binance USD stablecoin; BUSDUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "TUSD",
+      "source": "TrueUSD stablecoin; TUSDUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "FDUSD",
+      "source": "First Digital USD stablecoin; FDUSDUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "USDP",
+      "source": "Pax Dollar stablecoin; USDPUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "DAI",
+      "source": "MakerDAO DAI stablecoin; DAIUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "PAX",
+      "source": "Paxos Standard (precursor of USDP); PAXUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "UST",
+      "source": "TerraUSD algorithmic stablecoin; USTUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "AEUR",
+      "source": "Anchored Coins EUR stablecoin; AEURUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "USDS",
+      "source": "Sky USDS stablecoin; USDSUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "USDE",
+      "source": "Ethena USDe synthetic dollar; USDEUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "EURI",
+      "source": "Banking Circle euro stablecoin; EURIUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "USD1",
+      "source": "World Liberty USD1 stablecoin; USD1USDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "SUSD",
+      "source": "Synthetix sUSD stablecoin; SUSDUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "USDSB",
+      "source": "Stably USD stablecoin; USDSBUSDT present in data.binance.vision klines listing, catalogue run 2026-11-02"
+    },
+    {
+      "base": "XUSD",
+      "reason": "StraitsX USD stablecoin; issuer states 1:1 USD redeemability",
+      "source": "https://www.straitsx.com/blog-post/xusd-is-now-listed-on-binance",
+      "source_verification": "PAGE_FETCHED_NEEDLES_FOUND:XUSD,1:1"
+    }
+  ],
+  "supersedes": "exclusions_v1",
+  "version": "exclusions_v2"
+}
