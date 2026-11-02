@@ -9,6 +9,7 @@ import csv
 import hashlib
 import io
 import re
+import threading
 import time
 import zipfile
 from collections.abc import Callable
@@ -38,6 +39,9 @@ HOUR_MS = INTERVAL_MS["1h"]
 REQUEST_OVERHEAD_BYTES = 512
 MAX_UNCOMPRESSED_BYTES = 200 * 1024 * 1024
 RETRY_STATUSES = frozenset({429, 500, 502, 503, 504})
+USER_AGENT = "AlphaRadar-research/1.0 (historical Binance archive research; polite, <=5 req/s)"
+MAX_REQUESTS_PER_SECOND = 5.0
+MAX_BACKOFF_SECONDS = 60.0
 
 CANONICAL_COLUMNS = (
     "exchange_symbol", "base_asset", "quote_asset", "open_time_utc", "close_time_utc",
@@ -309,6 +313,7 @@ class TransportResponse:
     status: int
     body: bytes
     content_length: int
+    etag: str = ""
 
 
 class Transport(Protocol):
@@ -321,7 +326,7 @@ class HttpxTransport:
     def __init__(self, timeout: float = 30.0) -> None:
         self._client = httpx.Client(
             timeout=httpx.Timeout(timeout),
-            headers={"User-Agent": "AlphaRadar-P3a-research/1.0"},
+            headers={"User-Agent": USER_AGENT},
             follow_redirects=True,
         )
 
@@ -337,7 +342,8 @@ class HttpxTransport:
                 if total > max_bytes:
                     raise BudgetExceeded(f"body exceeds remaining budget while downloading {url}")
                 chunks.append(chunk)
-            return TransportResponse(response.status_code, b"".join(chunks), declared or total)
+            return TransportResponse(response.status_code, b"".join(chunks), declared or total,
+                                     response.headers.get("etag", "").strip('"'))
 
     def close(self) -> None:
         self._client.close()
@@ -347,7 +353,12 @@ _RETRYABLE: tuple[type[BaseException], ...] = (httpx.TransportError, ConnectionE
 
 
 class BudgetedClient:
-    """Charges every request (headers overhead + body) against a shared byte budget."""
+    """Charges every request (headers overhead + body) against a shared byte budget.
+
+    Thread-safe: request slots are scheduled so that no more than ``1 / min_interval`` requests
+    start per second across all threads, and the bytes each in-flight request may still use are
+    reserved up front, so concurrent requests can never jointly exceed the cap.
+    """
 
     def __init__(
         self,
@@ -358,6 +369,9 @@ class BudgetedClient:
         sink: EventSink | None = None,
         retries: int = 2,
         sleep: Callable[[float], None] = time.sleep,
+        min_interval: float = 0.0,
+        clock: Callable[[], float] = time.monotonic,
+        reserve_cap: int | None = None,
     ) -> None:
         self.transport = transport
         self.limit = limit
@@ -367,6 +381,12 @@ class BudgetedClient:
         self.retries = retries
         self.sleep = sleep
         self.requests = 0
+        self.min_interval = min_interval
+        self.clock = clock
+        self.reserve_cap = reserve_cap
+        self._last_start = -1e18
+        self._reserved = 0
+        self._lock = threading.Lock()
 
     @property
     def session_spent(self) -> int:
@@ -379,28 +399,55 @@ class BudgetedClient:
     def request(self, method: str, url: str, *, cap: int | None = None) -> TransportResponse:
         attempt = 0
         while True:
-            remaining = self.limit - self.spent - REQUEST_OVERHEAD_BYTES
-            if remaining < 0:
-                self._emit("budget_exceeded", url=url, limit=self.limit, spent=self.spent)
+            with self._lock:
+                remaining = self.limit - self.spent - self._reserved - REQUEST_OVERHEAD_BYTES
+                if remaining < 0:
+                    spent = self.spent
+                    exhausted = True
+                else:
+                    exhausted = False
+                    allowed = remaining if cap is None else min(remaining, cap)
+                    capped = cap is not None and cap < remaining
+                    if self.reserve_cap is not None and self.reserve_cap < allowed:
+                        allowed, capped, cap_value = self.reserve_cap, True, self.reserve_cap
+                    else:
+                        cap_value = cap if cap is not None else 0
+                    reserve = allowed + REQUEST_OVERHEAD_BYTES
+                    self._reserved += reserve
+                    wait = 0.0
+                    if self.min_interval > 0:
+                        now = self.clock()
+                        slot = max(now, self._last_start + self.min_interval)
+                        self._last_start = slot
+                        wait = slot - now
+                    self.requests += 1
+            if exhausted:
+                self._emit("budget_exceeded", url=url, limit=self.limit, spent=spent)
                 raise BudgetExceeded(f"budget of {self.limit} bytes exhausted before {url}")
-            self.requests += 1
-            allowed = remaining if cap is None else min(remaining, cap)
+            if wait > 0:
+                self.sleep(wait)
             try:
                 response = self.transport.request(method, url, allowed)
             except BudgetExceeded as exc:
-                if cap is not None and cap < remaining:
-                    charged = REQUEST_OVERHEAD_BYTES + cap
-                    self.spent += charged
+                with self._lock:
+                    self._reserved -= reserve
+                    if capped:
+                        charged = REQUEST_OVERHEAD_BYTES + cap_value
+                        self.spent += charged
+                    else:
+                        charged = self.limit - self.spent
+                        self.spent = self.limit
+                if capped:
                     self._emit("request_error", url=url, method=method,
                                error="body_cap_exceeded", charged=charged, attempt=attempt)
-                    raise BodyCapExceeded(f"response exceeds {cap} byte cap: {url}") from exc
-                charged = self.limit - self.spent
-                self.spent = self.limit
+                    raise BodyCapExceeded(f"response exceeds {cap_value} byte cap: {url}") from exc
                 self._emit("request_error", url=url, method=method, error="budget_exceeded",
                            charged=charged, attempt=attempt)
                 raise
             except _RETRYABLE as exc:
-                self.spent += REQUEST_OVERHEAD_BYTES
+                with self._lock:
+                    self._reserved -= reserve
+                    self.spent += REQUEST_OVERHEAD_BYTES
                 self._emit("request_error", url=url, method=method, error=repr(exc),
                            charged=REQUEST_OVERHEAD_BYTES, attempt=attempt)
                 if attempt >= self.retries:
@@ -408,14 +455,16 @@ class BudgetedClient:
                         f"transfer failed after {attempt + 1} attempts: {url}"
                     ) from exc
                 attempt += 1
-                self.sleep(float(2 ** (attempt - 1)))
+                self.sleep(min(MAX_BACKOFF_SECONDS, float(2 ** (attempt - 1))))
                 continue
             charged = REQUEST_OVERHEAD_BYTES + len(response.body)
-            self.spent += charged
+            with self._lock:
+                self._reserved -= reserve
+                self.spent += charged
             self._emit("request", url=url, method=method, status=response.status,
                        charged=charged, attempt=attempt)
             if response.status in RETRY_STATUSES and attempt < self.retries:
                 attempt += 1
-                self.sleep(float(2 ** (attempt - 1)))
+                self.sleep(min(MAX_BACKOFF_SECONDS, float(2 ** (attempt - 1))))
                 continue
             return response

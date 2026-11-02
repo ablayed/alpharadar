@@ -1,0 +1,1344 @@
+{
+  "files": [
+    {
+      "decision": "ACCEPTED",
+      "file": "A2ZUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ACAUSDT-1d-2026-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ACXUSDT-1d-2026-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "AERGOUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "AGIXUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "AIONUSDT-1d-2023-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "AKROUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ALCXUSDT-1d-2026-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ALPACAUSDT-1d-2025-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ALPHAUSDT-1d-2025-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "AMBUSDT-1d-2025-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ANCUSDT-1d-2022-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ANTUSDT-1d-2024-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ANYUSDT-1d-2022-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ARDRUSDT-1d-2026-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ASTUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ATAUSDT-1d-2026-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "AUTOUSDT-1d-2023-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BADGERUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BAKEUSDT-1d-2025-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BALUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BCHABCUSDT-1d-2019-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BCHSVUSDT-1d-2019-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BEAMUSDT-1d-2023-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BETAUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BIFIUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BKRWUSDT-1d-2020-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BLZUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BNXUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BONDUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BSWUSDT-1d-2025-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BTCSTUSDT-1d-2022-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BTGUSDT-1d-2022-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BTSUSDT-1d-2023-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BTTUSDT-1d-2022-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BURGERUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "BZRXUSDT-1d-2021-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "CHESSUSDT-1d-2026-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "CLVUSDT-1d-2025-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "COCOSUSDT-1d-2023-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "COMBOUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "COSUSDT-1d-2026-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "CREAMUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "CTXCUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "CVPUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DARUSDT-1d-2025-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DATAUSDT-1d-2026-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DEGOUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DENTUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DFUSDT-1d-2026-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DNTUSDT-1d-2022-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DOCKUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DREPUSDT-1d-2024-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "DUSDT-1d-2026-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ELFUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "EOSUSDT-1d-2025-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "EPICUSDT-1d-2026-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "EPSUSDT-1d-2022-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "EPXUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ERDUSDT-1d-2020-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ERNUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FARMUSDT-1d-2026-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FIOUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FIROUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FISUSDT-1d-2025-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FLMUSDT-1d-2025-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FORTHUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FORUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FRONTUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FTMUSDT-1d-2025-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FUNUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "FXSUSDT-1d-2026-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "GALUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "GFTUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "GHSTUSDT-1d-2026-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "GTOUSDT-1d-2022-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "GXSUSDT-1d-2022-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HARDUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HCUSDT-1d-2020-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HFTUSDT-1d-2026-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HIFIUSDT-1d-2025-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HIGHUSDT-1d-2026-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HNTUSDT-1d-2022-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "HOOKUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ICXUSDT-1d-2026-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "IDEXUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "IRISUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "KDAUSDT-1d-2025-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "KEEPUSDT-1d-2022-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "KEYUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "KMDUSDT-1d-2025-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "KP3RUSDT-1d-2024-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LENDUSDT-1d-2020-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LEVERUSDT-1d-2025-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LINAUSDT-1d-2025-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LITUSDT-1d-2025-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LOKAUSDT-1d-2025-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LOOMUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LRCUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "LTOUSDT-1d-2025-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MATICUSDT-1d-2024-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MBOXUSDT-1d-2026-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MCOUSDT-1d-2020-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MCUSDT-1d-2023-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MDTUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MDXUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MFTUSDT-1d-2023-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MIRUSDT-1d-2022-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MITHUSDT-1d-2022-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MKRUSDT-1d-2025-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MLNUSDT-1d-2026-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MOBUSDT-1d-2024-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "MULTIUSDT-1d-2024-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NANOUSDT-1d-2022-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NBSUSDT-1d-2022-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NEBLUSDT-1d-2023-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NFPUSDT-1d-2026-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NKNUSDT-1d-2026-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NTRNUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NULSUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "NUUSDT-1d-2022-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OAXUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OCEANUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OMGUSDT-1d-2024-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OMNIUSDT-1d-2025-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OMUSDT-1d-2026-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OOKIUSDT-1d-2024-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "ORNUSDT-1d-2024-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "OXTUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PDAUSDT-1d-2025-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PERLUSDT-1d-2023-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PERPUSDT-1d-2025-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PHBUSDT-1d-2026-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PIVXUSDT-1d-2026-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PLAUSDT-1d-2024-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PNTUSDT-1d-2024-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "POLSUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "POLYUSDT-1d-2022-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PONDUSDT-1d-2026-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PROSUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "PYRUSDT-1d-2026-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "QUICKUSDT-1d-2026-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "RAMPUSDT-1d-2022-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "RDNTUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "REEFUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "REIUSDT-1d-2025-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "RENUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "REPUSDT-1d-2022-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "RGTUSDT-1d-2022-03.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "RNDRUSDT-1d-2024-07.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "VERIFIED_BY_ANNOUNCEMENT"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "SCRTUSDT-1d-2026-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "SLFUSDT-1d-2025-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "SNTUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "SRMUSDT-1d-2022-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "STGUSDT-1d-2026-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "STMXUSDT-1d-2025-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "STORJUSDT-1d-2026-09.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "STORMUSDT-1d-2020-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "STPTUSDT-1d-2025-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "STRATUSDT-1d-2020-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "SXPUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "SYSUSDT-1d-2026-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TCTUSDT-1d-2022-10.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TOMOUSDT-1d-2023-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TONUSDT-1d-2026-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TORNUSDT-1d-2022-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TRIBEUSDT-1d-2022-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TROYUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TRUUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "TVKUSDT-1d-2023-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "UFTUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "UNFIUSDT-1d-2024-11.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "UTKUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VANRYUSDT-1d-2026-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VGXUSDT-1d-2024-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VIBUSDT-1d-2025-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VICUSDT-1d-2026-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VIDTUSDT-1d-2025-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VITEUSDT-1d-2025-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "VOXELUSDT-1d-2025-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "WANUSDT-1d-2026-04.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "WAVESUSDT-1d-2024-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "WINGUSDT-1d-2025-05.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "WNXMUSDT-1d-2024-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "WRXUSDT-1d-2024-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "WTCUSDT-1d-2023-12.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "XEMUSDT-1d-2024-06.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "XMRUSDT-1d-2024-02.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "XZCUSDT-1d-2021-01.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    },
+    {
+      "decision": "ACCEPTED",
+      "file": "YFIIUSDT-1d-2023-08.zip",
+      "reason": "",
+      "result": "MATCH",
+      "terminal_event_status": "UNVERIFIED_TERMINAL"
+    }
+  ],
+  "summary": {
+    "accepted": 190,
+    "by_terminal_event_status": {
+      "UNVERIFIED_TERMINAL": 186,
+      "VERIFIED_BY_ANNOUNCEMENT": 4
+    },
+    "quarantine_reasons": {},
+    "quarantined": 0,
+    "unverifiable": 0
+  }
+}

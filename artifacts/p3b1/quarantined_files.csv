@@ -1,0 +1,25 @@
+file,reason,detail,companion_missing
+BCCUSDT-1d-2018-11.zip,PARSE_ERROR,row 15: candle duration does not match 1d,False
+BCCUSDT-1h-2018-11.zip,PARSE_ERROR,row 346: candle duration does not match 1h,False
+BNXUSDT-1d-2023-02.zip,PARSE_ERROR,row 16: candle duration does not match 1d,False
+BTCSTUSDT-1d-2021-03.zip,PARSE_ERROR,row 15: candle duration does not match 1d,False
+BTTUSDT-1d-2019-01.zip,PARSE_ERROR,row 1: negative volume or trade count,False
+BTTUSDT-1d-2019-02.zip,PARSE_ERROR,row 4: negative volume or trade count,False
+COCOSUSDT-1d-2021-01.zip,PARSE_ERROR,row 19: candle duration does not match 1d,False
+CVCUSDT-1d-2022-12.zip,PARSE_ERROR,row 9: candle duration does not match 1d,False
+DREPUSDT-1d-2021-03.zip,PARSE_ERROR,row 29: candle duration does not match 1d,False
+FTTUSDT-1d-2022-11.zip,PARSE_ERROR,row 15: candle duration does not match 1d,False
+KEYUSDT-1d-2023-02.zip,PARSE_ERROR,row 10: candle duration does not match 1d,False
+KLAYUSDT-1d-2024-10.zip,PARSE_ERROR,row 28: candle duration does not match 1d,False
+LUNAUSDT-1d-2022-05.zip,PARSE_ERROR,row 13: candle duration does not match 1d,False
+NPXSUSDT-1d-2021-04.zip,PARSE_ERROR,row 5: candle duration does not match 1d,False
+NPXSUSDT-1h-2021-04.zip,PARSE_ERROR,row 101: candle duration does not match 1h,False
+QUICKUSDT-1d-2023-07.zip,PARSE_ERROR,row 17: candle duration does not match 1d,False
+SCRUSDT-1d-2024-10.zip,PARSE_ERROR,row 11: candle duration does not match 1d,False
+STRAXUSDT-1d-2024-03.zip,PARSE_ERROR,row 20: candle duration does not match 1d,False
+SUNUSDT-1d-2021-06.zip,PARSE_ERROR,row 14: candle duration does not match 1d,False
+USUALUSDT-1d-2024-12.zip,PARSE_ERROR,row 17: candle duration does not match 1d,False
+VENUSDT-1d-2018-07.zip,PARSE_ERROR,row 23: candle duration does not match 1d,False
+VENUSDT-1d-2018-10.zip,PARSE_ERROR,row 1: candle duration does not match 1d,False
+VENUSDT-1h-2018-10.zip,PARSE_ERROR,row 1: candle duration does not match 1h,False
+VIDTUSDT-1d-2022-10.zip,PARSE_ERROR,row 31: candle duration does not match 1d,False

@@ -1,0 +1,37 @@
+{
+  "by_interval": {
+    "1d": {
+      "checksum_bytes": 2550455,
+      "earliest_month": "2017-08",
+      "files": 28751,
+      "latest_month": "2026-10",
+      "missing_checksum": 0,
+      "possibly_revised": 5488,
+      "zip_bytes": 49621998
+    },
+    "1h": {
+      "checksum_bytes": 2550455,
+      "earliest_month": "2017-08",
+      "files": 28751,
+      "latest_month": "2026-10",
+      "missing_checksum": 0,
+      "possibly_revised": 5487,
+      "zip_bytes": 912114835
+    }
+  },
+  "excluded_by_category": {
+    "DUPLICATE_EXPOSURE": 4,
+    "FIAT_BASE": 3,
+    "LEVERAGED_TOKEN": 48,
+    "REWARD_BEARING_OR_NONTRANSFERABLE": 1,
+    "STABLECOIN_BASE": 16
+  },
+  "pages_used": 1544,
+  "symbols_by_status": {
+    "eligible": 694,
+    "excluded": 72,
+    "unresolved": 6
+  },
+  "symbols_in_catalogue_usdt": 772,
+  "symbols_listed": 769
+}

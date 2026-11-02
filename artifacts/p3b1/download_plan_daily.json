@@ -1,0 +1,98 @@
+{
+  "preflight": {
+    "a_daily_bytes_exact": 76568312,
+    "a_daily_files": 26957,
+    "b_terminal_1h_bytes_exact": 3463925,
+    "b_terminal_1h_files": 195,
+    "bytes_basis": "ZIP + checksum object sizes from the inventory plus 512 B per request (the charge the budget client applies)",
+    "cap_bytes": 157286400,
+    "eligible_symbols": 694,
+    "fits_cap": true,
+    "headroom_bytes": 42772867,
+    "listing_bytes_already_spent": 34481296,
+    "minimum_duration_hours_at_5_rps": 3.02,
+    "minimum_duration_seconds_at_5_rps": 10861,
+    "requests_for_downloads": 54304,
+    "terminal_1h_missing_in_inventory": [],
+    "total_bytes_exact": 114513533
+  },
+  "stages": [
+    {
+      "bytes_exact": 50293,
+      "cumulative_bytes_with_listing": 34531589,
+      "files": 17,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2017"
+    },
+    {
+      "bytes_exact": 493976,
+      "cumulative_bytes_with_listing": 35025565,
+      "files": 169,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2018"
+    },
+    {
+      "bytes_exact": 1756878,
+      "cumulative_bytes_with_listing": 36782443,
+      "files": 623,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2019"
+    },
+    {
+      "bytes_exact": 4365556,
+      "cumulative_bytes_with_listing": 41147999,
+      "files": 1526,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2020"
+    },
+    {
+      "bytes_exact": 8333930,
+      "cumulative_bytes_with_listing": 49481929,
+      "files": 2849,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2021"
+    },
+    {
+      "bytes_exact": 10782391,
+      "cumulative_bytes_with_listing": 60264320,
+      "files": 3837,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2022"
+    },
+    {
+      "bytes_exact": 11460309,
+      "cumulative_bytes_with_listing": 71724629,
+      "files": 4081,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2023"
+    },
+    {
+      "bytes_exact": 12882553,
+      "cumulative_bytes_with_listing": 84607182,
+      "files": 4498,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2024"
+    },
+    {
+      "bytes_exact": 13837453,
+      "cumulative_bytes_with_listing": 98444635,
+      "files": 4859,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2025"
+    },
+    {
+      "bytes_exact": 12604973,
+      "cumulative_bytes_with_listing": 111049608,
+      "files": 4498,
+      "fits_cap_if_run_in_order": true,
+      "stage": "1d_2026"
+    },
+    {
+      "bytes_exact": 3463925,
+      "cumulative_bytes_with_listing": 114513533,
+      "files": 195,
+      "fits_cap_if_run_in_order": true,
+      "stage": "terminal_1h"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "availability_assumption": "availability_v1: a market observation is known at close_time + 15 minutes, what a live system polling the public API would have seen. The archive's later publication date does not delay availability. market_observation_time = close_time; source_publication_time = the archive object's LastModified (an upper bound); research_retrieval_time lives in run logs only.",
+  "branch": "phase/p3b1-universe-daily",
+  "byte_cap": 157286400,
+  "bytes_used": 114331446,
+  "classification_assumption": "exclusions_v2 categories describe product type (leveraged token, stablecoin, wrapped duplicate), which does not change over an instrument's life; applying them across all history is a recorded assumption, not outcome leakage. Shariah screening is not applied backwards; every row is UNSCREENED.",
+  "daily_download_status": "PASSED_WITH_LIMITATIONS",
+  "eligible_symbols_by_year": {
+    "2018": 18,
+    "2019": 64,
+    "2020": 143,
+    "2021": 251,
+    "2022": 331,
+    "2023": 352,
+    "2024": 393,
+    "2025": 440,
+    "2026": 502
+  },
+  "files_planned": 27152,
+  "files_quarantined": {
+    "by_reason": {
+      "PARSE_ERROR": 24
+    },
+    "final_archive_month": 7,
+    "mid_series": 17,
+    "total": 24
+  },
+  "files_verified": 27128,
+  "head_sha": "0a815399e57b819fe24b6bf57e0e71d11d052a0d",
+  "incomplete_steps": [],
+  "inventory_status": "PASSED",
+  "known_failure_unchanged": true,
+  "limitations": [
+    "Daily candles come from the official 1d archives (BINANCE_1D_ARCHIVE) and are used for universe ranking only, never for labels.",
+    "Listing age uses the conservative end of the first 1d bar (no 1h history for most symbols).",
+    "Migration-known is limited to P2 lifecycle entries; every other ended series is UNVERIFIED_TERMINAL (Binance announcement pages are WAF-blocked and were not fetched).",
+    "UNRESOLVED_CLASSIFICATION symbols are ineligible (fail closed); registry sources tagged URL_FROM_SEARCH_RESULT_ONLY remain unverified.",
+    "Rows are UNSCREENED: no Shariah screening, applied forwards or backwards.",
+    "24 planned files stay quarantined under the unchanged P3a rules and are not repaired: 7 are a symbol's final archive month (shortened last candle that terminal_candle_policy_v1 cannot accept, e.g. shorter than 1 hour) and 17 are mid-series months (shortened candles inside the month, or negative volumes). Months with a mid-month trading halt (e.g. LUNA 2022-05, FTT 2022-11) are therefore absent from candles_1d_archive, which makes those symbols fail the 30-day completeness rule for the following month. See quarantined_files.csv."
+  ],
+  "listing_pages": 1544,
+  "objects_changed_since_inventory": 0,
+  "p3b2_exact_bytes": {
+    "100": 519886611,
+    "150": 672648780,
+    "50": 302913291
+  },
+  "p3b2_recommended_cap_bytes": {
+    "100": 649858264,
+    "150": 840810975,
+    "50": 378641614
+  },
+  "possibly_revised_count": 5488,
+  "preflight": {
+    "a_daily_files": 26957,
+    "b_terminal_1h_files": 195,
+    "fits_cap": true,
+    "headroom_bytes": 42772867,
+    "minimum_duration_hours_at_5_rps": 3.02,
+    "requests_for_downloads": 54304,
+    "total_bytes_exact": 114513533
+  },
+  "requests_made": 55778,
+  "status": "PASSED_WITH_LIMITATIONS",
+  "terminal_files": {
+    "accepted": 190,
+    "by_terminal_event_status": {
+      "UNVERIFIED_TERMINAL": 186,
+      "VERIFIED_BY_ANNOUNCEMENT": 4
+    },
+    "quarantine_reasons": {},
+    "quarantined": 0,
+    "unverifiable": 0
+  },
+  "tests_after": {
+    "failed": 4,
+    "passed": 315
+  },
+  "tests_before": {
+    "failed": 4,
+    "passed": 294
+  },
+  "universe_status": "PASSED"
+}

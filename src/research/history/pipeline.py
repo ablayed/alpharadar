@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import csv
 import io
+import threading
+from concurrent.futures import ThreadPoolExecutor
 import zipfile
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
@@ -148,51 +150,113 @@ class DownloadReport:
     quarantined: list[str] = field(default_factory=list)
     missing: list[str] = field(default_factory=list)
     head: dict[str, int] = field(default_factory=dict)
+    changed: list[str] = field(default_factory=list)
+    skipped_quarantined: list[str] = field(default_factory=list)
 
 
 def run_download(
-    layout: Layout, client: BudgetedClient, items: list[PlanItem], log: RunLog
+    layout: Layout, client: BudgetedClient, items: list[PlanItem], log: RunLog,
+    expected: dict[str, tuple[str, int]] | None = None, progress_every: int = 0,
+    workers: int = 1,
 ) -> DownloadReport:
+    """Resumable download. ``expected`` maps filename -> (etag, size) from the inventory; a
+    difference is logged as OBJECT_CHANGED_SINCE_INVENTORY and the new object is still verified
+    against its own official checksum. Budget enforcement uses actual bytes only. With
+    ``workers`` > 1 objects are fetched concurrently, still under the client's shared request-rate
+    limiter and byte reservations."""
     report = DownloadReport()
+
+    def process(item: PlanItem) -> None:
+        file = item.file
+        if item.mode == "HEAD":
+            response = client.request("HEAD", file.url)
+            report.head[file.url] = response.status
+            log.log("head", url=file.url, status=response.status)
+            return
+        if is_verified_raw(layout, file):
+            report.skipped_verified.append(file.filename)
+            log.log("skip_verified", file=file.filename)
+            return
+        if (layout.quarantine / file.filename / "reason.json").exists():
+            report.skipped_quarantined.append(file.filename)
+            log.log("skip_quarantined", file=file.filename)
+            return
+        zip_response = client.request("GET", file.url)
+        if zip_response.status != 200:
+            report.missing.append(file.filename)
+            log.log("missing", file=file.filename, status=zip_response.status)
+            return
+        if expected and file.filename in expected:
+            want_etag, want_size = expected[file.filename]
+            if (want_etag and zip_response.etag and zip_response.etag != want_etag) or (
+                    want_size and len(zip_response.body) != want_size):
+                report.changed.append(file.filename)
+                log.log("object_changed_since_inventory", file=file.filename,
+                        flag="OBJECT_CHANGED_SINCE_INVENTORY", inventory_etag=want_etag,
+                        inventory_size=want_size, etag=zip_response.etag,
+                        size=len(zip_response.body))
+        checksum_response = client.request("GET", file.checksum_url)
+        if checksum_response.status != 200:
+            quarantine(layout, file, reason="CHECKSUM_UNAVAILABLE",
+                       detail=f"checksum HTTP {checksum_response.status}",
+                       zip_bytes=zip_response.body)
+            report.quarantined.append(file.filename)
+            return
+        checksum_text = checksum_response.body.decode("utf-8", errors="replace")
+        try:
+            matches = verify_checksum(zip_response.body, checksum_text)
+            reason, detail = "CHECKSUM_MISMATCH", f"expected {official_digest(checksum_text)}"
+        except ArchiveError as exc:
+            matches, reason, detail = False, "MALFORMED_CHECKSUM", str(exc)
+        if not matches:
+            quarantine(layout, file, reason=reason, detail=detail,
+                       zip_bytes=zip_response.body, checksum_text=checksum_text)
+            report.quarantined.append(file.filename)
+            log.log("quarantined", file=file.filename, reason=reason)
+            return
+        store_raw(layout, file, zip_response.body, checksum_text)
+        report.downloaded.append(file.filename)
+        log.log("stored", file=file.filename, bytes=len(zip_response.body))
+
+    def progress(seen: int) -> None:
+        if progress_every and seen % progress_every == 0:
+            print(f"  download: {seen}/{len(items)} objects, {client.spent} bytes charged, "
+                  f"{client.requests} requests", flush=True)
+
+    ordered = sorted(items, key=lambda i: i.sort_key)
     try:
-        for item in sorted(items, key=lambda i: i.sort_key):
-            file = item.file
-            if item.mode == "HEAD":
-                response = client.request("HEAD", file.url)
-                report.head[file.url] = response.status
-                log.log("head", url=file.url, status=response.status)
-                continue
-            if is_verified_raw(layout, file):
-                report.skipped_verified.append(file.filename)
-                log.log("skip_verified", file=file.filename)
-                continue
-            zip_response = client.request("GET", file.url)
-            if zip_response.status != 200:
-                report.missing.append(file.filename)
-                log.log("missing", file=file.filename, status=zip_response.status)
-                continue
-            checksum_response = client.request("GET", file.checksum_url)
-            if checksum_response.status != 200:
-                quarantine(layout, file, reason="CHECKSUM_UNAVAILABLE",
-                           detail=f"checksum HTTP {checksum_response.status}",
-                           zip_bytes=zip_response.body)
-                report.quarantined.append(file.filename)
-                continue
-            checksum_text = checksum_response.body.decode("utf-8", errors="replace")
-            try:
-                matches = verify_checksum(zip_response.body, checksum_text)
-                reason, detail = "CHECKSUM_MISMATCH", f"expected {official_digest(checksum_text)}"
-            except ArchiveError as exc:
-                matches, reason, detail = False, "MALFORMED_CHECKSUM", str(exc)
-            if not matches:
-                quarantine(layout, file, reason=reason, detail=detail,
-                           zip_bytes=zip_response.body, checksum_text=checksum_text)
-                report.quarantined.append(file.filename)
-                log.log("quarantined", file=file.filename, reason=reason)
-                continue
-            store_raw(layout, file, zip_response.body, checksum_text)
-            report.downloaded.append(file.filename)
-            log.log("stored", file=file.filename, bytes=len(zip_response.body))
+        if workers <= 1:
+            for seen, item in enumerate(ordered, start=1):
+                progress(seen)
+                process(item)
+        else:
+            stop = threading.Event()
+
+            def guarded(item: PlanItem) -> None:
+                if stop.is_set():
+                    return
+                try:
+                    process(item)
+                except BaseException:
+                    stop.set()
+                    raise
+
+            first_error: BaseException | None = None
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                futures = [pool.submit(guarded, item) for item in ordered]
+                try:
+                    for seen, future in enumerate(futures, start=1):
+                        progress(seen)
+                        try:
+                            future.result()
+                        except BaseException as exc:
+                            first_error = first_error or exc
+                except BaseException:
+                    stop.set()
+                    pool.shutdown(wait=True, cancel_futures=True)
+                    raise
+            if first_error is not None:
+                raise first_error
     except BaseException as exc:
         log.log("interrupted", error=repr(exc), downloaded=len(report.downloaded))
         raise
@@ -240,7 +304,10 @@ def is_last_archive(catalogue: Catalogue | None, file: ArchiveFile) -> bool:
         return False
     listing = catalogue.pilot_listings.get(file.symbol) or catalogue.sample_listings.get(file.symbol)
     months = (listing or {}).get("intervals", {}).get(file.interval)
-    return bool(months) and file.period == max(months)
+    if months:
+        return bool(file.period == max(months))
+    last = catalogue.inventory_last.get(file.symbol, {}).get(file.interval)
+    return last is not None and file.period == last
 
 
 def reconcile_terminal(

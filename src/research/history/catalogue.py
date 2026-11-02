@@ -41,6 +41,8 @@ class ListingPageCap(ArchiveError):
 class Listing:
     prefixes: list[str] = field(default_factory=list)
     objects: list[tuple[str, int]] = field(default_factory=list)
+    # key -> (etag, last_modified) from ListObjectsV2
+    meta: dict[str, tuple[str, str]] = field(default_factory=dict)
 
 
 class Lister:
@@ -83,14 +85,19 @@ class Lister:
                         if child.tag.rsplit("}", 1)[-1] == "Prefix" and child.text:
                             result.prefixes.append(child.text)
                 elif tag == "Contents":
-                    key, size = "", 0
+                    key, size, etag, modified = "", 0, "", ""
                     for child in element:
                         name = child.tag.rsplit("}", 1)[-1]
                         if name == "Key":
                             key = child.text or ""
                         elif name == "Size":
                             size = int(child.text or 0)
+                        elif name == "ETag":
+                            etag = (child.text or "").strip('"')
+                        elif name == "LastModified":
+                            modified = child.text or ""
                     result.objects.append((key, size))
+                    result.meta[key] = (etag, modified)
             if not truncated:
                 return result
             if token is None:
@@ -119,6 +126,8 @@ class Catalogue:
     delisted_proof: dict[str, dict[str, Any]] = field(default_factory=dict)
     sample_listings: dict[str, dict[str, Any]] = field(default_factory=dict)
     evidence: dict[str, Any] = field(default_factory=dict)
+    # Runtime only (not serialised): symbol -> interval -> last archive month, from the inventory.
+    inventory_last: dict[str, dict[str, str]] = field(default_factory=dict)
 
     def to_json(self) -> dict[str, Any]:
         return {

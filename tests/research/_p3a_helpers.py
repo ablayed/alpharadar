@@ -79,8 +79,11 @@ def served(items: list[PlanItem]) -> dict[str, bytes]:
 
 
 class FakeTransport:
-    def __init__(self, files: dict[str, bytes], *, fail_after_gets: int | None = None) -> None:
+    def __init__(self, files: dict[str, bytes], *, fail_after_gets: int | None = None,
+                 etags: dict[str, str] | None = None, statuses: dict[str, int] | None = None) -> None:
         self.files = files
+        self.etags = etags or {}
+        self.statuses = statuses or {}
         self.fail_after_gets = fail_after_gets
         self.calls: list[tuple[str, str]] = []
         self.gets = 0
@@ -91,6 +94,8 @@ class FakeTransport:
             if self.fail_after_gets is not None and self.gets >= self.fail_after_gets:
                 raise ConnectionError("simulated interruption")
             self.gets += 1
+        if url in self.statuses:
+            return TransportResponse(self.statuses[url], b"", 0)
         body = self.files.get(url)
         if body is None:
             return TransportResponse(404, b"", 0)
@@ -98,7 +103,7 @@ class FakeTransport:
             return TransportResponse(200, b"", len(body))
         if len(body) > max_bytes:
             raise BudgetExceeded("fake: body exceeds remaining budget")
-        return TransportResponse(200, body, len(body))
+        return TransportResponse(200, body, len(body), self.etags.get(url, ""))
 
 
 def client_for(transport: FakeTransport, limit: int = 50_000_000, spent: int = 0) -> BudgetedClient:

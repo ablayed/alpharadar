@@ -1,0 +1,16 @@
+{
+  "a_daily_bytes_exact": 76568312,
+  "a_daily_files": 26957,
+  "b_terminal_1h_bytes_exact": 3463925,
+  "b_terminal_1h_files": 195,
+  "bytes_basis": "ZIP + checksum object sizes from the inventory plus 512 B per request (the charge the budget client applies)",
+  "cap_bytes": 157286400,
+  "fits_cap": true,
+  "headroom_bytes": 42772867,
+  "listing_bytes_already_spent": 34481296,
+  "minimum_duration_hours_at_5_rps": 3.02,
+  "minimum_duration_seconds_at_5_rps": 10861,
+  "requests_for_downloads": 54304,
+  "terminal_1h_missing_in_inventory": [],
+  "total_bytes_exact": 114513533
+}

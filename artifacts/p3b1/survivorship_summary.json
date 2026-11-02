@@ -1,0 +1,25 @@
+{
+  "catalogue_symbols_with_1d_history": 769,
+  "ended_by_class": {
+    "MIGRATION_KNOWN": 2,
+    "UNVERIFIED_TERMINAL": 249,
+    "VERIFIED_BY_ANNOUNCEMENT": 2
+  },
+  "ended_ever_eligible": 190,
+  "ended_ever_in_top_n": {
+    "100": 144,
+    "150": 174,
+    "50": 87
+  },
+  "latest_month": "2026-10",
+  "note": "computed after membership; never feeds back into it. Migration-known is limited to lifecycle entries (P2 cases); other ended series are UNVERIFIED_TERMINAL.",
+  "series_ended_before_latest_month": 253,
+  "survivor_only_comparison": "rebuilt using only symbols present in the latest month (deliberately biased; diagnostic only, never used downstream)",
+  "unresolved_symbols": [
+    "BEARUSDT",
+    "BULLUSDT",
+    "RLUSDUSDT",
+    "RWUSDUSDT",
+    "XAUTUSDT"
+  ]
+}

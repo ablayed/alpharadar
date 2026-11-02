@@ -8,6 +8,7 @@ from __future__ import annotations
 import csv
 import io
 import statistics
+from bisect import bisect_left
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from typing import Any
@@ -91,33 +92,52 @@ def compute_membership(
     top_n: int = 50,
     scope: str = "PILOT_NOT_SURVIVOR_COMPLETE",
     registry_version: str = "",
+    availability_lag_ms: int = 0,
+    skip_unlisted: bool = False,
 ) -> list[dict[str, Any]]:
+    """Membership per decision month.
+
+    A bar is known at ``close_time + availability_lag_ms`` (availability_v1 uses 15 minutes, the
+    latency of a live system polling the public API; the archive's later publication date does
+    not delay availability). The trailing window is the 30 daily slots ending at the latest slot
+    known at the decision instant. ``skip_unlisted`` emits a row only for symbols whose earliest
+    archive month precedes the decision month, so symbols that appear later leave no trace in
+    earlier months.
+    """
+    prepared: dict[str, tuple[list[int], list[int], list[float]]] = {}
+    for symbol, series in bars.items():
+        clean = sorted((b for b in series if not b.partial), key=lambda b: b.open_time_ms)
+        prepared[symbol] = ([b.open_time_ms for b in clean], [b.close_time_ms for b in clean],
+                            [b.quote_volume for b in clean])
+    ordered_infos = sorted(infos, key=lambda i: i.symbol)
     rows: list[dict[str, Any]] = []
     for month in months:
         decision_ms = month_start_ms(month)
-        window_start = decision_ms - WINDOW_DAYS * DAY_MS
+        last_open = (decision_ms - DAY_MS - availability_lag_ms) // DAY_MS * DAY_MS
+        window_start, window_end = last_open - (WINDOW_DAYS - 1) * DAY_MS, last_open + DAY_MS
         evaluated: list[dict[str, Any]] = []
-        for info in sorted(infos, key=lambda i: i.symbol):
-            # Only bars fully closed before the decision instant are visible.
-            visible = [b for b in bars.get(info.symbol, [])
-                       if b.close_time_ms < decision_ms and not b.partial]
-            in_window = {b.open_time_ms: b for b in visible if b.open_time_ms >= window_start}
-            completeness = len(in_window) / WINDOW_DAYS
-            median = (
-                statistics.median(b.quote_volume for b in in_window.values()) if in_window else None
-            )
+        for info in ordered_infos:
+            if skip_unlisted and info.earliest_archive_month is not None and (
+                    info.earliest_archive_month >= month):
+                continue
+            opens, closes, volumes = prepared.get(info.symbol, ([], [], []))
+            lo, hi = bisect_left(opens, window_start), bisect_left(opens, window_end)
+            in_window = hi - lo
+            completeness = in_window / WINDOW_DAYS
+            median = statistics.median(volumes[lo:hi]) if in_window else None
             age_ms: int | None = None
             basis = "UNKNOWN"
             if info.earliest_archive_month is not None:
                 first_month = info.earliest_archive_month
-                first_bars = [b.open_time_ms for b in visible
-                              if _month_of(b.open_time_ms) == first_month]
+                idx = bisect_left(opens, month_start_ms(first_month))
+                first_visible = (idx < len(opens) and _month_of(opens[idx]) == first_month
+                                 and closes[idx] + availability_lag_ms < decision_ms)
                 if info.first_candle_ms is not None and _month_of(info.first_candle_ms) == first_month:
                     start_ms, basis = info.first_candle_ms, "FIRST_CANDLE_1H"
-                elif first_bars:
-                    # A 1d bar opens at 00:00 even if trading began later that day, so only the
-                    # end of the first daily bar is a safe (youngest-possible) listing instant.
-                    start_ms, basis = min(first_bars) + DAY_MS, "FIRST_DAILY_BAR_END_LOWER_BOUND"
+                elif first_visible:
+                    # A 1d bar opens at 00:00 even if trading began later, so only its end is a
+                    # safe (youngest-possible) listing instant.
+                    start_ms, basis = opens[idx] + DAY_MS, "FIRST_DAILY_BAR_END_LOWER_BOUND"
                 else:
                     start_ms, basis = month_start_ms(next_month(first_month)), "MONTH_END_LOWER_BOUND"
                 age_ms = decision_ms - start_ms

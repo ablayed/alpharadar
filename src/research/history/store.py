@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import shutil
+import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import UTC, datetime
@@ -20,7 +21,15 @@ import pyarrow.parquet as pq  # type: ignore[import-untyped]
 from .archive import CANONICAL_COLUMNS, ArchiveFile, official_digest
 from .timestamps import ArchiveError
 
-DATASETS = ("candles_1h", "candles_1d_official", "candles_4h", "candles_1d_resampled")
+DATASETS = ("candles_1h", "candles_1d_official", "candles_4h", "candles_1d_resampled",
+            "candles_1d_archive")
+# candles_1d_archive: official 1d archives used for universe ranking only (never for labels).
+# Kept apart from the 1h-resampled 1d; three timestamps stay distinct.
+ARCHIVE_1D_EXTRA = ("source", "market_observation_time", "source_publication_time",
+                    "available_at_utc")
+ARCHIVE_1D_SOURCE = "BINANCE_1D_ARCHIVE"
+DATASET_COLUMNS: dict[str, tuple[str, ...]] = {
+    "candles_1d_archive": (*CANONICAL_COLUMNS, *ARCHIVE_1D_EXTRA)}
 
 _SCHEMA = pa.schema([
     ("exchange_symbol", pa.string()), ("base_asset", pa.string()), ("quote_asset", pa.string()),
@@ -31,6 +40,10 @@ _SCHEMA = pa.schema([
     ("source_file", pa.string()), ("source_sha256", pa.string()), ("source_ts_unit", pa.string()),
     ("parser_version", pa.string()), ("quality_flags", pa.string()),
     ("terminal_event_status", pa.string()),
+])
+_SCHEMA_ARCHIVE_1D = pa.schema([
+    *_SCHEMA, ("source", pa.string()), ("market_observation_time", pa.int64()),
+    ("source_publication_time", pa.string()), ("available_at_utc", pa.int64()),
 ])
 
 
@@ -84,22 +97,25 @@ class RunLog:
         stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%S%fZ")
         self.run_id = f"{stamp}-{command}"
         self.path = layout.run_logs / f"{self.run_id}.jsonl"
+        self._lock = threading.Lock()
 
     def log(self, event: str, **fields: Any) -> None:
         record = {"ts": datetime.now(UTC).isoformat(), "run_id": self.run_id, "event": event}
         record.update(fields)
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        with self.path.open("a", encoding="utf-8") as handle:
-            handle.write(json.dumps(record, sort_keys=True) + "\n")
+        with self._lock:
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            with self.path.open("a", encoding="utf-8") as handle:
+                handle.write(json.dumps(record, sort_keys=True) + "\n")
 
 
-def cumulative_bytes(layout: Layout, command: str | None = None) -> int:
+def cumulative_bytes(layout: Layout, command: str | tuple[str, ...] | None = None) -> int:
     """Bytes charged by previous runs (shared P3a budget); ``command`` filters by run type."""
     total = 0
     if not layout.run_logs.exists():
         return 0
     for path in sorted(layout.run_logs.glob("*.jsonl")):
-        if command is not None and not path.stem.endswith(f"-{command}"):
+        wanted = (command,) if isinstance(command, str) else command
+        if wanted is not None and not any(path.stem.endswith(f"-{c}") for c in wanted):
             continue
         for line in path.read_text(encoding="utf-8").splitlines():
             record = json.loads(line)
@@ -230,12 +246,12 @@ def quarantined_files(layout: Layout) -> list[str]:
     return sorted(p.name for p in layout.quarantine.iterdir() if (p / "reason.json").exists())
 
 
-def content_hash(rows: list[dict[str, Any]]) -> str:
+def content_hash(rows: list[dict[str, Any]], columns: tuple[str, ...] = CANONICAL_COLUMNS) -> str:
     """SHA-256 over a canonical, sorted row serialisation (never over Parquet bytes)."""
     ordered = sorted(rows, key=lambda r: (r["exchange_symbol"], r["open_time_utc"]))
     digest = hashlib.sha256()
     for row in ordered:
-        digest.update("|".join(str(row[column]) for column in CANONICAL_COLUMNS).encode("utf-8"))
+        digest.update("|".join(str(row[column]) for column in columns).encode("utf-8"))
         digest.update(b"\n")
     return digest.hexdigest()
 
@@ -245,15 +261,20 @@ def _partition_path(layout: Layout, dataset: str, symbol: str, year: int, month:
             / f"month={month:02d}" / "part.parquet")
 
 
+partition_path = _partition_path
+
+
 def read_parquet(path: Path) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = pq.ParquetFile(path).read().to_pylist()
     return rows
 
 
 def write_partitions(
-    layout: Layout, dataset: str, rows: list[dict[str, Any]]
+    layout: Layout, dataset: str, rows: list[dict[str, Any]], *, prune: bool = True
 ) -> dict[str, Any]:
     """Write rows by symbol/year/month. Unchanged partitions are left untouched."""
+    columns = DATASET_COLUMNS.get(dataset, CANONICAL_COLUMNS)
+    schema = _SCHEMA_ARCHIVE_1D if dataset == "candles_1d_archive" else _SCHEMA
     groups: dict[tuple[str, int, int], list[dict[str, Any]]] = {}
     for row in rows:
         moment = datetime.fromtimestamp(row["open_time_utc"] / 1000, tz=UTC)
@@ -261,15 +282,15 @@ def write_partitions(
     partitions: list[dict[str, Any]] = []
     for (symbol, year, month), part_rows in sorted(groups.items()):
         part_rows.sort(key=lambda r: r["open_time_utc"])
-        digest = content_hash(part_rows)
+        digest = content_hash(part_rows, columns)
         path = _partition_path(layout, dataset, symbol, year, month)
         try:
-            unchanged = path.exists() and content_hash(read_parquet(path)) == digest
+            unchanged = path.exists() and content_hash(read_parquet(path), columns) == digest
         except KeyError:  # partition written under an older schema
             unchanged = False
         if not unchanged:
             path.parent.mkdir(parents=True, exist_ok=True)
-            table = pa.Table.from_pylist(part_rows, schema=_SCHEMA)
+            table = pa.Table.from_pylist(part_rows, schema=schema)
             tmp = path.with_name("part.parquet.tmp")
             pq.write_table(table, tmp)
             os.replace(tmp, path)
@@ -277,11 +298,11 @@ def write_partitions(
                            "symbol": symbol, "year": year})
     produced = {_partition_path(layout, dataset, k[0], k[1], k[2]) for k in groups}
     root = layout.dataset_dir(dataset)
-    if root.exists():
+    if prune and root.exists():
         for stale in root.glob("symbol=*/year=*/month=*/part.parquet"):
             if stale not in produced:
                 stale.unlink()
-    return {"dataset": dataset, "dataset_hash": content_hash(rows), "partitions": partitions,
+    return {"dataset": dataset, "dataset_hash": content_hash(rows, columns), "partitions": partitions,
             "row_count": len(rows), "schema_version": "candles-v2"}
 
 

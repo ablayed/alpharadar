@@ -309,18 +309,29 @@ def _cmd_verify(args: argparse.Namespace, layout: Layout, artifacts: Path) -> in
 def main(argv: list[str] | None = None, *, transport_factory: TransportFactory | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m src.research.history.cli")
     parser.add_argument("command", choices=["plan", "catalogue", "registry", "checksums", "download", "validate",
-                                            "build", "universe", "verify"])
+                                            "build", "universe", "verify", "inventory",
+                                            "plan-daily", "download-daily"])
     parser.add_argument("--pilot", action="store_true")
+    parser.add_argument("--scope", choices=["pilot", "p3b1"], default=None)
+    parser.add_argument("--n", type=str, default="")
+    parser.add_argument("--workers", type=int, default=0)
     parser.add_argument("--execute", action="store_true",
                         help="perform network calls (default is a dry run)")
     parser.add_argument("--max-bytes", type=int, default=DEFAULT_MAX_BYTES)
-    parser.add_argument("--max-pages", type=int, default=MAX_LISTING_PAGES)
+    parser.add_argument("--max-pages", type=int, default=0)
     parser.add_argument("--root", type=Path, default=Path("data/research"))
-    parser.add_argument("--artifacts", type=Path, default=Path("artifacts/p3a"))
+    parser.add_argument("--artifacts", type=Path, default=None)
     parser.add_argument("--out", type=str, default="")
     parser.add_argument("--top-n", type=int, default=50)
     args = parser.parse_args(argv)
-    layout, artifacts = Layout(args.root), args.artifacts
+    scope = args.scope or ("pilot" if args.pilot else None)
+    if scope == "pilot":
+        args.pilot = True
+    p3b1_command = args.command in ("inventory", "plan-daily", "download-daily") or scope == "p3b1"
+    layout = Layout(args.root)
+    artifacts = args.artifacts or Path("artifacts/p3b1" if p3b1_command else "artifacts/p3a")
+    args.max_pages_raw = args.max_pages
+    args.max_pages = args.max_pages or MAX_LISTING_PAGES
     factory: TransportFactory = transport_factory or HttpxTransport
     handlers: dict[str, Callable[[], int]] = {
         "plan": lambda: _cmd_plan(args, layout, artifacts),
@@ -333,6 +344,21 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
         "universe": lambda: _cmd_universe(args, layout, artifacts),
         "verify": lambda: _cmd_verify(args, layout, artifacts),
     }
+    if p3b1_command:
+        from . import cli_p3b1 as p
+
+        p3_handlers: dict[str, Callable[[], int]] = {
+            "inventory": lambda: p.cmd_inventory(args, layout, artifacts, factory),
+            "plan-daily": lambda: p.cmd_plan_daily(args, layout, artifacts),
+            "download-daily": lambda: p.cmd_download_daily(args, layout, artifacts, factory),
+            "validate": lambda: p.cmd_validate(args, layout, artifacts),
+            "build": lambda: p.cmd_build(args, layout, artifacts),
+            "universe": lambda: p.cmd_universe(args, layout, artifacts),
+            "verify": lambda: p.cmd_verify(args, layout, artifacts),
+        }
+        if args.command not in p3_handlers:
+            raise SystemExit(f"{args.command} does not support --scope p3b1")
+        return p3_handlers[args.command]()
     return handlers[args.command]()
 
 
