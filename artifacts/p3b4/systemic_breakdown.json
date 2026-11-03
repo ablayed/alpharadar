@@ -1,0 +1,54 @@
+{
+  "by_signature_or_reason": {
+    "NO_SYSTEMIC_SIGNATURE": {
+      "recovered_files": 0,
+      "still_quarantined_files": 2
+    },
+    "SIG-1608559200000-CLOSE_BEFORE_OPEN": {
+      "recovered_files": 164,
+      "still_quarantined_files": 0
+    },
+    "SIG-1640318400000-DURATION_EXCEEDS_INTERVAL": {
+      "recovered_files": 36,
+      "still_quarantined_files": 0
+    },
+    "SIG-1640318400000-OVERLAPS_NEXT_ROW": {
+      "recovered_files": 36,
+      "still_quarantined_files": 0
+    },
+    "TOO_MANY_DEFECTIVE_ROWS": {
+      "recovered_files": 0,
+      "still_quarantined_files": 6
+    }
+  },
+  "by_year": {
+    "2017": {
+      "hours_recovered": 0,
+      "recovered_files": 0,
+      "rows_rejected": 0,
+      "still_quarantined_files": 2,
+      "uncertain_hours": 0
+    },
+    "2018": {
+      "hours_recovered": 0,
+      "recovered_files": 0,
+      "rows_rejected": 0,
+      "still_quarantined_files": 6,
+      "uncertain_hours": 0
+    },
+    "2020": {
+      "hours_recovered": 120305,
+      "recovered_files": 164,
+      "rows_rejected": 164,
+      "still_quarantined_files": 0,
+      "uncertain_hours": 164
+    },
+    "2021": {
+      "hours_recovered": 26424,
+      "recovered_files": 36,
+      "rows_rejected": 36,
+      "still_quarantined_files": 0,
+      "uncertain_hours": 72
+    }
+  }
+}

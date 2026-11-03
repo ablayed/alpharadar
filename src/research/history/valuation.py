@@ -155,3 +155,23 @@ def contiguous_volatility(rows: list[dict[str, Any]]) -> float | None:
     if not contiguous:
         return None
     return math.sqrt(sum(r * r for r in contiguous) / len(contiguous))
+
+
+def position_outcome(
+    rows: list[dict[str, Any]], entry_ms: int, entry_price: float, quantity: float,
+    horizon_hours: int, max_gap_hours: int = DEFAULT_CENSOR_GAP_HOURS,
+) -> dict[str, Any]:
+    """Portfolio view of a position. Label censoring applies to forecast evaluation only: the
+    position is never closed by a fill inside a gap or a rejected row and never disappears. Its
+    retrospective result is the first observed trade after the gap, or, with no later observation,
+    a terminal scenario the simulation must declare (``TERMINAL_SCENARIO_REQUIRED``)."""
+    end = entry_ms + horizon_hours * HOUR_MS
+    label = label_endpoint(rows, entry_ms, horizon_hours, max_gap_hours)
+    mark = retrospective_mark(rows, end)
+    held_through_gap = in_gap(rows, end)
+    if mark is None:
+        return {"label_status": label["status"], "position": "TERMINAL_SCENARIO_REQUIRED",
+                "held_through_gap": held_through_gap, "pnl": None, "fill_in_gap": False}
+    return {"label_status": label["status"], "position": "BOOKED", "mark": mark,
+            "held_through_gap": held_through_gap, "fill_in_gap": False,
+            "pnl": quantity * (mark["price"] - entry_price)}

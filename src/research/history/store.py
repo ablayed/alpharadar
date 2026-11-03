@@ -23,7 +23,8 @@ from .timestamps import ArchiveError
 
 DATASETS = ("candles_1h", "candles_1d_official", "candles_4h", "candles_1d_resampled",
             "candles_1d_archive", "candles_1h_v2", "candles_1d_recovered", "candles_1h_v3",
-            "candles_1h_partial_observations")
+            "candles_1h_partial_observations", "candles_1h_v4", "candles_1h_rejected_rows",
+            "price_disputed_days")
 # candles_1d_archive: official 1d archives used for universe ranking only (never for labels).
 # Kept apart from the 1h-resampled 1d; three timestamps stay distinct.
 ARCHIVE_1D_EXTRA = ("source", "market_observation_time", "source_publication_time",
@@ -40,6 +41,19 @@ DATASET_COLUMNS: dict[str, tuple[str, ...]] = {
         *CANONICAL_COLUMNS, "close_offset_ms", "zero_trade", "next_open_gap_hours",
         "halt_inference"),
 }
+# P3b-4: v4 = v3 + rows recovered by systemic_row_defect_policy_v1; rejected rows are stored raw
+REJECTED_RAW = ("raw_open_time", "raw_open", "raw_high", "raw_low", "raw_close", "raw_volume",
+                "raw_close_time", "raw_quote_volume", "raw_trade_count", "raw_taker_buy_base",
+                "raw_taker_buy_quote", "raw_ignore")
+REJECTED_COLUMNS = ("exchange_symbol", "open_time_utc", "close_time_utc", *REJECTED_RAW,
+                    "source_file", "source_sha256", "defect_type", "signature_id",
+                    "evidence_status", "uncertain_start_ms", "uncertain_end_ms", "uncertain_hours")
+PRICE_DISPUTED_COLUMNS = ("exchange_symbol", "open_time_utc", "field", "hourly_value",
+                          "official_value", "abs_diff", "rel_diff", "category", "cohort",
+                          "quality_flag")
+DATASET_COLUMNS["candles_1h_v4"] = DATASET_COLUMNS["candles_1h_v3"]
+DATASET_COLUMNS["candles_1h_rejected_rows"] = REJECTED_COLUMNS
+DATASET_COLUMNS["price_disputed_days"] = PRICE_DISPUTED_COLUMNS
 
 _SCHEMA = pa.schema([
     ("exchange_symbol", pa.string()), ("base_asset", pa.string()), ("quote_asset", pa.string()),
@@ -61,9 +75,26 @@ _SCHEMA_OBSERVATIONS = pa.schema([
     *_SCHEMA, ("close_offset_ms", pa.int64()), ("zero_trade", pa.bool_()),
     ("next_open_gap_hours", pa.float64()), ("halt_inference", pa.string()),
 ])
+_SCHEMA_REJECTED = pa.schema([
+    ("exchange_symbol", pa.string()), ("open_time_utc", pa.int64()), ("close_time_utc", pa.int64()),
+    *[(name, pa.string()) for name in REJECTED_RAW],
+    ("source_file", pa.string()), ("source_sha256", pa.string()), ("defect_type", pa.string()),
+    ("signature_id", pa.string()), ("evidence_status", pa.string()),
+    ("uncertain_start_ms", pa.int64()), ("uncertain_end_ms", pa.int64()),
+    ("uncertain_hours", pa.int64()),
+])
+_SCHEMA_PRICE_DISPUTED = pa.schema([
+    ("exchange_symbol", pa.string()), ("open_time_utc", pa.int64()), ("field", pa.string()),
+    ("hourly_value", pa.float64()), ("official_value", pa.float64()), ("abs_diff", pa.float64()),
+    ("rel_diff", pa.float64()), ("category", pa.string()), ("cohort", pa.string()),
+    ("quality_flag", pa.string()),
+])
 _SCHEMAS = {"candles_1d_archive": _SCHEMA_ARCHIVE_1D, "candles_1h_v2": _SCHEMA_1H_V2,
             "candles_1d_recovered": _SCHEMA_1D_RECOVERED, "candles_1h_v3": _SCHEMA_1H_V2,
-            "candles_1h_partial_observations": _SCHEMA_OBSERVATIONS}
+            "candles_1h_partial_observations": _SCHEMA_OBSERVATIONS,
+            "candles_1h_v4": _SCHEMA_1H_V2,
+            "candles_1h_rejected_rows": _SCHEMA_REJECTED,
+            "price_disputed_days": _SCHEMA_PRICE_DISPUTED}
 
 
 def canonical_json(value: Any) -> bytes:

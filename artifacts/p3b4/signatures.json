@@ -1,0 +1,3724 @@
+{
+  "files_scanned": 208,
+  "k": 20,
+  "signatures": [
+    {
+      "defect_type": "DURATION_EXCEEDS_INTERVAL",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2017-09-06T15:00:00Z",
+      "open_time_utc_ms": 1504710000000,
+      "qualifies": false,
+      "signature_id": "SIG-1504710000000-DURATION_EXCEEDS_INTERVAL",
+      "symbol_count": 2,
+      "symbols": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T09:28:14Z",
+      "open_time_utc_ms": 1518168494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518168494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T09:28:14Z",
+      "open_time_utc_ms": 1518168494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518168494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T09:28:15Z",
+      "open_time_utc_ms": 1518168495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518168495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T09:28:16Z",
+      "open_time_utc_ms": 1518168496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518168496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T09:28:16Z",
+      "open_time_utc_ms": 1518168496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518168496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T09:28:16Z",
+      "open_time_utc_ms": 1518168496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518168496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T10:28:14Z",
+      "open_time_utc_ms": 1518172094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518172094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T10:28:14Z",
+      "open_time_utc_ms": 1518172094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518172094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T10:28:15Z",
+      "open_time_utc_ms": 1518172095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518172095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T10:28:16Z",
+      "open_time_utc_ms": 1518172096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518172096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T10:28:16Z",
+      "open_time_utc_ms": 1518172096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518172096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T10:28:16Z",
+      "open_time_utc_ms": 1518172096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518172096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T11:28:14Z",
+      "open_time_utc_ms": 1518175694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518175694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T11:28:14Z",
+      "open_time_utc_ms": 1518175694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518175694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T11:28:15Z",
+      "open_time_utc_ms": 1518175695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518175695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T11:28:16Z",
+      "open_time_utc_ms": 1518175696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518175696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T11:28:16Z",
+      "open_time_utc_ms": 1518175696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518175696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T11:28:16Z",
+      "open_time_utc_ms": 1518175696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518175696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T12:28:14Z",
+      "open_time_utc_ms": 1518179294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518179294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T12:28:14Z",
+      "open_time_utc_ms": 1518179294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518179294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T12:28:15Z",
+      "open_time_utc_ms": 1518179295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518179295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T12:28:16Z",
+      "open_time_utc_ms": 1518179296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518179296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T12:28:16Z",
+      "open_time_utc_ms": 1518179296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518179296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T12:28:16Z",
+      "open_time_utc_ms": 1518179296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518179296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T13:28:14Z",
+      "open_time_utc_ms": 1518182894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518182894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T13:28:14Z",
+      "open_time_utc_ms": 1518182894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518182894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T13:28:15Z",
+      "open_time_utc_ms": 1518182895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518182895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T13:28:16Z",
+      "open_time_utc_ms": 1518182896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518182896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T13:28:16Z",
+      "open_time_utc_ms": 1518182896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518182896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T13:28:16Z",
+      "open_time_utc_ms": 1518182896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518182896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T14:28:14Z",
+      "open_time_utc_ms": 1518186494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518186494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T14:28:14Z",
+      "open_time_utc_ms": 1518186494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518186494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T14:28:15Z",
+      "open_time_utc_ms": 1518186495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518186495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T14:28:16Z",
+      "open_time_utc_ms": 1518186496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518186496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T14:28:16Z",
+      "open_time_utc_ms": 1518186496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518186496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T14:28:16Z",
+      "open_time_utc_ms": 1518186496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518186496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T15:28:14Z",
+      "open_time_utc_ms": 1518190094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518190094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T15:28:14Z",
+      "open_time_utc_ms": 1518190094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518190094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T15:28:15Z",
+      "open_time_utc_ms": 1518190095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518190095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T15:28:16Z",
+      "open_time_utc_ms": 1518190096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518190096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T15:28:16Z",
+      "open_time_utc_ms": 1518190096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518190096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T15:28:16Z",
+      "open_time_utc_ms": 1518190096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518190096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T16:28:14Z",
+      "open_time_utc_ms": 1518193694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518193694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T16:28:14Z",
+      "open_time_utc_ms": 1518193694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518193694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T16:28:15Z",
+      "open_time_utc_ms": 1518193695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518193695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T16:28:16Z",
+      "open_time_utc_ms": 1518193696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518193696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T16:28:16Z",
+      "open_time_utc_ms": 1518193696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518193696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T16:28:16Z",
+      "open_time_utc_ms": 1518193696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518193696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T17:28:14Z",
+      "open_time_utc_ms": 1518197294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518197294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T17:28:14Z",
+      "open_time_utc_ms": 1518197294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518197294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T17:28:15Z",
+      "open_time_utc_ms": 1518197295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518197295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T17:28:16Z",
+      "open_time_utc_ms": 1518197296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518197296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T17:28:16Z",
+      "open_time_utc_ms": 1518197296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518197296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T17:28:16Z",
+      "open_time_utc_ms": 1518197296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518197296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T18:28:14Z",
+      "open_time_utc_ms": 1518200894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518200894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T18:28:14Z",
+      "open_time_utc_ms": 1518200894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518200894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T18:28:15Z",
+      "open_time_utc_ms": 1518200895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518200895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T18:28:16Z",
+      "open_time_utc_ms": 1518200896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518200896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T18:28:16Z",
+      "open_time_utc_ms": 1518200896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518200896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T18:28:16Z",
+      "open_time_utc_ms": 1518200896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518200896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T19:28:14Z",
+      "open_time_utc_ms": 1518204494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518204494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T19:28:14Z",
+      "open_time_utc_ms": 1518204494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518204494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T19:28:15Z",
+      "open_time_utc_ms": 1518204495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518204495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T19:28:16Z",
+      "open_time_utc_ms": 1518204496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518204496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T19:28:16Z",
+      "open_time_utc_ms": 1518204496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518204496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T19:28:16Z",
+      "open_time_utc_ms": 1518204496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518204496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T20:28:14Z",
+      "open_time_utc_ms": 1518208094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518208094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T20:28:14Z",
+      "open_time_utc_ms": 1518208094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518208094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T20:28:15Z",
+      "open_time_utc_ms": 1518208095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518208095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T20:28:16Z",
+      "open_time_utc_ms": 1518208096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518208096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T20:28:16Z",
+      "open_time_utc_ms": 1518208096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518208096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T20:28:16Z",
+      "open_time_utc_ms": 1518208096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518208096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T21:28:14Z",
+      "open_time_utc_ms": 1518211694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518211694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T21:28:14Z",
+      "open_time_utc_ms": 1518211694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518211694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T21:28:15Z",
+      "open_time_utc_ms": 1518211695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518211695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T21:28:16Z",
+      "open_time_utc_ms": 1518211696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518211696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T21:28:16Z",
+      "open_time_utc_ms": 1518211696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518211696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T21:28:16Z",
+      "open_time_utc_ms": 1518211696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518211696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T22:28:14Z",
+      "open_time_utc_ms": 1518215294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518215294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T22:28:14Z",
+      "open_time_utc_ms": 1518215294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518215294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T22:28:15Z",
+      "open_time_utc_ms": 1518215295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518215295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T22:28:16Z",
+      "open_time_utc_ms": 1518215296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518215296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T22:28:16Z",
+      "open_time_utc_ms": 1518215296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518215296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T22:28:16Z",
+      "open_time_utc_ms": 1518215296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518215296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T23:28:14Z",
+      "open_time_utc_ms": 1518218894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518218894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T23:28:14Z",
+      "open_time_utc_ms": 1518218894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518218894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T23:28:15Z",
+      "open_time_utc_ms": 1518218895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518218895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T23:28:16Z",
+      "open_time_utc_ms": 1518218896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518218896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T23:28:16Z",
+      "open_time_utc_ms": 1518218896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518218896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-09T23:28:16Z",
+      "open_time_utc_ms": 1518218896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518218896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T00:28:14Z",
+      "open_time_utc_ms": 1518222494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518222494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T00:28:14Z",
+      "open_time_utc_ms": 1518222494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518222494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T00:28:15Z",
+      "open_time_utc_ms": 1518222495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518222495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T00:28:16Z",
+      "open_time_utc_ms": 1518222496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518222496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T00:28:16Z",
+      "open_time_utc_ms": 1518222496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518222496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T00:28:16Z",
+      "open_time_utc_ms": 1518222496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518222496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T01:28:14Z",
+      "open_time_utc_ms": 1518226094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518226094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T01:28:14Z",
+      "open_time_utc_ms": 1518226094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518226094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T01:28:15Z",
+      "open_time_utc_ms": 1518226095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518226095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T01:28:16Z",
+      "open_time_utc_ms": 1518226096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518226096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T01:28:16Z",
+      "open_time_utc_ms": 1518226096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518226096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T01:28:16Z",
+      "open_time_utc_ms": 1518226096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518226096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T02:28:14Z",
+      "open_time_utc_ms": 1518229694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518229694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T02:28:14Z",
+      "open_time_utc_ms": 1518229694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518229694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T02:28:15Z",
+      "open_time_utc_ms": 1518229695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518229695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T02:28:16Z",
+      "open_time_utc_ms": 1518229696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518229696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T02:28:16Z",
+      "open_time_utc_ms": 1518229696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518229696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T02:28:16Z",
+      "open_time_utc_ms": 1518229696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518229696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T03:28:14Z",
+      "open_time_utc_ms": 1518233294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518233294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T03:28:14Z",
+      "open_time_utc_ms": 1518233294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518233294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T03:28:15Z",
+      "open_time_utc_ms": 1518233295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518233295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T03:28:16Z",
+      "open_time_utc_ms": 1518233296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518233296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T03:28:16Z",
+      "open_time_utc_ms": 1518233296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518233296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T03:28:16Z",
+      "open_time_utc_ms": 1518233296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518233296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T04:28:14Z",
+      "open_time_utc_ms": 1518236894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518236894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T04:28:14Z",
+      "open_time_utc_ms": 1518236894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518236894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T04:28:15Z",
+      "open_time_utc_ms": 1518236895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518236895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T04:28:16Z",
+      "open_time_utc_ms": 1518236896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518236896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T04:28:16Z",
+      "open_time_utc_ms": 1518236896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518236896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T04:28:16Z",
+      "open_time_utc_ms": 1518236896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518236896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T05:28:14Z",
+      "open_time_utc_ms": 1518240494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518240494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T05:28:14Z",
+      "open_time_utc_ms": 1518240494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518240494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T05:28:15Z",
+      "open_time_utc_ms": 1518240495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518240495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T05:28:16Z",
+      "open_time_utc_ms": 1518240496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518240496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T05:28:16Z",
+      "open_time_utc_ms": 1518240496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518240496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T05:28:16Z",
+      "open_time_utc_ms": 1518240496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518240496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T06:28:14Z",
+      "open_time_utc_ms": 1518244094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518244094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T06:28:14Z",
+      "open_time_utc_ms": 1518244094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518244094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T06:28:15Z",
+      "open_time_utc_ms": 1518244095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518244095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T06:28:16Z",
+      "open_time_utc_ms": 1518244096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518244096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T06:28:16Z",
+      "open_time_utc_ms": 1518244096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518244096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T06:28:16Z",
+      "open_time_utc_ms": 1518244096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518244096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T07:28:14Z",
+      "open_time_utc_ms": 1518247694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518247694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T07:28:14Z",
+      "open_time_utc_ms": 1518247694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518247694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T07:28:15Z",
+      "open_time_utc_ms": 1518247695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518247695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T07:28:16Z",
+      "open_time_utc_ms": 1518247696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518247696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T07:28:16Z",
+      "open_time_utc_ms": 1518247696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518247696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T07:28:16Z",
+      "open_time_utc_ms": 1518247696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518247696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T08:28:14Z",
+      "open_time_utc_ms": 1518251294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518251294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T08:28:14Z",
+      "open_time_utc_ms": 1518251294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518251294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T08:28:15Z",
+      "open_time_utc_ms": 1518251295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518251295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T08:28:16Z",
+      "open_time_utc_ms": 1518251296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518251296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T08:28:16Z",
+      "open_time_utc_ms": 1518251296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518251296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T08:28:16Z",
+      "open_time_utc_ms": 1518251296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518251296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T09:28:14Z",
+      "open_time_utc_ms": 1518254894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518254894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T09:28:14Z",
+      "open_time_utc_ms": 1518254894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518254894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T09:28:15Z",
+      "open_time_utc_ms": 1518254895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518254895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T09:28:16Z",
+      "open_time_utc_ms": 1518254896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518254896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T09:28:16Z",
+      "open_time_utc_ms": 1518254896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518254896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T09:28:16Z",
+      "open_time_utc_ms": 1518254896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518254896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T10:28:14Z",
+      "open_time_utc_ms": 1518258494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518258494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T10:28:14Z",
+      "open_time_utc_ms": 1518258494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518258494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T10:28:15Z",
+      "open_time_utc_ms": 1518258495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518258495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T10:28:16Z",
+      "open_time_utc_ms": 1518258496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518258496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T10:28:16Z",
+      "open_time_utc_ms": 1518258496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518258496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T10:28:16Z",
+      "open_time_utc_ms": 1518258496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518258496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T11:28:14Z",
+      "open_time_utc_ms": 1518262094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518262094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T11:28:14Z",
+      "open_time_utc_ms": 1518262094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518262094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T11:28:15Z",
+      "open_time_utc_ms": 1518262095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518262095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T11:28:16Z",
+      "open_time_utc_ms": 1518262096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518262096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T11:28:16Z",
+      "open_time_utc_ms": 1518262096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518262096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T11:28:16Z",
+      "open_time_utc_ms": 1518262096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518262096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T12:28:14Z",
+      "open_time_utc_ms": 1518265694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518265694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T12:28:14Z",
+      "open_time_utc_ms": 1518265694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518265694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T12:28:15Z",
+      "open_time_utc_ms": 1518265695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518265695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T12:28:16Z",
+      "open_time_utc_ms": 1518265696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518265696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T12:28:16Z",
+      "open_time_utc_ms": 1518265696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518265696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T12:28:16Z",
+      "open_time_utc_ms": 1518265696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518265696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T13:28:14Z",
+      "open_time_utc_ms": 1518269294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518269294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T13:28:14Z",
+      "open_time_utc_ms": 1518269294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518269294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T13:28:15Z",
+      "open_time_utc_ms": 1518269295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518269295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T13:28:16Z",
+      "open_time_utc_ms": 1518269296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518269296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T13:28:16Z",
+      "open_time_utc_ms": 1518269296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518269296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T13:28:16Z",
+      "open_time_utc_ms": 1518269296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518269296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T14:28:14Z",
+      "open_time_utc_ms": 1518272894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518272894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T14:28:14Z",
+      "open_time_utc_ms": 1518272894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518272894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T14:28:15Z",
+      "open_time_utc_ms": 1518272895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518272895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T14:28:16Z",
+      "open_time_utc_ms": 1518272896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518272896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T14:28:16Z",
+      "open_time_utc_ms": 1518272896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518272896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T14:28:16Z",
+      "open_time_utc_ms": 1518272896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518272896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T15:28:14Z",
+      "open_time_utc_ms": 1518276494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518276494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T15:28:14Z",
+      "open_time_utc_ms": 1518276494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518276494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T15:28:15Z",
+      "open_time_utc_ms": 1518276495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518276495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T15:28:16Z",
+      "open_time_utc_ms": 1518276496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518276496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T15:28:16Z",
+      "open_time_utc_ms": 1518276496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518276496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T15:28:16Z",
+      "open_time_utc_ms": 1518276496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518276496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T16:28:14Z",
+      "open_time_utc_ms": 1518280094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518280094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T16:28:14Z",
+      "open_time_utc_ms": 1518280094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518280094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T16:28:15Z",
+      "open_time_utc_ms": 1518280095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518280095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T16:28:16Z",
+      "open_time_utc_ms": 1518280096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518280096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T16:28:16Z",
+      "open_time_utc_ms": 1518280096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518280096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T16:28:16Z",
+      "open_time_utc_ms": 1518280096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518280096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T17:28:14Z",
+      "open_time_utc_ms": 1518283694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518283694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T17:28:14Z",
+      "open_time_utc_ms": 1518283694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518283694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T17:28:15Z",
+      "open_time_utc_ms": 1518283695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518283695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T17:28:16Z",
+      "open_time_utc_ms": 1518283696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518283696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T17:28:16Z",
+      "open_time_utc_ms": 1518283696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518283696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T17:28:16Z",
+      "open_time_utc_ms": 1518283696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518283696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T18:28:14Z",
+      "open_time_utc_ms": 1518287294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518287294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T18:28:14Z",
+      "open_time_utc_ms": 1518287294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518287294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T18:28:15Z",
+      "open_time_utc_ms": 1518287295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518287295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T18:28:16Z",
+      "open_time_utc_ms": 1518287296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518287296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T18:28:16Z",
+      "open_time_utc_ms": 1518287296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518287296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T18:28:16Z",
+      "open_time_utc_ms": 1518287296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518287296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T19:28:14Z",
+      "open_time_utc_ms": 1518290894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518290894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T19:28:14Z",
+      "open_time_utc_ms": 1518290894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518290894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T19:28:15Z",
+      "open_time_utc_ms": 1518290895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518290895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T19:28:16Z",
+      "open_time_utc_ms": 1518290896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518290896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T19:28:16Z",
+      "open_time_utc_ms": 1518290896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518290896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T19:28:16Z",
+      "open_time_utc_ms": 1518290896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518290896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T20:28:14Z",
+      "open_time_utc_ms": 1518294494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518294494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T20:28:14Z",
+      "open_time_utc_ms": 1518294494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518294494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T20:28:15Z",
+      "open_time_utc_ms": 1518294495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518294495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T20:28:16Z",
+      "open_time_utc_ms": 1518294496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518294496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T20:28:16Z",
+      "open_time_utc_ms": 1518294496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518294496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T20:28:16Z",
+      "open_time_utc_ms": 1518294496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518294496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T21:28:14Z",
+      "open_time_utc_ms": 1518298094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518298094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T21:28:14Z",
+      "open_time_utc_ms": 1518298094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518298094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T21:28:15Z",
+      "open_time_utc_ms": 1518298095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518298095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T21:28:16Z",
+      "open_time_utc_ms": 1518298096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518298096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T21:28:16Z",
+      "open_time_utc_ms": 1518298096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518298096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T21:28:16Z",
+      "open_time_utc_ms": 1518298096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518298096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T22:28:14Z",
+      "open_time_utc_ms": 1518301694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518301694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T22:28:14Z",
+      "open_time_utc_ms": 1518301694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518301694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T22:28:15Z",
+      "open_time_utc_ms": 1518301695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518301695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T22:28:16Z",
+      "open_time_utc_ms": 1518301696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518301696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T22:28:16Z",
+      "open_time_utc_ms": 1518301696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518301696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T22:28:16Z",
+      "open_time_utc_ms": 1518301696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518301696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T23:28:14Z",
+      "open_time_utc_ms": 1518305294789,
+      "qualifies": false,
+      "signature_id": "SIG-1518305294789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T23:28:14Z",
+      "open_time_utc_ms": 1518305294800,
+      "qualifies": false,
+      "signature_id": "SIG-1518305294800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T23:28:15Z",
+      "open_time_utc_ms": 1518305295787,
+      "qualifies": false,
+      "signature_id": "SIG-1518305295787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T23:28:16Z",
+      "open_time_utc_ms": 1518305296090,
+      "qualifies": false,
+      "signature_id": "SIG-1518305296090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T23:28:16Z",
+      "open_time_utc_ms": 1518305296268,
+      "qualifies": false,
+      "signature_id": "SIG-1518305296268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-10T23:28:16Z",
+      "open_time_utc_ms": 1518305296812,
+      "qualifies": false,
+      "signature_id": "SIG-1518305296812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T00:28:14Z",
+      "open_time_utc_ms": 1518308894789,
+      "qualifies": false,
+      "signature_id": "SIG-1518308894789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T00:28:14Z",
+      "open_time_utc_ms": 1518308894800,
+      "qualifies": false,
+      "signature_id": "SIG-1518308894800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T00:28:15Z",
+      "open_time_utc_ms": 1518308895787,
+      "qualifies": false,
+      "signature_id": "SIG-1518308895787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T00:28:16Z",
+      "open_time_utc_ms": 1518308896090,
+      "qualifies": false,
+      "signature_id": "SIG-1518308896090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T00:28:16Z",
+      "open_time_utc_ms": 1518308896268,
+      "qualifies": false,
+      "signature_id": "SIG-1518308896268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T00:28:16Z",
+      "open_time_utc_ms": 1518308896812,
+      "qualifies": false,
+      "signature_id": "SIG-1518308896812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T01:28:14Z",
+      "open_time_utc_ms": 1518312494789,
+      "qualifies": false,
+      "signature_id": "SIG-1518312494789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T01:28:14Z",
+      "open_time_utc_ms": 1518312494800,
+      "qualifies": false,
+      "signature_id": "SIG-1518312494800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T01:28:15Z",
+      "open_time_utc_ms": 1518312495787,
+      "qualifies": false,
+      "signature_id": "SIG-1518312495787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T01:28:16Z",
+      "open_time_utc_ms": 1518312496090,
+      "qualifies": false,
+      "signature_id": "SIG-1518312496090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T01:28:16Z",
+      "open_time_utc_ms": 1518312496268,
+      "qualifies": false,
+      "signature_id": "SIG-1518312496268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T01:28:16Z",
+      "open_time_utc_ms": 1518312496812,
+      "qualifies": false,
+      "signature_id": "SIG-1518312496812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T02:28:14Z",
+      "open_time_utc_ms": 1518316094789,
+      "qualifies": false,
+      "signature_id": "SIG-1518316094789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T02:28:14Z",
+      "open_time_utc_ms": 1518316094800,
+      "qualifies": false,
+      "signature_id": "SIG-1518316094800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T02:28:15Z",
+      "open_time_utc_ms": 1518316095787,
+      "qualifies": false,
+      "signature_id": "SIG-1518316095787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T02:28:16Z",
+      "open_time_utc_ms": 1518316096090,
+      "qualifies": false,
+      "signature_id": "SIG-1518316096090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T02:28:16Z",
+      "open_time_utc_ms": 1518316096268,
+      "qualifies": false,
+      "signature_id": "SIG-1518316096268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T02:28:16Z",
+      "open_time_utc_ms": 1518316096812,
+      "qualifies": false,
+      "signature_id": "SIG-1518316096812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:14Z",
+      "open_time_utc_ms": 1518319694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518319694789-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:14Z",
+      "open_time_utc_ms": 1518319694789,
+      "qualifies": false,
+      "signature_id": "SIG-1518319694789-OVERLAPS_NEXT_ROW",
+      "symbol_count": 1,
+      "symbols": [
+        "BTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:14Z",
+      "open_time_utc_ms": 1518319694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518319694800-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:14Z",
+      "open_time_utc_ms": 1518319694800,
+      "qualifies": false,
+      "signature_id": "SIG-1518319694800-OVERLAPS_NEXT_ROW",
+      "symbol_count": 1,
+      "symbols": [
+        "ETHUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:15Z",
+      "open_time_utc_ms": 1518319695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518319695787-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:15Z",
+      "open_time_utc_ms": 1518319695787,
+      "qualifies": false,
+      "signature_id": "SIG-1518319695787-OVERLAPS_NEXT_ROW",
+      "symbol_count": 1,
+      "symbols": [
+        "BNBUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:16Z",
+      "open_time_utc_ms": 1518319696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518319696090-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:16Z",
+      "open_time_utc_ms": 1518319696090,
+      "qualifies": false,
+      "signature_id": "SIG-1518319696090-OVERLAPS_NEXT_ROW",
+      "symbol_count": 1,
+      "symbols": [
+        "BCCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:16Z",
+      "open_time_utc_ms": 1518319696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518319696268-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:16Z",
+      "open_time_utc_ms": 1518319696268,
+      "qualifies": false,
+      "signature_id": "SIG-1518319696268-OVERLAPS_NEXT_ROW",
+      "symbol_count": 1,
+      "symbols": [
+        "NEOUSDT"
+      ]
+    },
+    {
+      "defect_type": "OPEN_OFF_GRID",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:16Z",
+      "open_time_utc_ms": 1518319696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518319696812-OPEN_OFF_GRID",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "IDIOSYNCRATIC",
+      "k": 20,
+      "open_time_utc": "2018-02-11T03:28:16Z",
+      "open_time_utc_ms": 1518319696812,
+      "qualifies": false,
+      "signature_id": "SIG-1518319696812-OVERLAPS_NEXT_ROW",
+      "symbol_count": 1,
+      "symbols": [
+        "LTCUSDT"
+      ]
+    },
+    {
+      "defect_type": "CLOSE_BEFORE_OPEN",
+      "evidence_status": "SYSTEMIC_INVALID_OBSERVATION",
+      "k": 20,
+      "open_time_utc": "2020-12-21T14:00:00Z",
+      "open_time_utc_ms": 1608559200000,
+      "qualifies": true,
+      "signature_id": "SIG-1608559200000-CLOSE_BEFORE_OPEN",
+      "symbol_count": 164,
+      "symbols": [
+        "AAVEUSDT",
+        "ADAUSDT",
+        "AIONUSDT",
+        "AKROUSDT",
+        "ALGOUSDT",
+        "ALPHAUSDT",
+        "ANKRUSDT",
+        "ANTUSDT",
+        "ARDRUSDT",
+        "ARPAUSDT",
+        "ATOMUSDT",
+        "AUDIOUSDT",
+        "AVAXUSDT",
+        "AXSUSDT",
+        "BALUSDT",
+        "BANDUSDT",
+        "BATUSDT",
+        "BCHUSDT",
+        "BEAMUSDT",
+        "BELUSDT",
+        "BLZUSDT",
+        "BNBUSDT",
+        "BNTUSDT",
+        "BTCUSDT",
+        "BTSUSDT",
+        "BTTUSDT",
+        "BZRXUSDT",
+        "CELRUSDT",
+        "CHRUSDT",
+        "CHZUSDT",
+        "COCOSUSDT",
+        "COMPUSDT",
+        "COSUSDT",
+        "COTIUSDT",
+        "CRVUSDT",
+        "CTKUSDT",
+        "CTSIUSDT",
+        "CTXCUSDT",
+        "CVCUSDT",
+        "DASHUSDT",
+        "DATAUSDT",
+        "DCRUSDT",
+        "DENTUSDT",
+        "DGBUSDT",
+        "DIAUSDT",
+        "DOCKUSDT",
+        "DOGEUSDT",
+        "DOTUSDT",
+        "DREPUSDT",
+        "DUSKUSDT",
+        "EGLDUSDT",
+        "ENJUSDT",
+        "EOSUSDT",
+        "ETCUSDT",
+        "ETHUSDT",
+        "FETUSDT",
+        "FILUSDT",
+        "FLMUSDT",
+        "FTMUSDT",
+        "FTTUSDT",
+        "GRTUSDT",
+        "GTOUSDT",
+        "GXSUSDT",
+        "HARDUSDT",
+        "HBARUSDT",
+        "HIVEUSDT",
+        "HOTUSDT",
+        "ICXUSDT",
+        "INJUSDT",
+        "IOSTUSDT",
+        "IOTAUSDT",
+        "IOTXUSDT",
+        "JSTUSDT",
+        "KAVAUSDT",
+        "KEYUSDT",
+        "KNCUSDT",
+        "KSMUSDT",
+        "LINKUSDT",
+        "LRCUSDT",
+        "LSKUSDT",
+        "LTCUSDT",
+        "LTOUSDT",
+        "LUNAUSDT",
+        "MANAUSDT",
+        "MATICUSDT",
+        "MBLUSDT",
+        "MDTUSDT",
+        "MFTUSDT",
+        "MITHUSDT",
+        "MKRUSDT",
+        "MTLUSDT",
+        "NANOUSDT",
+        "NBSUSDT",
+        "NEARUSDT",
+        "NEOUSDT",
+        "NKNUSDT",
+        "NMRUSDT",
+        "NPXSUSDT",
+        "NULSUSDT",
+        "OCEANUSDT",
+        "OGNUSDT",
+        "OMGUSDT",
+        "ONEUSDT",
+        "ONGUSDT",
+        "ONTUSDT",
+        "ORNUSDT",
+        "OXTUSDT",
+        "PAXGUSDT",
+        "PERLUSDT",
+        "PNTUSDT",
+        "PSGUSDT",
+        "QTUMUSDT",
+        "RENUSDT",
+        "REPUSDT",
+        "RLCUSDT",
+        "ROSEUSDT",
+        "RSRUSDT",
+        "RUNEUSDT",
+        "RVNUSDT",
+        "SANDUSDT",
+        "SCUSDT",
+        "SKLUSDT",
+        "SNXUSDT",
+        "SOLUSDT",
+        "SRMUSDT",
+        "STMXUSDT",
+        "STORJUSDT",
+        "STPTUSDT",
+        "STXUSDT",
+        "SUNUSDT",
+        "SUSHIUSDT",
+        "SXPUSDT",
+        "TCTUSDT",
+        "TFUELUSDT",
+        "THETAUSDT",
+        "TOMOUSDT",
+        "TRBUSDT",
+        "TROYUSDT",
+        "TRXUSDT",
+        "UNFIUSDT",
+        "UNIUSDT",
+        "VETUSDT",
+        "VITEUSDT",
+        "VTHOUSDT",
+        "WANUSDT",
+        "WAVESUSDT",
+        "WINGUSDT",
+        "WINUSDT",
+        "WNXMUSDT",
+        "WRXUSDT",
+        "WTCUSDT",
+        "XEMUSDT",
+        "XLMUSDT",
+        "XMRUSDT",
+        "XRPUSDT",
+        "XTZUSDT",
+        "XVSUSDT",
+        "XZCUSDT",
+        "YFIIUSDT",
+        "YFIUSDT",
+        "ZECUSDT",
+        "ZENUSDT",
+        "ZILUSDT",
+        "ZRXUSDT"
+      ]
+    },
+    {
+      "defect_type": "DURATION_EXCEEDS_INTERVAL",
+      "evidence_status": "SYSTEMIC_INVALID_OBSERVATION",
+      "k": 20,
+      "open_time_utc": "2021-12-24T04:00:00Z",
+      "open_time_utc_ms": 1640318400000,
+      "qualifies": true,
+      "signature_id": "SIG-1640318400000-DURATION_EXCEEDS_INTERVAL",
+      "symbol_count": 36,
+      "symbols": [
+        "RVNUSDT",
+        "SANDUSDT",
+        "SFPUSDT",
+        "SKLUSDT",
+        "SLPUSDT",
+        "SOLUSDT",
+        "SRMUSDT",
+        "STORJUSDT",
+        "STPTUSDT",
+        "SUNUSDT",
+        "SUPERUSDT",
+        "SUSHIUSDT",
+        "SXPUSDT",
+        "SYSUSDT",
+        "TFUELUSDT",
+        "TLMUSDT",
+        "TRBUSDT",
+        "TROYUSDT",
+        "TRXUSDT",
+        "TVKUSDT",
+        "UMAUSDT",
+        "UNFIUSDT",
+        "VGXUSDT",
+        "VIDTUSDT",
+        "VOXELUSDT",
+        "WAXPUSDT",
+        "XECUSDT",
+        "XMRUSDT",
+        "XTZUSDT",
+        "XVSUSDT",
+        "YFIIUSDT",
+        "YGGUSDT",
+        "ZECUSDT",
+        "ZENUSDT",
+        "ZILUSDT",
+        "ZRXUSDT"
+      ]
+    },
+    {
+      "defect_type": "OVERLAPS_NEXT_ROW",
+      "evidence_status": "SYSTEMIC_INVALID_OBSERVATION",
+      "k": 20,
+      "open_time_utc": "2021-12-24T04:00:00Z",
+      "open_time_utc_ms": 1640318400000,
+      "qualifies": true,
+      "signature_id": "SIG-1640318400000-OVERLAPS_NEXT_ROW",
+      "symbol_count": 36,
+      "symbols": [
+        "RVNUSDT",
+        "SANDUSDT",
+        "SFPUSDT",
+        "SKLUSDT",
+        "SLPUSDT",
+        "SOLUSDT",
+        "SRMUSDT",
+        "STORJUSDT",
+        "STPTUSDT",
+        "SUNUSDT",
+        "SUPERUSDT",
+        "SUSHIUSDT",
+        "SXPUSDT",
+        "SYSUSDT",
+        "TFUELUSDT",
+        "TLMUSDT",
+        "TRBUSDT",
+        "TROYUSDT",
+        "TRXUSDT",
+        "TVKUSDT",
+        "UMAUSDT",
+        "UNFIUSDT",
+        "VGXUSDT",
+        "VIDTUSDT",
+        "VOXELUSDT",
+        "WAXPUSDT",
+        "XECUSDT",
+        "XMRUSDT",
+        "XTZUSDT",
+        "XVSUSDT",
+        "YFIIUSDT",
+        "YGGUSDT",
+        "ZECUSDT",
+        "ZENUSDT",
+        "ZILUSDT",
+        "ZRXUSDT"
+      ]
+    }
+  ]
+}

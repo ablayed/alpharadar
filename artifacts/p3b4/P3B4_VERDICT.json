@@ -1,0 +1,470 @@
+{
+  "branch": "phase/p3b4-systemic-rows",
+  "committed_artifacts_unchanged": true,
+  "crosscheck_mismatch_rate_recovered": {
+    "P3B3_RECOVERED_reported_separately": {
+      "by_category": {
+        "a": {
+          "days": 0,
+          "days_volume_or_trades_only": 0,
+          "days_with_price_mismatch": 0
+        },
+        "b": {
+          "days": 58,
+          "days_volume_or_trades_only": 52,
+          "days_with_price_mismatch": 6
+        },
+        "c": {
+          "days": 283,
+          "days_volume_or_trades_only": 252,
+          "days_with_price_mismatch": 31
+        }
+      },
+      "days_compared": 30512,
+      "days_with_mismatch": 341,
+      "mismatch_rate": 0.011175930781331936
+    },
+    "P3B4_RECOVERED": {
+      "by_category": {
+        "a": {
+          "days": 0,
+          "days_volume_or_trades_only": 0,
+          "days_with_price_mismatch": 0
+        },
+        "b": {
+          "days": 22,
+          "days_volume_or_trades_only": 21,
+          "days_with_price_mismatch": 1
+        },
+        "c": {
+          "days": 27,
+          "days_volume_or_trades_only": 22,
+          "days_with_price_mismatch": 5
+        }
+      },
+      "days_compared": 5784,
+      "days_with_mismatch": 49,
+      "mismatch_rate": 0.0084716459197787
+    },
+    "p3b2_baseline_rate": 0.0008049472007184811
+  },
+  "dataset_hashes": {
+    "candles_1h_rejected_rows": "9eaa5af20814ff8ff946cbe66b3f25fe907d947ff246a3b5641b5d133674473a",
+    "candles_1h_v4": "01ee6e7545d3863ba5d93e55d3b438281eccd327e1c1c1be15e558262b3f18f4"
+  },
+  "files_re_evaluated": 208,
+  "files_recovered": 200,
+  "files_still_quarantined": {
+    "by_reason": {
+      "NO_SYSTEMIC_SIGNATURE": 2,
+      "TOO_MANY_DEFECTIVE_ROWS": 6
+    },
+    "total": 8
+  },
+  "frozen_inputs_unchanged": true,
+  "head_sha": "375d567a2f79f6fd69ff27254d469ba26aaa1d21",
+  "hours_recovered": {
+    "by_year": {
+      "2017": 0,
+      "2018": 0,
+      "2020": 120305,
+      "2021": 26424
+    },
+    "total": 146729
+  },
+  "incomplete_steps": [],
+  "k": 20,
+  "known_failure_unchanged": true,
+  "limitations": [
+    "8 hourly files stay quarantined whole: NO_SYSTEMIC_SIGNATURE=2, TOO_MANY_DEFECTIVE_ROWS=6. They carry idiosyncratic or multi-row defects without an exchange-wide signature.",
+    "An excluded row is SYSTEMIC_INVALID_OBSERVATION: the defect may be an archive defect or a real exchange-wide disruption; the data cannot tell which. Its uncertain interval is a gap and is never filled.",
+    "Days flagged PRICE_DISPUTED are unexplained by the available accounting; they are excluded from primary P4 evaluation and may enter a declared sensitivity run only.",
+    "The mismatch breakdown covers the P3b-3 and P3b-4 recovered months only; the P3b-2 baseline mismatches are not reclassified.",
+    "Rows are UNSCREENED; no predictive or economic claim is made."
+  ],
+  "mismatch_breakdown_summary": {
+    "accounting": {
+      "P3B3_OBSERVATION_DAY": {
+        "days": 1063,
+        "explained_exactly_by_adding_the_row": 152,
+        "not_explained": 23,
+        "not_explained_with_price_mismatch": 1,
+        "not_testable_other_hours_missing": 888,
+        "plain_hourly_sum_already_matches": 41,
+        "testable_days": 175
+      },
+      "P3B4_REJECTED_DAY": {
+        "days": 200,
+        "explained_exactly_by_adding_the_row": 23,
+        "not_explained": 13,
+        "not_explained_with_price_mismatch": 0,
+        "not_testable_other_hours_missing": 164,
+        "plain_hourly_sum_already_matches": 0,
+        "testable_days": 36
+      }
+    },
+    "cohorts": {
+      "P3B3_RECOVERED": {
+        "by_category": {
+          "a": {
+            "days": 0,
+            "days_volume_or_trades_only": 0,
+            "days_with_price_mismatch": 0
+          },
+          "b": {
+            "days": 58,
+            "days_volume_or_trades_only": 52,
+            "days_with_price_mismatch": 6
+          },
+          "c": {
+            "days": 283,
+            "days_volume_or_trades_only": 252,
+            "days_with_price_mismatch": 31
+          }
+        },
+        "days_compared": 30512,
+        "days_with_mismatch": 341,
+        "mismatch_rate": 0.011175930781331936
+      },
+      "P3B4_RECOVERED": {
+        "by_category": {
+          "a": {
+            "days": 0,
+            "days_volume_or_trades_only": 0,
+            "days_with_price_mismatch": 0
+          },
+          "b": {
+            "days": 22,
+            "days_volume_or_trades_only": 21,
+            "days_with_price_mismatch": 1
+          },
+          "c": {
+            "days": 27,
+            "days_volume_or_trades_only": 22,
+            "days_with_price_mismatch": 5
+          }
+        },
+        "days_compared": 5784,
+        "days_with_mismatch": 49,
+        "mismatch_rate": 0.0084716459197787
+      }
+    },
+    "price_disputed": {
+      "by_category": {
+        "a": 2,
+        "b": 7,
+        "c": 38
+      },
+      "by_cohort": {
+        "P3B3_OBSERVATION_DAY": 2,
+        "P3B3_RECOVERED": 39,
+        "P3B4_RECOVERED": 6
+      },
+      "by_field": {
+        "close": 24,
+        "high": 5,
+        "low": 8,
+        "open": 10
+      },
+      "dataset_hash": "c166c61844cd4e9277fa5c965a671c49a37cbef42082f1d950f87bd45cefabba",
+      "days": 44,
+      "rows": 47
+    }
+  },
+  "policy": "systemic_row_defect_policy_v1",
+  "rows_rejected": 200,
+  "rows_v3": 10837527,
+  "rows_v4": 10984256,
+  "signatures": {
+    "qualifying": [
+      {
+        "defect_type": "CLOSE_BEFORE_OPEN",
+        "evidence_status": "SYSTEMIC_INVALID_OBSERVATION",
+        "k": 20,
+        "open_time_utc": "2020-12-21T14:00:00Z",
+        "open_time_utc_ms": 1608559200000,
+        "qualifies": true,
+        "signature_id": "SIG-1608559200000-CLOSE_BEFORE_OPEN",
+        "symbol_count": 164,
+        "symbols": [
+          "AAVEUSDT",
+          "ADAUSDT",
+          "AIONUSDT",
+          "AKROUSDT",
+          "ALGOUSDT",
+          "ALPHAUSDT",
+          "ANKRUSDT",
+          "ANTUSDT",
+          "ARDRUSDT",
+          "ARPAUSDT",
+          "ATOMUSDT",
+          "AUDIOUSDT",
+          "AVAXUSDT",
+          "AXSUSDT",
+          "BALUSDT",
+          "BANDUSDT",
+          "BATUSDT",
+          "BCHUSDT",
+          "BEAMUSDT",
+          "BELUSDT",
+          "BLZUSDT",
+          "BNBUSDT",
+          "BNTUSDT",
+          "BTCUSDT",
+          "BTSUSDT",
+          "BTTUSDT",
+          "BZRXUSDT",
+          "CELRUSDT",
+          "CHRUSDT",
+          "CHZUSDT",
+          "COCOSUSDT",
+          "COMPUSDT",
+          "COSUSDT",
+          "COTIUSDT",
+          "CRVUSDT",
+          "CTKUSDT",
+          "CTSIUSDT",
+          "CTXCUSDT",
+          "CVCUSDT",
+          "DASHUSDT",
+          "DATAUSDT",
+          "DCRUSDT",
+          "DENTUSDT",
+          "DGBUSDT",
+          "DIAUSDT",
+          "DOCKUSDT",
+          "DOGEUSDT",
+          "DOTUSDT",
+          "DREPUSDT",
+          "DUSKUSDT",
+          "EGLDUSDT",
+          "ENJUSDT",
+          "EOSUSDT",
+          "ETCUSDT",
+          "ETHUSDT",
+          "FETUSDT",
+          "FILUSDT",
+          "FLMUSDT",
+          "FTMUSDT",
+          "FTTUSDT",
+          "GRTUSDT",
+          "GTOUSDT",
+          "GXSUSDT",
+          "HARDUSDT",
+          "HBARUSDT",
+          "HIVEUSDT",
+          "HOTUSDT",
+          "ICXUSDT",
+          "INJUSDT",
+          "IOSTUSDT",
+          "IOTAUSDT",
+          "IOTXUSDT",
+          "JSTUSDT",
+          "KAVAUSDT",
+          "KEYUSDT",
+          "KNCUSDT",
+          "KSMUSDT",
+          "LINKUSDT",
+          "LRCUSDT",
+          "LSKUSDT",
+          "LTCUSDT",
+          "LTOUSDT",
+          "LUNAUSDT",
+          "MANAUSDT",
+          "MATICUSDT",
+          "MBLUSDT",
+          "MDTUSDT",
+          "MFTUSDT",
+          "MITHUSDT",
+          "MKRUSDT",
+          "MTLUSDT",
+          "NANOUSDT",
+          "NBSUSDT",
+          "NEARUSDT",
+          "NEOUSDT",
+          "NKNUSDT",
+          "NMRUSDT",
+          "NPXSUSDT",
+          "NULSUSDT",
+          "OCEANUSDT",
+          "OGNUSDT",
+          "OMGUSDT",
+          "ONEUSDT",
+          "ONGUSDT",
+          "ONTUSDT",
+          "ORNUSDT",
+          "OXTUSDT",
+          "PAXGUSDT",
+          "PERLUSDT",
+          "PNTUSDT",
+          "PSGUSDT",
+          "QTUMUSDT",
+          "RENUSDT",
+          "REPUSDT",
+          "RLCUSDT",
+          "ROSEUSDT",
+          "RSRUSDT",
+          "RUNEUSDT",
+          "RVNUSDT",
+          "SANDUSDT",
+          "SCUSDT",
+          "SKLUSDT",
+          "SNXUSDT",
+          "SOLUSDT",
+          "SRMUSDT",
+          "STMXUSDT",
+          "STORJUSDT",
+          "STPTUSDT",
+          "STXUSDT",
+          "SUNUSDT",
+          "SUSHIUSDT",
+          "SXPUSDT",
+          "TCTUSDT",
+          "TFUELUSDT",
+          "THETAUSDT",
+          "TOMOUSDT",
+          "TRBUSDT",
+          "TROYUSDT",
+          "TRXUSDT",
+          "UNFIUSDT",
+          "UNIUSDT",
+          "VETUSDT",
+          "VITEUSDT",
+          "VTHOUSDT",
+          "WANUSDT",
+          "WAVESUSDT",
+          "WINGUSDT",
+          "WINUSDT",
+          "WNXMUSDT",
+          "WRXUSDT",
+          "WTCUSDT",
+          "XEMUSDT",
+          "XLMUSDT",
+          "XMRUSDT",
+          "XRPUSDT",
+          "XTZUSDT",
+          "XVSUSDT",
+          "XZCUSDT",
+          "YFIIUSDT",
+          "YFIUSDT",
+          "ZECUSDT",
+          "ZENUSDT",
+          "ZILUSDT",
+          "ZRXUSDT"
+        ]
+      },
+      {
+        "defect_type": "DURATION_EXCEEDS_INTERVAL",
+        "evidence_status": "SYSTEMIC_INVALID_OBSERVATION",
+        "k": 20,
+        "open_time_utc": "2021-12-24T04:00:00Z",
+        "open_time_utc_ms": 1640318400000,
+        "qualifies": true,
+        "signature_id": "SIG-1640318400000-DURATION_EXCEEDS_INTERVAL",
+        "symbol_count": 36,
+        "symbols": [
+          "RVNUSDT",
+          "SANDUSDT",
+          "SFPUSDT",
+          "SKLUSDT",
+          "SLPUSDT",
+          "SOLUSDT",
+          "SRMUSDT",
+          "STORJUSDT",
+          "STPTUSDT",
+          "SUNUSDT",
+          "SUPERUSDT",
+          "SUSHIUSDT",
+          "SXPUSDT",
+          "SYSUSDT",
+          "TFUELUSDT",
+          "TLMUSDT",
+          "TRBUSDT",
+          "TROYUSDT",
+          "TRXUSDT",
+          "TVKUSDT",
+          "UMAUSDT",
+          "UNFIUSDT",
+          "VGXUSDT",
+          "VIDTUSDT",
+          "VOXELUSDT",
+          "WAXPUSDT",
+          "XECUSDT",
+          "XMRUSDT",
+          "XTZUSDT",
+          "XVSUSDT",
+          "YFIIUSDT",
+          "YGGUSDT",
+          "ZECUSDT",
+          "ZENUSDT",
+          "ZILUSDT",
+          "ZRXUSDT"
+        ]
+      },
+      {
+        "defect_type": "OVERLAPS_NEXT_ROW",
+        "evidence_status": "SYSTEMIC_INVALID_OBSERVATION",
+        "k": 20,
+        "open_time_utc": "2021-12-24T04:00:00Z",
+        "open_time_utc_ms": 1640318400000,
+        "qualifies": true,
+        "signature_id": "SIG-1640318400000-OVERLAPS_NEXT_ROW",
+        "symbol_count": 36,
+        "symbols": [
+          "RVNUSDT",
+          "SANDUSDT",
+          "SFPUSDT",
+          "SKLUSDT",
+          "SLPUSDT",
+          "SOLUSDT",
+          "SRMUSDT",
+          "STORJUSDT",
+          "STPTUSDT",
+          "SUNUSDT",
+          "SUPERUSDT",
+          "SUSHIUSDT",
+          "SXPUSDT",
+          "SYSUSDT",
+          "TFUELUSDT",
+          "TLMUSDT",
+          "TRBUSDT",
+          "TROYUSDT",
+          "TRXUSDT",
+          "TVKUSDT",
+          "UMAUSDT",
+          "UNFIUSDT",
+          "VGXUSDT",
+          "VIDTUSDT",
+          "VOXELUSDT",
+          "WAXPUSDT",
+          "XECUSDT",
+          "XMRUSDT",
+          "XTZUSDT",
+          "XVSUSDT",
+          "YFIIUSDT",
+          "YGGUSDT",
+          "ZECUSDT",
+          "ZENUSDT",
+          "ZILUSDT",
+          "ZRXUSDT"
+        ]
+      }
+    ],
+    "total_found": 268
+  },
+  "status": "PASSED_WITH_LIMITATIONS",
+  "tests_after": {
+    "failed": 4,
+    "passed": 385
+  },
+  "tests_before": {
+    "failed": 4,
+    "passed": 363
+  },
+  "uncertain_hours": {
+    "2017": 0,
+    "2018": 0,
+    "2020": 164,
+    "2021": 72
+  }
+}

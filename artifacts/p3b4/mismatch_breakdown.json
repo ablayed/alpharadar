@@ -1,0 +1,173 @@
+{
+  "accounting_of_observation_and_rejected_row_days": {
+    "P3B3_OBSERVATION_DAY": {
+      "days": 1063,
+      "explained_exactly_by_adding_the_row": 152,
+      "not_explained": 23,
+      "not_explained_with_price_mismatch": 1,
+      "not_testable_other_hours_missing": 888,
+      "plain_hourly_sum_already_matches": 41,
+      "testable_days": 175
+    },
+    "P3B4_REJECTED_DAY": {
+      "days": 200,
+      "explained_exactly_by_adding_the_row": 23,
+      "not_explained": 13,
+      "not_explained_with_price_mismatch": 0,
+      "not_testable_other_hours_missing": 164,
+      "plain_hourly_sum_already_matches": 0,
+      "testable_days": 36
+    }
+  },
+  "cohorts": {
+    "P3B3_RECOVERED": {
+      "by_category": {
+        "a": {
+          "days": 0,
+          "days_volume_or_trades_only": 0,
+          "days_with_price_mismatch": 0,
+          "explained_exactly_by_adding_the_row": 0,
+          "volume_only_direction": {
+            "hourly_above_official": 0,
+            "hourly_below_official": 0
+          },
+          "with_partial_session_candle": 0
+        },
+        "b": {
+          "days": 58,
+          "days_volume_or_trades_only": 52,
+          "days_with_price_mismatch": 6,
+          "explained_exactly_by_adding_the_row": 0,
+          "volume_only_direction": {
+            "hourly_above_official": 0,
+            "hourly_below_official": 52
+          },
+          "with_partial_session_candle": 0
+        },
+        "c": {
+          "days": 283,
+          "days_volume_or_trades_only": 252,
+          "days_with_price_mismatch": 31,
+          "explained_exactly_by_adding_the_row": 0,
+          "volume_only_direction": {
+            "hourly_above_official": 0,
+            "hourly_below_official": 252
+          },
+          "with_partial_session_candle": 0
+        }
+      },
+      "days_compared": 30512,
+      "days_with_mismatch": 341,
+      "field_counts": {
+        "close": 21,
+        "high": 3,
+        "low": 5,
+        "open": 10,
+        "quote_volume": 331,
+        "taker_buy_base": 329,
+        "taker_buy_quote": 329,
+        "trade_count": 331,
+        "volume": 331
+      },
+      "mismatch_rate": 0.011175930781331936
+    },
+    "P3B4_RECOVERED": {
+      "by_category": {
+        "a": {
+          "days": 0,
+          "days_volume_or_trades_only": 0,
+          "days_with_price_mismatch": 0,
+          "explained_exactly_by_adding_the_row": 0,
+          "volume_only_direction": {
+            "hourly_above_official": 0,
+            "hourly_below_official": 0
+          },
+          "with_partial_session_candle": 0
+        },
+        "b": {
+          "days": 22,
+          "days_volume_or_trades_only": 21,
+          "days_with_price_mismatch": 1,
+          "explained_exactly_by_adding_the_row": 0,
+          "volume_only_direction": {
+            "hourly_above_official": 0,
+            "hourly_below_official": 21
+          },
+          "with_partial_session_candle": 0
+        },
+        "c": {
+          "days": 27,
+          "days_volume_or_trades_only": 22,
+          "days_with_price_mismatch": 5,
+          "explained_exactly_by_adding_the_row": 0,
+          "volume_only_direction": {
+            "hourly_above_official": 0,
+            "hourly_below_official": 22
+          },
+          "with_partial_session_candle": 0
+        }
+      },
+      "days_compared": 5784,
+      "days_with_mismatch": 49,
+      "field_counts": {
+        "close": 2,
+        "high": 2,
+        "low": 2,
+        "quote_volume": 49,
+        "taker_buy_base": 49,
+        "taker_buy_quote": 49,
+        "trade_count": 49,
+        "volume": 49
+      },
+      "mismatch_rate": 0.0084716459197787
+    }
+  },
+  "p3b2_baseline_rate": 0.0008049472007184811,
+  "price_disputed": {
+    "by_category": {
+      "a": 2,
+      "b": 7,
+      "c": 38
+    },
+    "by_cohort": {
+      "P3B3_OBSERVATION_DAY": 2,
+      "P3B3_RECOVERED": 39,
+      "P3B4_RECOVERED": 6
+    },
+    "by_field": {
+      "close": 24,
+      "high": 5,
+      "low": 8,
+      "open": 10
+    },
+    "dataset_hash": "c166c61844cd4e9277fa5c965a671c49a37cbef42082f1d950f87bd45cefabba",
+    "days": 44,
+    "rows": 47
+  },
+  "scope": "complete UTC days inside recovered months vs the official 1d row; categories: a = same UTC day as a partial observation or rejected row, b = a missing hour in the previous or next UTC day, c = neither; reported, never fixed",
+  "top_utc_dates_by_mismatching_days": {
+    "P3B3_RECOVERED": {
+      "2021-04-23": 156,
+      "2021-12-07": 5,
+      "2021-12-08": 7,
+      "2021-12-09": 5,
+      "2021-12-11": 4,
+      "2021-12-12": 9,
+      "2021-12-13": 5,
+      "2021-12-14": 4,
+      "2021-12-23": 4,
+      "2021-12-25": 54,
+      "2021-12-26": 46,
+      "2021-12-27": 22
+    },
+    "P3B4_RECOVERED": {
+      "2021-12-10": 2,
+      "2021-12-11": 1,
+      "2021-12-12": 1,
+      "2021-12-14": 1,
+      "2021-12-25": 22,
+      "2021-12-26": 16,
+      "2021-12-27": 6
+    }
+  }
+}

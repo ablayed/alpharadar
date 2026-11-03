@@ -313,7 +313,7 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
                                             "plan-daily", "download-daily", "plan-hourly",
                                             "download-hourly", "reconcile", "diagnose"])
     parser.add_argument("--pilot", action="store_true")
-    parser.add_argument("--scope", choices=["pilot", "p3b1", "p3b2", "p3b3"], default=None)
+    parser.add_argument("--scope", choices=["pilot", "p3b1", "p3b2", "p3b3", "p3b4"], default=None)
     parser.add_argument("--version", type=str, default="")
     parser.add_argument("--n", type=str, default="")
     parser.add_argument("--workers", type=int, default=0)
@@ -325,10 +325,12 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
     parser.add_argument("--artifacts", type=Path, default=None)
     parser.add_argument("--out", type=str, default="")
     parser.add_argument("--top-n", type=int, default=50)
+    parser.add_argument("--k", type=int, default=0, help="P3b-4 signature threshold (default 20)")
     args = parser.parse_args(argv)
     scope = args.scope or ("pilot" if args.pilot else None)
     if scope == "pilot":
         args.pilot = True
+    p3b4_command = scope == "p3b4"
     p3b3_command = scope == "p3b3"
     p3b2_command = (args.command in ("plan-hourly", "download-hourly", "reconcile")
                     or scope == "p3b2")
@@ -336,7 +338,7 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
                     or scope == "p3b1")
     layout = Layout(args.root)
     artifacts = args.artifacts or Path(
-        "artifacts/p3b3" if p3b3_command else "artifacts/p3b2" if p3b2_command else "artifacts/p3b1" if p3b1_command else "artifacts/p3a")
+        "artifacts/p3b4" if p3b4_command else "artifacts/p3b3" if p3b3_command else "artifacts/p3b2" if p3b2_command else "artifacts/p3b1" if p3b1_command else "artifacts/p3a")
     args.max_pages_raw = args.max_pages
     args.max_pages = args.max_pages or MAX_LISTING_PAGES
     factory: TransportFactory = transport_factory or HttpxTransport
@@ -351,6 +353,18 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
         "universe": lambda: _cmd_universe(args, layout, artifacts),
         "verify": lambda: _cmd_verify(args, layout, artifacts),
     }
+    if p3b4_command:
+        from . import cli_p3b4 as s4
+
+        p34_handlers: dict[str, Callable[[], int]] = {
+            "validate": lambda: s4.cmd_validate(args, layout, artifacts),
+            "build": lambda: s4.cmd_build(args, layout, artifacts),
+            "diagnose": lambda: s4.cmd_diagnose(args, layout, artifacts),
+            "verify": lambda: s4.cmd_verify(args, layout, artifacts),
+        }
+        if args.command not in p34_handlers:
+            raise SystemExit(f"{args.command} does not support --scope p3b4")
+        return p34_handlers[args.command]()
     if p3b3_command:
         from . import cli_p3b3 as r
 
