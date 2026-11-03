@@ -1,0 +1,17 @@
+{
+  "doc_v1_sections_sha256": "e62069edb545c0ccf867750060d2c2cb0f3e0824cefbed6b600e9826e572eb9e",
+  "files": {
+    "capital_sensitivity.csv": "8ddcc3138e441ec12c65af279acb537bb2269580ee943beee35003b918a7b695",
+    "equity_curves_primary_terminal_b.csv": "da5301ceee1dd4e9f89dc3223d991ade28bb12c1310988976963b265a76f25ca",
+    "experiment_registry_v2.jsonl": "e4312080807be2c221eee0f0d91acc241b5446b9bdb01f8377707803ec880f0d",
+    "gap_terminal_scenarios.csv": "0bb0e7768ab29b8c0b1a3fa30e7decfeb71a9fdaa7de638c2b4f8cb90485859f",
+    "ledger_audit_sample.csv": "338a618d4b0e8053c93031b2640a4dc5f1ca22c36ca1387af5584be296d51613",
+    "named_symbol_check.csv": "58af4e7f8b174bd76729704f0aaac70d77504902f5f58562d10c8de359fda5ad",
+    "no_forecast_dates.csv": "b4f79a52dd22c2258866ad29c4e2a0a04521484b375f590a57079ecb64e87cc9",
+    "p5_gate_v1.1.json": "67c7aa1f1612b9ae5eced626636bb2b338026dc492440bce6437321b0496f174",
+    "portfolio_results.json": "50e83a4c6e7972ea3702058bda640fbc63350e68b3c5d9ac5762a7e24ced0606",
+    "sensitivity_matrix.csv": "13aef0b83e6ce7f3371e78e83a903ce4709e3575fccb0f6b141c17e18d09e7a9"
+  },
+  "note": "sha256 of every portfolio_sim_v1 artifact at the start of P4b.1. P4B_VERDICT.json is hashed without its p4b1 key and the doc up to its '## P4b.1' heading; v1 never changes.",
+  "verdict_v1_keys_sha256": "904fafc4e2e0f8cde7d0669ef4aee1543be58aad16963e7ff9c052fa00262e15"
+}

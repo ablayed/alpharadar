@@ -244,7 +244,8 @@ def terminal_followups(
                 names.add(f"{symbol}-1h-{period}.zip")
     if state_file is not None and names:
         state_file.parent.mkdir(parents=True, exist_ok=True)
-        state_file.write_text(json.dumps(sorted(names), indent=2) + "\n", encoding="utf-8")
+        with state_file.open("w", encoding="utf-8", newline="\n") as handle:
+            handle.write(json.dumps(sorted(names), indent=2) + "\n")
     items: list[PlanItem] = []
     meta: dict[str, dict[str, Any]] = {}
     for name in sorted(names):

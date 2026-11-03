@@ -1,0 +1,47 @@
+{
+  "schema": "user_verified_events_v1",
+  "instructions": "Open each official URL yourself. If it confirms the swap and the 1:1 ratio, set verified to true and fill check_date (YYYY-MM-DD), verified_ratio ('1:1') and verified_urls (the URLs you read). The code never sets verified to true and never overwrites this file. Re-run `python -m src.research.economics.v11 all` afterwards.",
+  "events": [
+    {
+      "event_id": "EOS_TO_A_2025",
+      "old_symbol": "EOSUSDT",
+      "successor": "AUSDT",
+      "expected_ratio": "1:1",
+      "official_urls": [
+        "https://www.binance.com/en/support/announcement/f5a19fab8c5d4078a1235a17f542dfc5",
+        "https://www.binance.com/en/support/announcement/1e89a9ca957c4b0ca7502e60b993e201"
+      ],
+      "verified": false,
+      "check_date": null,
+      "verified_ratio": null,
+      "verified_urls": []
+    },
+    {
+      "event_id": "MATIC_TO_POL_2024",
+      "old_symbol": "MATICUSDT",
+      "successor": "POLUSDT",
+      "expected_ratio": "1:1",
+      "official_urls": [
+        "https://www.binance.com/en/support/articles/6a6de383727f4659a3050f7982e1620f",
+        "https://www.binance.com/en-AE/support/announcement/detail/619c4929fc3f4a0d9df7f9ae1d4519a5"
+      ],
+      "verified": false,
+      "check_date": null,
+      "verified_ratio": null,
+      "verified_urls": []
+    },
+    {
+      "event_id": "FTM_TO_S_2025",
+      "old_symbol": "FTMUSDT",
+      "successor": "SUSDT",
+      "expected_ratio": "1:1",
+      "official_urls": [
+        "https://www.binance.com/en/support/announcement/aec6fcbc84b749eeab6690e6bcac2f3d"
+      ],
+      "verified": false,
+      "check_date": null,
+      "verified_ratio": null,
+      "verified_urls": []
+    }
+  ]
+}

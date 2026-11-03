@@ -31,7 +31,7 @@ def write_csv(path: Path, rows: list[dict[str, Any]], columns: list[str] | None 
         write_atomic(path, b"")
         return
     cols = columns or list(rows[0].keys())
-    with path.open("w", newline="", encoding="utf-8") as handle:
+    with path.open("w", newline="\n", encoding="utf-8") as handle:
         w = csv.DictWriter(handle, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)

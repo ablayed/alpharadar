@@ -152,6 +152,8 @@ class Simulator:
         self.held_symbols: set[str] = set()
         self.converted: set[str] = set()
         self.warned_unverified: set[str] = set()
+        # old symbols whose registered event is credited and not yet converted (interruption)
+        self.credited_pending = {e["old_symbol"] for e in self.corp if e.get("verified")}
 
     # ------------------------------------------------------------------ small helpers
     def _log(self, kind: str, day: int, **kw: Any) -> None:
@@ -398,6 +400,8 @@ class Simulator:
             fq = float(q)
             if age > 0:
                 self.stale_marks.append((day, sym, age))
+            if stranded and sym in self.credited_pending:
+                stranded = False  # credited swap in its interruption: last price, no haircut
             if stranded:
                 sc = terminal_scenarios(fq, price, h)
                 eq["a"] += sc["a_last_observed_price"]
@@ -438,10 +442,17 @@ class Simulator:
             for o in [x for x in self.orders if x.symbol == old]:
                 self.orders.remove(o)
                 self._log("ORDER_CANCELLED_CORPORATE_ACTION", day, order_id=o.order_id, symbol=old)
-            self.position_cost.pop(old, None)
+            pos = self.position_cost.pop(old, None)
+            if pos is not None:  # the trade continues in the successor: quantities scale by the ratio
+                ratio = d(ev["new_units"]) / d(ev["old_units"])
+                for key in ("qty", "bought_qty", "sold_qty"):
+                    pos[key] = pos[key] * ratio
+                self.position_cost.setdefault(new, pos)
+            self.credited_pending.discard(old)
             self.entry_day[new] = self.entry_day.get(old, day)
             self._log("CORPORATE_ACTION_APPLIED", day, event_id=ev["event_id"], old=old, new=new,
-                      qty_old=str(q), qty_new=str(qty_new), trading_during_interruption=False)
+                      qty_old=str(q), qty_new=str(qty_new), trading_during_interruption=False,
+                      interruption_slots=max(0, int(self.m.series[new].hours[0]) - ev["old_last_slot"] - 1))
 
     # ------------------------------------------------------------------ main loop
     def run(self) -> SimResult:

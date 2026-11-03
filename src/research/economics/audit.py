@@ -131,7 +131,7 @@ def hand_audit(layout: Layout, result: SimResult, seed: int) -> dict[str, Any]:
 def write_audit_csv(path: Path, rows: list[dict[str, Any]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     cols = list(rows[0].keys())
-    with path.open("w", newline="", encoding="utf-8") as handle:
+    with path.open("w", newline="\n", encoding="utf-8") as handle:
         w = csv.DictWriter(handle, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)

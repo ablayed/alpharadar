@@ -203,6 +203,359 @@
     "note": "maker fees on the same fills: no passive fill, queue position or adverse selection is modelled, so this is an upper bound on what lower fees could do",
     "status": "BOUND_ONLY_NOT_A_RESULT"
   },
+  "p4b1": {
+    "affected_runs_if_credited": {
+      "primary_policies": 1,
+      "random_samedate": 96,
+      "random_timing": 73,
+      "sensitivity_configs": 0
+    },
+    "classification_counts": {
+      "CANDIDATE_UNRESOLVED": 81,
+      "CORPORATE_ACTION_REGISTERED": 3,
+      "NO_CANDIDATE": 115
+    },
+    "credited_in_headline": false,
+    "downloads": {
+      "bytes_downloaded": 0,
+      "cap_bytes": 20000000,
+      "coverage": {
+        "AUSDT": "COMPLETE",
+        "BCHABCUSDT": "UNRESOLVED",
+        "POLUSDT": "COMPLETE",
+        "PUNDIXUSDT": "UNRESOLVED",
+        "SUSDT": "COMPLETE",
+        "VETUSDT": "COMPLETE"
+      }
+    },
+    "event_statuses": {
+      "BCC_FORK_2018": "URL_SUPPLIED_BY_REVIEWER",
+      "EOS_TO_A_2025": "PENDING_USER_VERIFICATION",
+      "FTM_TO_S_2025": "PENDING_USER_VERIFICATION",
+      "MATIC_TO_POL_2024": "PENDING_USER_VERIFICATION",
+      "NPXS_TO_PUNDIX_2021": "URL_SUPPLIED_BY_REVIEWER",
+      "VEN_TO_VET_2018": "URL_SUPPLIED_BY_REVIEWER"
+    },
+    "events": [
+      {
+        "event_id": "VEN_TO_VET_2018",
+        "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+        "in_window": false,
+        "mode": "credited_if_verified",
+        "new_units": 100.0,
+        "old_last_slot": -1,
+        "old_symbol": "VENUSDT",
+        "old_units": 1.0,
+        "ratio_text": "1 VEN : 100 VET",
+        "successor": "VETUSDT",
+        "successor_first_slot": 425692,
+        "successor_valuation": "COMPLETE",
+        "verified": false
+      },
+      {
+        "event_id": "NPXS_TO_PUNDIX_2021",
+        "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+        "in_window": false,
+        "mode": "credited_if_verified",
+        "new_units": 1.0,
+        "old_last_slot": 449331,
+        "old_symbol": "NPXSUSDT",
+        "old_units": 1000.0,
+        "ratio_text": "1000 NPXS : 1 PUNDIX",
+        "successor": "PUNDIXUSDT",
+        "successor_first_slot": -1,
+        "successor_valuation": "UNRESOLVED",
+        "verified": false
+      },
+      {
+        "event_id": "BCC_FORK_2018",
+        "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+        "in_window": false,
+        "mode": "credited_if_verified",
+        "new_units": 0.0,
+        "old_last_slot": 428415,
+        "old_symbol": "BCCUSDT",
+        "old_units": 1.0,
+        "ratio_text": "1 BCC : 1 BCHABC + 1 BCHSV",
+        "successor": "BCHABCUSDT",
+        "successor_first_slot": 428432,
+        "successor_valuation": "UNRESOLVED",
+        "verified": false
+      },
+      {
+        "event_id": "EOS_TO_A_2025",
+        "evidence_status": "PENDING_USER_VERIFICATION",
+        "in_window": true,
+        "mode": "credited_if_verified",
+        "new_units": 1.0,
+        "old_last_slot": 485618,
+        "old_symbol": "EOSUSDT",
+        "old_units": 1.0,
+        "ratio_text": "1 EOS : 1 A (Vaulta)",
+        "successor": "AUSDT",
+        "successor_first_slot": 485672,
+        "successor_valuation": "COMPLETE",
+        "verified": true
+      },
+      {
+        "event_id": "MATIC_TO_POL_2024",
+        "evidence_status": "PENDING_USER_VERIFICATION",
+        "in_window": true,
+        "mode": "credited_if_verified",
+        "new_units": 1.0,
+        "old_last_slot": 479426,
+        "old_symbol": "MATICUSDT",
+        "old_units": 1.0,
+        "ratio_text": "1 MATIC : 1 POL",
+        "successor": "POLUSDT",
+        "successor_first_slot": 479506,
+        "successor_valuation": "COMPLETE",
+        "verified": true
+      },
+      {
+        "event_id": "FTM_TO_S_2025",
+        "evidence_status": "PENDING_USER_VERIFICATION",
+        "in_window": true,
+        "mode": "credited_if_verified",
+        "new_units": 1.0,
+        "old_last_slot": 482426,
+        "old_symbol": "FTMUSDT",
+        "old_units": 1.0,
+        "ratio_text": "1 FTM : 1 S (Sonic)",
+        "successor": "SUSDT",
+        "successor_first_slot": 482504,
+        "successor_valuation": "COMPLETE",
+        "verified": true
+      }
+    ],
+    "fetch": {
+      "budget_bytes": 2000000,
+      "bytes_charged_incl_headers": 2560,
+      "bytes_fetched_body": 0,
+      "records": [
+        {
+          "bytes": 0,
+          "event_id": "EOS_TO_A_2025",
+          "needles_found": [],
+          "role": "completion",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": 202,
+          "url": "https://www.binance.com/en/support/announcement/f5a19fab8c5d4078a1235a17f542dfc5"
+        },
+        {
+          "bytes": 0,
+          "event_id": "EOS_TO_A_2025",
+          "needles_found": [],
+          "role": "support",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": 202,
+          "url": "https://www.binance.com/en/support/announcement/1e89a9ca957c4b0ca7502e60b993e201"
+        },
+        {
+          "bytes": 0,
+          "event_id": "MATIC_TO_POL_2024",
+          "needles_found": [],
+          "role": "support",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": 202,
+          "url": "https://www.binance.com/en/support/articles/6a6de383727f4659a3050f7982e1620f"
+        },
+        {
+          "bytes": 0,
+          "event_id": "MATIC_TO_POL_2024",
+          "needles_found": [],
+          "role": "completion",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": 202,
+          "url": "https://www.binance.com/en-AE/support/announcement/detail/619c4929fc3f4a0d9df7f9ae1d4519a5"
+        },
+        {
+          "bytes": 0,
+          "event_id": "FTM_TO_S_2025",
+          "needles_found": [],
+          "role": "support",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": 202,
+          "url": "https://www.binance.com/en/support/announcement/aec6fcbc84b749eeab6690e6bcac2f3d"
+        }
+      ],
+      "result": "every official URL answered HTTP 202 (WAF challenge) with an empty body; no event could be marked FETCHED"
+    },
+    "headline_mode": "uncredited (the recorded evidence status of all three events is PENDING_USER_VERIFICATION); credited_if_verified is a labelled conditional",
+    "hypothetical_bounds": {
+      "never_credited": true,
+      "pairs_with_complete_data": 43,
+      "pairs_without_complete_data": 31,
+      "unresolved_series_held": [
+        "AGIXUSDT",
+        "BNXUSDT",
+        "COCOSUSDT",
+        "HNTUSDT",
+        "MCUSDT",
+        "MKRUSDT",
+        "OCEANUSDT",
+        "OMNIUSDT",
+        "POLYUSDT",
+        "RNDRUSDT",
+        "TOMOUSDT",
+        "XMRUSDT"
+      ]
+    },
+    "incomplete_steps": [],
+    "known_failure_unchanged": true,
+    "lf_writers": "every artifact writer opens files with newline=LF; test T106 checks bytes and scans the source",
+    "limitations": [
+      "A 1:1 swap is a hypothesis for every CANDIDATE_UNRESOLVED series: the archive cannot tell a swap from a delisting, and the hypothetical range is wide because unit-for-unit swaps between unrelated assets change value arbitrarily. Those series are never credited.",
+      "Official pages were not retrievable (HTTP 202 WAF challenge, 0 body bytes); the three events are credited only after the user records the verification.",
+      "Liquidation-adjusted equity charges a notional exit at the final mark; liquidity caps and gaps on the exit day are not modelled, and the charge uses the taker rate at the end-date trailing volume.",
+      "The hypothetical and credited runs change valuation only after a series end; decisions and RANDOM designs (counts, rate, pool) are those of the v1 P-B3 path."
+    ],
+    "pending_user_actions": [
+      "verify EOS_TO_A_2025 and record it in artifacts/p4b/user_verified_events.json (verified: true, check_date, verified_ratio, verified_urls)",
+      "verify MATIC_TO_POL_2024 and record it in artifacts/p4b/user_verified_events.json (verified: true, check_date, verified_ratio, verified_urls)",
+      "verify FTM_TO_S_2025 and record it in artifacts/p4b/user_verified_events.json (verified: true, check_date, verified_ratio, verified_urls)"
+    ],
+    "primary_comparison_classification_changes": {
+      "BTC-TREND": {
+        "changed": false,
+        "credited_if_verified": "INSUFFICIENT_EVIDENCE",
+        "uncredited": "INSUFFICIENT_EVIDENCE",
+        "v1": "INSUFFICIENT_EVIDENCE"
+      },
+      "EXPO-MATCH-CAUSAL": {
+        "changed": false,
+        "credited_if_verified": "INSUFFICIENT_EVIDENCE",
+        "uncredited": "INSUFFICIENT_EVIDENCE",
+        "v1": "INSUFFICIENT_EVIDENCE"
+      },
+      "MOM": {
+        "changed": false,
+        "credited_if_verified": "INSUFFICIENT_EVIDENCE",
+        "uncredited": "INSUFFICIENT_EVIDENCE",
+        "v1": "INSUFFICIENT_EVIDENCE"
+      }
+    },
+    "primary_net": {
+      "BH-BASKET": {
+        "economic_result_pct_of_start": -0.5494407111278093,
+        "final_equity_asof": 1321.1185777443814,
+        "final_equity_liquidation_adjusted": 1309.141225402842,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": -0.3438132735087506,
+        "trading_return_uncredited": -0.3394407111278093
+      },
+      "BH-BTC": {
+        "economic_result_pct_of_start": 3.0679985532277287,
+        "final_equity_asof": 8555.997106455457,
+        "final_equity_liquidation_adjusted": 8474.817805909475,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": 3.2779985532277287,
+        "trading_return_uncredited": 3.2779985532277287
+      },
+      "BTC-50/200": {
+        "economic_result_pct_of_start": 0.7916717683252389,
+        "final_equity_asof": 4003.3435366504777,
+        "final_equity_liquidation_adjusted": 4003.3435366504777,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": 1.001671768325239,
+        "trading_return_uncredited": 1.001671768325239
+      },
+      "BTC-TREND": {
+        "economic_result_pct_of_start": 0.7802158963758745,
+        "final_equity_asof": 3980.431792751749,
+        "final_equity_liquidation_adjusted": 3980.431792751749,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": 0.9902158963758745,
+        "trading_return_uncredited": 0.9902158963758745
+      },
+      "EXPO-MATCH-CAUSAL": {
+        "economic_result_pct_of_start": 1.0944814637020628,
+        "final_equity_asof": 4608.962927404125,
+        "final_equity_liquidation_adjusted": 4600.290543266504,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": 1.3044814637020627,
+        "trading_return_uncredited": 1.3044814637020627
+      },
+      "EXPO-MATCH-RETRO": {
+        "economic_result_pct_of_start": 1.8725201935639562,
+        "final_equity_asof": 6165.040387127912,
+        "final_equity_liquidation_adjusted": 6113.466986486859,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": 2.082520193563956,
+        "trading_return_uncredited": 2.082520193563956
+      },
+      "MOM": {
+        "economic_result_pct_of_start": -1.1769980677515788,
+        "final_equity_asof": 66.00386449684285,
+        "final_equity_liquidation_adjusted": 65.37833743009055,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": -0.9669980677515786,
+        "trading_return_uncredited": -0.9669980677515786
+      },
+      "P-B3": {
+        "economic_result_pct_of_start": -0.9620645977290174,
+        "final_equity_asof": 495.8708045419651,
+        "final_equity_liquidation_adjusted": 494.93652811032985,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": -0.7520645977290175,
+        "trading_return_uncredited": -0.7520645977290175
+      },
+      "P-B3-raw": {
+        "economic_result_pct_of_start": -0.9233711650168946,
+        "final_equity_asof": 573.2576699662106,
+        "final_equity_liquidation_adjusted": 572.1775879662316,
+        "operating_costs_external_usdt": 420.0,
+        "trading_return_credited_if_verified": -0.7133711650168947,
+        "trading_return_uncredited": -0.7133711650168947
+      }
+    },
+    "random_percentiles": {
+      "credited_if_verified": {
+        "RANDOM-SAMEDATE": 0.497,
+        "RANDOM-TIMING": 0.617
+      },
+      "uncredited": {
+        "RANDOM-SAMEDATE": 0.506,
+        "RANDOM-TIMING": 0.618
+      }
+    },
+    "series_ending_in_window": 199,
+    "series_held_at_end": {
+      "AGIXUSDT": 16,
+      "BNXUSDT": 78,
+      "COCOSUSDT": 16,
+      "EOSUSDT": 78,
+      "FTMUSDT": 31,
+      "HNTUSDT": 33,
+      "MATICUSDT": 69,
+      "MCUSDT": 68,
+      "MKRUSDT": 29,
+      "OCEANUSDT": 13,
+      "OMNIUSDT": 36,
+      "POLYUSDT": 30,
+      "RNDRUSDT": 67,
+      "TOMOUSDT": 72,
+      "XMRUSDT": 36
+    },
+    "status": "PASSED_WITH_LIMITATIONS",
+    "tests_after": {
+      "failed": 1,
+      "passed": 479
+    },
+    "tests_before": {
+      "failed": 1,
+      "passed": 466
+    },
+    "v1_artifacts_unchanged": true,
+    "v1_reproduced_by_uncredited_pass": {
+      "all_ok": true,
+      "percentiles_equal_v1": true,
+      "primary_equal_v1": true,
+      "random_distribution_equal_v1": true,
+      "sensitivity_rows_mismatching_v1": 0
+    },
+    "version": "portfolio_sim_v1.1"
+  },
   "p5_gate_v1_1_sha256": "67c7aa1f1612b9ae5eced626636bb2b338026dc492440bce6437321b0496f174",
   "p5_gate_v1_1_written_before_any_simulation_or_p5_result": true,
   "policy_summary": {

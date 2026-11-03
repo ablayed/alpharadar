@@ -170,7 +170,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
             row["recomputed_matches_labels_v1"] = same
         rows.append(row)
     path = RUN.ARTIFACTS / "label_audit_sample.csv"
-    with path.open("w", encoding="utf-8", newline="") as handle:
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
         writer = csv.DictWriter(handle, fieldnames=COLUMNS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)

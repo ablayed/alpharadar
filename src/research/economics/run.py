@@ -23,6 +23,7 @@ from ..evaluation import run as RUN
 from ..history.store import Layout, canonical_json, write_atomic
 from . import market as MK
 from . import policies as PO
+from . import reporting as RP
 from . import signals as SG
 from . import stats as ST
 from .config import FEES, SIM_VERSION, Config, config_hash
@@ -61,6 +62,8 @@ class World:
     consistency: dict[str, Any]
     data_ids: dict[str, str]
     corporate: list[dict[str, Any]] = dataclasses.field(default_factory=list)
+    universe: list[str] = dataclasses.field(default_factory=list)
+    ends: dict[str, int] = dataclasses.field(default_factory=dict)  # symbol -> last candle slot
     counters: Counter[str] = dataclasses.field(default_factory=Counter)
 
 
@@ -166,7 +169,9 @@ def pack(w: World, r: SimResult) -> dict[str, Any]:
                                           for e in r.events if e.get("reason") or e.get("binding"))),
             "stranded": r.stranded, "held_symbols": sorted(r.held_symbols),
             "final_decimal_equity": str(r.final_decimal_equity), "pending_at_end": r.pending_at_end,
-            "decision_buys": {d: sum(1 for x in v if x["side"] == "BUY") for d, v in r.decisions.items()}}
+            "decision_buys": {d: sum(1 for x in v if x["side"] == "BUY") for d, v in r.decisions.items()},
+            "open_at_end": RP.open_at_end(r.ledger.fills, w.ends),
+            "liquidation": RP.liquidation_adjusted(r, w.market)}
 
 
 def view_metrics(w: World, packed: dict[str, Any], terminal: str = "b") -> dict[str, Any]:

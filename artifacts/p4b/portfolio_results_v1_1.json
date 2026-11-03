@@ -1,0 +1,2191 @@
+{
+  "affected_runs_credited": {
+    "primary_policies": 1,
+    "random_samedate": 96,
+    "random_timing": 73,
+    "sensitivity_configs": 0
+  },
+  "as_recorded_equals": "uncredited",
+  "classification_changes": {
+    "BTC-TREND": {
+      "changed": false,
+      "credited_if_verified": "INSUFFICIENT_EVIDENCE",
+      "uncredited": "INSUFFICIENT_EVIDENCE",
+      "v1": "INSUFFICIENT_EVIDENCE"
+    },
+    "EXPO-MATCH-CAUSAL": {
+      "changed": false,
+      "credited_if_verified": "INSUFFICIENT_EVIDENCE",
+      "uncredited": "INSUFFICIENT_EVIDENCE",
+      "v1": "INSUFFICIENT_EVIDENCE"
+    },
+    "MOM": {
+      "changed": false,
+      "credited_if_verified": "INSUFFICIENT_EVIDENCE",
+      "uncredited": "INSUFFICIENT_EVIDENCE",
+      "v1": "INSUFFICIENT_EVIDENCE"
+    }
+  },
+  "classification_counts": {
+    "CANDIDATE_UNRESOLVED": 81,
+    "CORPORATE_ACTION_REGISTERED": 3,
+    "NO_CANDIDATE": 115
+  },
+  "design": {
+    "mondays": 183,
+    "mondays_with_call": 115,
+    "rate": 0.6284153005464481
+  },
+  "downloads": {
+    "bytes_downloaded": 0,
+    "cap_bytes": 20000000,
+    "coverage": {
+      "AUSDT": "COMPLETE",
+      "BCHABCUSDT": "UNRESOLVED",
+      "POLUSDT": "COMPLETE",
+      "PUNDIXUSDT": "UNRESOLVED",
+      "SUSDT": "COMPLETE",
+      "VETUSDT": "COMPLETE"
+    }
+  },
+  "event_statuses": {
+    "BCC_FORK_2018": "URL_SUPPLIED_BY_REVIEWER",
+    "EOS_TO_A_2025": "PENDING_USER_VERIFICATION",
+    "FTM_TO_S_2025": "PENDING_USER_VERIFICATION",
+    "MATIC_TO_POL_2024": "PENDING_USER_VERIFICATION",
+    "NPXS_TO_PUNDIX_2021": "URL_SUPPLIED_BY_REVIEWER",
+    "VEN_TO_VET_2018": "URL_SUPPLIED_BY_REVIEWER"
+  },
+  "events": [
+    {
+      "event_id": "VEN_TO_VET_2018",
+      "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+      "in_window": false,
+      "mode": "credited_if_verified",
+      "new_units": 100.0,
+      "old_last_slot": -1,
+      "old_symbol": "VENUSDT",
+      "old_units": 1.0,
+      "ratio_text": "1 VEN : 100 VET",
+      "successor": "VETUSDT",
+      "successor_first_slot": 425692,
+      "successor_valuation": "COMPLETE",
+      "verified": false
+    },
+    {
+      "event_id": "NPXS_TO_PUNDIX_2021",
+      "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+      "in_window": false,
+      "mode": "credited_if_verified",
+      "new_units": 1.0,
+      "old_last_slot": 449331,
+      "old_symbol": "NPXSUSDT",
+      "old_units": 1000.0,
+      "ratio_text": "1000 NPXS : 1 PUNDIX",
+      "successor": "PUNDIXUSDT",
+      "successor_first_slot": -1,
+      "successor_valuation": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "event_id": "BCC_FORK_2018",
+      "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+      "in_window": false,
+      "mode": "credited_if_verified",
+      "new_units": 0.0,
+      "old_last_slot": 428415,
+      "old_symbol": "BCCUSDT",
+      "old_units": 1.0,
+      "ratio_text": "1 BCC : 1 BCHABC + 1 BCHSV",
+      "successor": "BCHABCUSDT",
+      "successor_first_slot": 428432,
+      "successor_valuation": "UNRESOLVED",
+      "verified": false
+    },
+    {
+      "event_id": "EOS_TO_A_2025",
+      "evidence_status": "PENDING_USER_VERIFICATION",
+      "in_window": true,
+      "mode": "credited_if_verified",
+      "new_units": 1.0,
+      "old_last_slot": 485618,
+      "old_symbol": "EOSUSDT",
+      "old_units": 1.0,
+      "ratio_text": "1 EOS : 1 A (Vaulta)",
+      "successor": "AUSDT",
+      "successor_first_slot": 485672,
+      "successor_valuation": "COMPLETE",
+      "verified": true
+    },
+    {
+      "event_id": "MATIC_TO_POL_2024",
+      "evidence_status": "PENDING_USER_VERIFICATION",
+      "in_window": true,
+      "mode": "credited_if_verified",
+      "new_units": 1.0,
+      "old_last_slot": 479426,
+      "old_symbol": "MATICUSDT",
+      "old_units": 1.0,
+      "ratio_text": "1 MATIC : 1 POL",
+      "successor": "POLUSDT",
+      "successor_first_slot": 479506,
+      "successor_valuation": "COMPLETE",
+      "verified": true
+    },
+    {
+      "event_id": "FTM_TO_S_2025",
+      "evidence_status": "PENDING_USER_VERIFICATION",
+      "in_window": true,
+      "mode": "credited_if_verified",
+      "new_units": 1.0,
+      "old_last_slot": 482426,
+      "old_symbol": "FTMUSDT",
+      "old_units": 1.0,
+      "ratio_text": "1 FTM : 1 S (Sonic)",
+      "successor": "SUSDT",
+      "successor_first_slot": 482504,
+      "successor_valuation": "COMPLETE",
+      "verified": true
+    }
+  ],
+  "fetch": {
+    "budget_bytes": 2000000,
+    "bytes_charged_incl_headers": 2560,
+    "bytes_fetched_body": 0,
+    "records": [
+      {
+        "bytes": 0,
+        "event_id": "EOS_TO_A_2025",
+        "needles_found": [],
+        "role": "completion",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 202,
+        "url": "https://www.binance.com/en/support/announcement/f5a19fab8c5d4078a1235a17f542dfc5"
+      },
+      {
+        "bytes": 0,
+        "event_id": "EOS_TO_A_2025",
+        "needles_found": [],
+        "role": "support",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 202,
+        "url": "https://www.binance.com/en/support/announcement/1e89a9ca957c4b0ca7502e60b993e201"
+      },
+      {
+        "bytes": 0,
+        "event_id": "MATIC_TO_POL_2024",
+        "needles_found": [],
+        "role": "support",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 202,
+        "url": "https://www.binance.com/en/support/articles/6a6de383727f4659a3050f7982e1620f"
+      },
+      {
+        "bytes": 0,
+        "event_id": "MATIC_TO_POL_2024",
+        "needles_found": [],
+        "role": "completion",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 202,
+        "url": "https://www.binance.com/en-AE/support/announcement/detail/619c4929fc3f4a0d9df7f9ae1d4519a5"
+      },
+      {
+        "bytes": 0,
+        "event_id": "FTM_TO_S_2025",
+        "needles_found": [],
+        "role": "support",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 202,
+        "url": "https://www.binance.com/en/support/announcement/aec6fcbc84b749eeab6690e6bcac2f3d"
+      }
+    ],
+    "result": "every official URL answered HTTP 202 (WAF challenge) with an empty body; no event could be marked FETCHED"
+  },
+  "hypothetical": {
+    "never_credited": true,
+    "pairs_with_complete_data": 43,
+    "pairs_without_complete_data": 31,
+    "unresolved_series_held": [
+      "AGIXUSDT",
+      "BNXUSDT",
+      "COCOSUSDT",
+      "HNTUSDT",
+      "MCUSDT",
+      "MKRUSDT",
+      "OCEANUSDT",
+      "OMNIUSDT",
+      "POLYUSDT",
+      "RNDRUSDT",
+      "TOMOUSDT",
+      "XMRUSDT"
+    ]
+  },
+  "modes": {
+    "credited_if_verified": {
+      "comparisons": {
+        "BTC-TREND": {
+          "annualised_arithmetic_difference": -0.388500249342883,
+          "block_days": 28,
+          "bootstrap_se_annualised": 0.3423139461903964,
+          "ci95_annualised": [
+            -1.0594232605739973,
+            0.2824227618882311
+          ],
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "days": 1280,
+          "mean_daily_difference": -0.001064384244775022,
+          "replicates": 2000
+        },
+        "EXPO-MATCH-CAUSAL": {
+          "annualised_arithmetic_difference": -0.43038191918780516,
+          "block_days": 28,
+          "bootstrap_se_annualised": 0.30451378536320123,
+          "ci95_annualised": [
+            -1.0272179760034066,
+            0.16645413762779623
+          ],
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "days": 1280,
+          "mean_daily_difference": -0.001179128545720014,
+          "replicates": 2000
+        },
+        "MOM": {
+          "annualised_arithmetic_difference": 0.4247182388597177,
+          "block_days": 28,
+          "bootstrap_se_annualised": 0.32026838367711763,
+          "ci95_annualised": [
+            -0.20299626348562047,
+            1.052432741205056
+          ],
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "days": 1280,
+          "mean_daily_difference": 0.0011636116133142951,
+          "replicates": 2000
+        }
+      },
+      "corporate_events_applied": {
+        "BH-BASKET": [
+          [
+            "CORPORATE_ACTION_APPLIED",
+            1
+          ]
+        ],
+        "BH-BTC": [],
+        "BTC-50/200": [],
+        "BTC-TREND": [],
+        "EXPO-MATCH-CAUSAL": [],
+        "EXPO-MATCH-RETRO": [],
+        "MOM": [],
+        "P-B3": [],
+        "P-B3-raw": []
+      },
+      "economic": {
+        "BH-BASKET": {
+          "a": {
+            "economic_result_pct_of_start": -0.5538132735087506,
+            "final_equity_asof": 1312.3734529824987,
+            "final_equity_liquidation_adjusted": 1299.921653660601,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -687.6265470175013,
+            "trading_return": -0.3438132735087506
+          },
+          "b": {
+            "economic_result_pct_of_start": -0.5538132735087506,
+            "final_equity_asof": 1312.3734529824987,
+            "final_equity_liquidation_adjusted": 1299.921653660601,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -687.6265470175013,
+            "trading_return": -0.3438132735087506
+          },
+          "c": {
+            "economic_result_pct_of_start": -0.5538132735087506,
+            "final_equity_asof": 1312.3734529824987,
+            "final_equity_liquidation_adjusted": 1299.921653660601,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -687.6265470175013,
+            "trading_return": -0.3438132735087506
+          }
+        },
+        "BH-BTC": {
+          "a": {
+            "economic_result_pct_of_start": 3.0679985532277287,
+            "final_equity_asof": 8555.997106455457,
+            "final_equity_liquidation_adjusted": 8474.817805909475,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 6555.9971064554575,
+            "trading_return": 3.2779985532277287
+          },
+          "b": {
+            "economic_result_pct_of_start": 3.0679985532277287,
+            "final_equity_asof": 8555.997106455457,
+            "final_equity_liquidation_adjusted": 8474.817805909475,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 6555.9971064554575,
+            "trading_return": 3.2779985532277287
+          },
+          "c": {
+            "economic_result_pct_of_start": 3.0679985532277287,
+            "final_equity_asof": 8555.997106455457,
+            "final_equity_liquidation_adjusted": 8474.817805909475,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 6555.9971064554575,
+            "trading_return": 3.2779985532277287
+          }
+        },
+        "BTC-50/200": {
+          "a": {
+            "economic_result_pct_of_start": 0.7916717683252389,
+            "final_equity_asof": 4003.3435366504777,
+            "final_equity_liquidation_adjusted": 4003.3435366504777,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2003.3435366504777,
+            "trading_return": 1.001671768325239
+          },
+          "b": {
+            "economic_result_pct_of_start": 0.7916717683252389,
+            "final_equity_asof": 4003.3435366504777,
+            "final_equity_liquidation_adjusted": 4003.3435366504777,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2003.3435366504777,
+            "trading_return": 1.001671768325239
+          },
+          "c": {
+            "economic_result_pct_of_start": 0.7916717683252389,
+            "final_equity_asof": 4003.3435366504777,
+            "final_equity_liquidation_adjusted": 4003.3435366504777,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2003.3435366504777,
+            "trading_return": 1.001671768325239
+          }
+        },
+        "BTC-TREND": {
+          "a": {
+            "economic_result_pct_of_start": 0.7802158963758745,
+            "final_equity_asof": 3980.431792751749,
+            "final_equity_liquidation_adjusted": 3980.431792751749,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 1980.431792751749,
+            "trading_return": 0.9902158963758745
+          },
+          "b": {
+            "economic_result_pct_of_start": 0.7802158963758745,
+            "final_equity_asof": 3980.431792751749,
+            "final_equity_liquidation_adjusted": 3980.431792751749,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 1980.431792751749,
+            "trading_return": 0.9902158963758745
+          },
+          "c": {
+            "economic_result_pct_of_start": 0.7802158963758745,
+            "final_equity_asof": 3980.431792751749,
+            "final_equity_liquidation_adjusted": 3980.431792751749,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 1980.431792751749,
+            "trading_return": 0.9902158963758745
+          }
+        },
+        "EXPO-MATCH-CAUSAL": {
+          "a": {
+            "economic_result_pct_of_start": 1.0944814637020628,
+            "final_equity_asof": 4608.962927404125,
+            "final_equity_liquidation_adjusted": 4600.290543266504,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2608.9629274041254,
+            "trading_return": 1.3044814637020627
+          },
+          "b": {
+            "economic_result_pct_of_start": 1.0944814637020628,
+            "final_equity_asof": 4608.962927404125,
+            "final_equity_liquidation_adjusted": 4600.290543266504,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2608.9629274041254,
+            "trading_return": 1.3044814637020627
+          },
+          "c": {
+            "economic_result_pct_of_start": 1.0944814637020628,
+            "final_equity_asof": 4608.962927404125,
+            "final_equity_liquidation_adjusted": 4600.290543266504,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2608.9629274041254,
+            "trading_return": 1.3044814637020627
+          }
+        },
+        "EXPO-MATCH-RETRO": {
+          "a": {
+            "economic_result_pct_of_start": 1.8725201935639562,
+            "final_equity_asof": 6165.040387127912,
+            "final_equity_liquidation_adjusted": 6113.466986486859,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 4165.040387127912,
+            "trading_return": 2.082520193563956
+          },
+          "b": {
+            "economic_result_pct_of_start": 1.8725201935639562,
+            "final_equity_asof": 6165.040387127912,
+            "final_equity_liquidation_adjusted": 6113.466986486859,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 4165.040387127912,
+            "trading_return": 2.082520193563956
+          },
+          "c": {
+            "economic_result_pct_of_start": 1.8725201935639562,
+            "final_equity_asof": 6165.040387127912,
+            "final_equity_liquidation_adjusted": 6113.466986486859,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 4165.040387127912,
+            "trading_return": 2.082520193563956
+          }
+        },
+        "MOM": {
+          "a": {
+            "economic_result_pct_of_start": -1.1769980677515788,
+            "final_equity_asof": 66.00386449684285,
+            "final_equity_liquidation_adjusted": 65.37833743009055,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1933.9961355031571,
+            "trading_return": -0.9669980677515786
+          },
+          "b": {
+            "economic_result_pct_of_start": -1.1769980677515788,
+            "final_equity_asof": 66.00386449684285,
+            "final_equity_liquidation_adjusted": 65.37833743009055,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1933.9961355031571,
+            "trading_return": -0.9669980677515786
+          },
+          "c": {
+            "economic_result_pct_of_start": -1.1769980677515788,
+            "final_equity_asof": 66.00386449684285,
+            "final_equity_liquidation_adjusted": 65.37833743009055,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1933.9961355031571,
+            "trading_return": -0.9669980677515786
+          }
+        },
+        "P-B3": {
+          "a": {
+            "economic_result_pct_of_start": -0.9620645977290174,
+            "final_equity_asof": 495.8708045419651,
+            "final_equity_liquidation_adjusted": 494.93652811032985,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1504.129195458035,
+            "trading_return": -0.7520645977290175
+          },
+          "b": {
+            "economic_result_pct_of_start": -0.9620645977290174,
+            "final_equity_asof": 495.8708045419651,
+            "final_equity_liquidation_adjusted": 494.93652811032985,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1504.129195458035,
+            "trading_return": -0.7520645977290175
+          },
+          "c": {
+            "economic_result_pct_of_start": -0.9620645977290174,
+            "final_equity_asof": 495.8708045419651,
+            "final_equity_liquidation_adjusted": 494.93652811032985,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1504.129195458035,
+            "trading_return": -0.7520645977290175
+          }
+        },
+        "P-B3-raw": {
+          "a": {
+            "economic_result_pct_of_start": -0.9233711650168946,
+            "final_equity_asof": 573.2576699662106,
+            "final_equity_liquidation_adjusted": 572.1775879662316,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1426.7423300337894,
+            "trading_return": -0.7133711650168947
+          },
+          "b": {
+            "economic_result_pct_of_start": -0.9233711650168946,
+            "final_equity_asof": 573.2576699662106,
+            "final_equity_liquidation_adjusted": 572.1775879662316,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1426.7423300337894,
+            "trading_return": -0.7133711650168947
+          },
+          "c": {
+            "economic_result_pct_of_start": -0.9233711650168946,
+            "final_equity_asof": 573.2576699662106,
+            "final_equity_liquidation_adjusted": 572.1775879662316,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1426.7423300337894,
+            "trading_return": -0.7133711650168947
+          }
+        }
+      },
+      "metrics": {
+        "BH-BASKET": {
+          "annualised_return": -0.11320296730079038,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.008277013604819661,
+              "compounded_return": -0.4583701113752573,
+              "days": 854,
+              "mean_daily_return": 2.2676749602245647e-05
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.41325022063247097,
+              "compounded_return": 0.2115039075066223,
+              "days": 426,
+              "mean_daily_return": 0.001132192385294441
+            }
+          },
+          "exposure_mean": 0.9948808222961585,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 672,
+          "final_equity": 1312.3734529824987,
+          "gross_pnl_before_fees": -330.64025908715956,
+          "hit_rate": 0.3048780487804878,
+          "max_drawdown": -0.7135340590063581,
+          "max_drawdown_duration_days": 551,
+          "mean_gross_return_per_trade_mid": -0.03992344190446945,
+          "mean_net_return_per_trade": -0.0579930186938638,
+          "net_return": -0.34381327350875057,
+          "payoff_ratio": 1.4317436619318507,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.19756660950622698,
+          "sortino": 0.2800160103825317,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9992193598750976,
+          "total_fees": 356.9862879303417,
+          "total_slippage_cost": 66.93138280169822,
+          "trades_closed": 164,
+          "turnover_gross_traded_over_avg_equity": 20.516013839322632,
+          "turnover_per_year": 5.850269571369345,
+          "volatility_annualised": 0.7240958349502926,
+          "worst_trade_net_return": -0.7138724292984769,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.48343535003012517,
+              "return": -0.298094093172096
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.513693175152558,
+              "return": 0.8249303639805163
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.5592051005111771,
+              "return": 0.2462921984445785
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.6617135621666439,
+              "return": -0.5817999774764424
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.017124932715712582,
+              "return": -0.017124932715712582
+            }
+          }
+        },
+        "BH-BTC": {
+          "annualised_return": 0.5135689570069193,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.5806413283064784,
+              "compounded_return": 2.0235552182948213,
+              "days": 854,
+              "mean_daily_return": 0.0015907981597437764
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.4278226903430159,
+              "compounded_return": 0.4148901688127211,
+              "days": 426,
+              "mean_daily_return": 0.0011721169598438792
+            }
+          },
+          "exposure_mean": 0.9992193598732771,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.0024152966473013284,
+          "fills": 1,
+          "final_equity": 8555.997106455457,
+          "gross_pnl_before_fees": 6571.870122328417,
+          "hit_rate": null,
+          "max_drawdown": -0.35432082803729825,
+          "max_drawdown_duration_days": 237,
+          "mean_gross_return_per_trade_mid": null,
+          "mean_net_return_per_trade": null,
+          "net_return": 3.2779985532277287,
+          "payoff_ratio": null,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 1.101499197040767,
+          "sortino": 1.6940526166850363,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9992193598750976,
+          "total_fees": 15.873015872959597,
+          "total_slippage_cost": 2.9717328768646274,
+          "trades_closed": 0,
+          "turnover_gross_traded_over_avg_equity": 0.3452873366643025,
+          "turnover_per_year": 0.09846084209568001,
+          "volatility_annualised": 0.4809639233351669,
+          "worst_trade_net_return": null,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.35432082803729825,
+              "return": -0.18940994565536784
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.20002746848310904,
+              "return": 1.5374277132887362
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.26151375053841763,
+              "return": 1.2019799109050249
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.32022515264479035,
+              "return": -0.046410872483112486
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.009462229344034956,
+              "return": -0.009462229344034956
+            }
+          }
+        },
+        "BTC-50/200": {
+          "annualised_return": 0.21883259188658233,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.37035243578436217,
+              "compounded_return": 0.8938639811462135,
+              "days": 854,
+              "mean_daily_return": 0.0010146642076283895
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.07930488900305566,
+              "compounded_return": 0.05692477825877429,
+              "days": 426,
+              "mean_daily_return": 0.00021727366850152235
+            }
+          },
+          "exposure_mean": 0.6502732240371422,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.10041939164490944,
+          "fills": 8,
+          "final_equity": 4003.3435366504777,
+          "gross_pnl_before_fees": 2226.975012626884,
+          "hit_rate": 0.75,
+          "max_drawdown": -0.3292306634343495,
+          "max_drawdown_duration_days": 344,
+          "mean_gross_return_per_trade_mid": 0.24445311978310955,
+          "mean_net_return_per_trade": 0.22103129886777706,
+          "net_return": 1.001671768325239,
+          "payoff_ratio": 2.3454693432605707,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.7003357058738214,
+          "sortino": 1.0876287009002261,
+          "start_equity": 2000.0,
+          "time_in_market": 0.6502732240437158,
+          "total_fees": 223.63147597640622,
+          "total_slippage_cost": 41.93600679536987,
+          "trades_closed": 4,
+          "turnover_gross_traded_over_avg_equity": 7.891368938867598,
+          "turnover_per_year": 2.2502731739739636,
+          "volatility_annualised": 0.39051011083316456,
+          "worst_trade_net_return": -0.14646544619070093,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.2000274684821629,
+              "return": 0.4175848619372373
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.2607495770273227,
+              "return": 0.8378650041381082
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.3292306634343497,
+              "return": -0.2317011398238077
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            }
+          }
+        },
+        "BTC-TREND": {
+          "annualised_return": 0.21683938385453305,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.5123464595208885,
+              "compounded_return": 1.5922410030565808,
+              "days": 854,
+              "mean_daily_return": 0.0014036889301942152
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": -0.2178630678649259,
+              "compounded_return": -0.23224117895320728,
+              "days": 426,
+              "mean_daily_return": -0.0005968851174381532
+            }
+          },
+          "exposure_mean": 0.6666666666604842,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.18437867643997638,
+          "fills": 16,
+          "final_equity": 3980.431792751749,
+          "gross_pnl_before_fees": 2428.12655278256,
+          "hit_rate": 0.5,
+          "max_drawdown": -0.4610047048846526,
+          "max_drawdown_duration_days": 658,
+          "mean_gross_return_per_trade_mid": 0.14067165652182495,
+          "mean_net_return_per_trade": 0.1192031039202564,
+          "net_return": 0.9902158963758745,
+          "payoff_ratio": 3.851880532124135,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.7018711990801519,
+          "sortino": 1.0827117895606777,
+          "start_equity": 2000.0,
+          "time_in_market": 0.6666666666666666,
+          "total_fees": 447.6947600308108,
+          "total_slippage_cost": 83.94841967446506,
+          "trades_closed": 8,
+          "turnover_gross_traded_over_avg_equity": 16.08289839619611,
+          "turnover_per_year": 4.586138995790297,
+          "volatility_annualised": 0.38372225778855623,
+          "worst_trade_net_return": -0.12049957829502025,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.1888524365786417,
+              "return": 0.6954707034663004
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.46100470488465217,
+              "return": 0.30085861302121386
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.29455439414620477,
+              "return": -0.09764006541459158
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            }
+          }
+        },
+        "EXPO-MATCH-CAUSAL": {
+          "annualised_return": 0.26879079596245226,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.31820565166831216,
+              "compounded_return": 0.8072344106947884,
+              "days": 854,
+              "mean_daily_return": 0.0008717963059405812
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.2971716441247468,
+              "compounded_return": 0.27514253273658285,
+              "days": 426,
+              "mean_daily_return": 0.0008141688880130049
+            }
+          },
+          "exposure_mean": 0.6294282193862993,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.2165161370497188,
+          "fills": 85,
+          "final_equity": 4608.962927404125,
+          "gross_pnl_before_fees": 3329.951069547027,
+          "hit_rate": 0.4,
+          "max_drawdown": -0.4083798918151913,
+          "max_drawdown_duration_days": 475,
+          "mean_gross_return_per_trade_mid": 0.02137894734798843,
+          "mean_net_return_per_trade": 0.002155599829968046,
+          "net_return": 1.3044814637020625,
+          "payoff_ratio": 1.5526503921363723,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.8125650226016382,
+          "sortino": 1.2436354544512163,
+          "start_equity": 2000.0,
+          "time_in_market": 0.8220140515222483,
+          "total_fees": 720.9881421429019,
+          "total_slippage_cost": 135.19101663798153,
+          "trades_closed": 15,
+          "turnover_gross_traded_over_avg_equity": 27.640911525211138,
+          "turnover_per_year": 7.881978677110989,
+          "volatility_annualised": 0.38299122208868236,
+          "worst_trade_net_return": -0.21605535836909218,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.4083798918151915,
+              "return": -0.24989685740119694
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.22012124074325334,
+              "return": 0.8174271299186926
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.3060675409238355,
+              "return": 0.6542647984598762
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.20428953121763782,
+              "return": 0.02379303279695333
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.0018908674012332316,
+              "return": -0.0018908674012332316
+            }
+          }
+        },
+        "EXPO-MATCH-RETRO": {
+          "annualised_return": 0.3785247940357084,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.4287745877276179,
+              "compounded_return": 1.3090128063271402,
+              "days": 854,
+              "mean_daily_return": 0.0011747248978838847
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.3168880974722333,
+              "compounded_return": 0.33499484503389154,
+              "days": 426,
+              "mean_daily_return": 0.0008681865684170775
+            }
+          },
+          "exposure_mean": 0.7864145216053473,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.002415296647301328,
+          "fills": 1,
+          "final_equity": 6165.040387127912,
+          "gross_pnl_before_fees": 4175.124551459117,
+          "hit_rate": null,
+          "max_drawdown": -0.2926172826130874,
+          "max_drawdown_duration_days": 237,
+          "mean_gross_return_per_trade_mid": null,
+          "mean_net_return_per_trade": null,
+          "net_return": 2.082520193563956,
+          "payoff_ratio": null,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 1.041012594534716,
+          "sortino": 1.5932341802277585,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9992193598750976,
+          "total_fees": 10.084164331204667,
+          "total_slippage_cost": 1.8879488887677234,
+          "trades_closed": 0,
+          "turnover_gross_traded_over_avg_equity": 0.28778761076251047,
+          "turnover_per_year": 0.08206443588149713,
+          "volatility_annualised": 0.37611203480635763,
+          "worst_trade_net_return": null,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.2392113608864207,
+              "return": -0.12033258413148218
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.14558913035628684,
+              "return": 0.9000319662630047
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.22525765068418857,
+              "return": 0.939708617701984
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.2926172826130873,
+              "return": -0.041190075733978815
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.008352088700986582,
+              "return": -0.008352088700986582
+            }
+          }
+        },
+        "MOM": {
+          "annualised_return": -0.6219473890679975,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": -0.5259123178749475,
+              "compounded_return": -0.8930230811556525,
+              "days": 854,
+              "mean_daily_return": -0.0014408556654108152
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": -0.579944450501745,
+              "compounded_return": -0.6915041804817759,
+              "days": 426,
+              "mean_daily_return": -0.0015888889054842328
+            }
+          },
+          "exposure_mean": 0.9264773113852426,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 870,
+          "final_equity": 66.00386449684285,
+          "gross_pnl_before_fees": -926.9269947021501,
+          "hit_rate": 0.4,
+          "max_drawdown": -0.9724985834406493,
+          "max_drawdown_duration_days": 1237,
+          "mean_gross_return_per_trade_mid": -0.0029399056917440414,
+          "mean_net_return_per_trade": -0.02170554868742598,
+          "net_return": -0.9669980677515786,
+          "payoff_ratio": 1.2184960887206209,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": -0.5876758077474761,
+          "sortino": -0.8462435857253499,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9968774395003903,
+          "total_fees": 1007.069140801007,
+          "total_slippage_cost": 188.82365482915176,
+          "trades_closed": 430,
+          "turnover_gross_traded_over_avg_equity": 169.2429739462374,
+          "turnover_per_year": 48.26069178935676,
+          "volatility_annualised": 0.9255015773058924,
+          "worst_trade_net_return": -0.8380545923194215,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.7101228797141815,
+              "return": -0.6521450062983241
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.6753651586165519,
+              "return": 0.1460488006774432
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.7032356942256648,
+              "return": -0.12154075783870888
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.9109897515993178,
+              "return": -0.9042002304676426
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.01632431960031233,
+              "return": -0.01632431960031233
+            }
+          }
+        },
+        "P-B3": {
+          "annualised_return": -0.32811978849758316,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": -0.15461459996539637,
+              "compounded_return": -0.6347318029082134,
+              "days": 854,
+              "mean_daily_return": -0.00042360164374081197
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": -0.04813436917385308,
+              "compounded_return": -0.32122368099656806,
+              "days": 426,
+              "mean_daily_return": -0.00013187498403795364
+            }
+          },
+          "exposure_mean": 0.6302602707091339,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 588,
+          "final_equity": 495.8708045419651,
+          "gross_pnl_before_fees": -503.3666320731086,
+          "hit_rate": 0.436426116838488,
+          "max_drawdown": -0.8014188058485583,
+          "max_drawdown_duration_days": 1252,
+          "mean_gross_return_per_trade_mid": 0.015475948619306493,
+          "mean_net_return_per_trade": -0.0036362987078840886,
+          "net_return": -0.7520645977290175,
+          "payoff_ratio": 1.2452590990959034,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": -0.1585240171657113,
+          "sortino": -0.24185263727023892,
+          "start_equity": 2000.0,
+          "time_in_market": 0.8220140515222483,
+          "total_fees": 1000.7625633849264,
+          "total_slippage_cost": 187.6420486985041,
+          "trades_closed": 291,
+          "turnover_gross_traded_over_avg_equity": 118.87104905443947,
+          "turnover_per_year": 33.89682258193,
+          "volatility_annualised": 0.7517892259221887,
+          "worst_trade_net_return": -0.6159194764219739,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.6862094314049403,
+              "return": -0.5344680235202107
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.5500263709017222,
+              "return": 0.3045568576389537
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.7624249190108969,
+              "return": -0.21852418055945932
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.5609287618569508,
+              "return": -0.4770279104429318
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.001077126291922581,
+              "return": -0.001077126291922581
+            }
+          }
+        },
+        "P-B3-raw": {
+          "annualised_return": -0.29975281505904605,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": -0.12735481685064748,
+              "compounded_return": -0.6113306160624757,
+              "days": 854,
+              "mean_daily_return": -0.0003489173064401301
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.02546043405621405,
+              "compounded_return": -0.2625381704127778,
+              "days": 426,
+              "mean_daily_return": 6.975461385264124e-05
+            }
+          },
+          "exposure_mean": 0.6286429723883855,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 587,
+          "final_equity": 573.2576699662106,
+          "gross_pnl_before_fees": -387.1330383273403,
+          "hit_rate": 0.4413793103448276,
+          "max_drawdown": -0.7744132144428855,
+          "max_drawdown_duration_days": 1252,
+          "mean_gross_return_per_trade_mid": 0.01778215164056228,
+          "mean_net_return_per_trade": -0.001373500675775398,
+          "net_return": -0.7133711650168947,
+          "payoff_ratio": 1.2483131590102623,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": -0.10147603600241895,
+          "sortino": -0.15550656868562662,
+          "start_equity": 2000.0,
+          "time_in_market": 0.8165495706479313,
+          "total_fees": 1039.609291706449,
+          "total_slippage_cost": 194.92605359681312,
+          "trades_closed": 290,
+          "turnover_gross_traded_over_avg_equity": 118.91399062034088,
+          "turnover_per_year": 33.90906763783158,
+          "volatility_annualised": 0.7538330641569815,
+          "worst_trade_net_return": -0.6159194764219739,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.6862094314049403,
+              "return": -0.5344680235202107
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.5500263709017222,
+              "return": 0.3045568576389537
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.7301164439169844,
+              "return": -0.10950205701939542
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.554550015531613,
+              "return": -0.46943026792994014
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.001077126291917252,
+              "return": -0.001077126291917252
+            }
+          }
+        }
+      },
+      "random_distribution": {
+        "RANDOM-SAMEDATE": {
+          "mean": -0.7151960968604287,
+          "median": -0.7511215962062103,
+          "n": 1000.0,
+          "q05": -0.8814083146353702,
+          "q25": -0.8170215852848666,
+          "q75": -0.656698437130236,
+          "q95": -0.42377666338925274,
+          "sd": 0.15472989685671193
+        },
+        "RANDOM-TIMING": {
+          "mean": -0.7389249654652522,
+          "median": -0.7933276894452195,
+          "n": 1000.0,
+          "q05": -0.9319940017911609,
+          "q25": -0.8680232096304985,
+          "q75": -0.6789674406384872,
+          "q95": -0.3662301871379712,
+          "sd": 0.21845184302752652
+        }
+      },
+      "random_mean": {
+        "RANDOM-SAMEDATE": -0.7151960968604287,
+        "RANDOM-TIMING": -0.7389249654652522
+      },
+      "random_percentiles": {
+        "RANDOM-SAMEDATE": 0.497,
+        "RANDOM-TIMING": 0.617
+      },
+      "stranded_primary": {},
+      "timing_minus_samedate": {
+        "ci95": [
+          -0.04032100068900805,
+          -0.0071367365206389186
+        ],
+        "mean_difference": -0.023728868604823483
+      }
+    },
+    "uncredited": {
+      "comparisons": {
+        "BTC-TREND": {
+          "annualised_arithmetic_difference": -0.388500249342883,
+          "block_days": 28,
+          "bootstrap_se_annualised": 0.3423139461903964,
+          "ci95_annualised": [
+            -1.0594232605739973,
+            0.2824227618882311
+          ],
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "days": 1280,
+          "mean_daily_difference": -0.001064384244775022,
+          "replicates": 2000
+        },
+        "EXPO-MATCH-CAUSAL": {
+          "annualised_arithmetic_difference": -0.43038191918780516,
+          "block_days": 28,
+          "bootstrap_se_annualised": 0.30451378536320123,
+          "ci95_annualised": [
+            -1.0272179760034066,
+            0.16645413762779623
+          ],
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "days": 1280,
+          "mean_daily_difference": -0.001179128545720014,
+          "replicates": 2000
+        },
+        "MOM": {
+          "annualised_arithmetic_difference": 0.4247182388597177,
+          "block_days": 28,
+          "bootstrap_se_annualised": 0.32026838367711763,
+          "ci95_annualised": [
+            -0.20299626348562047,
+            1.052432741205056
+          ],
+          "classification": "INSUFFICIENT_EVIDENCE",
+          "days": 1280,
+          "mean_daily_difference": 0.0011636116133142951,
+          "replicates": 2000
+        }
+      },
+      "corporate_events_applied": {
+        "BH-BASKET": [
+          [
+            "CORPORATE_ACTION_UNVERIFIED",
+            1
+          ]
+        ],
+        "BH-BTC": [],
+        "BTC-50/200": [],
+        "BTC-TREND": [],
+        "EXPO-MATCH-CAUSAL": [],
+        "EXPO-MATCH-RETRO": [],
+        "MOM": [],
+        "P-B3": [],
+        "P-B3-raw": []
+      },
+      "economic": {
+        "BH-BASKET": {
+          "a": {
+            "economic_result_pct_of_start": -0.5200656729691084,
+            "final_equity_asof": 1379.8686540617832,
+            "final_equity_liquidation_adjusted": 1367.891301720244,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -620.1313459382168,
+            "trading_return": -0.31006567296910836
+          },
+          "b": {
+            "economic_result_pct_of_start": -0.5494407111278093,
+            "final_equity_asof": 1321.1185777443814,
+            "final_equity_liquidation_adjusted": 1309.141225402842,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -678.8814222556186,
+            "trading_return": -0.3394407111278093
+          },
+          "c": {
+            "economic_result_pct_of_start": -0.5788157492865104,
+            "final_equity_asof": 1262.3685014269793,
+            "final_equity_liquidation_adjusted": 1250.39114908544,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -737.6314985730207,
+            "trading_return": -0.36881574928651034
+          }
+        },
+        "BH-BTC": {
+          "a": {
+            "economic_result_pct_of_start": 3.0679985532277287,
+            "final_equity_asof": 8555.997106455457,
+            "final_equity_liquidation_adjusted": 8474.817805909475,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 6555.9971064554575,
+            "trading_return": 3.2779985532277287
+          },
+          "b": {
+            "economic_result_pct_of_start": 3.0679985532277287,
+            "final_equity_asof": 8555.997106455457,
+            "final_equity_liquidation_adjusted": 8474.817805909475,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 6555.9971064554575,
+            "trading_return": 3.2779985532277287
+          },
+          "c": {
+            "economic_result_pct_of_start": 3.0679985532277287,
+            "final_equity_asof": 8555.997106455457,
+            "final_equity_liquidation_adjusted": 8474.817805909475,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 6555.9971064554575,
+            "trading_return": 3.2779985532277287
+          }
+        },
+        "BTC-50/200": {
+          "a": {
+            "economic_result_pct_of_start": 0.7916717683252389,
+            "final_equity_asof": 4003.3435366504777,
+            "final_equity_liquidation_adjusted": 4003.3435366504777,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2003.3435366504777,
+            "trading_return": 1.001671768325239
+          },
+          "b": {
+            "economic_result_pct_of_start": 0.7916717683252389,
+            "final_equity_asof": 4003.3435366504777,
+            "final_equity_liquidation_adjusted": 4003.3435366504777,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2003.3435366504777,
+            "trading_return": 1.001671768325239
+          },
+          "c": {
+            "economic_result_pct_of_start": 0.7916717683252389,
+            "final_equity_asof": 4003.3435366504777,
+            "final_equity_liquidation_adjusted": 4003.3435366504777,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2003.3435366504777,
+            "trading_return": 1.001671768325239
+          }
+        },
+        "BTC-TREND": {
+          "a": {
+            "economic_result_pct_of_start": 0.7802158963758745,
+            "final_equity_asof": 3980.431792751749,
+            "final_equity_liquidation_adjusted": 3980.431792751749,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 1980.431792751749,
+            "trading_return": 0.9902158963758745
+          },
+          "b": {
+            "economic_result_pct_of_start": 0.7802158963758745,
+            "final_equity_asof": 3980.431792751749,
+            "final_equity_liquidation_adjusted": 3980.431792751749,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 1980.431792751749,
+            "trading_return": 0.9902158963758745
+          },
+          "c": {
+            "economic_result_pct_of_start": 0.7802158963758745,
+            "final_equity_asof": 3980.431792751749,
+            "final_equity_liquidation_adjusted": 3980.431792751749,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 1980.431792751749,
+            "trading_return": 0.9902158963758745
+          }
+        },
+        "EXPO-MATCH-CAUSAL": {
+          "a": {
+            "economic_result_pct_of_start": 1.0944814637020628,
+            "final_equity_asof": 4608.962927404125,
+            "final_equity_liquidation_adjusted": 4600.290543266504,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2608.9629274041254,
+            "trading_return": 1.3044814637020627
+          },
+          "b": {
+            "economic_result_pct_of_start": 1.0944814637020628,
+            "final_equity_asof": 4608.962927404125,
+            "final_equity_liquidation_adjusted": 4600.290543266504,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2608.9629274041254,
+            "trading_return": 1.3044814637020627
+          },
+          "c": {
+            "economic_result_pct_of_start": 1.0944814637020628,
+            "final_equity_asof": 4608.962927404125,
+            "final_equity_liquidation_adjusted": 4600.290543266504,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 2608.9629274041254,
+            "trading_return": 1.3044814637020627
+          }
+        },
+        "EXPO-MATCH-RETRO": {
+          "a": {
+            "economic_result_pct_of_start": 1.8725201935639562,
+            "final_equity_asof": 6165.040387127912,
+            "final_equity_liquidation_adjusted": 6113.466986486859,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 4165.040387127912,
+            "trading_return": 2.082520193563956
+          },
+          "b": {
+            "economic_result_pct_of_start": 1.8725201935639562,
+            "final_equity_asof": 6165.040387127912,
+            "final_equity_liquidation_adjusted": 6113.466986486859,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 4165.040387127912,
+            "trading_return": 2.082520193563956
+          },
+          "c": {
+            "economic_result_pct_of_start": 1.8725201935639562,
+            "final_equity_asof": 6165.040387127912,
+            "final_equity_liquidation_adjusted": 6113.466986486859,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": 4165.040387127912,
+            "trading_return": 2.082520193563956
+          }
+        },
+        "MOM": {
+          "a": {
+            "economic_result_pct_of_start": -1.1769980677515788,
+            "final_equity_asof": 66.00386449684285,
+            "final_equity_liquidation_adjusted": 65.37833743009055,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1933.9961355031571,
+            "trading_return": -0.9669980677515786
+          },
+          "b": {
+            "economic_result_pct_of_start": -1.1769980677515788,
+            "final_equity_asof": 66.00386449684285,
+            "final_equity_liquidation_adjusted": 65.37833743009055,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1933.9961355031571,
+            "trading_return": -0.9669980677515786
+          },
+          "c": {
+            "economic_result_pct_of_start": -1.1769980677515788,
+            "final_equity_asof": 66.00386449684285,
+            "final_equity_liquidation_adjusted": 65.37833743009055,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1933.9961355031571,
+            "trading_return": -0.9669980677515786
+          }
+        },
+        "P-B3": {
+          "a": {
+            "economic_result_pct_of_start": -0.9620645977290174,
+            "final_equity_asof": 495.8708045419651,
+            "final_equity_liquidation_adjusted": 494.93652811032985,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1504.129195458035,
+            "trading_return": -0.7520645977290175
+          },
+          "b": {
+            "economic_result_pct_of_start": -0.9620645977290174,
+            "final_equity_asof": 495.8708045419651,
+            "final_equity_liquidation_adjusted": 494.93652811032985,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1504.129195458035,
+            "trading_return": -0.7520645977290175
+          },
+          "c": {
+            "economic_result_pct_of_start": -0.9620645977290174,
+            "final_equity_asof": 495.8708045419651,
+            "final_equity_liquidation_adjusted": 494.93652811032985,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1504.129195458035,
+            "trading_return": -0.7520645977290175
+          }
+        },
+        "P-B3-raw": {
+          "a": {
+            "economic_result_pct_of_start": -0.9233711650168946,
+            "final_equity_asof": 573.2576699662106,
+            "final_equity_liquidation_adjusted": 572.1775879662316,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1426.7423300337894,
+            "trading_return": -0.7133711650168947
+          },
+          "b": {
+            "economic_result_pct_of_start": -0.9233711650168946,
+            "final_equity_asof": 573.2576699662106,
+            "final_equity_liquidation_adjusted": 572.1775879662316,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1426.7423300337894,
+            "trading_return": -0.7133711650168947
+          },
+          "c": {
+            "economic_result_pct_of_start": -0.9233711650168946,
+            "final_equity_asof": 573.2576699662106,
+            "final_equity_liquidation_adjusted": 572.1775879662316,
+            "operating_costs_external_usdt": 420.0,
+            "trading_pnl_usdt": -1426.7423300337894,
+            "trading_return": -0.7133711650168947
+          }
+        }
+      },
+      "metrics": {
+        "BH-BASKET": {
+          "annualised_return": -0.11152190413897856,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.002121971765229063,
+              "compounded_return": -0.4613402999828238,
+              "days": 854,
+              "mean_daily_return": 5.813621274600173e-06
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.42140133048110573,
+              "compounded_return": 0.22630166847664723,
+              "days": 426,
+              "mean_daily_return": 0.0011545241930989198
+            }
+          },
+          "exposure_mean": 0.9947577278600628,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 670,
+          "final_equity": 1321.1185777443814,
+          "gross_pnl_before_fees": -327.5454885333933,
+          "hit_rate": 0.3067484662576687,
+          "max_drawdown": -0.7101367879347326,
+          "max_drawdown_duration_days": 551,
+          "mean_gross_return_per_trade_mid": -0.040106144321246075,
+          "mean_net_return_per_trade": -0.058172282473042514,
+          "net_return": -0.33944071112780927,
+          "payoff_ratio": 1.4205580729983966,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.19683737929117817,
+          "sortino": 0.27926384132318466,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9992193598750976,
+          "total_fees": 351.3359337222253,
+          "total_slippage_cost": 65.87192629060227,
+          "trades_closed": 163,
+          "turnover_gross_traded_over_avg_equity": 20.262475837397396,
+          "turnover_per_year": 5.777971625507852,
+          "volatility_annualised": 0.7196975688662086,
+          "worst_trade_net_return": -0.7138724292984769,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.48343535003012517,
+              "return": -0.298094093172096
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.513693175152558,
+              "return": 0.8249303639805163
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.5592051005111771,
+              "return": 0.2462921984445785
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.6577017388930351,
+              "return": -0.5793449982618588
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.016349819453158276,
+              "return": -0.016349819453158276
+            }
+          }
+        },
+        "BH-BTC": {
+          "annualised_return": 0.5135689570069193,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.5806413283064784,
+              "compounded_return": 2.0235552182948213,
+              "days": 854,
+              "mean_daily_return": 0.0015907981597437764
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.4278226903430159,
+              "compounded_return": 0.4148901688127211,
+              "days": 426,
+              "mean_daily_return": 0.0011721169598438792
+            }
+          },
+          "exposure_mean": 0.9992193598732771,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.0024152966473013284,
+          "fills": 1,
+          "final_equity": 8555.997106455457,
+          "gross_pnl_before_fees": 6571.870122328417,
+          "hit_rate": null,
+          "max_drawdown": -0.35432082803729825,
+          "max_drawdown_duration_days": 237,
+          "mean_gross_return_per_trade_mid": null,
+          "mean_net_return_per_trade": null,
+          "net_return": 3.2779985532277287,
+          "payoff_ratio": null,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 1.101499197040767,
+          "sortino": 1.6940526166850363,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9992193598750976,
+          "total_fees": 15.873015872959597,
+          "total_slippage_cost": 2.9717328768646274,
+          "trades_closed": 0,
+          "turnover_gross_traded_over_avg_equity": 0.3452873366643025,
+          "turnover_per_year": 0.09846084209568001,
+          "volatility_annualised": 0.4809639233351669,
+          "worst_trade_net_return": null,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.35432082803729825,
+              "return": -0.18940994565536784
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.20002746848310904,
+              "return": 1.5374277132887362
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.26151375053841763,
+              "return": 1.2019799109050249
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.32022515264479035,
+              "return": -0.046410872483112486
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.009462229344034956,
+              "return": -0.009462229344034956
+            }
+          }
+        },
+        "BTC-50/200": {
+          "annualised_return": 0.21883259188658233,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.37035243578436217,
+              "compounded_return": 0.8938639811462135,
+              "days": 854,
+              "mean_daily_return": 0.0010146642076283895
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.07930488900305566,
+              "compounded_return": 0.05692477825877429,
+              "days": 426,
+              "mean_daily_return": 0.00021727366850152235
+            }
+          },
+          "exposure_mean": 0.6502732240371422,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.10041939164490944,
+          "fills": 8,
+          "final_equity": 4003.3435366504777,
+          "gross_pnl_before_fees": 2226.975012626884,
+          "hit_rate": 0.75,
+          "max_drawdown": -0.3292306634343495,
+          "max_drawdown_duration_days": 344,
+          "mean_gross_return_per_trade_mid": 0.24445311978310955,
+          "mean_net_return_per_trade": 0.22103129886777706,
+          "net_return": 1.001671768325239,
+          "payoff_ratio": 2.3454693432605707,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.7003357058738214,
+          "sortino": 1.0876287009002261,
+          "start_equity": 2000.0,
+          "time_in_market": 0.6502732240437158,
+          "total_fees": 223.63147597640622,
+          "total_slippage_cost": 41.93600679536987,
+          "trades_closed": 4,
+          "turnover_gross_traded_over_avg_equity": 7.891368938867598,
+          "turnover_per_year": 2.2502731739739636,
+          "volatility_annualised": 0.39051011083316456,
+          "worst_trade_net_return": -0.14646544619070093,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.2000274684821629,
+              "return": 0.4175848619372373
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.2607495770273227,
+              "return": 0.8378650041381082
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.3292306634343497,
+              "return": -0.2317011398238077
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            }
+          }
+        },
+        "BTC-TREND": {
+          "annualised_return": 0.21683938385453305,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.5123464595208885,
+              "compounded_return": 1.5922410030565808,
+              "days": 854,
+              "mean_daily_return": 0.0014036889301942152
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": -0.2178630678649259,
+              "compounded_return": -0.23224117895320728,
+              "days": 426,
+              "mean_daily_return": -0.0005968851174381532
+            }
+          },
+          "exposure_mean": 0.6666666666604842,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.18437867643997638,
+          "fills": 16,
+          "final_equity": 3980.431792751749,
+          "gross_pnl_before_fees": 2428.12655278256,
+          "hit_rate": 0.5,
+          "max_drawdown": -0.4610047048846526,
+          "max_drawdown_duration_days": 658,
+          "mean_gross_return_per_trade_mid": 0.14067165652182495,
+          "mean_net_return_per_trade": 0.1192031039202564,
+          "net_return": 0.9902158963758745,
+          "payoff_ratio": 3.851880532124135,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.7018711990801519,
+          "sortino": 1.0827117895606777,
+          "start_equity": 2000.0,
+          "time_in_market": 0.6666666666666666,
+          "total_fees": 447.6947600308108,
+          "total_slippage_cost": 83.94841967446506,
+          "trades_closed": 8,
+          "turnover_gross_traded_over_avg_equity": 16.08289839619611,
+          "turnover_per_year": 4.586138995790297,
+          "volatility_annualised": 0.38372225778855623,
+          "worst_trade_net_return": -0.12049957829502025,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.1888524365786417,
+              "return": 0.6954707034663004
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.46100470488465217,
+              "return": 0.30085861302121386
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.29455439414620477,
+              "return": -0.09764006541459158
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": 0.0,
+              "return": 0.0
+            }
+          }
+        },
+        "EXPO-MATCH-CAUSAL": {
+          "annualised_return": 0.26879079596245226,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.31820565166831216,
+              "compounded_return": 0.8072344106947884,
+              "days": 854,
+              "mean_daily_return": 0.0008717963059405812
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.2971716441247468,
+              "compounded_return": 0.27514253273658285,
+              "days": 426,
+              "mean_daily_return": 0.0008141688880130049
+            }
+          },
+          "exposure_mean": 0.6294282193862993,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.2165161370497188,
+          "fills": 85,
+          "final_equity": 4608.962927404125,
+          "gross_pnl_before_fees": 3329.951069547027,
+          "hit_rate": 0.4,
+          "max_drawdown": -0.4083798918151913,
+          "max_drawdown_duration_days": 475,
+          "mean_gross_return_per_trade_mid": 0.02137894734798843,
+          "mean_net_return_per_trade": 0.002155599829968046,
+          "net_return": 1.3044814637020625,
+          "payoff_ratio": 1.5526503921363723,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 0.8125650226016382,
+          "sortino": 1.2436354544512163,
+          "start_equity": 2000.0,
+          "time_in_market": 0.8220140515222483,
+          "total_fees": 720.9881421429019,
+          "total_slippage_cost": 135.19101663798153,
+          "trades_closed": 15,
+          "turnover_gross_traded_over_avg_equity": 27.640911525211138,
+          "turnover_per_year": 7.881978677110989,
+          "volatility_annualised": 0.38299122208868236,
+          "worst_trade_net_return": -0.21605535836909218,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.4083798918151915,
+              "return": -0.24989685740119694
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.22012124074325334,
+              "return": 0.8174271299186926
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.3060675409238355,
+              "return": 0.6542647984598762
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.20428953121763782,
+              "return": 0.02379303279695333
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.0018908674012332316,
+              "return": -0.0018908674012332316
+            }
+          }
+        },
+        "EXPO-MATCH-RETRO": {
+          "annualised_return": 0.3785247940357084,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": 0.4287745877276179,
+              "compounded_return": 1.3090128063271402,
+              "days": 854,
+              "mean_daily_return": 0.0011747248978838847
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.3168880974722333,
+              "compounded_return": 0.33499484503389154,
+              "days": 426,
+              "mean_daily_return": 0.0008681865684170775
+            }
+          },
+          "exposure_mean": 0.7864145216053473,
+          "fees_share_note": null,
+          "fees_share_of_gross_pnl": 0.002415296647301328,
+          "fills": 1,
+          "final_equity": 6165.040387127912,
+          "gross_pnl_before_fees": 4175.124551459117,
+          "hit_rate": null,
+          "max_drawdown": -0.2926172826130874,
+          "max_drawdown_duration_days": 237,
+          "mean_gross_return_per_trade_mid": null,
+          "mean_net_return_per_trade": null,
+          "net_return": 2.082520193563956,
+          "payoff_ratio": null,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": 1.041012594534716,
+          "sortino": 1.5932341802277585,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9992193598750976,
+          "total_fees": 10.084164331204667,
+          "total_slippage_cost": 1.8879488887677234,
+          "trades_closed": 0,
+          "turnover_gross_traded_over_avg_equity": 0.28778761076251047,
+          "turnover_per_year": 0.08206443588149713,
+          "volatility_annualised": 0.37611203480635763,
+          "worst_trade_net_return": null,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.2392113608864207,
+              "return": -0.12033258413148218
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.14558913035628684,
+              "return": 0.9000319662630047
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.22525765068418857,
+              "return": 0.939708617701984
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.2926172826130873,
+              "return": -0.041190075733978815
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.008352088700986582,
+              "return": -0.008352088700986582
+            }
+          }
+        },
+        "MOM": {
+          "annualised_return": -0.6219473890679975,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": -0.5259123178749475,
+              "compounded_return": -0.8930230811556525,
+              "days": 854,
+              "mean_daily_return": -0.0014408556654108152
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": -0.579944450501745,
+              "compounded_return": -0.6915041804817759,
+              "days": 426,
+              "mean_daily_return": -0.0015888889054842328
+            }
+          },
+          "exposure_mean": 0.9264773113852426,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 870,
+          "final_equity": 66.00386449684285,
+          "gross_pnl_before_fees": -926.9269947021501,
+          "hit_rate": 0.4,
+          "max_drawdown": -0.9724985834406493,
+          "max_drawdown_duration_days": 1237,
+          "mean_gross_return_per_trade_mid": -0.0029399056917440414,
+          "mean_net_return_per_trade": -0.02170554868742598,
+          "net_return": -0.9669980677515786,
+          "payoff_ratio": 1.2184960887206209,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": -0.5876758077474761,
+          "sortino": -0.8462435857253499,
+          "start_equity": 2000.0,
+          "time_in_market": 0.9968774395003903,
+          "total_fees": 1007.069140801007,
+          "total_slippage_cost": 188.82365482915176,
+          "trades_closed": 430,
+          "turnover_gross_traded_over_avg_equity": 169.2429739462374,
+          "turnover_per_year": 48.26069178935676,
+          "volatility_annualised": 0.9255015773058924,
+          "worst_trade_net_return": -0.8380545923194215,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.7101228797141815,
+              "return": -0.6521450062983241
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.6753651586165519,
+              "return": 0.1460488006774432
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.7032356942256648,
+              "return": -0.12154075783870888
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.9109897515993178,
+              "return": -0.9042002304676426
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.01632431960031233,
+              "return": -0.01632431960031233
+            }
+          }
+        },
+        "P-B3": {
+          "annualised_return": -0.32811978849758316,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": -0.15461459996539637,
+              "compounded_return": -0.6347318029082134,
+              "days": 854,
+              "mean_daily_return": -0.00042360164374081197
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": -0.04813436917385308,
+              "compounded_return": -0.32122368099656806,
+              "days": 426,
+              "mean_daily_return": -0.00013187498403795364
+            }
+          },
+          "exposure_mean": 0.6302602707091339,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 588,
+          "final_equity": 495.8708045419651,
+          "gross_pnl_before_fees": -503.3666320731086,
+          "hit_rate": 0.436426116838488,
+          "max_drawdown": -0.8014188058485583,
+          "max_drawdown_duration_days": 1252,
+          "mean_gross_return_per_trade_mid": 0.015475948619306493,
+          "mean_net_return_per_trade": -0.0036362987078840886,
+          "net_return": -0.7520645977290175,
+          "payoff_ratio": 1.2452590990959034,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": -0.1585240171657113,
+          "sortino": -0.24185263727023892,
+          "start_equity": 2000.0,
+          "time_in_market": 0.8220140515222483,
+          "total_fees": 1000.7625633849264,
+          "total_slippage_cost": 187.6420486985041,
+          "trades_closed": 291,
+          "turnover_gross_traded_over_avg_equity": 118.87104905443947,
+          "turnover_per_year": 33.89682258193,
+          "volatility_annualised": 0.7517892259221887,
+          "worst_trade_net_return": -0.6159194764219739,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.6862094314049403,
+              "return": -0.5344680235202107
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.5500263709017222,
+              "return": 0.3045568576389537
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.7624249190108969,
+              "return": -0.21852418055945932
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.5609287618569508,
+              "return": -0.4770279104429318
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.001077126291922581,
+              "return": -0.001077126291922581
+            }
+          }
+        },
+        "P-B3-raw": {
+          "annualised_return": -0.29975281505904605,
+          "by_btc_regime": {
+            "BTC_ABOVE_MA200": {
+              "annualised_arithmetic": -0.12735481685064748,
+              "compounded_return": -0.6113306160624757,
+              "days": 854,
+              "mean_daily_return": -0.0003489173064401301
+            },
+            "BTC_NOT_ABOVE_MA200": {
+              "annualised_arithmetic": 0.02546043405621405,
+              "compounded_return": -0.2625381704127778,
+              "days": 426,
+              "mean_daily_return": 6.975461385264124e-05
+            }
+          },
+          "exposure_mean": 0.6286429723883855,
+          "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+          "fees_share_of_gross_pnl": null,
+          "fills": 587,
+          "final_equity": 573.2576699662106,
+          "gross_pnl_before_fees": -387.1330383273403,
+          "hit_rate": 0.4413793103448276,
+          "max_drawdown": -0.7744132144428855,
+          "max_drawdown_duration_days": 1252,
+          "mean_gross_return_per_trade_mid": 0.01778215164056228,
+          "mean_net_return_per_trade": -0.001373500675775398,
+          "net_return": -0.7133711650168947,
+          "payoff_ratio": 1.2483131590102623,
+          "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+          "sharpe_daily": -0.10147603600241895,
+          "sortino": -0.15550656868562662,
+          "start_equity": 2000.0,
+          "time_in_market": 0.8165495706479313,
+          "total_fees": 1039.609291706449,
+          "total_slippage_cost": 194.92605359681312,
+          "trades_closed": 290,
+          "turnover_gross_traded_over_avg_equity": 118.91399062034088,
+          "turnover_per_year": 33.90906763783158,
+          "volatility_annualised": 0.7538330641569815,
+          "worst_trade_net_return": -0.6159194764219739,
+          "yearly": {
+            "2022": {
+              "days": 183,
+              "max_drawdown": -0.6862094314049403,
+              "return": -0.5344680235202107
+            },
+            "2023": {
+              "days": 365,
+              "max_drawdown": -0.5500263709017222,
+              "return": 0.3045568576389537
+            },
+            "2024": {
+              "days": 366,
+              "max_drawdown": -0.7301164439169844,
+              "return": -0.10950205701939542
+            },
+            "2025": {
+              "days": 365,
+              "max_drawdown": -0.554550015531613,
+              "return": -0.46943026792994014
+            },
+            "2026": {
+              "days": 1,
+              "max_drawdown": -0.001077126291917252,
+              "return": -0.001077126291917252
+            }
+          }
+        }
+      },
+      "random_distribution": {
+        "RANDOM-SAMEDATE": {
+          "mean": -0.7174243158966779,
+          "median": -0.7554496294605895,
+          "n": 1000.0,
+          "q05": -0.8847402369694962,
+          "q25": -0.8196814637017624,
+          "q75": -0.6580983060216079,
+          "q95": -0.42377666338925274,
+          "sd": 0.15472167069628265
+        },
+        "RANDOM-TIMING": {
+          "mean": -0.7395442867772549,
+          "median": -0.793781575315027,
+          "n": 1000.0,
+          "q05": -0.9319101762483221,
+          "q25": -0.8672544920311067,
+          "q75": -0.6820716038188026,
+          "q95": -0.3746329941332959,
+          "sd": 0.21770830532120267
+        }
+      },
+      "random_mean": {
+        "RANDOM-SAMEDATE": -0.7174243158966779,
+        "RANDOM-TIMING": -0.7395442867772549
+      },
+      "random_percentiles": {
+        "RANDOM-SAMEDATE": 0.506,
+        "RANDOM-TIMING": 0.618
+      },
+      "stranded_primary": {
+        "BH-BASKET": {
+          "EOSUSDT": {
+            "age_slots": 45,
+            "day": 20236,
+            "first_day": 20236,
+            "last_price": 0.7799,
+            "last_seen_day": 20454,
+            "qty": 150.660536780105
+          }
+        }
+      },
+      "timing_minus_samedate": {
+        "ci95": [
+          -0.03867422203319151,
+          -0.005565719727962579
+        ],
+        "mean_difference": -0.022119970880577045
+      }
+    }
+  },
+  "run_counts": {
+    "credited_if_verified": {
+      "random_simulations": 2000,
+      "simulations_executed": 53
+    },
+    "uncredited": {
+      "random_simulations": 2000,
+      "simulations_executed": 53
+    },
+    "wall_seconds": 190.7
+  },
+  "series_ending_in_window": 199,
+  "series_held_at_end": {
+    "AGIXUSDT": 16,
+    "BNXUSDT": 78,
+    "COCOSUSDT": 16,
+    "EOSUSDT": 78,
+    "FTMUSDT": 31,
+    "HNTUSDT": 33,
+    "MATICUSDT": 69,
+    "MCUSDT": 68,
+    "MKRUSDT": 29,
+    "OCEANUSDT": 13,
+    "OMNIUSDT": 36,
+    "POLYUSDT": 30,
+    "RNDRUSDT": 67,
+    "TOMOUSDT": 72,
+    "XMRUSDT": 36
+  },
+  "tag": "SIMULATION_ONLY_UNSCREENED",
+  "universe_symbols": 365,
+  "v1_reproduction_checks": {
+    "all_ok": true,
+    "percentiles_equal_v1": true,
+    "primary_equal_v1": true,
+    "random_distribution_equal_v1": true,
+    "sensitivity_rows_mismatching_v1": 0
+  },
+  "version": "portfolio_sim_v1.1",
+  "window": {
+    "first": "2022-07-01",
+    "last": "2025-12-31"
+  }
+}
