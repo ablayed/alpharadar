@@ -8,7 +8,15 @@ from datetime import UTC, datetime
 from statistics import median
 from typing import Any
 
-from app.reporting.ev_metrics import DEFAULT_WINDOW_DAYS, load_prediction_event_rows, query_group_metrics
+from app.reporting.ev_metrics import (
+    DEFAULT_WINDOW_DAYS,
+    FILTER_EXPLICIT,
+    FILTER_LIVE,
+    NOT_TIME_FILTERED,
+    load_prediction_event_rows,
+    normalize_as_of,
+    query_group_metrics,
+)
 
 EXPLOSIVE_MOVE_PCT = 5.0
 DIRECTION_BULLISH = "BULLISH"
@@ -321,11 +329,13 @@ def run_forensic_audit(
     db_path: str,
     *,
     window_days: int = DEFAULT_WINDOW_DAYS,
+    as_of: str | None = None,
 ) -> dict[str, Any]:
+    as_of_value = normalize_as_of(as_of)  # validated before any query runs
     connection = sqlite3.connect(db_path)
     connection.row_factory = sqlite3.Row
     try:
-        prediction_event_rows = load_prediction_event_rows(db_path, window_days=window_days)
+        prediction_event_rows = load_prediction_event_rows(db_path, window_days=window_days, as_of=as_of_value)
         ordering_rows = _load_rows(connection, "forensic_ordering_rows")
         price_source_rows = _load_rows(connection, "forensic_price_source_rows")
         duplicate_rows = _load_rows(connection, "forensic_duplicate_rows")
@@ -372,8 +382,19 @@ def run_forensic_audit(
             neutral_result = check_neutral_audit(neutral_rows)
             neutral_result["status"] = "ok"
 
+        time_filter = {
+            "prediction_events": "FILTERED",
+            "forensic_ordering_rows": NOT_TIME_FILTERED,
+            "forensic_price_source_rows": NOT_TIME_FILTERED,
+            "forensic_duplicate_rows": NOT_TIME_FILTERED,
+            "forensic_neutral_rows": NOT_TIME_FILTERED,
+            "universe_snapshots": NOT_TIME_FILTERED,
+        }
         return {
             "window_days": window_days,
+            "as_of": as_of_value,
+            "filter_mode": FILTER_LIVE if as_of_value is None else FILTER_EXPLICIT,
+            "time_filter": time_filter,
             "checks": {
                 "ordering": ordering_result,
                 "inversion": check_inversion_by_source(prediction_event_rows),
@@ -383,7 +404,9 @@ def run_forensic_audit(
                 "duplicates": duplicate_result,
                 "source_ev": {
                     "check": "source_ev",
-                    "groups": query_group_metrics(db_path, group_by="source", window_days=window_days),
+                    "groups": query_group_metrics(
+                        db_path, group_by="source", window_days=window_days, as_of=as_of_value
+                    ),
                 },
                 "survivorship": check_survivorship(connection),
             },
@@ -396,16 +419,18 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Run the Block A forensic audit checks.")
     parser.add_argument("--db-path", required=True, help="Path to the SQLite database file.")
     parser.add_argument("--window-days", type=int, default=DEFAULT_WINDOW_DAYS, help="Trailing window in days.")
+    parser.add_argument("--as-of", default=None, help="ISO-8601 UTC timestamp; selects [as_of - window, as_of].")
     return parser
 
 
-def main(argv: list[str] | None = None, *, db_path: str | None = None, window_days: int = DEFAULT_WINDOW_DAYS) -> int:
+def main(argv: list[str] | None = None, *, db_path: str | None = None, window_days: int = DEFAULT_WINDOW_DAYS, as_of: str | None = None) -> int:
     if db_path is None:
         args = _build_arg_parser().parse_args(argv)
         db_path = args.db_path
         window_days = args.window_days
+        as_of = args.as_of
 
-    findings = run_forensic_audit(db_path, window_days=window_days)
+    findings = run_forensic_audit(db_path, window_days=window_days, as_of=as_of)
     print(json.dumps(findings, indent=2, sort_keys=True))
     return 0
 

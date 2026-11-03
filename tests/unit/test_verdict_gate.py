@@ -6,6 +6,7 @@ from typing import Any
 
 from app.audit.verdict import generate
 
+AS_OF = "2026-05-15T00:00:00"
 MIGRATION_SQL_PATH = Path(__file__).resolve().parents[2] / "migrations" / "000_phase0_event_tables.sql"
 
 
@@ -77,7 +78,7 @@ def test_verdict_returns_insufficient_data_for_unresolved_rows_only(tmp_path: Pa
         ],
     )
 
-    result = generate(db_path=str(db_path), out=str(out_path))
+    result = generate(db_path=str(db_path), out=str(out_path), as_of=AS_OF)
     text = out_path.read_text(encoding="utf-8")
 
     assert result["verdict"] == "INSUFFICIENT_DATA"
@@ -104,7 +105,7 @@ def test_verdict_returns_insufficient_data_below_global_floor(tmp_path: Path) ->
         )
     _insert_prediction_event_rows(db_path, rows)
 
-    result = generate(db_path=str(db_path), out=str(out_path))
+    result = generate(db_path=str(db_path), out=str(out_path), as_of=AS_OF)
     text = out_path.read_text(encoding="utf-8")
 
     assert result["verdict"] == "INSUFFICIENT_DATA"
@@ -144,7 +145,7 @@ def test_verdict_marks_thin_source_and_horizon_slices_as_insufficient_sample(tmp
         )
     _insert_prediction_event_rows(db_path, rows)
 
-    result = generate(db_path=str(db_path), out=str(out_path))
+    result = generate(db_path=str(db_path), out=str(out_path), as_of=AS_OF)
     text = out_path.read_text(encoding="utf-8")
 
     assert result["verdict"] != "INSUFFICIENT_DATA"
@@ -180,7 +181,7 @@ def test_verdict_reports_directional_bias_and_ignores_neutral_blended_accuracy(t
             identifier += 1
     _insert_prediction_event_rows(db_path, rows)
 
-    result = generate(db_path=str(db_path), out=str(out_path))
+    result = generate(db_path=str(db_path), out=str(out_path), as_of=AS_OF)
     text = out_path.read_text(encoding="utf-8")
 
     assert result["verdict"] == "SIGNAL_WEAK"
