@@ -1,0 +1,176 @@
+{
+  "btc_2017_12_to_2018_02": {
+    "coverage_after": 0.6875,
+    "coverage_before": 0.0,
+    "hours_after": 1485,
+    "hours_before": 0,
+    "hours_expected": 2160
+  },
+  "comparison": {
+    "calendar_months_matched": 10,
+    "metrics": {
+      "abs_month_return": {
+        "calendar_months_compared": 10,
+        "other": {
+          "mean": 0.26619622764521034,
+          "median": 0.20178545641810103,
+          "n": 14011
+        },
+        "recovered": {
+          "mean": 0.3245009049019784,
+          "median": 0.2520477860923661,
+          "n": 1065
+        },
+        "same_calendar_month_mean_difference": -0.06897350553900625
+      },
+      "coverage": {
+        "calendar_months_compared": 10,
+        "other": {
+          "mean": 0.98402482477191,
+          "median": 1.0,
+          "n": 14011
+        },
+        "recovered": {
+          "mean": 0.9855171645992629,
+          "median": 0.9970238095238095,
+          "n": 1065
+        },
+        "same_calendar_month_mean_difference": 0.5583841041737149
+      },
+      "gap_abs_max": {
+        "calendar_months_compared": 1,
+        "other": {
+          "mean": 0.057649298914557064,
+          "median": 0.009415187176098518,
+          "n": 953
+        },
+        "recovered": {
+          "mean": 0.024687092887110632,
+          "median": 0.01721497541740914,
+          "n": 1064
+        },
+        "same_calendar_month_mean_difference": 0.04979864249877181
+      },
+      "gap_abs_mean": {
+        "calendar_months_compared": 1,
+        "other": {
+          "mean": 0.055918285153483085,
+          "median": 0.008870174314595984,
+          "n": 953
+        },
+        "recovered": {
+          "mean": 0.02264056215704804,
+          "median": 0.015816969649818057,
+          "n": 1064
+        },
+        "same_calendar_month_mean_difference": 0.04979864249877181
+      },
+      "max_drawdown": {
+        "calendar_months_compared": 10,
+        "other": {
+          "mean": 0.3184485471161414,
+          "median": 0.2967677106012393,
+          "n": 14011
+        },
+        "recovered": {
+          "mean": 0.39287051719023075,
+          "median": 0.3854875283446712,
+          "n": 1065
+        },
+        "same_calendar_month_mean_difference": 0.0366995358179276
+      },
+      "n_gap_returns": {
+        "calendar_months_compared": 10,
+        "other": {
+          "mean": 0.07437013774891157,
+          "median": 0,
+          "n": 14011
+        },
+        "recovered": {
+          "mean": 1.2300469483568075,
+          "median": 1,
+          "n": 1065
+        },
+        "same_calendar_month_mean_difference": 1.107078517395677
+      },
+      "rms_contiguous_return": {
+        "calendar_months_compared": 10,
+        "other": {
+          "mean": 0.013219087618950643,
+          "median": 0.011826832810418164,
+          "n": 14011
+        },
+        "recovered": {
+          "mean": 0.018346728136690298,
+          "median": 0.01696486279210531,
+          "n": 1065
+        },
+        "same_calendar_month_mean_difference": -0.013009104794302928
+      }
+    },
+    "other_symbol_months": 14011,
+    "recovered_symbol_months": 1065,
+    "top_decile_drawdown_share": {
+      "basis": "per calendar month, threshold = 90th percentile of max drawdown across all spell symbol-months of that month",
+      "other": 0.15555555555555556,
+      "other_n": 45,
+      "recovered": 0.100664767331434,
+      "recovered_n": 1053
+    }
+  },
+  "continuity": [
+    {
+      "first_candle_open": 1651363200000,
+      "gap_runs": [
+        {
+          "first_candle_after_open": 1653976800000,
+          "first_missing_open": 1652403600000,
+          "hours": 437,
+          "last_candle_before_open": 1652400000000,
+          "last_missing_open": 1653973200000
+        }
+      ],
+      "hours_missing_inside": 437,
+      "hours_present": 307,
+      "last_candle_open": 1654038000000,
+      "month": "2022-05",
+      "note": "missing hours are halted or absent in the official archive; none were filled",
+      "status": "PRESENT",
+      "symbol": "LUNAUSDT"
+    },
+    {
+      "first_candle_open": 1667260800000,
+      "gap_runs": [],
+      "hours_missing_inside": 0,
+      "hours_present": 341,
+      "last_candle_open": 1668484800000,
+      "month": "2022-11",
+      "note": "missing hours are halted or absent in the official archive; none were filled",
+      "status": "PRESENT",
+      "symbol": "FTTUSDT"
+    }
+  ],
+  "gap_buckets": [
+    "1h",
+    "2-3h",
+    "4-6h",
+    "7-24h",
+    "25-72h",
+    ">72h"
+  ],
+  "gap_histogram": {
+    "across_months:>72h": 365,
+    "recovered_month:1h": 265,
+    "recovered_month:2-3h": 613,
+    "recovered_month:4-6h": 415,
+    "recovered_month:7-24h": 17,
+    "recovered_month:>72h": 20,
+    "within_month:1h": 598,
+    "within_month:2-3h": 1165,
+    "within_month:25-72h": 1,
+    "within_month:4-6h": 443,
+    "within_month:7-24h": 138,
+    "within_month:>72h": 7
+  },
+  "symbol_months_total": 15076
+}

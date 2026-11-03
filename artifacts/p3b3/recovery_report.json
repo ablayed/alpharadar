@@ -1,0 +1,208 @@
+{
+  "by_year": {
+    "2017": {
+      "recovered": 6,
+      "residual": 2,
+      "rows_recovered": 4167
+    },
+    "2018": {
+      "recovered": 24,
+      "residual": 6,
+      "rows_recovered": 16573
+    },
+    "2019": {
+      "recovered": 41,
+      "residual": 0,
+      "rows_recovered": 29475
+    },
+    "2020": {
+      "recovered": 186,
+      "residual": 164,
+      "rows_recovered": 131610
+    },
+    "2021": {
+      "recovered": 607,
+      "residual": 36,
+      "rows_recovered": 431799
+    },
+    "2023": {
+      "recovered": 202,
+      "residual": 0,
+      "rows_recovered": 147201
+    }
+  },
+  "complete_hours_recovered": 760825,
+  "note": "residual files violate a hard invariant (close before open, overlap, duration, open off grid) and stay quarantined",
+  "partial_observations": 1067,
+  "recovered_by_symbol_top20": [
+    [
+      "BNBUSDT",
+      11
+    ],
+    [
+      "BTCUSDT",
+      11
+    ],
+    [
+      "ETHUSDT",
+      11
+    ],
+    [
+      "LTCUSDT",
+      11
+    ],
+    [
+      "NEOUSDT",
+      11
+    ],
+    [
+      "ADAUSDT",
+      9
+    ],
+    [
+      "EOSUSDT",
+      9
+    ],
+    [
+      "ETCUSDT",
+      9
+    ],
+    [
+      "ICXUSDT",
+      9
+    ],
+    [
+      "IOTAUSDT",
+      9
+    ],
+    [
+      "ONTUSDT",
+      9
+    ],
+    [
+      "ATOMUSDT",
+      8
+    ],
+    [
+      "CELRUSDT",
+      8
+    ],
+    [
+      "DASHUSDT",
+      8
+    ],
+    [
+      "ENJUSDT",
+      8
+    ],
+    [
+      "FETUSDT",
+      8
+    ],
+    [
+      "HOTUSDT",
+      8
+    ],
+    [
+      "LINKUSDT",
+      8
+    ],
+    [
+      "MATICUSDT",
+      8
+    ],
+    [
+      "OMGUSDT",
+      8
+    ]
+  ],
+  "recovered_symbol_months": 1066,
+  "residual_by_reason": {
+    "CLOSE_BEFORE_OPEN": 164,
+    "DURATION_EXCEEDS_INTERVAL": 2,
+    "DURATION_EXCEEDS_INTERVAL+OVERLAPS_NEXT_ROW": 36,
+    "OPEN_OFF_GRID+OVERLAPS_NEXT_ROW": 6
+  },
+  "residual_by_symbol_top20": [
+    [
+      "BTCUSDT",
+      3
+    ],
+    [
+      "ETHUSDT",
+      3
+    ],
+    [
+      "BNBUSDT",
+      2
+    ],
+    [
+      "LTCUSDT",
+      2
+    ],
+    [
+      "NEOUSDT",
+      2
+    ],
+    [
+      "RVNUSDT",
+      2
+    ],
+    [
+      "SANDUSDT",
+      2
+    ],
+    [
+      "SKLUSDT",
+      2
+    ],
+    [
+      "SOLUSDT",
+      2
+    ],
+    [
+      "SRMUSDT",
+      2
+    ],
+    [
+      "STORJUSDT",
+      2
+    ],
+    [
+      "STPTUSDT",
+      2
+    ],
+    [
+      "SUNUSDT",
+      2
+    ],
+    [
+      "SUSHIUSDT",
+      2
+    ],
+    [
+      "SXPUSDT",
+      2
+    ],
+    [
+      "TFUELUSDT",
+      2
+    ],
+    [
+      "TRBUSDT",
+      2
+    ],
+    [
+      "TROYUSDT",
+      2
+    ],
+    [
+      "TRXUSDT",
+      2
+    ],
+    [
+      "UNFIUSDT",
+      2
+    ]
+  ]
+}

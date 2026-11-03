@@ -1,0 +1,412 @@
+{
+  "days_compared": 30512,
+  "days_with_mismatch": 341,
+  "first_50_examples": [
+    {
+      "field": "trade_count",
+      "official": 171806,
+      "open_time_utc": 1619136000000,
+      "resampled": 171420,
+      "symbol": "1INCHUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 15264994.45,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0015928764389429569,
+      "resampled": 15240679.2,
+      "symbol": "1INCHUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 62806594.164257,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0016640168951316328,
+      "resampled": 62702082.930442,
+      "symbol": "1INCHUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 6916859.19,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0015320985593174294,
+      "resampled": 6906261.88,
+      "symbol": "1INCHUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 28423179.260599,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0016048355280308998,
+      "resampled": 28377564.732702,
+      "symbol": "1INCHUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 278209,
+      "open_time_utc": 1619136000000,
+      "resampled": 278032,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 418595.218,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00046950369127247537,
+      "resampled": 418398.686,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 139283758.941758,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0004951688267175048,
+      "resampled": 139214789.966262,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 209055.703,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0003820321514979626,
+      "resampled": 208975.837,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 69545185.770987,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0004034253891908313,
+      "resampled": 69517129.477351,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 525321,
+      "open_time_utc": 1640217600000,
+      "resampled": 521182,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 448038.8,
+      "open_time_utc": 1640217600000,
+      "relative_error": 0.01758148624628038,
+      "resampled": 440161.612,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 103364029.6025,
+      "open_time_utc": 1640217600000,
+      "relative_error": 0.016789255010410568,
+      "resampled": 101628624.5506,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 228828.766,
+      "open_time_utc": 1640217600000,
+      "relative_error": 0.017369306619430917,
+      "resampled": 224854.169,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 52765265.0078,
+      "open_time_utc": 1640217600000,
+      "relative_error": 0.01659964441324276,
+      "resampled": 51889380.3713,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 1402192,
+      "open_time_utc": 1619136000000,
+      "resampled": 1401520,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 989280841.9,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0005783257653117035,
+      "resampled": 988708715.3,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 1054521883.392403,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0005970145434305078,
+      "resampled": 1053892318.491652,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 487864949.8,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00038892730473420045,
+      "resampled": 487675205.8,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 520506445.248683,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0004011850981464602,
+      "resampled": 520297625.81936,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 60043,
+      "open_time_utc": 1619136000000,
+      "resampled": 60022,
+      "symbol": "AKROUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 437541088.0,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00028047651607064617,
+      "resampled": 437418368.0,
+      "symbol": "AKROUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 16798692.333284,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00030267581500533115,
+      "resampled": 16793607.775391,
+      "symbol": "AKROUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 217706301.0,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0003065552062271271,
+      "resampled": 217639562.0,
+      "symbol": "AKROUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 8367447.702198,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00033090053688319217,
+      "resampled": 8364678.909261,
+      "symbol": "AKROUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 217381,
+      "open_time_utc": 1619136000000,
+      "resampled": 217178,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 84882770.11,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0010504522871302064,
+      "resampled": 84793604.81,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 91667441.115779,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0010544925977578623,
+      "resampled": 91570778.477667,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 41238283.23,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0011740132277082455,
+      "resampled": 41189868.94,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 44538958.139746,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0011791149057916227,
+      "resampled": 44486441.590315,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 131850,
+      "open_time_utc": 1638921600000,
+      "resampled": 129206,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 25884932.0,
+      "open_time_utc": 1638921600000,
+      "relative_error": 0.026603392274702518,
+      "resampled": 25196305.0,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 43031402.441,
+      "open_time_utc": 1638921600000,
+      "relative_error": 0.02690882614359649,
+      "resampled": 41873477.914,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 12468883.0,
+      "open_time_utc": 1638921600000,
+      "relative_error": 0.02731247057174247,
+      "resampled": 12128327.0,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 20742009.1712,
+      "open_time_utc": 1638921600000,
+      "relative_error": 0.02760477010081635,
+      "resampled": 20169430.7766,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 130459,
+      "open_time_utc": 1639008000000,
+      "resampled": 127847,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 32555446.0,
+      "open_time_utc": 1639008000000,
+      "relative_error": 0.021774882150286008,
+      "resampled": 31846555.0,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 52785262.3909,
+      "open_time_utc": 1639008000000,
+      "relative_error": 0.02206288083926948,
+      "resampled": 51620667.4367,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 15382522.0,
+      "open_time_utc": 1639008000000,
+      "relative_error": 0.023413780913168855,
+      "resampled": 15022359.0,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 24925988.4864,
+      "open_time_utc": 1639008000000,
+      "relative_error": 0.023733963691060095,
+      "resampled": 24334395.9807,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "low",
+      "official": 1.5084,
+      "open_time_utc": 1639267200000,
+      "resampled": 1.51,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 78725,
+      "open_time_utc": 1639267200000,
+      "resampled": 75494,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 16794202.0,
+      "open_time_utc": 1639267200000,
+      "relative_error": 0.04393159019999879,
+      "resampled": 16056406.0,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 25780449.0885,
+      "open_time_utc": 1639267200000,
+      "relative_error": 0.04338080532114852,
+      "resampled": 24662072.4455,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 8445776.0,
+      "open_time_utc": 1639267200000,
+      "relative_error": 0.04042813827882719,
+      "resampled": 8104329.0,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "taker_buy_quote",
+      "official": 12965203.6062,
+      "open_time_utc": 1639267200000,
+      "relative_error": 0.039912823586707225,
+      "resampled": 12447725.7219,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "field": "trade_count",
+      "official": 89420,
+      "open_time_utc": 1619136000000,
+      "resampled": 89385,
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "field": "volume",
+      "official": 2823561.36,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00038620021347790463,
+      "resampled": 2822470.9,
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "field": "quote_volume",
+      "official": 20081250.786942,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.00040018541958681885,
+      "resampled": 20073214.56317,
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "field": "taker_buy_base",
+      "official": 1346704.55,
+      "open_time_utc": 1619136000000,
+      "relative_error": 0.0002263376922577828,
+      "resampled": 1346399.74,
+      "symbol": "ALICEUSDT"
+    }
+  ],
+  "mismatch_counts_by_field": {
+    "close": 21,
+    "high": 3,
+    "low": 5,
+    "open": 10,
+    "quote_volume": 331,
+    "taker_buy_base": 329,
+    "taker_buy_quote": 329,
+    "trade_count": 331,
+    "volume": 331
+  },
+  "mismatch_rate": 0.011175930781331936,
+  "note": "reported, never fixed",
+  "ohlc_and_trade_count": "exact",
+  "p3b2_baseline_rate": 0.0008049472007184811,
+  "scope": "complete UTC days inside recovered months vs the official 1d row",
+  "volume_relative_tolerance": 1e-09
+}

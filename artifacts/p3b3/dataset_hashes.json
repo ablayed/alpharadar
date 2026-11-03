@@ -1,0 +1,8 @@
+{
+  "candles_1h_partial_observations": "8c624bbfc6d82a7a7aa80fcfe550e3d9ed451fca81b50948d55f0a77331b8b63",
+  "candles_1h_v3": "564cc00c52374d013a612cb522226b63f92ee09db6279bf2c9bbc30cb405be09",
+  "partial_observations": 1067,
+  "rows_recovered": 760825,
+  "rows_v2": 10076702,
+  "rows_v3": 10837527
+}

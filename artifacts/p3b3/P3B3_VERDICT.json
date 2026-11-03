@@ -1,0 +1,182 @@
+{
+  "branch": "phase/p3b3-halt-markers",
+  "btc_2017_2018_coverage": {
+    "coverage_after": 0.6875,
+    "coverage_before": 0.0,
+    "hours_after": 1485,
+    "hours_before": 0,
+    "hours_expected": 2160
+  },
+  "committed_artifacts_unchanged": true,
+  "continuity": [
+    {
+      "first_candle_open": 1651363200000,
+      "gap_runs": [
+        {
+          "first_candle_after_open": 1653976800000,
+          "first_missing_open": 1652403600000,
+          "hours": 437,
+          "last_candle_before_open": 1652400000000,
+          "last_missing_open": 1653973200000
+        }
+      ],
+      "hours_missing_inside": 437,
+      "hours_present": 307,
+      "last_candle_open": 1654038000000,
+      "month": "2022-05",
+      "note": "missing hours are halted or absent in the official archive; none were filled",
+      "status": "PRESENT",
+      "symbol": "LUNAUSDT"
+    },
+    {
+      "first_candle_open": 1667260800000,
+      "gap_runs": [],
+      "hours_missing_inside": 0,
+      "hours_present": 341,
+      "last_candle_open": 1668484800000,
+      "month": "2022-11",
+      "note": "missing hours are halted or absent in the official archive; none were filled",
+      "status": "PRESENT",
+      "symbol": "FTTUSDT"
+    }
+  ],
+  "crosscheck_mismatch_rate_recovered": {
+    "days_compared": 30512,
+    "days_with_mismatch": 341,
+    "p3b2_baseline_rate": 0.0008049472007184811,
+    "rate": 0.011175930781331936
+  },
+  "daily_defects_unchanged": 8,
+  "dataset_hashes": {
+    "candles_1h_partial_observations": "8c624bbfc6d82a7a7aa80fcfe550e3d9ed451fca81b50948d55f0a77331b8b63",
+    "candles_1h_v3": "564cc00c52374d013a612cb522226b63f92ee09db6279bf2c9bbc30cb405be09"
+  },
+  "files_re_evaluated": 1274,
+  "files_recovered": 1066,
+  "files_still_quarantined": {
+    "by_reason": {
+      "CLOSE_BEFORE_OPEN": 164,
+      "DURATION_EXCEEDS_INTERVAL": 2,
+      "DURATION_EXCEEDS_INTERVAL+OVERLAPS_NEXT_ROW": 36,
+      "OPEN_OFF_GRID+OVERLAPS_NEXT_ROW": 6
+    },
+    "total": 208
+  },
+  "ftt_post_2022_11": {
+    "1d": {
+      "absent_between": "2022-12 .. 2023-08",
+      "first_after": "2023-09",
+      "first_month": "2019-12",
+      "in_hourly_plan": null,
+      "last_month": "2026-10",
+      "months_after_2022_11": 38,
+      "status_of_those_months": {
+        "VERIFIED_LOCAL": 38
+      }
+    },
+    "1h": {
+      "absent_between": "2022-12 .. 2023-08",
+      "first_after": "2023-09",
+      "first_month": "2019-12",
+      "in_hourly_plan": 21,
+      "last_month": "2026-10",
+      "months_after_2022_11": 38,
+      "status_of_those_months": {
+        "NOT_DOWNLOADED": 17,
+        "VERIFIED_LOCAL": 21
+      }
+    },
+    "correction": "The P3b-2 statement that FTTUSDT 'ends' on 2022-11-15 is wrong: the archive has no files for 2022-12 .. 2023-08 but resumes in 2023-09 and continues to the latest month. It was a nine-month absence, not an end."
+  },
+  "gap_histogram": {
+    "across_months:>72h": 365,
+    "recovered_month:1h": 265,
+    "recovered_month:2-3h": 613,
+    "recovered_month:4-6h": 415,
+    "recovered_month:7-24h": 17,
+    "recovered_month:>72h": 20,
+    "within_month:1h": 598,
+    "within_month:2-3h": 1165,
+    "within_month:25-72h": 1,
+    "within_month:4-6h": 443,
+    "within_month:7-24h": 138,
+    "within_month:>72h": 7
+  },
+  "head_sha": "276056a0dbc250bec71a1e3f71e4bd019b329b10",
+  "incomplete_steps": [],
+  "known_failure_unchanged": true,
+  "limitations": [
+    "208 hourly files stay quarantined because they violate a hard invariant (close before open, overlap, duration beyond the interval, open off the grid): CLOSE_BEFORE_OPEN=164, DURATION_EXCEEDS_INTERVAL=2, DURATION_EXCEEDS_INTERVAL+OVERLAPS_NEXT_ROW=36, OPEN_OFF_GRID+OVERLAPS_NEXT_ROW=6. They are exchange-wide defects at the same rows across symbols, not halts.",
+    "A partial observation is real recorded trading, not proof of a halt; halt_inference is a label only. Observations are never bars and never count toward features, completeness or ranking.",
+    "Hours missing after an observation are gaps and are never filled; returns across gaps are gap_returns and must not enter contiguous-hour features.",
+    "8 daily defects are unchanged (negative volume, close before open, off-grid terminal and mid-series candles); the hourly policy is not applied to daily archives.",
+    "The selection diagnostic is informational: the recovered months are not a random sample.",
+    "Rows are UNSCREENED; no predictive or economic claim is made."
+  ],
+  "partial_observations_total": 1067,
+  "policy": "row_quarantine_policy_v1",
+  "recovered_by_year": {
+    "2017": {
+      "recovered": 6,
+      "residual": 2,
+      "rows_recovered": 4167
+    },
+    "2018": {
+      "recovered": 24,
+      "residual": 6,
+      "rows_recovered": 16573
+    },
+    "2019": {
+      "recovered": 41,
+      "residual": 0,
+      "rows_recovered": 29475
+    },
+    "2020": {
+      "recovered": 186,
+      "residual": 164,
+      "rows_recovered": 131610
+    },
+    "2021": {
+      "recovered": 607,
+      "residual": 36,
+      "rows_recovered": 431799
+    },
+    "2023": {
+      "recovered": 202,
+      "residual": 0,
+      "rows_recovered": 147201
+    }
+  },
+  "rows_recovered": 760825,
+  "rows_v2": 10076702,
+  "rows_v3": 10837527,
+  "selection_diagnostic": {
+    "calendar_months_matched": 10,
+    "same_calendar_month_mean_difference": {
+      "abs_month_return": -0.06897350553900625,
+      "coverage": 0.5583841041737149,
+      "gap_abs_max": 0.04979864249877181,
+      "gap_abs_mean": 0.04979864249877181,
+      "max_drawdown": 0.0366995358179276,
+      "n_gap_returns": 1.107078517395677,
+      "rms_contiguous_return": -0.013009104794302928
+    },
+    "top_decile_drawdown_share": {
+      "basis": "per calendar month, threshold = 90th percentile of max drawdown across all spell symbol-months of that month",
+      "other": 0.15555555555555556,
+      "other_n": 45,
+      "recovered": 0.100664767331434,
+      "recovered_n": 1053
+    }
+  },
+  "status": "PASSED_WITH_LIMITATIONS",
+  "tests_after": {
+    "failed": 4,
+    "passed": 363
+  },
+  "tests_before": {
+    "failed": 4,
+    "passed": 340
+  },
+  "universe_v2_unchanged": true
+}

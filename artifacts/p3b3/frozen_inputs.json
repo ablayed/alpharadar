@@ -1,0 +1,11 @@
+{
+  "candles_1h_v2_listing_sha256": "24af9578f863f8afb005aa72889532c4ba92dd00c2f5348923cd1966b2f122e4",
+  "candles_1h_v2_partitions": 14011,
+  "files": {
+    "data/research/manifests/content/dataset_candles_1d_archive.json": "86d3166a2435303d3b4e976400ec2b05e2e0644a1bd47f058962ad12b39fb953",
+    "data/research/manifests/content/dataset_candles_1h_v2.json": "94ffccd8dd538e1a3a5e448f84053a5ba8471ed6df2bc23c05d4c33c8c853302",
+    "data/research/universe/universe_membership_v1.parquet": "7b622976a3574a4744ccd55afd4218792465bb65d421143444a2a1d035f9dc7b",
+    "data/research/universe/universe_membership_v2.parquet": "d866228fa008beb0a7df4354ae12078687572d79b52fd6d15d9a71332851868a",
+    "src/research/history/exclusions_v2.json": "23fe869aa542504e7efdbb3644b26a671d42aac3a8392cfc58abb466b127ccb5"
+  }
+}
