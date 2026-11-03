@@ -169,13 +169,41 @@ def terminal_shape_ok(open_ms: int, close_ms: int, step: int) -> bool:
     return open_ms % step == 0 and (close_ms + 1) % HOUR_MS == 0 and HOUR_MS <= duration < step
 
 
+# partial_session_policy_v1: a shortened candle is reconciled against the next finer interval
+# (1d against 1h, 1h against 1m). A 1d candle shorter than one hour is reconciled against 1m.
+FINER_MS = {"1d": INTERVAL_MS["1h"], "1h": INTERVAL_MS["1m"]}
+FINER_NAME = {"1d": "1h", "1h": "1m"}
+MINUTE_MS = INTERVAL_MS["1m"]
+
+
+def session_finer(interval: str, duration_ms: int) -> tuple[str, int] | None:
+    """(finer interval name, its ms) a shortened candle must reconcile against, or None."""
+    if interval == "1d" and duration_ms < HOUR_MS:
+        return "1m", MINUTE_MS
+    if interval in FINER_MS:
+        return FINER_NAME[interval], FINER_MS[interval]
+    return None
+
+
+def session_shape_ok(open_ms: int, close_ms: int, step: int, interval: str = "") -> bool:
+    """Own-interval open on the grid, close + 1 on the finer grid, finer <= duration < step."""
+    duration = close_ms - open_ms + 1
+    finer = session_finer(interval, duration)
+    if finer is None:
+        return False
+    return open_ms % step == 0 and (close_ms + 1) % finer[1] == 0 and finer[1] <= duration < step
+
+
 def parse_kline_rows(
-    payload: bytes, *, interval: str, allow_terminal_partial: bool = False
+    payload: bytes, *, interval: str, allow_terminal_partial: bool = False,
+    allow_partial_session: bool = False,
 ) -> list[RawKline]:
     """Strictly validate headerless Spot kline CSV; rows are returned in file order.
 
     ``allow_terminal_partial`` admits a shortened *last* row on the interval grid
-    (terminal_candle_policy_v1); every other row is validated exactly as in P2.
+    (terminal_candle_policy_v1). ``allow_partial_session`` admits a shortened row anywhere in the
+    file (partial_session_policy_v1) if it is on the grid; both still need reconciliation by the
+    caller, and every other row is validated exactly as in P2.
     """
     if interval not in INTERVAL_MS:
         raise ArchiveError(f"unsupported interval: {interval}")
@@ -200,8 +228,11 @@ def parse_kline_rows(
         close_ms, close_unit = normalize_close_timestamp(raw_close, interval=interval)
         partial = False
         if close_ms - open_ms + 1 != expected_step:
-            if not (allow_terminal_partial and number == len(table)
-                    and terminal_shape_ok(open_ms, close_ms, expected_step)):
+            session_ok = (allow_partial_session
+                          and session_shape_ok(open_ms, close_ms, expected_step, interval))
+            terminal_ok = (allow_terminal_partial and number == len(table)
+                           and terminal_shape_ok(open_ms, close_ms, expected_step))
+            if not (session_ok or terminal_ok):
                 raise ArchiveError(f"row {number}: candle duration does not match {interval}")
             partial = True
         if high < max(open_, close, low) or low > min(open_, close, high):
@@ -298,7 +329,7 @@ def canonical_rows(
             "source_file": source_file, "source_sha256": source_sha256,
             "source_ts_unit": r.unit, "parser_version": PARSER_VERSION,
             "quality_flags": "PARTIAL_TERMINAL_CANDLE" if r.partial else "",
-            "terminal_event_status": "",
+            "terminal_event_status": "", "reconciled_against": "",
         }
         for r in rows
     ]

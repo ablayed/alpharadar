@@ -1,0 +1,21 @@
+{
+  "changes_by_cause": {
+    "DISPLACED_BY_RECOVERED_SYMBOL": 2,
+    "RECOVERED_MONTH_IN_TRAILING_WINDOW": 10
+  },
+  "changes_by_type": {
+    "ELIGIBILITY_GAINED": 2,
+    "REASON_CHANGED": 6,
+    "TOP_150_ENTERED": 2,
+    "TOP_150_LEFT": 2
+  },
+  "changes_vs_v1": 12,
+  "extra_spell_bytes": {
+    "100": 0,
+    "150": 152762169,
+    "50": 0
+  },
+  "registry_version": "exclusions_v2",
+  "rows": 37074,
+  "version": "universe_membership_v2"
+}

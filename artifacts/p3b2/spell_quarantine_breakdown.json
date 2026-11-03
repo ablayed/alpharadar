@@ -1,0 +1,72 @@
+{
+  "by_category": {
+    "MID_SERIES_PARTIAL_SESSION": 1107,
+    "OTHER": 164,
+    "TERMINAL_SUB_HOUR": 2
+  },
+  "by_reason": {
+    "PARSE_ERROR": 1273
+  },
+  "by_year": {
+    "2017": {
+      "planned": 17,
+      "quarantined": 8,
+      "share": 0.4706
+    },
+    "2018": {
+      "planned": 166,
+      "quarantined": 29,
+      "share": 0.1747
+    },
+    "2019": {
+      "planned": 623,
+      "quarantined": 41,
+      "share": 0.0658
+    },
+    "2020": {
+      "planned": 1488,
+      "quarantined": 350,
+      "share": 0.2352
+    },
+    "2021": {
+      "planned": 1995,
+      "quarantined": 643,
+      "share": 0.3223
+    },
+    "2022": {
+      "planned": 2246,
+      "quarantined": 0,
+      "share": 0.0
+    },
+    "2023": {
+      "planned": 2376,
+      "quarantined": 202,
+      "share": 0.085
+    },
+    "2024": {
+      "planned": 2180,
+      "quarantined": 0,
+      "share": 0.0
+    },
+    "2025": {
+      "planned": 2263,
+      "quarantined": 0,
+      "share": 0.0
+    },
+    "2026": {
+      "planned": 1927,
+      "quarantined": 0,
+      "share": 0.0
+    }
+  },
+  "estimated_hours_absent": 926280,
+  "of_which_close_plus_1_off_minute_grid": 1115,
+  "of_which_close_plus_1_on_minute_grid": 1,
+  "of_which_zero_trades": 416,
+  "planned_spell_files": 15281,
+  "quarantined_spell_files": 1273,
+  "reading": "off-grid shortened candles mark exchange halts (zero-trade placeholders or candles closed a fraction of a second early before missing hours); the files stay quarantined under the unchanged rule and are not repaired",
+  "share": 0.0833,
+  "shortened_rows_in_quarantined_files": 1116,
+  "symbols_affected": 289
+}

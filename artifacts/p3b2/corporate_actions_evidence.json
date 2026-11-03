@@ -1,0 +1,29 @@
+[
+  {
+    "bytes": 0,
+    "kind": "OFFICIAL_BINANCE",
+    "needles_found": [],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": 202,
+    "subject": "VEN_TO_VET_2018",
+    "url": "https://www.binance.com/en-ZA/support/announcement/detail/360008162992"
+  },
+  {
+    "bytes": 0,
+    "kind": "OFFICIAL_BINANCE",
+    "needles_found": [],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": 202,
+    "subject": "NPXS_TO_PUNDIX_2021",
+    "url": "https://www.binance.com/en/support/announcement/detail/8bdcb060635b491d912247fb00603d4d"
+  },
+  {
+    "bytes": 0,
+    "kind": "OFFICIAL_BINANCE",
+    "needles_found": [],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": 202,
+    "subject": "BCC_FORK_2018",
+    "url": "https://www.binance.com/en/support/announcement/detail/360019875411"
+  }
+]

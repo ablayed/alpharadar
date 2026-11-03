@@ -1,0 +1,25 @@
+file,symbol,interval,period,category,final_archive_month,rows_in_file,shortened_rows,shortest_minutes,all_shortened_on_grid,needs_finer,fetch_reason,reconcilable_in_principle,note
+BCCUSDT-1d-2018-11.zip,BCCUSDT,1d,2018-11,OTHER,true,16,2,179.9859,false,,,false,final archive month: shortened rows outside the terminal sub-hour case; 2 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+BCCUSDT-1h-2018-11.zip,BCCUSDT,1h,2018-11,TERMINAL_SUB_HOUR,true,347,2,40.0000,false,,,false,final row of the final archive month is shorter than one hour; 1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+BNXUSDT-1d-2023-02.zip,BNXUSDT,1d,2023-02,MID_SERIES_PARTIAL_SESSION,false,23,1,180.0000,true,1h,,true,
+BTCSTUSDT-1d-2021-03.zip,BTCSTUSDT,1d,2021-03,MID_SERIES_PARTIAL_SESSION,false,28,1,420.0000,true,1h,,true,
+BTTUSDT-1d-2019-01.zip,BTTUSDT,1d,2019-01,NEGATIVE_VOLUME_DEFECT,false,1,0,,false,,,false,official file contains negative volume or trade count; never clamped
+BTTUSDT-1d-2019-02.zip,BTTUSDT,1d,2019-02,NEGATIVE_VOLUME_DEFECT,false,28,0,,false,,,false,official file contains negative volume or trade count; never clamped
+COCOSUSDT-1d-2021-01.zip,COCOSUSDT,1d,2021-01,MID_SERIES_PARTIAL_SESSION,false,28,1,120.0000,true,1h,,true,
+CVCUSDT-1d-2022-12.zip,CVCUSDT,1d,2022-12,MID_SERIES_PARTIAL_SESSION,false,9,1,180.0000,true,1h,,true,
+DREPUSDT-1d-2021-03.zip,DREPUSDT,1d,2021-03,MID_SERIES_PARTIAL_SESSION,false,29,1,240.0000,true,1h,,true,
+FTTUSDT-1d-2022-11.zip,FTTUSDT,1d,2022-11,MID_SERIES_PARTIAL_SESSION,false,15,1,270.0000,false,,,false,1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+KEYUSDT-1d-2023-02.zip,KEYUSDT,1d,2023-02,MID_SERIES_PARTIAL_SESSION,false,10,1,180.0000,true,1h,,true,
+KLAYUSDT-1d-2024-10.zip,KLAYUSDT,1d,2024-10,OTHER,true,30,1,180.0000,true,,,false,row 30: close precedes open
+LUNAUSDT-1d-2022-05.zip,LUNAUSDT,1d,2022-05,MID_SERIES_PARTIAL_SESSION,false,14,1,40.0000,true,1m,row 13: 1d candle of 40 min is shorter than the 1h grid,true,
+NPXSUSDT-1d-2021-04.zip,NPXSUSDT,1d,2021-04,OTHER,true,5,1,262.0871,false,,,false,final archive month: shortened rows outside the terminal sub-hour case; 1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+NPXSUSDT-1h-2021-04.zip,NPXSUSDT,1h,2021-04,TERMINAL_SUB_HOUR,true,101,1,22.0871,false,,,false,final row of the final archive month is shorter than one hour; 1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+QUICKUSDT-1d-2023-07.zip,QUICKUSDT,1d,2023-07,MID_SERIES_PARTIAL_SESSION,false,28,1,180.0000,true,1h,,true,
+SCRUSDT-1d-2024-10.zip,SCRUSDT,1d,2024-10,MID_SERIES_PARTIAL_SESSION,false,21,1,540.0000,true,1h,,true,
+STRAXUSDT-1d-2024-03.zip,STRAXUSDT,1d,2024-03,MID_SERIES_PARTIAL_SESSION,false,24,1,180.0000,true,1h,,true,
+SUNUSDT-1d-2021-06.zip,SUNUSDT,1d,2021-06,MID_SERIES_PARTIAL_SESSION,false,27,1,240.0000,true,1h,,true,
+USUALUSDT-1d-2024-12.zip,USUALUSDT,1d,2024-12,MID_SERIES_PARTIAL_SESSION,false,31,1,540.0000,true,1h,,true,
+VENUSDT-1d-2018-07.zip,VENUSDT,1d,2018-07,MID_SERIES_PARTIAL_SESSION,false,23,1,240.0167,false,,,false,1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+VENUSDT-1d-2018-10.zip,VENUSDT,1d,2018-10,OTHER,true,1,1,578.5774,false,,,false,final archive month: shortened rows outside the terminal sub-hour case; 1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+VENUSDT-1h-2018-10.zip,VENUSDT,1h,2018-10,TERMINAL_SUB_HOUR,true,1,1,38.5774,false,,,false,final row of the final archive month is shorter than one hour; 1 shortened row(s) not on the finer-interval grid (close+1 or open off-grid): cannot be reconciled
+VIDTUSDT-1d-2022-10.zip,VIDTUSDT,1d,2022-10,MID_SERIES_PARTIAL_SESSION,false,31,1,180.0000,true,1h,,true,

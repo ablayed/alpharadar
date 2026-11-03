@@ -1,0 +1,119 @@
+{
+  "branch": "phase/p3b2-hourly",
+  "byte_cap": 681574400,
+  "bytes_used": 520373723,
+  "corporate_actions": [
+    {
+      "event_id": "VEN_TO_VET_2018",
+      "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+      "type": "TOKEN_SWAP"
+    },
+    {
+      "event_id": "NPXS_TO_PUNDIX_2021",
+      "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+      "type": "TOKEN_SWAP"
+    },
+    {
+      "event_id": "BCC_FORK_2018",
+      "evidence_status": "URL_SUPPLIED_BY_REVIEWER",
+      "type": "FORK_DISTRIBUTION"
+    }
+  ],
+  "coverage_summary": {
+    "gap_runs": 2132,
+    "hours_expected": 10942467,
+    "hours_missing": 867278,
+    "hours_present": 10075189,
+    "windows": 658
+  },
+  "crash_windows": [
+    {
+      "hours_missing_inside": 0,
+      "hours_present": 341,
+      "month": "2022-11",
+      "status": "PRESENT",
+      "symbol": "FTTUSDT"
+    },
+    {
+      "hours_missing_inside": 437,
+      "hours_present": 307,
+      "month": "2022-05",
+      "status": "PRESENT",
+      "symbol": "LUNAUSDT"
+    }
+  ],
+  "crosscheck_mismatches": {
+    "days_compared": 418661,
+    "days_with_mismatch": 337,
+    "mismatch_counts_by_field": {
+      "close": 2,
+      "high": 7,
+      "low": 6,
+      "open": 104,
+      "quote_volume": 233,
+      "taker_buy_base": 202,
+      "taker_buy_quote": 202,
+      "trade_count": 233,
+      "volume": 233
+    }
+  },
+  "download_status": "PASSED_WITH_LIMITATIONS",
+  "files_planned": 15284,
+  "files_quarantined": {
+    "now_by_category": {
+      "MID_SERIES_PARTIAL_SESSION": 1109,
+      "NEGATIVE_VOLUME_DEFECT": 2,
+      "OTHER": 168,
+      "TERMINAL_SUB_HOUR": 3
+    },
+    "p3b1_list_by_category": {
+      "MID_SERIES_PARTIAL_SESSION": 15,
+      "NEGATIVE_VOLUME_DEFECT": 2,
+      "OTHER": 4,
+      "TERMINAL_SUB_HOUR": 3
+    },
+    "spell_files_now": 1273
+  },
+  "files_verified": 14011,
+  "head_sha": "f061930d8a1e0b246aa1fba9386a1df0da9f0d3f",
+  "incomplete_steps": [],
+  "known_failure_unchanged": true,
+  "limitations": [
+    "1273 of 15281 planned 1h spell files (8.3%, 289 symbols) stay quarantined, so those symbol-months are ABSENT from candles_1h_v2 (about 926280 hours). Share by year: 2017: 47%, 2018: 17%, 2019: 7%, 2020: 24%, 2021: 32%, 2023: 8%. Cause: exchange halt markers - a shortened candle whose close is off the minute grid (1115 of 1116 shortened rows; 416 carry zero trades), which partial_session_policy_v1 cannot reconcile and which are not repaired. Decision needed before P4 treats the hourly price source as continuous (see spell_quarantine_breakdown.json).",
+    "Historical coverage and temporal-integrity claims only: the data is NOT an unbiased backtest, and no predictive or economic claim is made.",
+    "Missing hours (halts, outages) are gaps, never filled; exposure through a halt is valued from real trades only.",
+    "Mid-series partial candles are reconciled against finer official bars; those that are off the finer grid, contain defects (negative volume, close before open) or lack finer bars stay quarantined and are not repaired.",
+    "Rows are UNSCREENED: no Shariah screening, applied forwards or backwards.",
+    "Corporate-action evidence pages are often WAF-blocked; unfetched ones are tagged URL_SUPPLIED_BY_REVIEWER."
+  ],
+  "objects_changed_since_inventory": 0,
+  "plan_reproduction": {
+    "committed_sha256": "6034a9dcf1b494ddd6d1f213efa45fbd991ac1721bfa3b94375db402075f37f3",
+    "match": true,
+    "recomputed_sha256": "6034a9dcf1b494ddd6d1f213efa45fbd991ac1721bfa3b94375db402075f37f3"
+  },
+  "preflight": {
+    "a_spell_files": 15281,
+    "b_reconciliation_1h_files": 3,
+    "c_reconciliation_1m_files": 1,
+    "fits": true,
+    "requests": 30570,
+    "total_bytes": 528347751
+  },
+  "quarantine_resolution": {
+    "RECOVERED": 13,
+    "STILL_QUARANTINED": 11
+  },
+  "reconciliation_status": "PASSED_WITH_LIMITATIONS",
+  "requests_made": 30471,
+  "status": "PASSED_WITH_LIMITATIONS",
+  "tests_after": {
+    "failed": 4,
+    "passed": 340
+  },
+  "tests_before": {
+    "failed": 4,
+    "passed": 315
+  },
+  "universe_v2_status": "PASSED"
+}

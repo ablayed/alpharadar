@@ -1,0 +1,17 @@
+{
+  "a_spell_bytes_exact": 519886611,
+  "a_spell_files": 15281,
+  "b_reconciliation_1h_bytes_exact": 71380,
+  "b_reconciliation_1h_files": 3,
+  "bytes_already_spent_in_block": 0,
+  "bytes_basis": "(a),(b): inventory ZIP + checksum sizes + 512 B/request; (c): 8 MiB upper bound per 1m month because 1m is not in the inventory",
+  "c_reconciliation_1m_bytes_upper_bound": 8389760,
+  "c_reconciliation_1m_files": 1,
+  "cap_bytes": 681574400,
+  "fits": true,
+  "headroom_to_preflight_limit": 100797849,
+  "minimum_duration_hours_at_5_rps": 1.7,
+  "preflight_limit_bytes": 629145600,
+  "requests": 30570,
+  "total_bytes": 528347751
+}

@@ -1,0 +1,6824 @@
+{
+  "by_window": [
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 514,
+      "hours_expected": 9710,
+      "hours_missing": 0,
+      "hours_present": 9710,
+      "last_month": "2026-10",
+      "symbol": "0GUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 276,
+      "hours_expected": 18756,
+      "hours_missing": 0,
+      "hours_present": 18756,
+      "last_month": "2026-01",
+      "symbol": "1000SATSUSDT"
+    },
+    {
+      "first_month": "2020-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 581,
+      "hours_expected": 29347,
+      "hours_missing": 3627,
+      "hours_present": 25720,
+      "last_month": "2024-04",
+      "symbol": "1INCHUSDT"
+    },
+    {
+      "first_month": "2024-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 370,
+      "hours_expected": 6182,
+      "hours_missing": 0,
+      "hours_present": 6182,
+      "last_month": "2025-05",
+      "symbol": "1MBABYDOGEUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 339,
+      "hours_expected": 52989,
+      "hours_missing": 4372,
+      "hours_present": 48617,
+      "last_month": "2026-10",
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 588,
+      "hours_expected": 4500,
+      "hours_missing": 0,
+      "hours_present": 4500,
+      "last_month": "2022-07",
+      "symbol": "ACAUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 744,
+      "hours_present": 7296,
+      "last_month": "2023-10",
+      "symbol": "ACAUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 414,
+      "hours_expected": 8370,
+      "hours_missing": 0,
+      "hours_present": 8370,
+      "last_month": "2024-11",
+      "symbol": "ACEUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "ACEUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 36528,
+      "hours_missing": 744,
+      "hours_present": 35784,
+      "last_month": "2026-04",
+      "symbol": "ACHUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 250,
+      "hours_expected": 12854,
+      "hours_missing": 0,
+      "hours_present": 12854,
+      "last_month": "2026-04",
+      "symbol": "ACTUSDT"
+    },
+    {
+      "first_month": "2018-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 388,
+      "hours_expected": 74876,
+      "hours_missing": 7330,
+      "hours_present": 67546,
+      "last_month": "2026-10",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "first_month": "2026-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 400,
+      "hours_expected": 2552,
+      "hours_missing": 0,
+      "hours_present": 2552,
+      "last_month": "2026-10",
+      "symbol": "AEROUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 298,
+      "hours_expected": 8462,
+      "hours_missing": 0,
+      "hours_present": 8462,
+      "last_month": "2025-02",
+      "symbol": "AEVOUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 741,
+      "hours_before_first_candle": 392,
+      "hours_expected": 11995,
+      "hours_missing": 744,
+      "hours_present": 11251,
+      "last_month": "2024-07",
+      "symbol": "AGIXUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 744,
+      "hours_present": 8760,
+      "last_month": "2023-12",
+      "symbol": "AGLDUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-04",
+      "symbol": "AGLDUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 7344,
+      "hours_missing": 750,
+      "hours_present": 6594,
+      "last_month": "2021-01",
+      "symbol": "AIONUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 82,
+      "hours_expected": 23294,
+      "hours_missing": 0,
+      "hours_present": 23294,
+      "last_month": "2026-08",
+      "symbol": "AIUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 229,
+      "hours_expected": 12875,
+      "hours_missing": 0,
+      "hours_present": 12875,
+      "last_month": "2026-06",
+      "symbol": "AIXBTUSDT"
+    },
+    {
+      "first_month": "2020-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 31,
+      "hours_expected": 5777,
+      "hours_missing": 2138,
+      "hours_present": 3639,
+      "last_month": "2021-06",
+      "symbol": "AKROUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 744,
+      "hours_present": 8016,
+      "last_month": "2023-12",
+      "symbol": "AKROUSDT"
+    },
+    {
+      "first_month": "2019-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 504,
+      "hours_expected": 64536,
+      "hours_missing": 5829,
+      "hours_present": 58707,
+      "last_month": "2026-10",
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 342,
+      "hours_expected": 19386,
+      "hours_missing": 2954,
+      "hours_present": 16432,
+      "last_month": "2023-05",
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "first_month": "2023-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-09",
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8088,
+      "hours_missing": 0,
+      "hours_present": 8088,
+      "last_month": "2026-01",
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 254,
+      "hours_expected": 8506,
+      "hours_missing": 0,
+      "hours_present": 8506,
+      "last_month": "2026-10",
+      "symbol": "ALLOUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 221,
+      "hours_expected": 26059,
+      "hours_missing": 4372,
+      "hours_present": 21687,
+      "last_month": "2023-09",
+      "symbol": "ALPHAUSDT"
+    },
+    {
+      "first_month": "2022-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 492,
+      "hours_expected": 12612,
+      "hours_missing": 744,
+      "hours_present": 11868,
+      "last_month": "2023-07",
+      "symbol": "ALPINEUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 0,
+      "hours_present": 9504,
+      "last_month": "2026-01",
+      "symbol": "ALPINEUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 586,
+      "hours_expected": 16214,
+      "hours_missing": 0,
+      "hours_present": 16214,
+      "last_month": "2025-11",
+      "symbol": "ALTUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7344,
+      "hours_missing": 0,
+      "hours_present": 7344,
+      "last_month": "2024-01",
+      "symbol": "AMBUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 117,
+      "hours_before_first_candle": 587,
+      "hours_expected": 8056,
+      "hours_missing": 0,
+      "hours_present": 8056,
+      "last_month": "2022-12",
+      "symbol": "ANCUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 543,
+      "hours_expected": 6009,
+      "hours_missing": 0,
+      "hours_present": 6009,
+      "last_month": "2025-09",
+      "symbol": "ANIMEUSDT"
+    },
+    {
+      "first_month": "2019-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 542,
+      "hours_expected": 44050,
+      "hours_missing": 5829,
+      "hours_present": 38221,
+      "last_month": "2024-07",
+      "symbol": "ANKRUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 672,
+      "hours_before_first_candle": 290,
+      "hours_expected": 4126,
+      "hours_missing": 745,
+      "hours_present": 3381,
+      "last_month": "2021-02",
+      "symbol": "ANTUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 0,
+      "hours_expected": 16056,
+      "hours_missing": 1490,
+      "hours_present": 14566,
+      "last_month": "2023-03",
+      "symbol": "ANTUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 398,
+      "hours_expected": 39082,
+      "hours_missing": 744,
+      "hours_present": 38338,
+      "last_month": "2026-08",
+      "symbol": "APEUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 12408,
+      "hours_missing": 744,
+      "hours_present": 11664,
+      "last_month": "2024-05",
+      "symbol": "API3USDT"
+    },
+    {
+      "first_month": "2024-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-06",
+      "symbol": "API3USDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 433,
+      "hours_expected": 35375,
+      "hours_missing": 744,
+      "hours_present": 34631,
+      "last_month": "2026-10",
+      "symbol": "APTUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 31440,
+      "hours_missing": 0,
+      "hours_present": 31440,
+      "last_month": "2026-10",
+      "symbol": "ARBUSDT"
+    },
+    {
+      "first_month": "2020-05",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 344,
+      "hours_expected": 4792,
+      "hours_missing": 4,
+      "hours_present": 4788,
+      "last_month": "2020-12",
+      "symbol": "ARDRUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 420,
+      "hours_expected": 25884,
+      "hours_missing": 0,
+      "hours_present": 25884,
+      "last_month": "2026-06",
+      "symbol": "ARKMUSDT"
+    },
+    {
+      "first_month": "2019-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 134,
+      "hours_expected": 20290,
+      "hours_missing": 5077,
+      "hours_present": 15213,
+      "last_month": "2022-02",
+      "symbol": "ARPAUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10968,
+      "hours_missing": 744,
+      "hours_present": 10224,
+      "last_month": "2023-12",
+      "symbol": "ARPAUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 324,
+      "hours_expected": 47916,
+      "hours_missing": 2234,
+      "hours_present": 45682,
+      "last_month": "2026-10",
+      "symbol": "ARUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2022-09",
+      "symbol": "ASRUSDT"
+    },
+    {
+      "first_month": "2024-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10224,
+      "hours_missing": 0,
+      "hours_present": 10224,
+      "last_month": "2025-11",
+      "symbol": "ASRUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 132,
+      "hours_expected": 9372,
+      "hours_missing": 0,
+      "hours_present": 9372,
+      "last_month": "2026-10",
+      "symbol": "ASTERUSDT"
+    },
+    {
+      "first_month": "2022-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 659,
+      "hours_expected": 24901,
+      "hours_missing": 744,
+      "hours_present": 24157,
+      "last_month": "2024-12",
+      "symbol": "ASTRUSDT"
+    },
+    {
+      "first_month": "2021-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 150,
+      "hours_expected": 17370,
+      "hours_missing": 2234,
+      "hours_present": 15136,
+      "last_month": "2023-05",
+      "symbol": "ATAUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-07",
+      "symbol": "ATAUSDT"
+    },
+    {
+      "first_month": "2020-12",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 702,
+      "hours_expected": 5130,
+      "hours_missing": 1393,
+      "hours_present": 3737,
+      "last_month": "2021-08",
+      "symbol": "ATMUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-10",
+      "symbol": "ATMUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 676,
+      "hours_expected": 65828,
+      "hours_missing": 6559,
+      "hours_present": 59269,
+      "last_month": "2026-10",
+      "symbol": "ATOMUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 21888,
+      "hours_missing": 744,
+      "hours_present": 21144,
+      "last_month": "2025-07",
+      "symbol": "AUCTIONUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 547,
+      "hours_expected": 24269,
+      "hours_missing": 4372,
+      "hours_present": 19897,
+      "last_month": "2023-07",
+      "symbol": "AUDIOUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 656,
+      "hours_expected": 6640,
+      "hours_missing": 0,
+      "hours_present": 6640,
+      "last_month": "2026-02",
+      "symbol": "AUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 5880,
+      "hours_missing": 0,
+      "hours_present": 5880,
+      "last_month": "2026-10",
+      "symbol": "AVAUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 510,
+      "hours_expected": 53538,
+      "hours_missing": 4372,
+      "hours_present": 49166,
+      "last_month": "2026-10",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 341,
+      "hours_expected": 7675,
+      "hours_missing": 0,
+      "hours_present": 7675,
+      "last_month": "2026-07",
+      "symbol": "AVNTUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 488,
+      "hours_expected": 5392,
+      "hours_missing": 0,
+      "hours_present": 5392,
+      "last_month": "2025-12",
+      "symbol": "AWEUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 11,
+      "hours_expected": 8077,
+      "hours_missing": 0,
+      "hours_present": 8077,
+      "last_month": "2025-01",
+      "symbol": "AXLUSDT"
+    },
+    {
+      "first_month": "2020-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 85,
+      "hours_expected": 32027,
+      "hours_missing": 4372,
+      "hours_present": 27655,
+      "last_month": "2024-06",
+      "symbol": "AXSUSDT"
+    },
+    {
+      "first_month": "2025-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10968,
+      "hours_missing": 0,
+      "hours_present": 10968,
+      "last_month": "2026-08",
+      "symbol": "AXSUSDT"
+    },
+    {
+      "first_month": "2023-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-02",
+      "symbol": "BADGERUSDT"
+    },
+    {
+      "first_month": "2021-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 708,
+      "hours_expected": 35820,
+      "hours_missing": 2234,
+      "hours_present": 33586,
+      "last_month": "2025-05",
+      "symbol": "BAKEUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 246,
+      "hours_expected": 7050,
+      "hours_missing": 2138,
+      "hours_present": 4912,
+      "last_month": "2021-05",
+      "symbol": "BALUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 645,
+      "hours_expected": 12531,
+      "hours_missing": 0,
+      "hours_present": 12531,
+      "last_month": "2026-08",
+      "symbol": "BANANAS31USDT"
+    },
+    {
+      "first_month": "2024-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 465,
+      "hours_expected": 9039,
+      "hours_missing": 0,
+      "hours_present": 9039,
+      "last_month": "2025-07",
+      "symbol": "BANANAUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 420,
+      "hours_expected": 17844,
+      "hours_missing": 4333,
+      "hours_present": 13511,
+      "last_month": "2021-09",
+      "symbol": "BANDUSDT"
+    },
+    {
+      "first_month": "2022-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9480,
+      "hours_missing": 744,
+      "hours_present": 8736,
+      "last_month": "2023-04",
+      "symbol": "BANDUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-10",
+      "symbol": "BANKUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 419,
+      "hours_expected": 7597,
+      "hours_missing": 0,
+      "hours_present": 7597,
+      "last_month": "2026-07",
+      "symbol": "BARDUSDT"
+    },
+    {
+      "first_month": "2019-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 82,
+      "hours_expected": 32102,
+      "hours_missing": 5821,
+      "hours_present": 26281,
+      "last_month": "2022-10",
+      "symbol": "BATUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13896,
+      "hours_missing": 0,
+      "hours_present": 13896,
+      "last_month": "2026-10",
+      "symbol": "BATUSDT"
+    },
+    {
+      "first_month": "2024-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 298,
+      "hours_expected": 15086,
+      "hours_missing": 0,
+      "hours_present": 15086,
+      "last_month": "2026-01",
+      "symbol": "BBUSDT"
+    },
+    {
+      "first_month": "2017-11",
+      "hours_after_last_candle": 720,
+      "hours_before_first_candle": 248,
+      "hours_expected": 8512,
+      "hours_missing": 2918,
+      "hours_present": 5594,
+      "last_month": "2018-11",
+      "symbol": "BCCUSDT"
+    },
+    {
+      "first_month": "2018-11",
+      "hours_after_last_candle": 70,
+      "hours_before_first_candle": 368,
+      "hours_expected": 9042,
+      "hours_missing": 748,
+      "hours_present": 8294,
+      "last_month": "2019-11",
+      "symbol": "BCHABCUSDT"
+    },
+    {
+      "first_month": "2018-11",
+      "hours_after_last_candle": 206,
+      "hours_before_first_candle": 368,
+      "hours_expected": 3770,
+      "hours_missing": 6,
+      "hours_present": 3764,
+      "last_month": "2019-04",
+      "symbol": "BCHSVUSDT"
+    },
+    {
+      "first_month": "2019-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 658,
+      "hours_expected": 60710,
+      "hours_missing": 5817,
+      "hours_present": 54893,
+      "last_month": "2026-10",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 492,
+      "hours_expected": 11964,
+      "hours_missing": 2194,
+      "hours_present": 9770,
+      "last_month": "2021-01",
+      "symbol": "BEAMUSDT"
+    },
+    {
+      "first_month": "2023-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 320,
+      "hours_expected": 15016,
+      "hours_missing": 0,
+      "hours_present": 15016,
+      "last_month": "2025-07",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 344,
+      "hours_expected": 6208,
+      "hours_missing": 2138,
+      "hours_present": 4070,
+      "last_month": "2021-05",
+      "symbol": "BELUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 24096,
+      "hours_missing": 1488,
+      "hours_present": 22608,
+      "last_month": "2024-07",
+      "symbol": "BELUSDT"
+    },
+    {
+      "first_month": "2025-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 133,
+      "hours_expected": 14435,
+      "hours_missing": 0,
+      "hours_present": 14435,
+      "last_month": "2026-09",
+      "symbol": "BERAUSDT"
+    },
+    {
+      "first_month": "2021-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 180,
+      "hours_expected": 6372,
+      "hours_missing": 744,
+      "hours_present": 5628,
+      "last_month": "2022-06",
+      "symbol": "BETAUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8064,
+      "hours_missing": 0,
+      "hours_present": 8064,
+      "last_month": "2024-10",
+      "symbol": "BETAUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 4344,
+      "hours_missing": 0,
+      "hours_present": 4344,
+      "last_month": "2022-06",
+      "symbol": "BICOUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "BICOUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 58,
+      "hours_expected": 15998,
+      "hours_missing": 0,
+      "hours_present": 15998,
+      "last_month": "2026-10",
+      "symbol": "BIOUSDT"
+    },
+    {
+      "first_month": "2023-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 561,
+      "hours_expected": 10431,
+      "hours_missing": 0,
+      "hours_present": 10431,
+      "last_month": "2025-01",
+      "symbol": "BLURUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-07",
+      "symbol": "BLURUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 246,
+      "hours_expected": 7770,
+      "hours_missing": 2138,
+      "hours_present": 5632,
+      "last_month": "2021-06",
+      "symbol": "BLZUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 20424,
+      "hours_missing": 1488,
+      "hours_present": 18936,
+      "last_month": "2024-02",
+      "symbol": "BLZUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 423,
+      "hours_expected": 4713,
+      "hours_missing": 0,
+      "hours_present": 4713,
+      "last_month": "2025-09",
+      "symbol": "BMTUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "BMTUSDT"
+    },
+    {
+      "first_month": "2017-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 123,
+      "hours_expected": 78765,
+      "hours_missing": 9490,
+      "hours_present": 69275,
+      "last_month": "2026-10",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 8760,
+      "hours_missing": 1423,
+      "hours_present": 7337,
+      "last_month": "2021-03",
+      "symbol": "BNTUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 744,
+      "hours_present": 8760,
+      "last_month": "2024-01",
+      "symbol": "BNTUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 333,
+      "hours_before_first_candle": 83,
+      "hours_expected": 29512,
+      "hours_missing": 1637,
+      "hours_present": 27875,
+      "last_month": "2025-03",
+      "symbol": "BNXUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 372,
+      "hours_expected": 23028,
+      "hours_missing": 0,
+      "hours_present": 23028,
+      "last_month": "2026-10",
+      "symbol": "BOMEUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2022-11",
+      "symbol": "BONDUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7344,
+      "hours_missing": 0,
+      "hours_present": 7344,
+      "last_month": "2024-01",
+      "symbol": "BONDUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 344,
+      "hours_expected": 25240,
+      "hours_missing": 0,
+      "hours_present": 25240,
+      "last_month": "2026-10",
+      "symbol": "BONKUSDT"
+    },
+    {
+      "first_month": "2025-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 12432,
+      "hours_missing": 0,
+      "hours_present": 12432,
+      "last_month": "2026-10",
+      "symbol": "BROCCOLI714USDT"
+    },
+    {
+      "first_month": "2021-01",
+      "hours_after_last_candle": 69,
+      "hours_before_first_candle": 294,
+      "hours_expected": 16413,
+      "hours_missing": 2979,
+      "hours_present": 13434,
+      "last_month": "2022-11",
+      "symbol": "BTCSTUSDT"
+    },
+    {
+      "first_month": "2017-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 388,
+      "hours_expected": 80708,
+      "hours_missing": 10210,
+      "hours_present": 70498,
+      "last_month": "2026-10",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 7344,
+      "hours_missing": 750,
+      "hours_present": 6594,
+      "last_month": "2021-01",
+      "symbol": "BTSUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 580,
+      "hours_expected": 6716,
+      "hours_missing": 0,
+      "hours_present": 6716,
+      "last_month": "2022-10",
+      "symbol": "BTTCUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8064,
+      "hours_missing": 0,
+      "hours_present": 8064,
+      "last_month": "2024-03",
+      "symbol": "BTTCUSDT"
+    },
+    {
+      "first_month": "2019-01",
+      "hours_after_last_candle": 356,
+      "hours_before_first_candle": 730,
+      "hours_expected": 25962,
+      "hours_missing": 5821,
+      "hours_present": 20141,
+      "last_month": "2022-01",
+      "symbol": "BTTUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 10176,
+      "hours_missing": 0,
+      "hours_present": 10176,
+      "last_month": "2023-02",
+      "symbol": "BURGERUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 727,
+      "hours_expected": 6569,
+      "hours_missing": 2138,
+      "hours_present": 4431,
+      "last_month": "2021-05",
+      "symbol": "BZRXUSDT"
+    },
+    {
+      "first_month": "2021-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 540,
+      "hours_expected": 23580,
+      "hours_missing": 2234,
+      "hours_present": 21346,
+      "last_month": "2024-03",
+      "symbol": "C98USDT"
+    },
+    {
+      "first_month": "2021-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 438,
+      "hours_expected": 49938,
+      "hours_missing": 2955,
+      "hours_present": 46983,
+      "last_month": "2026-10",
+      "symbol": "CAKEUSDT"
+    },
+    {
+      "first_month": "2021-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 672,
+      "hours_expected": 34392,
+      "hours_missing": 2955,
+      "hours_present": 31437,
+      "last_month": "2025-01",
+      "symbol": "CELOUSDT"
+    },
+    {
+      "first_month": "2019-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 580,
+      "hours_expected": 38900,
+      "hours_missing": 6559,
+      "hours_present": 32341,
+      "last_month": "2023-08",
+      "symbol": "CELRUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 132,
+      "hours_expected": 7884,
+      "hours_missing": 0,
+      "hours_present": 7884,
+      "last_month": "2025-09",
+      "symbol": "CETUSUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 373,
+      "hours_expected": 5507,
+      "hours_missing": 0,
+      "hours_present": 5507,
+      "last_month": "2026-10",
+      "symbol": "CFGUSDT"
+    },
+    {
+      "first_month": "2022-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 35064,
+      "hours_missing": 744,
+      "hours_present": 34320,
+      "last_month": "2026-06",
+      "symbol": "CFXUSDT"
+    },
+    {
+      "first_month": "2026-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 493,
+      "hours_expected": 4643,
+      "hours_missing": 0,
+      "hours_present": 4643,
+      "last_month": "2026-10",
+      "symbol": "CHIPUSDT"
+    },
+    {
+      "first_month": "2020-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 158,
+      "hours_expected": 26122,
+      "hours_missing": 4375,
+      "hours_present": 21747,
+      "last_month": "2023-04",
+      "symbol": "CHRUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 11736,
+      "hours_missing": 0,
+      "hours_present": 11736,
+      "last_month": "2024-10",
+      "symbol": "CHRUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 124,
+      "hours_expected": 62708,
+      "hours_missing": 5821,
+      "hours_present": 56887,
+      "last_month": "2026-10",
+      "symbol": "CHZUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 22632,
+      "hours_missing": 744,
+      "hours_present": 21888,
+      "last_month": "2025-02",
+      "symbol": "CKBUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 491,
+      "hours_expected": 12709,
+      "hours_missing": 2290,
+      "hours_present": 10419,
+      "last_month": "2021-01",
+      "symbol": "COCOSUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 1490,
+      "hours_present": 8014,
+      "last_month": "2022-05",
+      "symbol": "COCOSUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 64,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7232,
+      "hours_missing": 744,
+      "hours_present": 6488,
+      "last_month": "2023-05",
+      "symbol": "COCOSUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 582,
+      "hours_expected": 53466,
+      "hours_missing": 4375,
+      "hours_present": 49091,
+      "last_month": "2026-07",
+      "symbol": "COMPUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 229,
+      "hours_expected": 6323,
+      "hours_missing": 0,
+      "hours_present": 6323,
+      "last_month": "2025-09",
+      "symbol": "COOKIEUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 58,
+      "hours_expected": 13142,
+      "hours_missing": 2202,
+      "hours_present": 10940,
+      "last_month": "2021-01",
+      "symbol": "COSUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 1490,
+      "hours_present": 6550,
+      "last_month": "2022-03",
+      "symbol": "COSUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-07",
+      "symbol": "COSUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 285,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7731,
+      "hours_missing": 0,
+      "hours_present": 7731,
+      "last_month": "2026-06",
+      "symbol": "COSUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 614,
+      "hours_expected": 25690,
+      "hours_missing": 4377,
+      "hours_present": 21313,
+      "last_month": "2023-01",
+      "symbol": "COTIUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13200,
+      "hours_missing": 0,
+      "hours_present": 13200,
+      "last_month": "2024-12",
+      "symbol": "COTIUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "COTIUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 258,
+      "hours_expected": 3414,
+      "hours_missing": 0,
+      "hours_present": 3414,
+      "last_month": "2026-10",
+      "symbol": "CRCLBUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 340,
+      "hours_expected": 54452,
+      "hours_missing": 4372,
+      "hours_present": 50080,
+      "last_month": "2026-10",
+      "symbol": "CRVUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 632,
+      "hours_expected": 9592,
+      "hours_missing": 2884,
+      "hours_present": 6708,
+      "last_month": "2021-11",
+      "symbol": "CTKUSDT"
+    },
+    {
+      "first_month": "2020-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 530,
+      "hours_expected": 17710,
+      "hours_missing": 3633,
+      "hours_present": 14077,
+      "last_month": "2022-04",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 14616,
+      "hours_missing": 744,
+      "hours_present": 13872,
+      "last_month": "2024-05",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "first_month": "2019-11",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 518,
+      "hours_expected": 8986,
+      "hours_missing": 1448,
+      "hours_present": 7538,
+      "last_month": "2020-12",
+      "symbol": "CTXCUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 1490,
+      "hours_present": 6550,
+      "last_month": "2022-03",
+      "symbol": "CTXCUSDT"
+    },
+    {
+      "first_month": "2022-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 744,
+      "hours_present": 8016,
+      "last_month": "2023-04",
+      "symbol": "CTXCUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-07",
+      "symbol": "CUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 628,
+      "hours_expected": 15452,
+      "hours_missing": 3587,
+      "hours_present": 11865,
+      "last_month": "2021-05",
+      "symbol": "CVCUSDT"
+    },
+    {
+      "first_month": "2024-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2025-10",
+      "symbol": "CVXUSDT"
+    },
+    {
+      "first_month": "2023-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 348,
+      "hours_expected": 7692,
+      "hours_missing": 0,
+      "hours_present": 7692,
+      "last_month": "2024-06",
+      "symbol": "CYBERUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-11",
+      "symbol": "CYBERUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 80,
+      "hours_expected": 10888,
+      "hours_missing": 744,
+      "hours_present": 10144,
+      "last_month": "2023-01",
+      "symbol": "DARUSDT"
+    },
+    {
+      "first_month": "2019-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 652,
+      "hours_expected": 39548,
+      "hours_missing": 6559,
+      "hours_present": 32989,
+      "last_month": "2023-09",
+      "symbol": "DASHUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 14640,
+      "hours_missing": 0,
+      "hours_present": 14640,
+      "last_month": "2026-10",
+      "symbol": "DASHUSDT"
+    },
+    {
+      "first_month": "2020-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 157,
+      "hours_expected": 13739,
+      "hours_missing": 2889,
+      "hours_present": 10850,
+      "last_month": "2021-10",
+      "symbol": "DATAUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 672,
+      "hours_before_first_candle": 701,
+      "hours_expected": 4459,
+      "hours_missing": 745,
+      "hours_present": 3714,
+      "last_month": "2021-02",
+      "symbol": "DCRUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-02",
+      "symbol": "DCRUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 227,
+      "hours_expected": 6373,
+      "hours_missing": 1466,
+      "hours_present": 4907,
+      "last_month": "2021-11",
+      "symbol": "DEGOUSDT"
+    },
+    {
+      "first_month": "2022-05",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2023-03",
+      "symbol": "DEGOUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 69,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10155,
+      "hours_missing": 0,
+      "hours_present": 10155,
+      "last_month": "2026-04",
+      "symbol": "DEGOUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 628,
+      "hours_expected": 26420,
+      "hours_missing": 5077,
+      "hours_present": 21343,
+      "last_month": "2022-08",
+      "symbol": "DENTUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10968,
+      "hours_missing": 0,
+      "hours_present": 10968,
+      "last_month": "2026-10",
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-06",
+      "symbol": "DFUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 468,
+      "hours_expected": 9036,
+      "hours_missing": 2138,
+      "hours_present": 6898,
+      "last_month": "2021-08",
+      "symbol": "DGBUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 85,
+      "hours_expected": 6467,
+      "hours_missing": 2138,
+      "hours_present": 4329,
+      "last_month": "2021-05",
+      "symbol": "DIAUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8088,
+      "hours_missing": 0,
+      "hours_present": 8088,
+      "last_month": "2025-01",
+      "symbol": "DIAUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 628,
+      "hours_expected": 18380,
+      "hours_missing": 4333,
+      "hours_present": 14047,
+      "last_month": "2021-09",
+      "symbol": "DOCKUSDT"
+    },
+    {
+      "first_month": "2021-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 442,
+      "hours_expected": 8318,
+      "hours_missing": 2211,
+      "hours_present": 6107,
+      "last_month": "2022-01",
+      "symbol": "DODOUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-11",
+      "symbol": "DODOUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-10",
+      "symbol": "DODOUSDT"
+    },
+    {
+      "first_month": "2019-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 108,
+      "hours_expected": 64212,
+      "hours_missing": 5829,
+      "hours_present": 58383,
+      "last_month": "2026-10",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "first_month": "2024-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 612,
+      "hours_expected": 7404,
+      "hours_missing": 0,
+      "hours_present": 7404,
+      "last_month": "2025-06",
+      "symbol": "DOGSUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-08",
+      "symbol": "DOGSUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 640,
+      "hours_expected": 5912,
+      "hours_missing": 0,
+      "hours_present": 5912,
+      "last_month": "2026-04",
+      "symbol": "DOLOUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 431,
+      "hours_expected": 54361,
+      "hours_missing": 4372,
+      "hours_present": 49989,
+      "last_month": "2026-10",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "first_month": "2020-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 374,
+      "hours_expected": 9154,
+      "hours_missing": 2190,
+      "hours_present": 6964,
+      "last_month": "2021-01",
+      "symbol": "DREPUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 285,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6987,
+      "hours_missing": 0,
+      "hours_present": 6987,
+      "last_month": "2026-06",
+      "symbol": "DUSDT"
+    },
+    {
+      "first_month": "2019-07",
+      "hours_after_last_candle": 672,
+      "hours_before_first_candle": 514,
+      "hours_expected": 13430,
+      "hours_missing": 2202,
+      "hours_present": 11228,
+      "last_month": "2021-02",
+      "symbol": "DUSKUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 18984,
+      "hours_missing": 2234,
+      "hours_present": 16750,
+      "last_month": "2023-06",
+      "symbol": "DUSKUSDT"
+    },
+    {
+      "first_month": "2025-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9480,
+      "hours_missing": 0,
+      "hours_present": 9480,
+      "last_month": "2026-06",
+      "symbol": "DUSKUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 194,
+      "hours_expected": 44350,
+      "hours_missing": 1490,
+      "hours_present": 42860,
+      "last_month": "2026-09",
+      "symbol": "DYDXUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 137,
+      "hours_expected": 8647,
+      "hours_missing": 0,
+      "hours_present": 8647,
+      "last_month": "2025-01",
+      "symbol": "DYMUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-08",
+      "symbol": "DYMUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-10",
+      "symbol": "EDENUSDT"
+    },
+    {
+      "first_month": "2023-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 660,
+      "hours_expected": 5940,
+      "hours_missing": 0,
+      "hours_present": 5940,
+      "last_month": "2023-12",
+      "symbol": "EDUUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 12432,
+      "hours_missing": 0,
+      "hours_present": 12432,
+      "last_month": "2026-07",
+      "symbol": "EDUUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 51,
+      "hours_expected": 39357,
+      "hours_missing": 4372,
+      "hours_present": 34985,
+      "last_month": "2025-02",
+      "symbol": "EGLDUSDT"
+    },
+    {
+      "first_month": "2024-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 5,
+      "hours_expected": 18259,
+      "hours_missing": 0,
+      "hours_present": 18259,
+      "last_month": "2026-10",
+      "symbol": "EIGENUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-11",
+      "symbol": "ELFUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 32,
+      "hours_expected": 22624,
+      "hours_missing": 0,
+      "hours_present": 22624,
+      "last_month": "2026-10",
+      "symbol": "ENAUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 412,
+      "hours_expected": 35372,
+      "hours_missing": 6559,
+      "hours_present": 28813,
+      "last_month": "2023-04",
+      "symbol": "ENJUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-07",
+      "symbol": "ENJUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 321,
+      "hours_expected": 6231,
+      "hours_missing": 0,
+      "hours_present": 6231,
+      "last_month": "2026-06",
+      "symbol": "ENSOUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 223,
+      "hours_expected": 39929,
+      "hours_missing": 1488,
+      "hours_present": 38441,
+      "last_month": "2026-05",
+      "symbol": "ENSUSDT"
+    },
+    {
+      "first_month": "2018-05",
+      "hours_after_last_candle": 141,
+      "hours_before_first_candle": 653,
+      "hours_expected": 61318,
+      "hours_missing": 7330,
+      "hours_present": 53988,
+      "last_month": "2025-05",
+      "symbol": "EOSUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 93,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8667,
+      "hours_missing": 0,
+      "hours_present": 8667,
+      "last_month": "2026-10",
+      "symbol": "EPICUSDT"
+    },
+    {
+      "first_month": "2021-04",
+      "hours_after_last_candle": 548,
+      "hours_before_first_candle": 720,
+      "hours_expected": 8956,
+      "hours_missing": 1490,
+      "hours_present": 7466,
+      "last_month": "2022-05",
+      "symbol": "EPSUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 5880,
+      "hours_missing": 0,
+      "hours_present": 5880,
+      "last_month": "2026-10",
+      "symbol": "ERAUSDT"
+    },
+    {
+      "first_month": "2019-07",
+      "hours_after_last_candle": 21,
+      "hours_before_first_candle": 80,
+      "hours_expected": 10171,
+      "hours_missing": 1457,
+      "hours_present": 8714,
+      "last_month": "2020-08",
+      "symbol": "ERDUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8088,
+      "hours_missing": 0,
+      "hours_present": 8088,
+      "last_month": "2023-01",
+      "symbol": "ERNUSDT"
+    },
+    {
+      "first_month": "2026-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 277,
+      "hours_expected": 6275,
+      "hours_missing": 0,
+      "hours_present": 6275,
+      "last_month": "2026-10",
+      "symbol": "ESPUSDT"
+    },
+    {
+      "first_month": "2018-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 266,
+      "hours_expected": 73534,
+      "hours_missing": 7320,
+      "hours_present": 66214,
+      "last_month": "2026-10",
+      "symbol": "ETCUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 420,
+      "hours_expected": 22980,
+      "hours_missing": 0,
+      "hours_present": 22980,
+      "last_month": "2026-10",
+      "symbol": "ETHFIUSDT"
+    },
+    {
+      "first_month": "2017-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 388,
+      "hours_expected": 80708,
+      "hours_missing": 10210,
+      "hours_present": 70498,
+      "last_month": "2026-10",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 302,
+      "hours_expected": 9202,
+      "hours_missing": 0,
+      "hours_present": 9202,
+      "last_month": "2026-10",
+      "symbol": "EULUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-07",
+      "symbol": "FARMUSDT"
+    },
+    {
+      "first_month": "2019-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 658,
+      "hours_expected": 67262,
+      "hours_missing": 6565,
+      "hours_present": 60697,
+      "last_month": "2026-10",
+      "symbol": "FETUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 685,
+      "hours_expected": 9539,
+      "hours_missing": 0,
+      "hours_present": 9539,
+      "last_month": "2026-10",
+      "symbol": "FFUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-12",
+      "symbol": "FIDAUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2025-02",
+      "symbol": "FIDAUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 353,
+      "hours_expected": 52975,
+      "hours_missing": 4372,
+      "hours_present": 48603,
+      "last_month": "2026-10",
+      "symbol": "FILUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2022-10",
+      "symbol": "FIROUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 655,
+      "hours_expected": 8825,
+      "hours_missing": 2884,
+      "hours_present": 5941,
+      "last_month": "2021-09",
+      "symbol": "FLMUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9480,
+      "hours_missing": 744,
+      "hours_present": 8736,
+      "last_month": "2022-11",
+      "symbol": "FLMUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-12",
+      "symbol": "FLMUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 114,
+      "hours_expected": 29862,
+      "hours_missing": 0,
+      "hours_present": 29862,
+      "last_month": "2026-09",
+      "symbol": "FLOKIUSDT"
+    },
+    {
+      "first_month": "2021-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 709,
+      "hours_expected": 24875,
+      "hours_missing": 2234,
+      "hours_present": 22641,
+      "last_month": "2024-05",
+      "symbol": "FLOWUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-06",
+      "symbol": "FLOWUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2022-11",
+      "symbol": "FLUXUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 440,
+      "hours_expected": 9784,
+      "hours_missing": 0,
+      "hours_present": 9784,
+      "last_month": "2026-04",
+      "symbol": "FORMUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 117,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13755,
+      "hours_missing": 744,
+      "hours_present": 13011,
+      "last_month": "2024-08",
+      "symbol": "FRONTUSDT"
+    },
+    {
+      "first_month": "2019-06",
+      "hours_after_last_candle": 453,
+      "hours_before_first_candle": 244,
+      "hours_expected": 49031,
+      "hours_missing": 5829,
+      "hours_present": 43202,
+      "last_month": "2025-01",
+      "symbol": "FTMUSDT"
+    },
+    {
+      "first_month": "2019-12",
+      "hours_after_last_candle": 379,
+      "hours_before_first_candle": 459,
+      "hours_expected": 25466,
+      "hours_missing": 5073,
+      "hours_present": 20393,
+      "last_month": "2022-11",
+      "symbol": "FTTUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 512,
+      "hours_expected": 14824,
+      "hours_missing": 0,
+      "hours_present": 14824,
+      "last_month": "2025-05",
+      "symbol": "FTTUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 628,
+      "hours_expected": 10364,
+      "hours_missing": 1449,
+      "hours_present": 8915,
+      "last_month": "2020-10",
+      "symbol": "FUNUSDT"
+    },
+    {
+      "first_month": "2021-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 672,
+      "hours_expected": 8088,
+      "hours_missing": 2211,
+      "hours_present": 5877,
+      "last_month": "2022-01",
+      "symbol": "FUNUSDT"
+    },
+    {
+      "first_month": "2024-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10224,
+      "hours_missing": 0,
+      "hours_present": 10224,
+      "last_month": "2025-10",
+      "symbol": "FUNUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 21168,
+      "hours_missing": 744,
+      "hours_present": 20424,
+      "last_month": "2024-05",
+      "symbol": "FXSUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 294,
+      "hours_expected": 44994,
+      "hours_missing": 1490,
+      "hours_present": 43504,
+      "last_month": "2026-10",
+      "symbol": "GALAUSDT"
+    },
+    {
+      "first_month": "2022-05",
+      "hours_after_last_candle": 405,
+      "hours_before_first_candle": 108,
+      "hours_expected": 19239,
+      "hours_missing": 744,
+      "hours_present": 18495,
+      "last_month": "2024-07",
+      "symbol": "GALUSDT"
+    },
+    {
+      "first_month": "2023-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 0,
+      "hours_present": 9504,
+      "last_month": "2024-04",
+      "symbol": "GASUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-11",
+      "symbol": "GFTUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 582,
+      "hours_expected": 8922,
+      "hours_missing": 0,
+      "hours_present": 8922,
+      "last_month": "2026-10",
+      "symbol": "GIGGLEUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 256,
+      "hours_expected": 7760,
+      "hours_missing": 0,
+      "hours_present": 7760,
+      "last_month": "2022-11",
+      "symbol": "GLMRUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7344,
+      "hours_missing": 0,
+      "hours_present": 7344,
+      "last_month": "2024-01",
+      "symbol": "GLMRUSDT"
+    },
+    {
+      "first_month": "2023-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8064,
+      "hours_missing": 0,
+      "hours_present": 8064,
+      "last_month": "2024-08",
+      "symbol": "GLMUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 204,
+      "hours_expected": 29772,
+      "hours_missing": 744,
+      "hours_present": 29028,
+      "last_month": "2025-07",
+      "symbol": "GMTUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 106,
+      "hours_expected": 11606,
+      "hours_missing": 744,
+      "hours_present": 10862,
+      "last_month": "2024-01",
+      "symbol": "GMXUSDT"
+    },
+    {
+      "first_month": "2025-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 11712,
+      "hours_missing": 0,
+      "hours_present": 11712,
+      "last_month": "2026-10",
+      "symbol": "GPSUSDT"
+    },
+    {
+      "first_month": "2026-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 32,
+      "hours_expected": 2920,
+      "hours_missing": 0,
+      "hours_present": 2920,
+      "last_month": "2026-10",
+      "symbol": "GRAMUSDT"
+    },
+    {
+      "first_month": "2020-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 40896,
+      "hours_missing": 3627,
+      "hours_present": 37269,
+      "last_month": "2025-08",
+      "symbol": "GRTUSDT"
+    },
+    {
+      "first_month": "2021-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 226,
+      "hours_expected": 18014,
+      "hours_missing": 2234,
+      "hours_present": 15780,
+      "last_month": "2023-06",
+      "symbol": "GTCUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 5880,
+      "hours_missing": 0,
+      "hours_present": 5880,
+      "last_month": "2026-10",
+      "symbol": "GTCUSDT"
+    },
+    {
+      "first_month": "2019-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 11,
+      "hours_expected": 19741,
+      "hours_missing": 4341,
+      "hours_present": 15400,
+      "last_month": "2021-09",
+      "symbol": "GTOUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 733,
+      "hours_expected": 10955,
+      "hours_missing": 0,
+      "hours_present": 10955,
+      "last_month": "2026-06",
+      "symbol": "GUNUSDT"
+    },
+    {
+      "first_month": "2020-05",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 302,
+      "hours_expected": 4834,
+      "hours_missing": 4,
+      "hours_present": 4830,
+      "last_month": "2020-12",
+      "symbol": "GXSUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 140,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8620,
+      "hours_missing": 1490,
+      "hours_present": 7130,
+      "last_month": "2022-04",
+      "symbol": "GXSUSDT"
+    },
+    {
+      "first_month": "2020-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 126,
+      "hours_expected": 7890,
+      "hours_missing": 2884,
+      "hours_present": 5006,
+      "last_month": "2021-09",
+      "symbol": "HARDUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-12",
+      "symbol": "HARDUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 676,
+      "hours_expected": 62156,
+      "hours_missing": 5821,
+      "hours_present": 56335,
+      "last_month": "2026-10",
+      "symbol": "HBARUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 492,
+      "hours_before_first_candle": 588,
+      "hours_expected": 9888,
+      "hours_missing": 1449,
+      "hours_present": 8439,
+      "last_month": "2020-11",
+      "symbol": "HCUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-10",
+      "symbol": "HEIUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 540,
+      "hours_expected": 9684,
+      "hours_missing": 0,
+      "hours_present": 9684,
+      "last_month": "2026-10",
+      "symbol": "HEMIUSDT"
+    },
+    {
+      "first_month": "2022-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 157,
+      "hours_expected": 11507,
+      "hours_missing": 744,
+      "hours_present": 10763,
+      "last_month": "2024-02",
+      "symbol": "HFTUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9456,
+      "hours_missing": 744,
+      "hours_present": 8712,
+      "last_month": "2024-02",
+      "symbol": "HIFIUSDT"
+    },
+    {
+      "first_month": "2022-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 21216,
+      "hours_missing": 744,
+      "hours_present": 20472,
+      "last_month": "2024-11",
+      "symbol": "HIGHUSDT"
+    },
+    {
+      "first_month": "2020-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 629,
+      "hours_expected": 6715,
+      "hours_missing": 748,
+      "hours_present": 5967,
+      "last_month": "2021-01",
+      "symbol": "HIVEUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-04",
+      "symbol": "HIVEUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-10",
+      "symbol": "HMSTRUSDT"
+    },
+    {
+      "first_month": "2021-01",
+      "hours_after_last_candle": 429,
+      "hours_before_first_candle": 0,
+      "hours_expected": 15627,
+      "hours_missing": 2883,
+      "hours_present": 12744,
+      "last_month": "2022-10",
+      "symbol": "HNTUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-09",
+      "symbol": "HOLOUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-10",
+      "symbol": "HOMEUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 14,
+      "hours_expected": 12394,
+      "hours_missing": 744,
+      "hours_present": 11650,
+      "last_month": "2024-04",
+      "symbol": "HOOKUSDT"
+    },
+    {
+      "first_month": "2019-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 418,
+      "hours_expected": 36782,
+      "hours_missing": 6565,
+      "hours_present": 30217,
+      "last_month": "2023-04",
+      "symbol": "HOTUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 613,
+      "hours_expected": 10355,
+      "hours_missing": 0,
+      "hours_present": 10355,
+      "last_month": "2026-07",
+      "symbol": "HUMAUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 517,
+      "hours_expected": 5339,
+      "hours_missing": 0,
+      "hours_present": 5339,
+      "last_month": "2025-11",
+      "symbol": "HYPERUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 241,
+      "hours_expected": 47999,
+      "hours_missing": 2234,
+      "hours_present": 45765,
+      "last_month": "2026-10",
+      "symbol": "ICPUSDT"
+    },
+    {
+      "first_month": "2018-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 296,
+      "hours_expected": 34024,
+      "hours_missing": 6576,
+      "hours_present": 27448,
+      "last_month": "2022-04",
+      "symbol": "ICXUSDT"
+    },
+    {
+      "first_month": "2022-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-07",
+      "symbol": "ICXUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 200,
+      "hours_expected": 6352,
+      "hours_missing": 746,
+      "hours_present": 5606,
+      "last_month": "2022-05",
+      "symbol": "IDEXUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 744,
+      "hours_present": 7296,
+      "last_month": "2023-08",
+      "symbol": "IDEXUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 10968,
+      "hours_missing": 0,
+      "hours_present": 10968,
+      "last_month": "2024-06",
+      "symbol": "IDUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-09",
+      "symbol": "IDUSDT"
+    },
+    {
+      "first_month": "2023-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-02",
+      "symbol": "ILVUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 226,
+      "hours_expected": 34838,
+      "hours_missing": 744,
+      "hours_present": 34094,
+      "last_month": "2025-12",
+      "symbol": "IMXUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 563,
+      "hours_expected": 7453,
+      "hours_missing": 0,
+      "hours_present": 7453,
+      "last_month": "2026-02",
+      "symbol": "INITUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 484,
+      "hours_expected": 5348,
+      "hours_missing": 2138,
+      "hours_present": 3210,
+      "last_month": "2021-05",
+      "symbol": "INJUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 42360,
+      "hours_missing": 744,
+      "hours_present": 41616,
+      "last_month": "2026-10",
+      "symbol": "INJUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 541,
+      "hours_expected": 3131,
+      "hours_missing": 0,
+      "hours_present": 3131,
+      "last_month": "2026-10",
+      "symbol": "INTCBUSDT"
+    },
+    {
+      "first_month": "2019-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 508,
+      "hours_expected": 30212,
+      "hours_missing": 5815,
+      "hours_present": 24397,
+      "last_month": "2022-08",
+      "symbol": "IOSTUSDT"
+    },
+    {
+      "first_month": "2018-05",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 729,
+      "hours_expected": 41631,
+      "hours_missing": 6586,
+      "hours_present": 35045,
+      "last_month": "2023-03",
+      "symbol": "IOTAUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 21960,
+      "hours_missing": 0,
+      "hours_present": 21960,
+      "last_month": "2025-10",
+      "symbol": "IOTAUSDT"
+    },
+    {
+      "first_month": "2019-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 315,
+      "hours_expected": 38397,
+      "hours_missing": 5819,
+      "hours_present": 32578,
+      "last_month": "2024-03",
+      "symbol": "IOTXUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 252,
+      "hours_expected": 20196,
+      "hours_missing": 0,
+      "hours_present": 20196,
+      "last_month": "2026-09",
+      "symbol": "IOUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 516,
+      "hours_expected": 38892,
+      "hours_missing": 1488,
+      "hours_present": 37404,
+      "last_month": "2026-04",
+      "symbol": "JASMYUSDT"
+    },
+    {
+      "first_month": "2022-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 11688,
+      "hours_missing": 744,
+      "hours_present": 10944,
+      "last_month": "2023-12",
+      "symbol": "JOEUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 246,
+      "hours_expected": 21690,
+      "hours_missing": 3628,
+      "hours_present": 18062,
+      "last_month": "2023-01",
+      "symbol": "JSTUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13176,
+      "hours_missing": 0,
+      "hours_present": 13176,
+      "last_month": "2026-10",
+      "symbol": "JSTUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 160,
+      "hours_expected": 25424,
+      "hours_missing": 0,
+      "hours_present": 25424,
+      "last_month": "2026-10",
+      "symbol": "JTOUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 736,
+      "hours_expected": 24104,
+      "hours_missing": 0,
+      "hours_present": 24104,
+      "last_month": "2026-10",
+      "symbol": "JUPUSDT"
+    },
+    {
+      "first_month": "2024-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 728,
+      "hours_expected": 8032,
+      "hours_missing": 0,
+      "hours_present": 8032,
+      "last_month": "2025-09",
+      "symbol": "KAIAUSDT"
+    },
+    {
+      "first_month": "2025-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 469,
+      "hours_expected": 14843,
+      "hours_missing": 0,
+      "hours_present": 14843,
+      "last_month": "2026-10",
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "first_month": "2019-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 578,
+      "hours_expected": 40342,
+      "hours_missing": 5821,
+      "hours_present": 34521,
+      "last_month": "2024-05",
+      "symbol": "KAVAUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 251,
+      "hours_expected": 6349,
+      "hours_missing": 0,
+      "hours_present": 6349,
+      "last_month": "2022-11",
+      "symbol": "KDAUSDT"
+    },
+    {
+      "first_month": "2021-06",
+      "hours_after_last_candle": 308,
+      "hours_before_first_candle": 390,
+      "hours_expected": 5854,
+      "hours_missing": 1490,
+      "hours_present": 4364,
+      "last_month": "2022-02",
+      "symbol": "KEEPUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 324,
+      "hours_expected": 7692,
+      "hours_missing": 0,
+      "hours_present": 7692,
+      "last_month": "2026-02",
+      "symbol": "KERNELUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 628,
+      "hours_expected": 16172,
+      "hours_missing": 3587,
+      "hours_present": 12585,
+      "last_month": "2021-06",
+      "symbol": "KEYUSDT"
+    },
+    {
+      "first_month": "2022-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 1197,
+      "hours_present": 6819,
+      "last_month": "2023-09",
+      "symbol": "KEYUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 61,
+      "hours_expected": 8699,
+      "hours_missing": 0,
+      "hours_present": 8699,
+      "last_month": "2026-10",
+      "symbol": "KITEUSDT"
+    },
+    {
+      "first_month": "2021-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 560,
+      "hours_expected": 19168,
+      "hours_missing": 2234,
+      "hours_present": 16934,
+      "last_month": "2023-08",
+      "symbol": "KLAYUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 135,
+      "hours_expected": 7905,
+      "hours_missing": 0,
+      "hours_present": 7905,
+      "last_month": "2026-03",
+      "symbol": "KMNOUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 272,
+      "hours_expected": 23128,
+      "hours_missing": 3631,
+      "hours_present": 19497,
+      "last_month": "2023-01",
+      "symbol": "KNCUSDT"
+    },
+    {
+      "first_month": "2026-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 517,
+      "hours_expected": 2435,
+      "hours_missing": 0,
+      "hours_present": 2435,
+      "last_month": "2026-10",
+      "symbol": "KORUBUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 274,
+      "hours_expected": 5534,
+      "hours_missing": 744,
+      "hours_present": 4790,
+      "last_month": "2022-06",
+      "symbol": "KP3RUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 83,
+      "hours_expected": 21109,
+      "hours_missing": 3628,
+      "hours_present": 17481,
+      "last_month": "2023-01",
+      "symbol": "KSMUSDT"
+    },
+    {
+      "first_month": "2025-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 254,
+      "hours_expected": 13594,
+      "hours_missing": 0,
+      "hours_present": 13594,
+      "last_month": "2026-08",
+      "symbol": "LAYERUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10176,
+      "hours_missing": 0,
+      "hours_present": 10176,
+      "last_month": "2023-03",
+      "symbol": "LAZIOUSDT"
+    },
+    {
+      "first_month": "2022-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 203,
+      "hours_expected": 39277,
+      "hours_missing": 744,
+      "hours_present": 38533,
+      "last_month": "2026-10",
+      "symbol": "LDOUSDT"
+    },
+    {
+      "first_month": "2020-05",
+      "hours_after_last_candle": 477,
+      "hours_before_first_candle": 344,
+      "hours_expected": 3595,
+      "hours_missing": 3,
+      "hours_present": 3592,
+      "last_month": "2020-10",
+      "symbol": "LENDUSDT"
+    },
+    {
+      "first_month": "2022-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 292,
+      "hours_expected": 18740,
+      "hours_missing": 744,
+      "hours_present": 17996,
+      "last_month": "2024-08",
+      "symbol": "LEVERUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 420,
+      "hours_expected": 25188,
+      "hours_missing": 2954,
+      "hours_present": 22234,
+      "last_month": "2024-01",
+      "symbol": "LINAUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 232,
+      "hours_expected": 7040,
+      "hours_missing": 0,
+      "hours_present": 7040,
+      "last_month": "2026-06",
+      "symbol": "LINEAUSDT"
+    },
+    {
+      "first_month": "2019-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 370,
+      "hours_expected": 68294,
+      "hours_missing": 6565,
+      "hours_present": 61729,
+      "last_month": "2026-10",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "first_month": "2021-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 672,
+      "hours_expected": 19728,
+      "hours_missing": 2955,
+      "hours_present": 16773,
+      "last_month": "2023-05",
+      "symbol": "LITUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 468,
+      "hours_expected": 9708,
+      "hours_missing": 0,
+      "hours_present": 9708,
+      "last_month": "2023-03",
+      "symbol": "LOKAUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-02",
+      "symbol": "LOOMUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 653,
+      "hours_expected": 6643,
+      "hours_missing": 1490,
+      "hours_present": 5153,
+      "last_month": "2022-02",
+      "symbol": "LPTUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 24096,
+      "hours_missing": 744,
+      "hours_present": 23352,
+      "last_month": "2025-09",
+      "symbol": "LPTUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 659,
+      "hours_expected": 12469,
+      "hours_missing": 744,
+      "hours_present": 11725,
+      "last_month": "2024-07",
+      "symbol": "LQTYUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-09",
+      "symbol": "LQTYUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 272,
+      "hours_expected": 29680,
+      "hours_missing": 4375,
+      "hours_present": 25305,
+      "last_month": "2023-10",
+      "symbol": "LRCUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 11688,
+      "hours_missing": 2143,
+      "hours_present": 9545,
+      "last_month": "2021-08",
+      "symbol": "LSKUSDT"
+    },
+    {
+      "first_month": "2026-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6552,
+      "hours_missing": 0,
+      "hours_present": 6552,
+      "last_month": "2026-10",
+      "symbol": "LSKUSDT"
+    },
+    {
+      "first_month": "2017-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 2160,
+      "hours_expected": 76008,
+      "hours_missing": 7330,
+      "hours_present": 68678,
+      "last_month": "2026-10",
+      "symbol": "LTCUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 8760,
+      "hours_missing": 1423,
+      "hours_present": 7337,
+      "last_month": "2021-03",
+      "symbol": "LTOUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 1490,
+      "hours_present": 6550,
+      "last_month": "2022-03",
+      "symbol": "LTOUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 490,
+      "hours_expected": 39662,
+      "hours_missing": 4809,
+      "hours_present": 34853,
+      "last_month": "2025-02",
+      "symbol": "LUNAUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-04",
+      "symbol": "LUNAUSDT"
+    },
+    {
+      "first_month": "2022-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 200,
+      "hours_expected": 21688,
+      "hours_missing": 744,
+      "hours_present": 20944,
+      "last_month": "2025-02",
+      "symbol": "LUNCUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13176,
+      "hours_missing": 0,
+      "hours_present": 13176,
+      "last_month": "2026-10",
+      "symbol": "LUNCUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 272,
+      "hours_expected": 12880,
+      "hours_missing": 744,
+      "hours_present": 12136,
+      "last_month": "2024-05",
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-11",
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 130,
+      "hours_expected": 34190,
+      "hours_missing": 4372,
+      "hours_present": 29818,
+      "last_month": "2024-06",
+      "symbol": "MANAUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 418,
+      "hours_expected": 18542,
+      "hours_missing": 0,
+      "hours_present": 18542,
+      "last_month": "2026-02",
+      "symbol": "MANTAUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 582,
+      "hours_expected": 38154,
+      "hours_missing": 2234,
+      "hours_present": 35920,
+      "last_month": "2025-09",
+      "symbol": "MASKUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 501,
+      "hours_before_first_candle": 615,
+      "hours_expected": 47124,
+      "hours_missing": 6559,
+      "hours_present": 40565,
+      "last_month": "2024-09",
+      "symbol": "MATICUSDT"
+    },
+    {
+      "first_month": "2023-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 656,
+      "hours_expected": 8128,
+      "hours_missing": 0,
+      "hours_present": 8128,
+      "last_month": "2024-05",
+      "symbol": "MAVUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2025-12",
+      "symbol": "MAVUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 494,
+      "hours_expected": 8290,
+      "hours_missing": 1494,
+      "hours_present": 6796,
+      "last_month": "2021-01",
+      "symbol": "MBLUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 8016,
+      "hours_missing": 746,
+      "hours_present": 7270,
+      "last_month": "2022-07",
+      "symbol": "MBLUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 440,
+      "hours_expected": 9064,
+      "hours_missing": 746,
+      "hours_present": 8318,
+      "last_month": "2022-08",
+      "symbol": "MBOXUSDT"
+    },
+    {
+      "first_month": "2019-11",
+      "hours_after_last_candle": 204,
+      "hours_before_first_candle": 442,
+      "hours_expected": 8138,
+      "hours_missing": 1447,
+      "hours_present": 6691,
+      "last_month": "2020-10",
+      "symbol": "MCOUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 573,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7443,
+      "hours_missing": 744,
+      "hours_present": 6699,
+      "last_month": "2023-11",
+      "symbol": "MCUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 110,
+      "hours_expected": 4282,
+      "hours_missing": 4,
+      "hours_present": 4278,
+      "last_month": "2020-12",
+      "symbol": "MDTUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 1490,
+      "hours_present": 6550,
+      "last_month": "2022-03",
+      "symbol": "MDTUSDT"
+    },
+    {
+      "first_month": "2022-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13176,
+      "hours_missing": 744,
+      "hours_present": 12432,
+      "last_month": "2023-12",
+      "symbol": "MDTUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2023-02",
+      "symbol": "MDXUSDT"
+    },
+    {
+      "first_month": "2026-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 707,
+      "hours_expected": 4429,
+      "hours_missing": 0,
+      "hours_present": 4429,
+      "last_month": "2026-10",
+      "symbol": "MEGAUSDT"
+    },
+    {
+      "first_month": "2023-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 56,
+      "hours_expected": 18952,
+      "hours_missing": 0,
+      "hours_present": 18952,
+      "last_month": "2025-12",
+      "symbol": "MEMEUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 628,
+      "hours_expected": 15452,
+      "hours_missing": 3587,
+      "hours_present": 11865,
+      "last_month": "2021-05",
+      "symbol": "MFTUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 30648,
+      "hours_missing": 1490,
+      "hours_present": 29158,
+      "last_month": "2025-02",
+      "symbol": "MINAUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13896,
+      "hours_missing": 0,
+      "hours_present": 13896,
+      "last_month": "2026-10",
+      "symbol": "MINAUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 117,
+      "hours_before_first_candle": 744,
+      "hours_expected": 11571,
+      "hours_missing": 746,
+      "hours_present": 10825,
+      "last_month": "2022-12",
+      "symbol": "MIRUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 442,
+      "hours_expected": 30998,
+      "hours_missing": 5815,
+      "hours_present": 25183,
+      "last_month": "2022-10",
+      "symbol": "MITHUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 542,
+      "hours_expected": 11170,
+      "hours_missing": 2884,
+      "hours_present": 8286,
+      "last_month": "2021-10",
+      "symbol": "MKRUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 381,
+      "hours_before_first_candle": 0,
+      "hours_expected": 31059,
+      "hours_missing": 744,
+      "hours_present": 30315,
+      "last_month": "2025-09",
+      "symbol": "MKRUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "MMTUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 63,
+      "hours_expected": 9441,
+      "hours_missing": 0,
+      "hours_present": 9441,
+      "last_month": "2026-10",
+      "symbol": "MORPHOUSDT"
+    },
+    {
+      "first_month": "2024-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 204,
+      "hours_expected": 7836,
+      "hours_missing": 0,
+      "hours_present": 7836,
+      "last_month": "2025-10",
+      "symbol": "MOVEUSDT"
+    },
+    {
+      "first_month": "2023-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8784,
+      "hours_missing": 0,
+      "hours_present": 8784,
+      "last_month": "2024-05",
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-07",
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 541,
+      "hours_expected": 3131,
+      "hours_missing": 0,
+      "hours_present": 3131,
+      "last_month": "2026-10",
+      "symbol": "MSTRBUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 538,
+      "hours_expected": 17006,
+      "hours_missing": 3587,
+      "hours_present": 13419,
+      "last_month": "2021-07",
+      "symbol": "MTLUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 746,
+      "hours_present": 8014,
+      "last_month": "2022-08",
+      "symbol": "MTLUSDT"
+    },
+    {
+      "first_month": "2022-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10224,
+      "hours_missing": 744,
+      "hours_present": 9480,
+      "last_month": "2023-12",
+      "symbol": "MTLUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 645,
+      "hours_expected": 13995,
+      "hours_missing": 0,
+      "hours_present": 13995,
+      "last_month": "2026-10",
+      "symbol": "MUBARAKUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 257,
+      "hours_expected": 3415,
+      "hours_missing": 0,
+      "hours_present": 3415,
+      "last_month": "2026-10",
+      "symbol": "MUBUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 744,
+      "hours_present": 8016,
+      "last_month": "2024-01",
+      "symbol": "MULTIUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 52,
+      "hours_expected": 21884,
+      "hours_missing": 5071,
+      "hours_present": 16813,
+      "last_month": "2021-09",
+      "symbol": "NANOUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 490,
+      "hours_expected": 4598,
+      "hours_missing": 1418,
+      "hours_present": 3180,
+      "last_month": "2021-03",
+      "symbol": "NBSUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 317,
+      "hours_expected": 53011,
+      "hours_missing": 4372,
+      "hours_present": 48639,
+      "last_month": "2026-10",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "first_month": "2024-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 370,
+      "hours_expected": 17150,
+      "hours_missing": 0,
+      "hours_present": 17150,
+      "last_month": "2026-08",
+      "symbol": "NEIROUSDT"
+    },
+    {
+      "first_month": "2017-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 459,
+      "hours_expected": 72549,
+      "hours_missing": 9490,
+      "hours_present": 63059,
+      "last_month": "2026-02",
+      "symbol": "NEOUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 634,
+      "hours_expected": 6686,
+      "hours_missing": 0,
+      "hours_present": 6686,
+      "last_month": "2024-09",
+      "symbol": "NFPUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 255,
+      "hours_expected": 5625,
+      "hours_missing": 0,
+      "hours_present": 5625,
+      "last_month": "2026-10",
+      "symbol": "NIGHTUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 0,
+      "hours_present": 9504,
+      "last_month": "2026-10",
+      "symbol": "NILUSDT"
+    },
+    {
+      "first_month": "2019-10",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 254,
+      "hours_expected": 15826,
+      "hours_missing": 3587,
+      "hours_present": 12239,
+      "last_month": "2021-08",
+      "symbol": "NKNUSDT"
+    },
+    {
+      "first_month": "2022-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-09",
+      "symbol": "NKNUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 444,
+      "hours_expected": 5388,
+      "hours_missing": 1418,
+      "hours_present": 3970,
+      "last_month": "2021-03",
+      "symbol": "NMRUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2022-10",
+      "symbol": "NMRUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8064,
+      "hours_missing": 0,
+      "hours_present": 8064,
+      "last_month": "2024-05",
+      "symbol": "NMRUSDT"
+    },
+    {
+      "first_month": "2025-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9432,
+      "hours_missing": 0,
+      "hours_present": 9432,
+      "last_month": "2026-02",
+      "symbol": "NMRUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 8,
+      "hours_expected": 7288,
+      "hours_missing": 0,
+      "hours_present": 7288,
+      "last_month": "2026-07",
+      "symbol": "NOMUSDT"
+    },
+    {
+      "first_month": "2024-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 372,
+      "hours_expected": 11340,
+      "hours_missing": 0,
+      "hours_present": 11340,
+      "last_month": "2025-08",
+      "symbol": "NOTUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 720,
+      "hours_before_first_candle": 299,
+      "hours_expected": 14317,
+      "hours_missing": 2875,
+      "hours_present": 11442,
+      "last_month": "2021-04",
+      "symbol": "NPXSUSDT"
+    },
+    {
+      "first_month": "2023-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 228,
+      "hours_expected": 5628,
+      "hours_missing": 0,
+      "hours_present": 5628,
+      "last_month": "2024-05",
+      "symbol": "NTRNUSDT"
+    },
+    {
+      "first_month": "2018-07",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 532,
+      "hours_expected": 20684,
+      "hours_missing": 2204,
+      "hours_present": 18480,
+      "last_month": "2020-12",
+      "symbol": "NULSUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 1490,
+      "hours_present": 6550,
+      "last_month": "2022-03",
+      "symbol": "NULSUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 258,
+      "hours_expected": 3414,
+      "hours_missing": 0,
+      "hours_present": 3414,
+      "last_month": "2026-10",
+      "symbol": "NVDABUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 6600,
+      "hours_missing": 0,
+      "hours_present": 6600,
+      "last_month": "2023-12",
+      "symbol": "OAXUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 741,
+      "hours_before_first_candle": 440,
+      "hours_expected": 33883,
+      "hours_missing": 4372,
+      "hours_present": 29511,
+      "last_month": "2024-07",
+      "symbol": "OCEANUSDT"
+    },
+    {
+      "first_month": "2020-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 195,
+      "hours_expected": 25365,
+      "hours_missing": 5073,
+      "hours_present": 20292,
+      "last_month": "2022-11",
+      "symbol": "OGNUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 744,
+      "hours_present": 8760,
+      "last_month": "2024-01",
+      "symbol": "OGNUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 17520,
+      "hours_missing": 744,
+      "hours_present": 16776,
+      "last_month": "2023-12",
+      "symbol": "OGUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 19728,
+      "hours_missing": 0,
+      "hours_present": 19728,
+      "last_month": "2026-05",
+      "symbol": "OGUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 52,
+      "hours_expected": 28436,
+      "hours_missing": 5815,
+      "hours_present": 22621,
+      "last_month": "2022-06",
+      "symbol": "OMGUSDT"
+    },
+    {
+      "first_month": "2022-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-07",
+      "symbol": "OMGUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 396,
+      "hours_expected": 5460,
+      "hours_missing": 0,
+      "hours_present": 5460,
+      "last_month": "2024-11",
+      "symbol": "OMNIUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 45,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6507,
+      "hours_missing": 0,
+      "hours_present": 6507,
+      "last_month": "2025-09",
+      "symbol": "OMNIUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 717,
+      "hours_before_first_candle": 0,
+      "hours_expected": 23403,
+      "hours_missing": 0,
+      "hours_present": 23403,
+      "last_month": "2026-03",
+      "symbol": "OMUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 254,
+      "hours_expected": 13642,
+      "hours_missing": 0,
+      "hours_present": 13642,
+      "last_month": "2026-10",
+      "symbol": "ONDOUSDT"
+    },
+    {
+      "first_month": "2019-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 720,
+      "hours_expected": 37272,
+      "hours_missing": 5829,
+      "hours_present": 31443,
+      "last_month": "2023-09",
+      "symbol": "ONEUSDT"
+    },
+    {
+      "first_month": "2024-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2025-03",
+      "symbol": "ONEUSDT"
+    },
+    {
+      "first_month": "2019-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 370,
+      "hours_expected": 17174,
+      "hours_missing": 2938,
+      "hours_present": 14236,
+      "last_month": "2021-01",
+      "symbol": "ONGUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-07",
+      "symbol": "ONGUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "ONGUSDT"
+    },
+    {
+      "first_month": "2018-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 175,
+      "hours_expected": 34889,
+      "hours_missing": 6576,
+      "hours_present": 28313,
+      "last_month": "2022-05",
+      "symbol": "ONTUSDT"
+    },
+    {
+      "first_month": "2022-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 16800,
+      "hours_missing": 744,
+      "hours_present": 16056,
+      "last_month": "2024-07",
+      "symbol": "ONTUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-07",
+      "symbol": "ONTUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-09",
+      "symbol": "OPENUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 109,
+      "hours_expected": 5771,
+      "hours_missing": 0,
+      "hours_present": 5771,
+      "last_month": "2026-10",
+      "symbol": "OPNUSDT"
+    },
+    {
+      "first_month": "2022-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 8,
+      "hours_expected": 38728,
+      "hours_missing": 744,
+      "hours_present": 37984,
+      "last_month": "2026-10",
+      "symbol": "OPUSDT"
+    },
+    {
+      "first_month": "2024-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 133,
+      "hours_expected": 5699,
+      "hours_missing": 0,
+      "hours_present": 5699,
+      "last_month": "2025-07",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-08",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "first_month": "2023-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 156,
+      "hours_expected": 26148,
+      "hours_missing": 0,
+      "hours_present": 26148,
+      "last_month": "2026-10",
+      "symbol": "ORDIUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 702,
+      "hours_expected": 4386,
+      "hours_missing": 1418,
+      "hours_present": 2968,
+      "last_month": "2021-03",
+      "symbol": "ORNUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8064,
+      "hours_missing": 0,
+      "hours_present": 8064,
+      "last_month": "2024-05",
+      "symbol": "ORNUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 720,
+      "hours_before_first_candle": 488,
+      "hours_expected": 4600,
+      "hours_missing": 1418,
+      "hours_present": 3182,
+      "last_month": "2021-04",
+      "symbol": "OXTUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-11",
+      "symbol": "OXTUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13176,
+      "hours_missing": 0,
+      "hours_present": 13176,
+      "last_month": "2026-10",
+      "symbol": "PARTIUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 660,
+      "hours_expected": 16116,
+      "hours_missing": 3628,
+      "hours_present": 12488,
+      "last_month": "2022-06",
+      "symbol": "PAXGUSDT"
+    },
+    {
+      "first_month": "2024-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 19728,
+      "hours_missing": 0,
+      "hours_present": 19728,
+      "last_month": "2026-10",
+      "symbol": "PAXGUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 58,
+      "hours_expected": 29198,
+      "hours_missing": 0,
+      "hours_present": 29198,
+      "last_month": "2026-10",
+      "symbol": "PENDLEUSDT"
+    },
+    {
+      "first_month": "2024-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 398,
+      "hours_expected": 16402,
+      "hours_missing": 0,
+      "hours_present": 16402,
+      "last_month": "2026-10",
+      "symbol": "PENGUUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 34320,
+      "hours_missing": 744,
+      "hours_present": 33576,
+      "last_month": "2025-11",
+      "symbol": "PEOPLEUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 114,
+      "hours_expected": 30606,
+      "hours_missing": 0,
+      "hours_present": 30606,
+      "last_month": "2026-10",
+      "symbol": "PEPEUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 612,
+      "hours_expected": 16188,
+      "hours_missing": 3587,
+      "hours_present": 12601,
+      "last_month": "2021-06",
+      "symbol": "PERLUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-06",
+      "symbol": "PERLUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 440,
+      "hours_expected": 6160,
+      "hours_missing": 1466,
+      "hours_present": 4694,
+      "last_month": "2021-12",
+      "symbol": "PERPUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 15336,
+      "hours_missing": 744,
+      "hours_present": 14592,
+      "last_month": "2024-04",
+      "symbol": "PERPUSDT"
+    },
+    {
+      "first_month": "2022-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2023-02",
+      "symbol": "PHAUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-04",
+      "symbol": "PHAUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10968,
+      "hours_missing": 0,
+      "hours_present": 10968,
+      "last_month": "2026-10",
+      "symbol": "PHAUSDT"
+    },
+    {
+      "first_month": "2022-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 417,
+      "hours_expected": 19335,
+      "hours_missing": 744,
+      "hours_present": 18591,
+      "last_month": "2025-01",
+      "symbol": "PHBUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 442,
+      "hours_expected": 9014,
+      "hours_missing": 0,
+      "hours_present": 9014,
+      "last_month": "2025-02",
+      "symbol": "PIXELUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-07",
+      "symbol": "PIXELUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 423,
+      "hours_expected": 10545,
+      "hours_missing": 0,
+      "hours_present": 10545,
+      "last_month": "2026-10",
+      "symbol": "PLUMEUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 508,
+      "hours_expected": 8972,
+      "hours_missing": 2141,
+      "hours_present": 6831,
+      "last_month": "2021-06",
+      "symbol": "PNTUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 250,
+      "hours_expected": 15806,
+      "hours_missing": 0,
+      "hours_present": 15806,
+      "last_month": "2026-08",
+      "symbol": "PNUTUSDT"
+    },
+    {
+      "first_month": "2024-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 298,
+      "hours_expected": 18686,
+      "hours_missing": 0,
+      "hours_present": 18686,
+      "last_month": "2026-10",
+      "symbol": "POLUSDT"
+    },
+    {
+      "first_month": "2022-02",
+      "hours_after_last_candle": 525,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6027,
+      "hours_missing": 0,
+      "hours_present": 6027,
+      "last_month": "2022-10",
+      "symbol": "POLYUSDT"
+    },
+    {
+      "first_month": "2023-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13176,
+      "hours_missing": 0,
+      "hours_present": 13176,
+      "last_month": "2024-09",
+      "symbol": "POLYXUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 200,
+      "hours_expected": 6400,
+      "hours_missing": 1466,
+      "hours_present": 4934,
+      "last_month": "2021-12",
+      "symbol": "PONDUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 682,
+      "hours_expected": 6614,
+      "hours_missing": 0,
+      "hours_present": 6614,
+      "last_month": "2024-11",
+      "symbol": "PORTALUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-10",
+      "symbol": "PORTALUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10176,
+      "hours_missing": 0,
+      "hours_present": 10176,
+      "last_month": "2023-02",
+      "symbol": "PORTOUSDT"
+    },
+    {
+      "first_month": "2023-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-04",
+      "symbol": "POWRUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2026-10",
+      "symbol": "PROMUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 113,
+      "hours_expected": 4975,
+      "hours_missing": 0,
+      "hours_present": 4975,
+      "last_month": "2026-02",
+      "symbol": "PROVEUSDT"
+    },
+    {
+      "first_month": "2020-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 8016,
+      "hours_missing": 2139,
+      "hours_present": 5877,
+      "last_month": "2021-11",
+      "symbol": "PSGUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-08",
+      "symbol": "PSGUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 252,
+      "hours_expected": 9972,
+      "hours_missing": 0,
+      "hours_present": 9972,
+      "last_month": "2026-10",
+      "symbol": "PUMPUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 608,
+      "hours_expected": 20560,
+      "hours_missing": 1488,
+      "hours_present": 19072,
+      "last_month": "2024-03",
+      "symbol": "PYRUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 357,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6219,
+      "hours_missing": 0,
+      "hours_present": 6219,
+      "last_month": "2026-08",
+      "symbol": "PYRUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 36,
+      "hours_expected": 24060,
+      "hours_missing": 0,
+      "hours_present": 24060,
+      "last_month": "2026-10",
+      "symbol": "PYTHUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8064,
+      "hours_missing": 0,
+      "hours_present": 8064,
+      "last_month": "2024-03",
+      "symbol": "QIUSDT"
+    },
+    {
+      "first_month": "2021-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 678,
+      "hours_expected": 20514,
+      "hours_missing": 2234,
+      "hours_present": 18280,
+      "last_month": "2023-11",
+      "symbol": "QNTUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 5880,
+      "hours_missing": 0,
+      "hours_present": 5880,
+      "last_month": "2026-10",
+      "symbol": "QNTUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 709,
+      "hours_expected": 2963,
+      "hours_missing": 0,
+      "hours_present": 2963,
+      "last_month": "2026-10",
+      "symbol": "QQQBUSDT"
+    },
+    {
+      "first_month": "2018-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 440,
+      "hours_expected": 37552,
+      "hours_missing": 6586,
+      "hours_present": 30966,
+      "last_month": "2022-06",
+      "symbol": "QTUMUSDT"
+    },
+    {
+      "first_month": "2024-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2025-05",
+      "symbol": "QTUMUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-12",
+      "symbol": "QUICKUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13872,
+      "hours_missing": 744,
+      "hours_present": 13128,
+      "last_month": "2024-04",
+      "symbol": "RADUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13872,
+      "hours_missing": 0,
+      "hours_present": 13872,
+      "last_month": "2025-07",
+      "symbol": "RAREUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 30720,
+      "hours_missing": 0,
+      "hours_present": 30720,
+      "last_month": "2026-10",
+      "symbol": "RAYUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 703,
+      "hours_expected": 15425,
+      "hours_missing": 0,
+      "hours_present": 15425,
+      "last_month": "2024-12",
+      "symbol": "RDNTUSDT"
+    },
+    {
+      "first_month": "2020-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 678,
+      "hours_expected": 20466,
+      "hours_missing": 3627,
+      "hours_present": 16839,
+      "last_month": "2023-04",
+      "symbol": "REEFUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-07",
+      "symbol": "REIUSDT"
+    },
+    {
+      "first_month": "2024-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 608,
+      "hours_expected": 19864,
+      "hours_missing": 0,
+      "hours_present": 19864,
+      "last_month": "2026-10",
+      "symbol": "RENDERUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 588,
+      "hours_expected": 32988,
+      "hours_missing": 5821,
+      "hours_present": 27167,
+      "last_month": "2023-06",
+      "symbol": "RENUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 272,
+      "hours_expected": 5608,
+      "hours_missing": 748,
+      "hours_present": 4860,
+      "last_month": "2021-01",
+      "symbol": "REPUSDT"
+    },
+    {
+      "first_month": "2025-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 254,
+      "hours_expected": 9226,
+      "hours_missing": 0,
+      "hours_present": 9226,
+      "last_month": "2026-06",
+      "symbol": "RESOLVUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 708,
+      "hours_expected": 11724,
+      "hours_missing": 0,
+      "hours_present": 11724,
+      "last_month": "2025-08",
+      "symbol": "REZUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 744,
+      "hours_present": 8760,
+      "last_month": "2023-08",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-10",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "first_month": "2019-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 315,
+      "hours_expected": 16485,
+      "hours_missing": 4331,
+      "hours_present": 12154,
+      "last_month": "2021-09",
+      "symbol": "RLCUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 21168,
+      "hours_missing": 744,
+      "hours_present": 20424,
+      "last_month": "2024-05",
+      "symbol": "RLCUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 5880,
+      "hours_missing": 0,
+      "hours_present": 5880,
+      "last_month": "2026-10",
+      "symbol": "RLCUSDT"
+    },
+    {
+      "first_month": "2021-11",
+      "hours_after_last_candle": 237,
+      "hours_before_first_candle": 634,
+      "hours_expected": 23225,
+      "hours_missing": 1488,
+      "hours_present": 21737,
+      "last_month": "2024-07",
+      "symbol": "RNDRUSDT"
+    },
+    {
+      "first_month": "2026-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 88,
+      "hours_expected": 5792,
+      "hours_missing": 0,
+      "hours_present": 5792,
+      "last_month": "2026-10",
+      "symbol": "ROBOUSDT"
+    },
+    {
+      "first_month": "2020-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 440,
+      "hours_expected": 36832,
+      "hours_missing": 4372,
+      "hours_present": 32460,
+      "last_month": "2025-01",
+      "symbol": "ROSEUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10224,
+      "hours_missing": 0,
+      "hours_present": 10224,
+      "last_month": "2026-05",
+      "symbol": "ROSEUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 631,
+      "hours_expected": 21977,
+      "hours_missing": 3628,
+      "hours_present": 18349,
+      "last_month": "2023-03",
+      "symbol": "RSRUSDT"
+    },
+    {
+      "first_month": "2023-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 17544,
+      "hours_missing": 0,
+      "hours_present": 17544,
+      "last_month": "2025-07",
+      "symbol": "RSRUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 78,
+      "hours_expected": 53970,
+      "hours_missing": 4372,
+      "hours_present": 49598,
+      "last_month": "2026-10",
+      "symbol": "RUNEUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 588,
+      "hours_expected": 31524,
+      "hours_missing": 5821,
+      "hours_present": 25703,
+      "last_month": "2023-04",
+      "symbol": "RVNUSDT"
+    },
+    {
+      "first_month": "2023-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-07",
+      "symbol": "RVNUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-09",
+      "symbol": "RVNUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 200,
+      "hours_expected": 22456,
+      "hours_missing": 0,
+      "hours_present": 22456,
+      "last_month": "2026-10",
+      "symbol": "SAGAUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10224,
+      "hours_missing": 0,
+      "hours_present": 10224,
+      "last_month": "2026-09",
+      "symbol": "SAHARAUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 325,
+      "hours_expected": 54467,
+      "hours_missing": 4372,
+      "hours_present": 50095,
+      "last_month": "2026-10",
+      "symbol": "SANDUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 13848,
+      "hours_missing": 744,
+      "hours_present": 13104,
+      "last_month": "2023-07",
+      "symbol": "SANTOSUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2025-02",
+      "symbol": "SANTOSUSDT"
+    },
+    {
+      "first_month": "2024-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 250,
+      "hours_expected": 5582,
+      "hours_missing": 24,
+      "hours_present": 5558,
+      "last_month": "2025-05",
+      "symbol": "SCRUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 125,
+      "hours_expected": 12307,
+      "hours_missing": 2884,
+      "hours_present": 9423,
+      "last_month": "2021-11",
+      "symbol": "SCUSDT"
+    },
+    {
+      "first_month": "2023-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-04",
+      "symbol": "SCUSDT"
+    },
+    {
+      "first_month": "2023-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 348,
+      "hours_expected": 28164,
+      "hours_missing": 0,
+      "hours_present": 28164,
+      "last_month": "2026-10",
+      "symbol": "SEIUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 517,
+      "hours_expected": 6779,
+      "hours_missing": 0,
+      "hours_present": 6779,
+      "last_month": "2026-10",
+      "symbol": "SENTUSDT"
+    },
+    {
+      "first_month": "2021-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 672,
+      "hours_expected": 24120,
+      "hours_missing": 2955,
+      "hours_present": 21165,
+      "last_month": "2023-11",
+      "symbol": "SFPUSDT"
+    },
+    {
+      "first_month": "2021-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 227,
+      "hours_expected": 48013,
+      "hours_missing": 1490,
+      "hours_present": 46523,
+      "last_month": "2026-10",
+      "symbol": "SHIBUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-07",
+      "symbol": "SIGNUSDT"
+    },
+    {
+      "first_month": "2026-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 301,
+      "hours_expected": 2651,
+      "hours_missing": 0,
+      "hours_present": 2651,
+      "last_month": "2026-10",
+      "symbol": "SKHYBUSDT"
+    },
+    {
+      "first_month": "2020-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 13848,
+      "hours_missing": 2883,
+      "hours_present": 10965,
+      "last_month": "2022-07",
+      "symbol": "SKLUSDT"
+    },
+    {
+      "first_month": "2025-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-12",
+      "symbol": "SKLUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 392,
+      "hours_expected": 9832,
+      "hours_missing": 0,
+      "hours_present": 9832,
+      "last_month": "2026-10",
+      "symbol": "SKYUSDT"
+    },
+    {
+      "first_month": "2021-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 708,
+      "hours_expected": 17532,
+      "hours_missing": 2234,
+      "hours_present": 15298,
+      "last_month": "2023-04",
+      "symbol": "SLPUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 258,
+      "hours_expected": 3414,
+      "hours_missing": 0,
+      "hours_present": 3414,
+      "last_month": "2026-10",
+      "symbol": "SNDKBUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 204,
+      "hours_expected": 34860,
+      "hours_missing": 3628,
+      "hours_present": 31232,
+      "last_month": "2024-06",
+      "symbol": "SNXUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10968,
+      "hours_missing": 0,
+      "hours_present": 10968,
+      "last_month": "2026-05",
+      "symbol": "SNXUSDT"
+    },
+    {
+      "first_month": "2026-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 517,
+      "hours_expected": 2435,
+      "hours_missing": 0,
+      "hours_present": 2435,
+      "last_month": "2026-10",
+      "symbol": "SNXXBUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 246,
+      "hours_expected": 54546,
+      "hours_missing": 4372,
+      "hours_present": 50174,
+      "last_month": "2026-10",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 394,
+      "hours_expected": 13454,
+      "hours_missing": 0,
+      "hours_present": 13454,
+      "last_month": "2026-07",
+      "symbol": "SOLVUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 38,
+      "hours_expected": 6514,
+      "hours_missing": 0,
+      "hours_present": 6514,
+      "last_month": "2026-05",
+      "symbol": "SOMIUSDT"
+    },
+    {
+      "first_month": "2026-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 157,
+      "hours_expected": 2795,
+      "hours_missing": 0,
+      "hours_present": 2795,
+      "last_month": "2026-10",
+      "symbol": "SOXLBUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 281,
+      "hours_expected": 3391,
+      "hours_missing": 0,
+      "hours_present": 3391,
+      "last_month": "2026-10",
+      "symbol": "SPCXBUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 560,
+      "hours_expected": 8944,
+      "hours_missing": 0,
+      "hours_present": 8944,
+      "last_month": "2022-12",
+      "symbol": "SPELLUSDT"
+    },
+    {
+      "first_month": "2024-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2025-05",
+      "symbol": "SPELLUSDT"
+    },
+    {
+      "first_month": "2025-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 393,
+      "hours_expected": 11295,
+      "hours_missing": 0,
+      "hours_present": 11295,
+      "last_month": "2026-09",
+      "symbol": "SPKUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 253,
+      "hours_expected": 19475,
+      "hours_missing": 3628,
+      "hours_present": 15847,
+      "last_month": "2022-10",
+      "symbol": "SRMUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 560,
+      "hours_expected": 22792,
+      "hours_missing": 744,
+      "hours_present": 22048,
+      "last_month": "2025-09",
+      "symbol": "SSVUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 441,
+      "hours_expected": 13431,
+      "hours_missing": 744,
+      "hours_present": 12687,
+      "last_month": "2024-02",
+      "symbol": "STGUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2025-04",
+      "symbol": "STGUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-09",
+      "symbol": "STGUSDT"
+    },
+    {
+      "first_month": "2020-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 243,
+      "hours_expected": 11445,
+      "hours_missing": 2887,
+      "hours_present": 8558,
+      "last_month": "2021-09",
+      "symbol": "STMXUSDT"
+    },
+    {
+      "first_month": "2023-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 16080,
+      "hours_missing": 744,
+      "hours_present": 15336,
+      "last_month": "2024-10",
+      "symbol": "STMXUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 701,
+      "hours_expected": 19771,
+      "hours_missing": 3628,
+      "hours_present": 16143,
+      "last_month": "2022-10",
+      "symbol": "STORJUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 19032,
+      "hours_missing": 744,
+      "hours_present": 18288,
+      "last_month": "2025-01",
+      "symbol": "STORJUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 549,
+      "hours_before_first_candle": 628,
+      "hours_expected": 6863,
+      "hours_missing": 1446,
+      "hours_present": 5417,
+      "last_month": "2020-06",
+      "symbol": "STORMUSDT"
+    },
+    {
+      "first_month": "2025-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-07",
+      "symbol": "STOUSDT"
+    },
+    {
+      "first_month": "2020-03",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 590,
+      "hours_expected": 6010,
+      "hours_missing": 6,
+      "hours_present": 6004,
+      "last_month": "2020-12",
+      "symbol": "STPTUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8088,
+      "hours_missing": 2211,
+      "hours_present": 5877,
+      "last_month": "2022-01",
+      "symbol": "STPTUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7344,
+      "hours_missing": 0,
+      "hours_present": 7344,
+      "last_month": "2024-01",
+      "symbol": "STPTUSDT"
+    },
+    {
+      "first_month": "2024-07",
+      "hours_after_last_candle": 309,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7731,
+      "hours_missing": 0,
+      "hours_present": 7731,
+      "last_month": "2025-05",
+      "symbol": "STPTUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 448,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 5408,
+      "hours_missing": 5,
+      "hours_present": 5403,
+      "last_month": "2020-11",
+      "symbol": "STRATUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 8784,
+      "hours_missing": 197,
+      "hours_present": 8587,
+      "last_month": "2024-03",
+      "symbol": "STRAXUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-09",
+      "symbol": "STRAXUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 469,
+      "hours_expected": 23627,
+      "hours_missing": 0,
+      "hours_present": 23627,
+      "last_month": "2026-10",
+      "symbol": "STRKUSDT"
+    },
+    {
+      "first_month": "2019-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 580,
+      "hours_expected": 17708,
+      "hours_missing": 4333,
+      "hours_present": 13375,
+      "last_month": "2021-10",
+      "symbol": "STXUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 27768,
+      "hours_missing": 744,
+      "hours_present": 27024,
+      "last_month": "2025-09",
+      "symbol": "STXUSDT"
+    },
+    {
+      "first_month": "2026-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6552,
+      "hours_missing": 0,
+      "hours_present": 6552,
+      "last_month": "2026-10",
+      "symbol": "STXUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 60,
+      "hours_expected": 30660,
+      "hours_missing": 0,
+      "hours_present": 30660,
+      "last_month": "2026-10",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 494,
+      "hours_expected": 20698,
+      "hours_missing": 3724,
+      "hours_present": 16974,
+      "last_month": "2023-01",
+      "symbol": "SUNUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8784,
+      "hours_missing": 0,
+      "hours_present": 8784,
+      "last_month": "2025-01",
+      "symbol": "SUNUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 586,
+      "hours_expected": 10382,
+      "hours_missing": 2210,
+      "hours_present": 8172,
+      "last_month": "2022-05",
+      "symbol": "SUPERUSDT"
+    },
+    {
+      "first_month": "2023-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 15408,
+      "hours_missing": 0,
+      "hours_present": 15408,
+      "last_month": "2025-01",
+      "symbol": "SUPERUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 368,
+      "hours_expected": 15688,
+      "hours_missing": 0,
+      "hours_present": 15688,
+      "last_month": "2026-10",
+      "symbol": "SUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 11,
+      "hours_expected": 45997,
+      "hours_missing": 4372,
+      "hours_present": 41625,
+      "last_month": "2025-11",
+      "symbol": "SUSHIUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 468,
+      "hours_expected": 28020,
+      "hours_missing": 4372,
+      "hours_present": 23648,
+      "last_month": "2023-09",
+      "symbol": "SXPUSDT"
+    },
+    {
+      "first_month": "2025-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2026-10",
+      "symbol": "SYNUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 135,
+      "hours_expected": 9369,
+      "hours_missing": 0,
+      "hours_present": 9369,
+      "last_month": "2026-05",
+      "symbol": "SYRUPUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 562,
+      "hours_expected": 5990,
+      "hours_missing": 746,
+      "hours_present": 5244,
+      "last_month": "2022-05",
+      "symbol": "SYSUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 252,
+      "hours_expected": 22404,
+      "hours_missing": 0,
+      "hours_present": 22404,
+      "last_month": "2026-10",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "first_month": "2020-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 494,
+      "hours_expected": 9034,
+      "hours_missing": 2190,
+      "hours_present": 6844,
+      "last_month": "2021-01",
+      "symbol": "TCTUSDT"
+    },
+    {
+      "first_month": "2019-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 562,
+      "hours_expected": 26486,
+      "hours_missing": 5805,
+      "hours_present": 20681,
+      "last_month": "2022-05",
+      "symbol": "TFUELUSDT"
+    },
+    {
+      "first_month": "2019-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 220,
+      "hours_expected": 56060,
+      "hours_missing": 5815,
+      "hours_present": 50245,
+      "last_month": "2025-08",
+      "symbol": "THETAUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 634,
+      "hours_expected": 8126,
+      "hours_missing": 0,
+      "hours_present": 8126,
+      "last_month": "2025-10",
+      "symbol": "THEUSDT"
+    },
+    {
+      "first_month": "2023-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 736,
+      "hours_expected": 26312,
+      "hours_missing": 0,
+      "hours_present": 26312,
+      "last_month": "2026-10",
+      "symbol": "TIAUSDT"
+    },
+    {
+      "first_month": "2021-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 720,
+      "hours_expected": 5136,
+      "hours_missing": 746,
+      "hours_present": 4390,
+      "last_month": "2021-11",
+      "symbol": "TKOUSDT"
+    },
+    {
+      "first_month": "2022-05",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 0,
+      "hours_expected": 7296,
+      "hours_missing": 0,
+      "hours_present": 7296,
+      "last_month": "2023-03",
+      "symbol": "TKOUSDT"
+    },
+    {
+      "first_month": "2021-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 720,
+      "hours_expected": 13176,
+      "hours_missing": 1490,
+      "hours_present": 11686,
+      "last_month": "2022-10",
+      "symbol": "TLMUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-10",
+      "symbol": "TLMUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 183,
+      "hours_expected": 5673,
+      "hours_missing": 0,
+      "hours_present": 5673,
+      "last_month": "2024-11",
+      "symbol": "TNSRUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-03",
+      "symbol": "TNSRUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 565,
+      "hours_expected": 19187,
+      "hours_missing": 4333,
+      "hours_present": 14854,
+      "last_month": "2021-10",
+      "symbol": "TOMOUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 261,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9963,
+      "hours_missing": 744,
+      "hours_present": 9219,
+      "last_month": "2023-11",
+      "symbol": "TOMOUSDT"
+    },
+    {
+      "first_month": "2024-08",
+      "hours_after_last_candle": 21,
+      "hours_before_first_candle": 178,
+      "hours_expected": 16577,
+      "hours_missing": 0,
+      "hours_present": 16577,
+      "last_month": "2026-06",
+      "symbol": "TONUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2022-11",
+      "symbol": "TORNUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 679,
+      "hours_expected": 8081,
+      "hours_missing": 2138,
+      "hours_present": 5943,
+      "last_month": "2021-08",
+      "symbol": "TRBUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2022-12",
+      "symbol": "TRBUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 26976,
+      "hours_missing": 744,
+      "hours_present": 26232,
+      "last_month": "2026-02",
+      "symbol": "TRBUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 0,
+      "hours_present": 8016,
+      "last_month": "2026-07",
+      "symbol": "TREEUSDT"
+    },
+    {
+      "first_month": "2019-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 98,
+      "hours_expected": 10174,
+      "hours_missing": 2190,
+      "hours_present": 7984,
+      "last_month": "2021-01",
+      "symbol": "TROYUSDT"
+    },
+    {
+      "first_month": "2021-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8088,
+      "hours_missing": 2211,
+      "hours_present": 5877,
+      "last_month": "2022-01",
+      "symbol": "TROYUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 744,
+      "hours_present": 7296,
+      "last_month": "2023-10",
+      "symbol": "TROYUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 357,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9123,
+      "hours_missing": 0,
+      "hours_present": 9123,
+      "last_month": "2025-04",
+      "symbol": "TROYUSDT"
+    },
+    {
+      "first_month": "2025-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 440,
+      "hours_expected": 15616,
+      "hours_missing": 0,
+      "hours_present": 15616,
+      "last_month": "2026-10",
+      "symbol": "TRUMPUSDT"
+    },
+    {
+      "first_month": "2021-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 439,
+      "hours_expected": 7577,
+      "hours_missing": 2139,
+      "hours_present": 5438,
+      "last_month": "2021-11",
+      "symbol": "TRUUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 19752,
+      "hours_missing": 744,
+      "hours_present": 19008,
+      "last_month": "2024-10",
+      "symbol": "TRUUSDT"
+    },
+    {
+      "first_month": "2018-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 251,
+      "hours_expected": 73549,
+      "hours_missing": 7330,
+      "hours_present": 66219,
+      "last_month": "2026-10",
+      "symbol": "TRXUSDT"
+    },
+    {
+      "first_month": "2026-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 258,
+      "hours_expected": 3414,
+      "hours_missing": 0,
+      "hours_present": 3414,
+      "last_month": "2026-10",
+      "symbol": "TSLABUSDT"
+    },
+    {
+      "first_month": "2025-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 203,
+      "hours_expected": 15109,
+      "hours_missing": 0,
+      "hours_present": 15109,
+      "last_month": "2026-10",
+      "symbol": "TSTUSDT"
+    },
+    {
+      "first_month": "2024-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 370,
+      "hours_expected": 13478,
+      "hours_missing": 0,
+      "hours_present": 13478,
+      "last_month": "2026-03",
+      "symbol": "TURBOUSDT"
+    },
+    {
+      "first_month": "2022-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 15336,
+      "hours_missing": 744,
+      "hours_present": 14592,
+      "last_month": "2024-04",
+      "symbol": "TUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 645,
+      "hours_expected": 13995,
+      "hours_missing": 0,
+      "hours_present": 13995,
+      "last_month": "2026-10",
+      "symbol": "TUTUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 4344,
+      "hours_missing": 746,
+      "hours_present": 3598,
+      "last_month": "2022-02",
+      "symbol": "TVKUSDT"
+    },
+    {
+      "first_month": "2022-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 744,
+      "hours_present": 7296,
+      "last_month": "2023-05",
+      "symbol": "TVKUSDT"
+    },
+    {
+      "first_month": "2021-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 632,
+      "hours_expected": 27088,
+      "hours_missing": 2883,
+      "hours_present": 24205,
+      "last_month": "2024-02",
+      "symbol": "TWTUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 9504,
+      "hours_missing": 0,
+      "hours_present": 9504,
+      "last_month": "2026-03",
+      "symbol": "TWTUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7272,
+      "hours_missing": 746,
+      "hours_present": 6526,
+      "last_month": "2022-06",
+      "symbol": "UMAUSDT"
+    },
+    {
+      "first_month": "2022-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 14616,
+      "hours_missing": 744,
+      "hours_present": 13872,
+      "last_month": "2024-05",
+      "symbol": "UMAUSDT"
+    },
+    {
+      "first_month": "2020-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 438,
+      "hours_expected": 29490,
+      "hours_missing": 4372,
+      "hours_present": 25118,
+      "last_month": "2024-03",
+      "symbol": "UNFIUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 387,
+      "hours_expected": 53661,
+      "hours_missing": 3628,
+      "hours_present": 50033,
+      "last_month": "2026-10",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 16128,
+      "hours_missing": 0,
+      "hours_present": 16128,
+      "last_month": "2025-01",
+      "symbol": "USTCUSDT"
+    },
+    {
+      "first_month": "2025-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-03",
+      "symbol": "USTCUSDT"
+    },
+    {
+      "first_month": "2024-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 442,
+      "hours_expected": 9782,
+      "hours_missing": 26,
+      "hours_present": 9756,
+      "last_month": "2025-12",
+      "symbol": "USUALUSDT"
+    },
+    {
+      "first_month": "2026-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 296,
+      "hours_expected": 7000,
+      "hours_missing": 0,
+      "hours_present": 7000,
+      "last_month": "2026-10",
+      "symbol": "UUSDT"
+    },
+    {
+      "first_month": "2024-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 371,
+      "hours_expected": 6925,
+      "hours_missing": 0,
+      "hours_present": 6925,
+      "last_month": "2025-09",
+      "symbol": "VANAUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2026-10",
+      "symbol": "VANAUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 8,
+      "hours_expected": 13864,
+      "hours_missing": 0,
+      "hours_present": 13864,
+      "last_month": "2025-06",
+      "symbol": "VANRYUSDT"
+    },
+    {
+      "first_month": "2025-12",
+      "hours_after_last_candle": 357,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6219,
+      "hours_missing": 0,
+      "hours_present": 6219,
+      "last_month": "2026-08",
+      "symbol": "VANRYUSDT"
+    },
+    {
+      "first_month": "2018-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 580,
+      "hours_expected": 68828,
+      "hours_missing": 5831,
+      "hours_present": 62997,
+      "last_month": "2026-05",
+      "symbol": "VETUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 16056,
+      "hours_missing": 744,
+      "hours_present": 15312,
+      "last_month": "2023-10",
+      "symbol": "VGXUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 744,
+      "hours_expected": 10176,
+      "hours_missing": 221,
+      "hours_present": 9955,
+      "last_month": "2023-03",
+      "symbol": "VIDTUSDT"
+    },
+    {
+      "first_month": "2024-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-12",
+      "symbol": "VIDTUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 254,
+      "hours_expected": 13642,
+      "hours_missing": 0,
+      "hours_present": 13642,
+      "last_month": "2026-10",
+      "symbol": "VIRTUALUSDT"
+    },
+    {
+      "first_month": "2019-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 302,
+      "hours_expected": 14314,
+      "hours_missing": 3583,
+      "hours_present": 10731,
+      "last_month": "2021-07",
+      "symbol": "VITEUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 12384,
+      "hours_missing": 744,
+      "hours_present": 11640,
+      "last_month": "2023-05",
+      "symbol": "VOXELUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 393,
+      "hours_expected": 9111,
+      "hours_missing": 2138,
+      "hours_present": 6973,
+      "last_month": "2021-08",
+      "symbol": "VTHOUSDT"
+    },
+    {
+      "first_month": "2026-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 6552,
+      "hours_missing": 0,
+      "hours_present": 6552,
+      "last_month": "2026-10",
+      "symbol": "VTHOUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 672,
+      "hours_before_first_candle": 628,
+      "hours_expected": 12572,
+      "hours_missing": 2194,
+      "hours_present": 10378,
+      "last_month": "2021-02",
+      "symbol": "WANUSDT"
+    },
+    {
+      "first_month": "2019-01",
+      "hours_after_last_candle": 333,
+      "hours_before_first_candle": 418,
+      "hours_expected": 47441,
+      "hours_missing": 5821,
+      "hours_present": 41620,
+      "last_month": "2024-06",
+      "symbol": "WAVESUSDT"
+    },
+    {
+      "first_month": "2021-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 534,
+      "hours_expected": 6762,
+      "hours_missing": 746,
+      "hours_present": 6016,
+      "last_month": "2022-05",
+      "symbol": "WAXPUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 7344,
+      "hours_missing": 0,
+      "hours_present": 7344,
+      "last_month": "2024-01",
+      "symbol": "WAXPUSDT"
+    },
+    {
+      "first_month": "2025-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 347,
+      "hours_expected": 7669,
+      "hours_missing": 0,
+      "hours_present": 7669,
+      "last_month": "2026-02",
+      "symbol": "WCTUSDT"
+    },
+    {
+      "first_month": "2024-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 110,
+      "hours_expected": 23290,
+      "hours_missing": 0,
+      "hours_present": 23290,
+      "last_month": "2026-10",
+      "symbol": "WIFUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 362,
+      "hours_expected": 4726,
+      "hours_missing": 1418,
+      "hours_present": 3308,
+      "last_month": "2021-03",
+      "symbol": "WINGUSDT"
+    },
+    {
+      "first_month": "2022-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 0,
+      "hours_present": 8760,
+      "last_month": "2022-12",
+      "symbol": "WINGUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8016,
+      "hours_missing": 744,
+      "hours_present": 7272,
+      "last_month": "2023-12",
+      "symbol": "WINGUSDT"
+    },
+    {
+      "first_month": "2019-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 10,
+      "hours_expected": 30710,
+      "hours_missing": 4341,
+      "hours_present": 26369,
+      "last_month": "2023-01",
+      "symbol": "WINUSDT"
+    },
+    {
+      "first_month": "2023-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 561,
+      "hours_expected": 28695,
+      "hours_missing": 0,
+      "hours_present": 28695,
+      "last_month": "2026-10",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 13,
+      "hours_expected": 10211,
+      "hours_missing": 0,
+      "hours_present": 10211,
+      "last_month": "2026-10",
+      "symbol": "WLFIUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 655,
+      "hours_expected": 5177,
+      "hours_missing": 1418,
+      "hours_present": 3759,
+      "last_month": "2021-03",
+      "symbol": "WNXMUSDT"
+    },
+    {
+      "first_month": "2022-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 174,
+      "hours_expected": 19506,
+      "hours_missing": 744,
+      "hours_present": 18762,
+      "last_month": "2024-04",
+      "symbol": "WOOUSDT"
+    },
+    {
+      "first_month": "2020-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 1440,
+      "hours_expected": 14616,
+      "hours_missing": 2889,
+      "hours_present": 11727,
+      "last_month": "2021-11",
+      "symbol": "WRXUSDT"
+    },
+    {
+      "first_month": "2020-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 157,
+      "hours_expected": 7187,
+      "hours_missing": 750,
+      "hours_present": 6437,
+      "last_month": "2021-01",
+      "symbol": "WTCUSDT"
+    },
+    {
+      "first_month": "2024-04",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 60,
+      "hours_expected": 22596,
+      "hours_missing": 0,
+      "hours_present": 22596,
+      "last_month": "2026-10",
+      "symbol": "WUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 202,
+      "hours_expected": 14414,
+      "hours_missing": 0,
+      "hours_present": 14414,
+      "last_month": "2025-08",
+      "symbol": "XAIUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 58,
+      "hours_expected": 18926,
+      "hours_missing": 1490,
+      "hours_present": 17436,
+      "last_month": "2023-10",
+      "symbol": "XECUSDT"
+    },
+    {
+      "first_month": "2020-11",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 565,
+      "hours_expected": 8195,
+      "hours_missing": 2884,
+      "hours_present": 5311,
+      "last_month": "2021-10",
+      "symbol": "XEMUSDT"
+    },
+    {
+      "first_month": "2018-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 729,
+      "hours_expected": 73815,
+      "hours_missing": 6586,
+      "hours_present": 67229,
+      "last_month": "2026-10",
+      "symbol": "XLMUSDT"
+    },
+    {
+      "first_month": "2019-03",
+      "hours_after_last_candle": 237,
+      "hours_before_first_candle": 340,
+      "hours_expected": 43271,
+      "hours_missing": 6559,
+      "hours_present": 36712,
+      "last_month": "2024-02",
+      "symbol": "XMRUSDT"
+    },
+    {
+      "first_month": "2025-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 589,
+      "hours_expected": 9635,
+      "hours_missing": 0,
+      "hours_present": 9635,
+      "last_month": "2026-10",
+      "symbol": "XPLUSDT"
+    },
+    {
+      "first_month": "2018-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 80,
+      "hours_expected": 74464,
+      "hours_missing": 6586,
+      "hours_present": 67878,
+      "last_month": "2026-10",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "first_month": "2019-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 563,
+      "hours_expected": 30085,
+      "hours_missing": 5077,
+      "hours_present": 25008,
+      "last_month": "2023-02",
+      "symbol": "XTZUSDT"
+    },
+    {
+      "first_month": "2024-05",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2025-03",
+      "symbol": "XTZUSDT"
+    },
+    {
+      "first_month": "2022-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 29928,
+      "hours_missing": 744,
+      "hours_present": 29184,
+      "last_month": "2026-04",
+      "symbol": "XVGUSDT"
+    },
+    {
+      "first_month": "2020-10",
+      "hours_after_last_candle": 744,
+      "hours_before_first_candle": 125,
+      "hours_expected": 10099,
+      "hours_missing": 2884,
+      "hours_present": 7215,
+      "last_month": "2021-12",
+      "symbol": "XVSUSDT"
+    },
+    {
+      "first_month": "2023-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 10200,
+      "hours_missing": 744,
+      "hours_present": 9456,
+      "last_month": "2024-03",
+      "symbol": "XVSUSDT"
+    },
+    {
+      "first_month": "2020-04",
+      "hours_after_last_candle": 166,
+      "hours_before_first_candle": 157,
+      "hours_expected": 7021,
+      "hours_missing": 750,
+      "hours_present": 6271,
+      "last_month": "2021-01",
+      "symbol": "XZCUSDT"
+    },
+    {
+      "first_month": "2020-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 11,
+      "hours_expected": 6541,
+      "hours_missing": 2138,
+      "hours_present": 4403,
+      "last_month": "2021-05",
+      "symbol": "YFIIUSDT"
+    },
+    {
+      "first_month": "2021-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 11640,
+      "hours_missing": 744,
+      "hours_present": 10896,
+      "last_month": "2023-04",
+      "symbol": "YFIIUSDT"
+    },
+    {
+      "first_month": "2020-08",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 228,
+      "hours_expected": 31164,
+      "hours_missing": 3628,
+      "hours_present": 27536,
+      "last_month": "2024-02",
+      "symbol": "YFIUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 558,
+      "hours_expected": 38178,
+      "hours_missing": 1490,
+      "hours_present": 36688,
+      "last_month": "2026-01",
+      "symbol": "YGGUSDT"
+    },
+    {
+      "first_month": "2026-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 37,
+      "hours_expected": 6515,
+      "hours_missing": 0,
+      "hours_present": 6515,
+      "last_month": "2026-10",
+      "symbol": "ZAMAUSDT"
+    },
+    {
+      "first_month": "2025-10",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 397,
+      "hours_expected": 9107,
+      "hours_missing": 0,
+      "hours_present": 9107,
+      "last_month": "2026-10",
+      "symbol": "ZBTUSDT"
+    },
+    {
+      "first_month": "2019-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 484,
+      "hours_expected": 40460,
+      "hours_missing": 6559,
+      "hours_present": 33901,
+      "last_month": "2023-10",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "first_month": "2024-01",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8040,
+      "hours_missing": 0,
+      "hours_present": 8040,
+      "last_month": "2024-11",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "first_month": "2025-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 14640,
+      "hours_missing": 0,
+      "hours_present": 14640,
+      "last_month": "2026-10",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "first_month": "2020-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 125,
+      "hours_expected": 15931,
+      "hours_missing": 3628,
+      "hours_present": 12303,
+      "last_month": "2022-04",
+      "symbol": "ZENUSDT"
+    },
+    {
+      "first_month": "2022-07",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 11712,
+      "hours_missing": 744,
+      "hours_present": 10968,
+      "last_month": "2023-10",
+      "symbol": "ZENUSDT"
+    },
+    {
+      "first_month": "2023-12",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 25584,
+      "hours_missing": 0,
+      "hours_present": 25584,
+      "last_month": "2026-10",
+      "symbol": "ZENUSDT"
+    },
+    {
+      "first_month": "2019-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 443,
+      "hours_expected": 47005,
+      "hours_missing": 6565,
+      "hours_present": 40440,
+      "last_month": "2024-06",
+      "symbol": "ZILUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 394,
+      "hours_expected": 20798,
+      "hours_missing": 0,
+      "hours_present": 20798,
+      "last_month": "2026-10",
+      "symbol": "ZKUSDT"
+    },
+    {
+      "first_month": "2024-06",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 469,
+      "hours_expected": 20723,
+      "hours_missing": 0,
+      "hours_present": 20723,
+      "last_month": "2026-10",
+      "symbol": "ZROUSDT"
+    },
+    {
+      "first_month": "2019-02",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 652,
+      "hours_expected": 21236,
+      "hours_missing": 4331,
+      "hours_present": 16905,
+      "last_month": "2021-07",
+      "symbol": "ZRXUSDT"
+    },
+    {
+      "first_month": "2021-09",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 0,
+      "hours_expected": 8760,
+      "hours_missing": 746,
+      "hours_present": 8014,
+      "last_month": "2022-08",
+      "symbol": "ZRXUSDT"
+    },
+    {
+      "first_month": "2023-03",
+      "hours_after_last_candle": 0,
+      "hours_before_first_candle": 744,
+      "hours_expected": 10968,
+      "hours_missing": 0,
+      "hours_present": 10968,
+      "last_month": "2024-06",
+      "symbol": "ZRXUSDT"
+    }
+  ],
+  "crash_windows": [
+    {
+      "first_candle_open": 1667260800000,
+      "gap_runs": [],
+      "hours_missing_inside": 0,
+      "hours_present": 341,
+      "last_candle_open": 1668484800000,
+      "month": "2022-11",
+      "note": "missing hours are halted or absent in the official archive; none were filled",
+      "status": "PRESENT",
+      "symbol": "FTTUSDT"
+    },
+    {
+      "first_candle_open": 1651363200000,
+      "gap_runs": [
+        {
+          "first_candle_after_open": 1653976800000,
+          "first_missing_open": 1652403600000,
+          "hours": 437,
+          "last_candle_before_open": 1652400000000,
+          "last_missing_open": 1653973200000
+        }
+      ],
+      "hours_missing_inside": 437,
+      "hours_present": 307,
+      "last_candle_open": 1654038000000,
+      "month": "2022-05",
+      "note": "missing hours are halted or absent in the official archive; none were filled",
+      "status": "PRESENT",
+      "symbol": "LUNAUSDT"
+    }
+  ],
+  "gap_runs": 2132,
+  "hours_expected": 10942467,
+  "hours_missing": 867278,
+  "hours_present": 10075189,
+  "largest_gaps": [
+    {
+      "first_candle_after_open": 1519862400000,
+      "first_missing_open": 1512086400000,
+      "hours": 2160,
+      "last_candle_before_open": 1512082800000,
+      "last_missing_open": 1519858800000,
+      "symbol": "BCCUSDT"
+    },
+    {
+      "first_candle_after_open": 1519862400000,
+      "first_missing_open": 1512086400000,
+      "hours": 2160,
+      "last_candle_before_open": 1512082800000,
+      "last_missing_open": 1519858800000,
+      "symbol": "BNBUSDT"
+    },
+    {
+      "first_candle_after_open": 1519862400000,
+      "first_missing_open": 1512086400000,
+      "hours": 2160,
+      "last_candle_before_open": 1512082800000,
+      "last_missing_open": 1519858800000,
+      "symbol": "BTCUSDT"
+    },
+    {
+      "first_candle_after_open": 1519862400000,
+      "first_missing_open": 1512086400000,
+      "hours": 2160,
+      "last_candle_before_open": 1512082800000,
+      "last_missing_open": 1519858800000,
+      "symbol": "ETHUSDT"
+    },
+    {
+      "first_candle_after_open": 1519862400000,
+      "first_missing_open": 1512086400000,
+      "hours": 2160,
+      "last_candle_before_open": 1512082800000,
+      "last_missing_open": 1519858800000,
+      "symbol": "NEOUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "ANKRUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "ARPAUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "ATOMUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BANDUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BATUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BCHUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BEAMUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BNBUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BTCUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "BTTUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "CELRUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "CHZUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "COCOSUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "COSUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "CTXCUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "CVCUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "DASHUSDT"
+    },
+    {
+      "first_candle_after_open": 1585699200000,
+      "first_missing_open": 1580515200000,
+      "hours": 1440,
+      "last_candle_before_open": 1580511600000,
+      "last_missing_open": 1585695600000,
+      "symbol": "DENTUSDT"
+    }
+  ],
+  "note": "expected hours run from the first to the last candle present inside each window; missing hours are absent in the official archive and were not filled",
+  "windows": 658
+}

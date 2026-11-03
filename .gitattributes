@@ -1,0 +1,3 @@
+artifacts/** text eol=lf
+src/research/** text eol=lf
+tests/research/** text eol=lf

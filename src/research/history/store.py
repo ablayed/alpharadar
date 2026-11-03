@@ -22,14 +22,18 @@ from .archive import CANONICAL_COLUMNS, ArchiveFile, official_digest
 from .timestamps import ArchiveError
 
 DATASETS = ("candles_1h", "candles_1d_official", "candles_4h", "candles_1d_resampled",
-            "candles_1d_archive")
+            "candles_1d_archive", "candles_1h_v2", "candles_1d_recovered")
 # candles_1d_archive: official 1d archives used for universe ranking only (never for labels).
 # Kept apart from the 1h-resampled 1d; three timestamps stay distinct.
 ARCHIVE_1D_EXTRA = ("source", "market_observation_time", "source_publication_time",
                     "available_at_utc")
 ARCHIVE_1D_SOURCE = "BINANCE_1D_ARCHIVE"
+# P3b-2 datasets carry the finer interval a partial candle was reconciled against.
 DATASET_COLUMNS: dict[str, tuple[str, ...]] = {
-    "candles_1d_archive": (*CANONICAL_COLUMNS, *ARCHIVE_1D_EXTRA)}
+    "candles_1d_archive": (*CANONICAL_COLUMNS, *ARCHIVE_1D_EXTRA),
+    "candles_1h_v2": (*CANONICAL_COLUMNS, "reconciled_against"),
+    "candles_1d_recovered": (*CANONICAL_COLUMNS, *ARCHIVE_1D_EXTRA, "reconciled_against"),
+}
 
 _SCHEMA = pa.schema([
     ("exchange_symbol", pa.string()), ("base_asset", pa.string()), ("quote_asset", pa.string()),
@@ -45,6 +49,10 @@ _SCHEMA_ARCHIVE_1D = pa.schema([
     *_SCHEMA, ("source", pa.string()), ("market_observation_time", pa.int64()),
     ("source_publication_time", pa.string()), ("available_at_utc", pa.int64()),
 ])
+_SCHEMA_1H_V2 = pa.schema([*_SCHEMA, ("reconciled_against", pa.string())])
+_SCHEMA_1D_RECOVERED = pa.schema([*_SCHEMA_ARCHIVE_1D, ("reconciled_against", pa.string())])
+_SCHEMAS = {"candles_1d_archive": _SCHEMA_ARCHIVE_1D, "candles_1h_v2": _SCHEMA_1H_V2,
+            "candles_1d_recovered": _SCHEMA_1D_RECOVERED}
 
 
 def canonical_json(value: Any) -> bytes:
@@ -274,7 +282,7 @@ def write_partitions(
 ) -> dict[str, Any]:
     """Write rows by symbol/year/month. Unchanged partitions are left untouched."""
     columns = DATASET_COLUMNS.get(dataset, CANONICAL_COLUMNS)
-    schema = _SCHEMA_ARCHIVE_1D if dataset == "candles_1d_archive" else _SCHEMA
+    schema = _SCHEMAS.get(dataset, _SCHEMA)
     groups: dict[tuple[str, int, int], list[dict[str, Any]]] = {}
     for row in rows:
         moment = datetime.fromtimestamp(row["open_time_utc"] / 1000, tz=UTC)

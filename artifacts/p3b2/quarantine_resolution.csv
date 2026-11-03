@@ -1,0 +1,25 @@
+file,outcome,evidence,reconciled_against,retrospective_label
+BCCUSDT-1d-2018-11.zip,STILL_QUARANTINED,PARSE_ERROR: row 15: candle duration does not match 1d,,FINAL_ARCHIVE_MONTH
+BCCUSDT-1h-2018-11.zip,STILL_QUARANTINED,PARSE_ERROR: row 347: candle duration does not match 1h,,FINAL_ARCHIVE_MONTH
+BNXUSDT-1d-2023-02.zip,RECOVERED,"SESSION candle reconciled against 1h: 3/3 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+BTCSTUSDT-1d-2021-03.zip,RECOVERED,"SESSION candle reconciled against 1h: 7/7 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+BTTUSDT-1d-2019-01.zip,STILL_QUARANTINED,PARSE_ERROR: row 1: negative volume or trade count,,TEMPORARY_HALT_SERIES_CONTINUES
+BTTUSDT-1d-2019-02.zip,STILL_QUARANTINED,PARSE_ERROR: row 4: negative volume or trade count,,TEMPORARY_HALT_SERIES_CONTINUES
+COCOSUSDT-1d-2021-01.zip,RECOVERED,"SESSION candle reconciled against 1h: 2/2 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+CVCUSDT-1d-2022-12.zip,RECOVERED,"SESSION candle reconciled against 1h: 3/3 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+DREPUSDT-1d-2021-03.zip,RECOVERED,"SESSION candle reconciled against 1h: 4/4 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+FTTUSDT-1d-2022-11.zip,STILL_QUARANTINED,PARSE_ERROR: row 15: candle duration does not match 1d,,TEMPORARY_HALT_SERIES_CONTINUES
+KEYUSDT-1d-2023-02.zip,RECOVERED,"SESSION candle reconciled against 1h: 3/3 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+KLAYUSDT-1d-2024-10.zip,STILL_QUARANTINED,PARSE_ERROR: row 30: candle duration does not match 1d,,FINAL_ARCHIVE_MONTH
+LUNAUSDT-1d-2022-05.zip,RECOVERED,"SESSION candle reconciled against 1m: 40/40 bars, OHLC and trades exact",1m,TEMPORARY_HALT_SERIES_CONTINUES
+NPXSUSDT-1d-2021-04.zip,STILL_QUARANTINED,PARSE_ERROR: row 5: candle duration does not match 1d,,FINAL_ARCHIVE_MONTH
+NPXSUSDT-1h-2021-04.zip,STILL_QUARANTINED,PARSE_ERROR: row 101: candle duration does not match 1h,,FINAL_ARCHIVE_MONTH
+QUICKUSDT-1d-2023-07.zip,RECOVERED,"SESSION candle reconciled against 1h: 3/3 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+SCRUSDT-1d-2024-10.zip,RECOVERED,"SESSION candle reconciled against 1h: 9/9 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+STRAXUSDT-1d-2024-03.zip,RECOVERED,"SESSION candle reconciled against 1h: 3/3 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+SUNUSDT-1d-2021-06.zip,RECOVERED,"SESSION candle reconciled against 1h: 4/4 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+USUALUSDT-1d-2024-12.zip,RECOVERED,"SESSION candle reconciled against 1h: 9/9 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES
+VENUSDT-1d-2018-07.zip,STILL_QUARANTINED,PARSE_ERROR: row 23: candle duration does not match 1d,,TEMPORARY_HALT_SERIES_CONTINUES
+VENUSDT-1d-2018-10.zip,STILL_QUARANTINED,PARSE_ERROR: row 1: candle duration does not match 1d,,FINAL_ARCHIVE_MONTH
+VENUSDT-1h-2018-10.zip,STILL_QUARANTINED,PARSE_ERROR: row 1: candle duration does not match 1h,,FINAL_ARCHIVE_MONTH
+VIDTUSDT-1d-2022-10.zip,RECOVERED,"SESSION candle reconciled against 1h: 3/3 bars, OHLC and trades exact",1h,TEMPORARY_HALT_SERIES_CONTINUES

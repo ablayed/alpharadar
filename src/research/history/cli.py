@@ -310,9 +310,11 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
     parser = argparse.ArgumentParser(prog="python -m src.research.history.cli")
     parser.add_argument("command", choices=["plan", "catalogue", "registry", "checksums", "download", "validate",
                                             "build", "universe", "verify", "inventory",
-                                            "plan-daily", "download-daily"])
+                                            "plan-daily", "download-daily", "plan-hourly",
+                                            "download-hourly", "reconcile"])
     parser.add_argument("--pilot", action="store_true")
-    parser.add_argument("--scope", choices=["pilot", "p3b1"], default=None)
+    parser.add_argument("--scope", choices=["pilot", "p3b1", "p3b2"], default=None)
+    parser.add_argument("--version", type=str, default="")
     parser.add_argument("--n", type=str, default="")
     parser.add_argument("--workers", type=int, default=0)
     parser.add_argument("--execute", action="store_true",
@@ -327,9 +329,13 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
     scope = args.scope or ("pilot" if args.pilot else None)
     if scope == "pilot":
         args.pilot = True
-    p3b1_command = args.command in ("inventory", "plan-daily", "download-daily") or scope == "p3b1"
+    p3b2_command = (args.command in ("plan-hourly", "download-hourly", "reconcile")
+                    or scope == "p3b2")
+    p3b1_command = (args.command in ("inventory", "plan-daily", "download-daily")
+                    or scope == "p3b1")
     layout = Layout(args.root)
-    artifacts = args.artifacts or Path("artifacts/p3b1" if p3b1_command else "artifacts/p3a")
+    artifacts = args.artifacts or Path(
+        "artifacts/p3b2" if p3b2_command else "artifacts/p3b1" if p3b1_command else "artifacts/p3a")
     args.max_pages_raw = args.max_pages
     args.max_pages = args.max_pages or MAX_LISTING_PAGES
     factory: TransportFactory = transport_factory or HttpxTransport
@@ -344,6 +350,21 @@ def main(argv: list[str] | None = None, *, transport_factory: TransportFactory |
         "universe": lambda: _cmd_universe(args, layout, artifacts),
         "verify": lambda: _cmd_verify(args, layout, artifacts),
     }
+    if p3b2_command:
+        from . import cli_p3b2 as q
+
+        p32_handlers: dict[str, Callable[[], int]] = {
+            "plan-hourly": lambda: q.cmd_plan_hourly(args, layout, artifacts),
+            "download-hourly": lambda: q.cmd_download_hourly(args, layout, artifacts, factory),
+            "reconcile": lambda: q.cmd_reconcile(args, layout, artifacts, factory),
+            "validate": lambda: q.cmd_validate(args, layout, artifacts),
+            "build": lambda: q.cmd_build(args, layout, artifacts),
+            "universe": lambda: q.cmd_universe(args, layout, artifacts),
+            "verify": lambda: q.cmd_verify(args, layout, artifacts),
+        }
+        if args.command not in p32_handlers:
+            raise SystemExit(f"{args.command} does not support --scope p3b2")
+        return p32_handlers[args.command]()
     if p3b1_command:
         from . import cli_p3b1 as p
 

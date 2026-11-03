@@ -16,10 +16,14 @@ from __future__ import annotations
 from typing import Any
 
 PARTIAL_FLAG = "PARTIAL_TERMINAL_CANDLE"
+PARTIAL_SESSION_FLAG = "PARTIAL_SESSION_CANDLE"
+PARTIAL_FLAGS = (PARTIAL_FLAG, PARTIAL_SESSION_FLAG)
 
 
 def is_partial(row: dict[str, Any]) -> bool:
-    return PARTIAL_FLAG in str(row["quality_flags"]).split(";")
+    """Terminal or mid-series shortened candle (partial_session_policy_v1)."""
+    flags = str(row["quality_flags"]).split(";")
+    return any(f in flags for f in PARTIAL_FLAGS)
 
 
 def complete_bars(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -59,3 +63,12 @@ def terminal_scenarios(quantity: float, last_price: float, haircut: float) -> di
         "b_last_price_less_haircut": quantity * last_price * (1.0 - haircut),
         "c_zero_unresolved_bound": 0.0,
     }
+
+
+def convert_holding(quantity: float, old_units: float, new_units: float) -> float:
+    """A holding that passes through a token swap or fork receives the stated ratio of the
+    successor: ``quantity`` old units become ``quantity / old_units * new_units`` new units.
+    No trading is assumed during the interruption and the series are never stitched."""
+    if old_units <= 0 or new_units < 0:
+        raise ValueError("ratio must be positive")
+    return quantity / old_units * new_units

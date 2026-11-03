@@ -200,8 +200,13 @@ def infos_from_inventory(
     return infos
 
 
-def read_daily_bars(layout: Layout) -> dict[str, list[DailyBar]]:
-    root = layout.dataset_dir("candles_1d_archive")
+PARTIAL_FLAGS = ("PARTIAL_TERMINAL_CANDLE", "PARTIAL_SESSION_CANDLE")
+
+
+def read_daily_bars(
+    layout: Layout, dataset: str = "candles_1d_archive"
+) -> dict[str, list[DailyBar]]:
+    root = layout.dataset_dir(dataset)
     bars: dict[str, list[DailyBar]] = defaultdict(list)
     if not root.exists():
         return {}
@@ -212,18 +217,18 @@ def read_daily_bars(layout: Layout) -> dict[str, list[DailyBar]]:
     for sym, o, c, v, q in zip(data["exchange_symbol"], data["open_time_utc"],
                                data["close_time_utc"], data["quote_volume"],
                                data["quality_flags"], strict=True):
-        bars[sym].append(DailyBar(o, c, v, partial="PARTIAL_TERMINAL_CANDLE" in q.split(";")))
+        bars[sym].append(DailyBar(o, c, v, partial=any(f in q.split(";") for f in PARTIAL_FLAGS)))
     return dict(bars)
 
 
 def membership(
     infos: list[SymbolInfo], bars: dict[str, list[DailyBar]], registry_version: str,
     ns: tuple[int, ...] = DEFAULT_NS, first: str = FIRST_DECISION_MONTH,
-    last: str = LAST_DECISION_MONTH,
+    last: str = LAST_DECISION_MONTH, scope: str = "P3B1_POINT_IN_TIME",
 ) -> list[dict[str, Any]]:
     """Typed membership rows with in_top_N flags (top-50 is nested in top-100 and top-150)."""
     raw = compute_membership(
-        infos, bars, decision_months(first, last), top_n=max(ns), scope="P3B1_POINT_IN_TIME",
+        infos, bars, decision_months(first, last), top_n=max(ns), scope=scope,
         registry_version=registry_version, availability_lag_ms=AVAILABILITY_LAG_MS,
         skip_unlisted=True)
     typed: list[dict[str, Any]] = []
@@ -249,7 +254,10 @@ def membership(
     return typed
 
 
-def membership_parquet(layout: Layout, rows: list[dict[str, Any]], ns: tuple[int, ...]) -> Path:
+def membership_parquet(
+    layout: Layout, rows: list[dict[str, Any]], ns: tuple[int, ...],
+    name: str = "universe_membership_v1.parquet",
+) -> Path:
     fields = [
         ("decision_month", pa.string()), ("symbol", pa.string()), ("eligible", pa.bool_()),
         ("reason", pa.string()), ("rank", pa.int64()),
@@ -261,7 +269,7 @@ def membership_parquet(layout: Layout, rows: list[dict[str, Any]], ns: tuple[int
         ("availability_version", pa.string()), ("screening", pa.string()),
         ("universe_scope", pa.string()),
     ]
-    path = layout.root / "universe" / "universe_membership_v1.parquet"
+    path = layout.root / "universe" / name
     path.parent.mkdir(parents=True, exist_ok=True)
     table = pa.Table.from_pylist(rows, schema=pa.schema(fields))
     tmp = path.with_name(path.name + ".tmp")
@@ -270,8 +278,10 @@ def membership_parquet(layout: Layout, rows: list[dict[str, Any]], ns: tuple[int
     return path
 
 
-def read_membership(layout: Layout) -> list[dict[str, Any]]:
-    path = layout.root / "universe" / "universe_membership_v1.parquet"
+def read_membership(
+    layout: Layout, name: str = "universe_membership_v1.parquet"
+) -> list[dict[str, Any]]:
+    path = layout.root / "universe" / name
     rows: list[dict[str, Any]] = pq.ParquetFile(path).read().to_pylist()
     return rows
 

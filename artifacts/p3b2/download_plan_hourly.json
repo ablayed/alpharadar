@@ -1,0 +1,45 @@
+{
+  "categories": {
+    "MID_SERIES_PARTIAL_SESSION": 15,
+    "NEGATIVE_VOLUME_DEFECT": 2,
+    "OTHER": 4,
+    "TERMINAL_SUB_HOUR": 3
+  },
+  "files": {
+    "reconciliation_1h": 3,
+    "reconciliation_1m": 1,
+    "spell_1h": 15281
+  },
+  "n": 100,
+  "plan_reproduction": {
+    "committed_file": "artifacts\\p3b1\\p3b2_plan.json",
+    "committed_sha256": "6034a9dcf1b494ddd6d1f213efa45fbd991ac1721bfa3b94375db402075f37f3",
+    "match": true,
+    "n": 100,
+    "recomputed_sha256": "6034a9dcf1b494ddd6d1f213efa45fbd991ac1721bfa3b94375db402075f37f3"
+  },
+  "preflight": {
+    "a_spell_bytes_exact": 519886611,
+    "a_spell_files": 15281,
+    "b_reconciliation_1h_bytes_exact": 71380,
+    "b_reconciliation_1h_files": 3,
+    "bytes_already_spent_in_block": 0,
+    "bytes_basis": "(a),(b): inventory ZIP + checksum sizes + 512 B/request; (c): 8 MiB upper bound per 1m month because 1m is not in the inventory",
+    "c_reconciliation_1m_bytes_upper_bound": 8389760,
+    "c_reconciliation_1m_files": 1,
+    "cap_bytes": 681574400,
+    "fits": true,
+    "headroom_to_preflight_limit": 100797849,
+    "minimum_duration_hours_at_5_rps": 1.7,
+    "preflight_limit_bytes": 629145600,
+    "requests": 30570,
+    "total_bytes": 528347751
+  },
+  "reconciliation_1m_fetches": [
+    {
+      "file": "LUNAUSDT-1m-2022-05.zip",
+      "for": "LUNAUSDT-1d-2022-05.zip",
+      "reason": "row 13: 1d candle of 40 min is shorter than the 1h grid"
+    }
+  ]
+}

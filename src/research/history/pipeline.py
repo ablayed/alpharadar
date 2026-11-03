@@ -23,6 +23,7 @@ from .archive import (
     official_digest,
     parse_kline_rows,
     read_zip_csv,
+    session_finer,
     verify_checksum,
 )
 from .catalogue import Catalogue, ExclusionRegistry, detect_candidates_v2
@@ -272,6 +273,8 @@ def run_download(
 # ---------------------------------------------------------------------------------------------
 
 HOUR_MS = 3_600_000
+TERMINAL_POLICY_ID = "terminal_v1"
+SESSION_POLICY_ID = "partial_session_policy_v1"
 VOLUME_FIELDS = ("volume", "quote_volume", "taker_buy_base", "taker_buy_quote")
 
 
@@ -310,15 +313,21 @@ def is_last_archive(catalogue: Catalogue | None, file: ArchiveFile) -> bool:
     return last is not None and file.period == last
 
 
-def reconcile_terminal(
-    row: dict[str, Any], h1_rows: dict[int, dict[str, Any]], *, file: str
+def reconcile_partial(
+    row: dict[str, Any], finer_rows: dict[int, dict[str, Any]], *, file: str, finer_ms: int,
+    finer_name: str = "1h", reason_prefix: str = "PARTIAL_TERMINAL",
 ) -> dict[str, Any]:
-    """Policy condition 5: compare a partial row with the aggregate of its canonical 1h bars."""
+    """Compare a shortened candle with the aggregate of the next finer interval's bars.
+
+    OHLC and trade count must match exactly, volumes within 1e-9 relative. Missing finer bars
+    give UNVERIFIABLE (the candle stays quarantined); nothing is ever filled in.
+    """
     start, end = row["open_time_utc"], row["close_time_utc"]
-    wanted = list(range(start, end + 1, HOUR_MS))
-    present = [h1_rows[t] for t in wanted if t in h1_rows]
+    wanted = list(range(start, end + 1, finer_ms))
+    present = [finer_rows[t] for t in wanted if t in finer_rows]
     base: dict[str, Any] = {
         "file": file,
+        "reconciled_against": finer_name,
         "partial_row": {k: row[k] for k in ("exchange_symbol", "open_time_utc", "close_time_utc",
                                               "duration_ms", "open", "high", "low", "close",
                                               *VOLUME_FIELDS, "trade_count")},
@@ -329,7 +338,8 @@ def reconcile_terminal(
     }
     if len(present) != len(wanted):
         base.update(comparison={}, result="UNVERIFIABLE", decision="QUARANTINED",
-                    reason="PARTIAL_TERMINAL_UNVERIFIABLE")
+                    reason=f"{reason_prefix}_UNVERIFIABLE" if reason_prefix != "PARTIAL"
+                    else "PARTIAL_UNVERIFIABLE")
         return base
     aggregate = {
         "open": present[0]["open"], "high": max(r["high"] for r in present),
@@ -352,13 +362,22 @@ def reconcile_terminal(
         ok = ok and match
     base.update(comparison=comparison, result="MATCH" if ok else "MISMATCH",
                 decision="ACCEPTED" if ok else "QUARANTINED",
-                reason="" if ok else "PARTIAL_TERMINAL_MISMATCH")
+                reason="" if ok else f"{reason_prefix}_MISMATCH")
     return base
+
+
+def reconcile_terminal(
+    row: dict[str, Any], h1_rows: dict[int, dict[str, Any]], *, file: str
+) -> dict[str, Any]:
+    """terminal_candle_policy_v1 condition 5: reconcile a partial row against its 1h bars."""
+    return reconcile_partial(row, h1_rows, file=file, finer_ms=HOUR_MS)
 
 
 def load_file(
     layout: Layout, item: PlanItem, catalogue: Catalogue | None = None,
     h1_by_symbol: dict[str, dict[int, dict[str, Any]]] | None = None,
+    *, policy: str = TERMINAL_POLICY_ID,
+    m1_by_symbol: dict[str, dict[int, dict[str, Any]]] | None = None,
 ) -> LoadedFile:
     """Checksum + strict parse of one raw file. Raises ArchiveError family on failure."""
     file = item.file
@@ -367,29 +386,46 @@ def load_file(
     if not verify_checksum(payload, checksum_text):
         raise ArchiveError("SHA-256 does not match the official checksum")
     _, csv_bytes = read_zip_csv(payload)
+    session = policy == SESSION_POLICY_ID
     allow = file.interval != "1h" and is_last_archive(catalogue, file)
-    raw_rows = parse_kline_rows(csv_bytes, interval=file.interval, allow_terminal_partial=allow)
+    raw_rows = parse_kline_rows(csv_bytes, interval=file.interval, allow_terminal_partial=allow,
+                                allow_partial_session=session)
     unique, ledger = dedupe_rows(raw_rows, symbol=file.symbol, interval=file.interval,
                                  source_file=file.filename)
     digest = sha256_hex(payload)
     rows = canonical_rows(unique, symbol=file.symbol, source_file=file.filename,
                           source_sha256=digest)
     terminal: list[dict[str, Any]] = []
-    for row in rows:
+    last_archive = is_last_archive(catalogue, file)
+    for index, row in enumerate(rows):
         if "PARTIAL_TERMINAL_CANDLE" not in row["quality_flags"]:
             continue
-        report = reconcile_terminal(row, (h1_by_symbol or {}).get(file.symbol, {}),
-                                    file=file.filename)
+        is_terminal = index == len(rows) - 1 and last_archive
+        finer_name, finer_ms = (session_finer(file.interval, row["duration_ms"])
+                                if session else ("1h", HOUR_MS)) or ("1h", HOUR_MS)
+        finer_map = ((m1_by_symbol if finer_name == "1m" else h1_by_symbol) or {}).get(
+            file.symbol, {})
+        if session:
+            row["quality_flags"] = ("PARTIAL_TERMINAL_CANDLE" if is_terminal
+                                    else "PARTIAL_SESSION_CANDLE")
+            report = reconcile_partial(row, finer_map, file=file.filename, finer_ms=finer_ms,
+                                       finer_name=finer_name, reason_prefix="PARTIAL")
+        else:
+            report = reconcile_terminal(row, finer_map, file=file.filename)
+        report["kind"] = "TERMINAL" if is_terminal else "SESSION"
         if report["result"] == "UNVERIFIABLE":
             raise PartialTerminalUnverifiable(
-                f"{report['hours_available']} of {report['hours_expected']} 1h bars available",
-                report)
+                f"{report['hours_available']} of {report['hours_expected']} {finer_name} bars "
+                "available", report)
         if report["result"] == "MISMATCH":
-            raise PartialTerminalMismatch("partial candle differs from its 1h aggregate", report)
-        row["terminal_event_status"] = terminal_event_status(file.symbol, row["close_time_utc"])
-        report["terminal_event_status"] = row["terminal_event_status"]
-        report["terminal_information_available_from_ms"] = terminal_info_available_from_ms(
-            file.symbol, row["close_time_utc"])
+            raise PartialTerminalMismatch(
+                f"partial candle differs from its {finer_name} aggregate", report)
+        row["reconciled_against"] = finer_name
+        if is_terminal or not session:
+            row["terminal_event_status"] = terminal_event_status(file.symbol, row["close_time_utc"])
+            report["terminal_event_status"] = row["terminal_event_status"]
+            report["terminal_information_available_from_ms"] = terminal_info_available_from_ms(
+                file.symbol, row["close_time_utc"])
         terminal.append(report)
     units = sorted({r.unit for r in unique})
     manifest = {
@@ -408,6 +444,7 @@ def load_file(
         "schema_version": SCHEMA_VERSION,
         "symbol": file.symbol,
         "terminal_candle_policy": TERMINAL_CANDLE_POLICY,
+        **({"partial_session_policy": SESSION_POLICY_ID} if session else {}),
         "timestamp_unit": units[0] if len(units) == 1 else "mixed",
         "url": file.url,
         "verified_sha256": digest,
@@ -430,14 +467,15 @@ class ValidationReport:
 
 def _quarantine_reason(exc: ArchiveError) -> str:
     if isinstance(exc, PartialTerminalUnverifiable):
-        return "PARTIAL_TERMINAL_UNVERIFIABLE"
+        return str(exc.detail.get("reason") or "PARTIAL_TERMINAL_UNVERIFIABLE")
     if isinstance(exc, PartialTerminalMismatch):
-        return "PARTIAL_TERMINAL_MISMATCH"
+        return str(exc.detail.get("reason") or "PARTIAL_TERMINAL_MISMATCH")
     return "CHECKSUM_MISMATCH" if "SHA-256" in str(exc) else "PARSE_ERROR"
 
 
 def load_all(
-    layout: Layout, items: list[PlanItem], catalogue: Catalogue | None, log: RunLog | None = None
+    layout: Layout, items: list[PlanItem], catalogue: Catalogue | None, log: RunLog | None = None,
+    *, policy: str = TERMINAL_POLICY_ID,
 ) -> tuple[list[LoadedFile], ValidationReport]:
     """Load every required file (1h first, so partial terminal candles can be reconciled).
 
@@ -446,8 +484,10 @@ def load_all(
     report = ValidationReport()
     loaded: list[LoadedFile] = []
     h1_by_symbol: dict[str, dict[int, dict[str, Any]]] = {}
+    m1_by_symbol: dict[str, dict[int, dict[str, Any]]] = {}
+    finer_rank = {"1m": 0, "1h": 1}
     ordered = sorted((i for i in items if i.mode == "GET"),
-                     key=lambda i: (i.file.interval != "1h", *i.sort_key))
+                     key=lambda i: (finer_rank.get(i.file.interval, 2), *i.sort_key))
     for item in ordered:
         file = item.file
         recover_quarantine(layout, file)
@@ -460,7 +500,8 @@ def load_all(
              else report.missing).append(file.filename)
             continue
         try:
-            lf = load_file(layout, item, catalogue, h1_by_symbol)
+            lf = load_file(layout, item, catalogue, h1_by_symbol, policy=policy,
+                           m1_by_symbol=m1_by_symbol)
         except _PARSE_ERRORS as exc:
             payload = layout.raw_zip(file).read_bytes()
             checksum = (layout.raw_checksum(file).read_text(encoding="utf-8")
@@ -477,6 +518,9 @@ def load_all(
             continue
         if file.interval == "1h":
             h1_by_symbol.setdefault(file.symbol, {}).update(
+                {r["open_time_utc"]: r for r in lf.rows})
+        elif file.interval == "1m":
+            m1_by_symbol.setdefault(file.symbol, {}).update(
                 {r["open_time_utc"]: r for r in lf.rows})
         report.verified.append(file.filename)
         report.terminal.extend(lf.terminal)
