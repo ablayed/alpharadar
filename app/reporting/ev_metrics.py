@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sqlite3
+from datetime import UTC, datetime
 from collections import defaultdict
 from dataclasses import dataclass
 from typing import Any
@@ -11,6 +13,65 @@ from app.audit.cost_model import resolve_round_trip_cost_bps
 
 DEFAULT_WINDOW_DAYS = 90
 SUPPORTED_GROUP_BYS = ("source", "confidence_bucket", "symbol", "regime")
+FILTER_LIVE = "LIVE_NOW"
+FILTER_EXPLICIT = "EXPLICIT_AS_OF"
+NOT_TIME_FILTERED = "NOT_TIME_FILTERED"
+AS_OF_STATEMENT = (
+    "`as_of` reproduces the event-time selection window against the current database state. "
+    "It does not reconstruct the historical knowledge state: resolution status and other mutable "
+    "fields reflect the database at `audit_run_utc`."
+)
+
+
+def normalize_as_of(as_of: str | None) -> str | None:
+    """Validate an ISO-8601 UTC timestamp and return it as 'YYYY-MM-DD HH:MM:SS' (SQLite form).
+
+    A naive value is read as UTC; any non-UTC offset is rejected. None stays None (live mode).
+    """
+    if as_of is None:
+        return None
+    if not isinstance(as_of, str) or not as_of.strip():
+        raise ValueError(f"as_of must be an ISO-8601 UTC timestamp, got {as_of!r}")
+    try:
+        parsed = datetime.fromisoformat(as_of.strip())
+    except ValueError as exc:
+        raise ValueError(f"as_of is not a valid ISO-8601 timestamp: {as_of!r}") from exc
+    if parsed.tzinfo is not None:
+        if parsed.utcoffset() != UTC.utcoffset(None):
+            raise ValueError(f"as_of must be UTC, got offset {parsed.utcoffset()}: {as_of!r}")
+        parsed = parsed.replace(tzinfo=None)
+    return parsed.strftime("%Y-%m-%d %H:%M:%S")
+
+
+def file_sha256(path: str) -> str:
+    digest = hashlib.sha256()
+    with open(path, "rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def audit_header_lines(
+    *,
+    db_path: str,
+    window_days: int,
+    as_of: str | None,
+    audit_run_utc: str,
+    time_filter: dict[str, str] | None = None,
+) -> list[str]:
+    """Metadata header shared by every audit report."""
+    normalized = normalize_as_of(as_of)
+    lines = [
+        f"- filter_mode: {FILTER_LIVE if normalized is None else FILTER_EXPLICIT}",
+        f"- as_of: {normalized if normalized is not None else 'null'}",
+        f"- window_days: {int(window_days)}",
+        f"- audit_run_utc: {audit_run_utc}",
+        f"- db_sha256: {file_sha256(db_path)}",
+    ]
+    for name, status in sorted((time_filter or {}).items()):
+        lines.append(f"- time_filter.{name}: {status}")
+    lines += ["", AS_OF_STATEMENT]
+    return lines
 
 
 @dataclass(frozen=True, slots=True)
@@ -164,7 +225,9 @@ def load_prediction_event_rows(
     db_path: str,
     *,
     window_days: int = DEFAULT_WINDOW_DAYS,
+    as_of: str | None = None,
 ) -> list[dict[str, Any]]:
+    as_of_value = normalize_as_of(as_of)  # validated before any query runs
     connection = sqlite3.connect(db_path)
     connection.row_factory = sqlite3.Row
     try:
@@ -197,8 +260,12 @@ def load_prediction_event_rows(
         query = f"SELECT {', '.join(select_parts)} FROM prediction_events"
         params: list[Any] = []
         if "ts" in columns:
-            query += " WHERE datetime(ts) >= datetime('now', ?)"
-            params.append(f"-{int(window_days)} days")
+            if as_of_value is None:
+                query += " WHERE datetime(ts) >= datetime('now', ?)"
+                params.append(f"-{int(window_days)} days")
+            else:
+                query += " WHERE datetime(ts) >= datetime(?, ?) AND datetime(ts) <= datetime(?)"
+                params.extend([as_of_value, f"-{int(window_days)} days", as_of_value])
         query += " ORDER BY id"
         rows = connection.execute(query, params).fetchall()
         return [dict(row) for row in rows]
@@ -213,8 +280,9 @@ def query_group_metrics(
     window_days: int = DEFAULT_WINDOW_DAYS,
     fee_bps: float | None = None,
     slippage_bps: float | None = None,
+    as_of: str | None = None,
 ) -> list[dict[str, Any]]:
-    rows = load_prediction_event_rows(db_path, window_days=window_days)
+    rows = load_prediction_event_rows(db_path, window_days=window_days, as_of=as_of)
     return compute_group_metrics(
         rows,
         group_by=group_by,
@@ -228,20 +296,23 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--db-path", required=True, help="Path to the SQLite database file.")
     parser.add_argument("--group-by", required=True, choices=SUPPORTED_GROUP_BYS, help="Grouping column.")
     parser.add_argument("--window-days", type=int, default=DEFAULT_WINDOW_DAYS, help="Trailing window in days.")
+    parser.add_argument("--as-of", default=None, help="ISO-8601 UTC timestamp; selects [as_of - window, as_of].")
     return parser
 
 
-def main(argv: list[str] | None = None, *, db_path: str | None = None, group_by: str | None = None, window_days: int = DEFAULT_WINDOW_DAYS) -> int:
+def main(argv: list[str] | None = None, *, db_path: str | None = None, group_by: str | None = None, window_days: int = DEFAULT_WINDOW_DAYS, as_of: str | None = None) -> int:
     if db_path is None or group_by is None:
         args = _build_arg_parser().parse_args(argv)
         db_path = args.db_path
         group_by = args.group_by
         window_days = args.window_days
+        as_of = args.as_of
 
     metrics = query_group_metrics(
         db_path,
         group_by=group_by,
         window_days=window_days,
+        as_of=as_of,
     )
     print(json.dumps(metrics, indent=2, sort_keys=True))
     return 0

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -13,7 +14,14 @@ from app.audit.forensic import (
     check_inversion_by_source,
     run_forensic_audit,
 )
-from app.reporting.ev_metrics import DEFAULT_WINDOW_DAYS, compute_group_metrics, load_prediction_event_rows, summarize_rows
+from app.reporting.ev_metrics import (
+    DEFAULT_WINDOW_DAYS,
+    audit_header_lines,
+    compute_group_metrics,
+    load_prediction_event_rows,
+    normalize_as_of,
+    summarize_rows,
+)
 
 MIN_RESOLVED_ROWS = 100
 MIN_SLICE_RESOLVED_ROWS = 30
@@ -174,9 +182,19 @@ def generate(
     db_path: str,
     out: str = "audit_verdict.md",
     window_days: int = DEFAULT_WINDOW_DAYS,
+    as_of: str | None = None,
 ) -> dict[str, Any]:
-    findings = run_forensic_audit(db_path, window_days=window_days)
-    prediction_rows = load_prediction_event_rows(db_path, window_days=window_days)
+    as_of_value = normalize_as_of(as_of)  # validated before any query runs
+    audit_run_utc = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    findings = run_forensic_audit(db_path, window_days=window_days, as_of=as_of_value)
+    prediction_rows = load_prediction_event_rows(db_path, window_days=window_days, as_of=as_of_value)
+    header_lines = audit_header_lines(
+        db_path=db_path,
+        window_days=window_days,
+        as_of=as_of_value,
+        audit_run_utc=audit_run_utc,
+        time_filter=findings["time_filter"],
+    )
     resolved_rows = _resolved_prediction_rows(prediction_rows)
     resolved_row_count = len(resolved_rows)
     source_breakdown = _count_by(resolved_rows, "source")
@@ -187,6 +205,8 @@ def generate(
         markdown = "\n".join(
             [
                 "# Audit Verdict",
+                "",
+                *header_lines,
                 "",
                 "Verdict: INSUFFICIENT_DATA",
                 "",
@@ -323,6 +343,8 @@ def generate(
         [
             "# Audit Verdict",
             "",
+            *header_lines,
+            "",
             f"Verdict: {verdict}",
             "",
             f"resolved_row_count: {resolved_row_count}",
@@ -405,17 +427,19 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--db-path", required=True, help="Path to the SQLite database file.")
     parser.add_argument("--out", default="audit_verdict.md", help="Output markdown path.")
     parser.add_argument("--window-days", type=int, default=DEFAULT_WINDOW_DAYS, help="Trailing window in days.")
+    parser.add_argument("--as-of", default=None, help="ISO-8601 UTC timestamp; selects [as_of - window, as_of].")
     return parser
 
 
-def main(argv: list[str] | None = None, *, db_path: str | None = None, out: str = "audit_verdict.md", window_days: int = DEFAULT_WINDOW_DAYS) -> int:
+def main(argv: list[str] | None = None, *, db_path: str | None = None, out: str = "audit_verdict.md", window_days: int = DEFAULT_WINDOW_DAYS, as_of: str | None = None) -> int:
     if db_path is None:
         args = _build_arg_parser().parse_args(argv)
         db_path = args.db_path
         out = args.out
         window_days = args.window_days
+        as_of = args.as_of
 
-    result = generate(db_path=db_path, out=out, window_days=window_days)
+    result = generate(db_path=db_path, out=out, window_days=window_days, as_of=as_of)
     print(result["content"])
     return 0
 
