@@ -18,6 +18,8 @@ from __future__ import annotations
 import math
 from typing import Any
 
+import numpy as np
+
 HOUR_MS = 3_600_000
 DEFAULT_CENSOR_GAP_HOURS = 24
 
@@ -110,7 +112,9 @@ def label_endpoint(
     rows: list[dict[str, Any]], t_ms: int, horizon_hours: int,
     max_gap_hours: int = DEFAULT_CENSOR_GAP_HOURS,
 ) -> dict[str, Any]:
-    """Endpoint is the close of the last canonical bar at or before t+h. If t+h falls inside a
+    """DEPRECATED for P4: use ``label_endpoint_v2`` (kept unchanged because committed tests use it).
+
+    Endpoint is the close of the last canonical bar at or before t+h. If t+h falls inside a
     gap longer than G hours the label is CENSORED_BY_GAP; an observed endpoint is kept even if the
     path crossed a gap."""
     bars = _bars(rows)
@@ -175,3 +179,56 @@ def position_outcome(
     return {"label_status": label["status"], "position": "BOOKED", "mark": mark,
             "held_through_gap": held_through_gap, "fill_in_gap": False,
             "pnl": quantity * (mark["price"] - entry_price)}
+
+
+# ---------------------------------------------------------------------------------------------
+# label_endpoint_v2: the single endpoint rule for P4 (decision at D 00:15, availability_v1)
+# ---------------------------------------------------------------------------------------------
+
+CENSOR_CODES_V2 = ("", "CENSORED_BY_GAP", "CENSORED_END_OF_SERIES", "IMMATURE", "NO_DATA")
+
+
+def endpoint_slots_v2(
+    hours: Any, close: Any, slot: Any, last_global_hour: int,
+    max_gap_hours: int = DEFAULT_CENSOR_GAP_HOURS,
+) -> tuple[Any, Any, Any]:
+    """Vectorised rule behind ``label_endpoint_v2``. ``hours`` are the sorted hour slots (open
+    time // 1h) of one series, ``slot`` the hour slot of the latest bar known at t+h
+    (``24*(d+h) - 1``). Returns (end_hour, end_price, censor code index into CENSOR_CODES_V2).
+
+    The decision is at 00:15, so the bar opening at t+h is still in progress and never the
+    endpoint. Staleness is counted in whole missing hour slots between the endpoint bar and the
+    slot. More than ``max_gap_hours`` -> CENSORED_BY_GAP; no bar at or after the slot ->
+    CENSORED_END_OF_SERIES; a slot after the last complete data -> IMMATURE. A censored endpoint
+    has no price; nothing is filled.
+    """
+    n = len(slot)
+    if len(hours) == 0:
+        return (np.full(n, -1, dtype=np.int64), np.full(n, np.nan),
+                np.full(n, CENSOR_CODES_V2.index("NO_DATA"), dtype=np.int8))
+    pos = np.searchsorted(hours, slot, side="right") - 1
+    has = pos >= 0
+    pos_c = np.maximum(pos, 0)
+    end_hour = np.where(has, hours[pos_c], -1)
+    missing = slot - end_hour
+    censor = np.zeros(n, dtype=np.int8)
+    censor[~has] = CENSOR_CODES_V2.index("NO_DATA")
+    ended = has & (int(hours[-1]) < slot)
+    censor[has & ~ended & (missing > max_gap_hours)] = CENSOR_CODES_V2.index("CENSORED_BY_GAP")
+    censor[ended] = CENSOR_CODES_V2.index("CENSORED_END_OF_SERIES")
+    censor[slot > last_global_hour] = CENSOR_CODES_V2.index("IMMATURE")
+    price = np.where(censor == 0, close[pos_c], np.nan)
+    return end_hour, price, censor
+
+
+def label_endpoint_v2(
+    hours: Any, close: Any, decision_day: int, horizon_days: int, last_global_hour: int,
+    max_gap_hours: int = DEFAULT_CENSOR_GAP_HOURS,
+) -> dict[str, Any]:
+    """Endpoint of one label: the close of the last canonical bar known at t+h, t = D 00:15."""
+    slot = np.array([(decision_day + horizon_days) * 24 - 1], dtype=np.int64)
+    end_hour, price, censor = endpoint_slots_v2(np.asarray(hours), np.asarray(close), slot,
+                                                last_global_hour, max_gap_hours)
+    code = CENSOR_CODES_V2[int(censor[0])]
+    return {"status": code or "OBSERVED", "censor": code, "price": None if code else float(price[0]),
+            "end_hour": int(end_hour[0]), "missing_hour_slots": int(slot[0] - end_hour[0])}

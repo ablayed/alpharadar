@@ -1,0 +1,27 @@
+{
+  "b2_role": "market-regime and timing diagnostic only; no within-date information by construction",
+  "co_primary_evidence": "natural-policy comparison (own frozen thresholds), reported alongside",
+  "correction_example": {
+    "alpha": 0.05,
+    "alpha_corrected": 0.0011627906976744186,
+    "comparisons": 43.0,
+    "z_two_sided": 3.2478536316402082
+  },
+  "gate": "p5_gate_v1",
+  "interval_method": "evaluation_v1.1: point +- 1.96 bootstrap standard errors, moving block bootstrap over dates (block 28 days; 14 and 56 as sensitivity)",
+  "interval_method_change_rule": "may change only in response to null-calibration evidence, never to real-data results; needs a registry amendment",
+  "pre_registered_in": "P4a.1, before any P5 model exists",
+  "primary_comparison": {
+    "N": 100,
+    "horizon_days": 14,
+    "note": "results from other horizons do not move this choice",
+    "target_coverage": 0.1
+  },
+  "primary_test": "a model X must beat B3 in the controlled comparison (equal k per date), after a Bonferroni correction using the registry count at the start of P5 plus P5's own configurations",
+  "registry_entries_at_freeze": 43,
+  "secondary": [
+    "7-day and 28-day horizons",
+    "N = 50",
+    "coverages 5% and 20%"
+  ]
+}

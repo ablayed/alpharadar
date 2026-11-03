@@ -1,0 +1,1601 @@
+{
+  "cells": {
+    "primary/h14/N100": {
+      "0.05": {
+        "date_matched_up_rate": 0.3020503706540496,
+        "dates_with_calls": 45,
+        "effective_independent_observations": 55.92323186407732,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.03,
+        "fpr_two_sided": 0.059,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.025151422655718323,
+        "mean_lift_under_null": 0.0003348984677634159,
+        "power_curve": [
+          {
+            "detection_rate": 0.03,
+            "flip_fraction": 0.0,
+            "mean_lift": 0.0003348984677634159
+          },
+          {
+            "detection_rate": 0.448,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.01424141404849996
+          },
+          {
+            "detection_rate": 0.9,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.02825085691913263
+          },
+          {
+            "detection_rate": 0.994,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.042025172311011764
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05590430356691355
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.06978815625813169
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.08733017703244708
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.1048023205640807
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.13979571055463783
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.17475510621091736
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.2096465131986416
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.279093160979567
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.34915076249042626
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.4187598276462336
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1059
+      },
+      "0.1": {
+        "date_matched_up_rate": 0.2909400190070369,
+        "dates_with_calls": 49,
+        "effective_independent_observations": 62.11985128375992,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.027,
+        "fpr_two_sided": 0.058,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.020464181097331016,
+        "mean_lift_under_null": -0.00014872667808046473,
+        "power_curve": [
+          {
+            "detection_rate": 0.027,
+            "flip_fraction": 0.0,
+            "mean_lift": -0.00014872667808046473
+          },
+          {
+            "detection_rate": 0.643,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014020589147766114
+          },
+          {
+            "detection_rate": 0.986,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.028097990668153123
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.042285965789093
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.056524390115285116
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07078216482157398
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.08868195749607297
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10646495680498795
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14196461126248622
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.1773371060793487
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21265776952095203
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.2836612249459693
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3547033811311801
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.42598257947257606
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1447
+      },
+      "0.2": {
+        "date_matched_up_rate": 0.27859889391892506,
+        "dates_with_calls": 57,
+        "effective_independent_observations": 79.74053985817396,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.038,
+        "fpr_two_sided": 0.063,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.013645938055885872,
+        "mean_lift_under_null": 0.00015898502054467053,
+        "power_curve": [
+          {
+            "detection_rate": 0.038,
+            "flip_fraction": 0.0,
+            "mean_lift": 0.00015898502054467053
+          },
+          {
+            "detection_rate": 0.854,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.01460170638122501
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.029096954005036917
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.043423117086577694
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.057895853454761774
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.0723080595578133
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09027404254930906
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10844012559082981
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14454918011809342
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.18073477291449166
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21684432769188033
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.2891664887724206
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3612615362961825
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.43355068086846865
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1999
+      }
+    },
+    "primary/h14/N50": {
+      "0.05": {
+        "date_matched_up_rate": 0.29728959646685893,
+        "dates_with_calls": 38,
+        "effective_independent_observations": 40.40831198531835,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.027,
+        "fpr_two_sided": 0.058,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.03455763011166301,
+        "mean_lift_under_null": 0.0002863197635075357,
+        "power_curve": [
+          {
+            "detection_rate": 0.027,
+            "flip_fraction": 0.0,
+            "mean_lift": 0.0002863197635075357
+          },
+          {
+            "detection_rate": 0.302,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014347401787940346
+          },
+          {
+            "detection_rate": 0.703,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.02832296897816722
+          },
+          {
+            "detection_rate": 0.92,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04227061295722481
+          },
+          {
+            "detection_rate": 0.986,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05628981016490369
+          },
+          {
+            "detection_rate": 0.999,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07054984506891766
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.08805420807066287
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10573134594151802
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14041895501656165
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.17529679096769604
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.2108919044057414
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.28115368451045347
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3513578729921288
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.421818605976422
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 573
+      },
+      "0.1": {
+        "date_matched_up_rate": 0.28890971606033716,
+        "dates_with_calls": 43,
+        "effective_independent_observations": 55.37949626813233,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.023,
+        "fpr_two_sided": 0.054,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.027158810263235744,
+        "mean_lift_under_null": -0.00015971606033716516,
+        "power_curve": [
+          {
+            "detection_rate": 0.023,
+            "flip_fraction": 0.0,
+            "mean_lift": -0.00015971606033716516
+          },
+          {
+            "detection_rate": 0.39,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.013940827417923704
+          },
+          {
+            "detection_rate": 0.831,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.02815821872227153
+          },
+          {
+            "detection_rate": 0.982,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04241229480922805
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05650061002661935
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07070305567879327
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.0884829469831411
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10607805567879326
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14157533828748894
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.17725468611357587
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21294897959183676
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.284052240461402
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.35503593611357587
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.42600876220053235
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 736
+      },
+      "0.2": {
+        "date_matched_up_rate": 0.2752913280505847,
+        "dates_with_calls": 53,
+        "effective_independent_observations": 70.75611722270753,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.018,
+        "fpr_two_sided": 0.049,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.022485208719497243,
+        "mean_lift_under_null": -4.306588573863506e-05,
+        "power_curve": [
+          {
+            "detection_rate": 0.018,
+            "flip_fraction": 0.0,
+            "mean_lift": -4.306588573863506e-05
+          },
+          {
+            "detection_rate": 0.598,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014436576616743985
+          },
+          {
+            "detection_rate": 0.962,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.028940052287051828
+          },
+          {
+            "detection_rate": 0.999,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04343061832478769
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05796388545487705
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07238593113511539
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09049020124435073
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10854382587195749
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14483677522647587
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.18113171067831302
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21767391524633684
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.29006319032081546
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3622747096852643
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.434659019516446
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1007
+      }
+    },
+    "primary/h28/N100": {
+      "0.05": {
+        "date_matched_up_rate": 0.21995800873528815,
+        "dates_with_calls": 25,
+        "effective_independent_observations": 113.21369024310187,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.04,
+        "fpr_two_sided": 0.067,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.03813563406059522,
+        "mean_lift_under_null": 0.0009302488404694295,
+        "power_curve": [
+          {
+            "detection_rate": 0.04,
+            "flip_fraction": 0.0,
+            "mean_lift": 0.0009302488404694295
+          },
+          {
+            "detection_rate": 0.32,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.01646433974956034
+          },
+          {
+            "detection_rate": 0.718,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.03213668823440882
+          },
+          {
+            "detection_rate": 0.93,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04764615793137852
+          },
+          {
+            "detection_rate": 0.998,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.06329767308289368
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07889426399198458
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09801547611319669
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.11742267308289368
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.1572086579313785
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.1962029761131967
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.23526358217380278
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.3133791124768331
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.39123896096168154
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.46825221853743915
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 528
+      },
+      "0.1": {
+        "date_matched_up_rate": 0.20791695475488148,
+        "dates_with_calls": 30,
+        "effective_independent_observations": 117.28662334474494,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.027,
+        "fpr_two_sided": 0.054,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.027683234412665254,
+        "mean_lift_under_null": 9.937690340996999e-05,
+        "power_curve": [
+          {
+            "detection_rate": 0.027,
+            "flip_fraction": 0.0,
+            "mean_lift": 9.937690340996999e-05
+          },
+          {
+            "detection_rate": 0.471,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.015648371878284342
+          },
+          {
+            "detection_rate": 0.904,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.03148756785818384
+          },
+          {
+            "detection_rate": 0.995,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04728153770743008
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.06321746735567127
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07927023117476677
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09879410052150042
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.1185139497677316
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.15789460303406325
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.19762701509436473
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.23735565831044514
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.31661068343607324
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3962312864511487
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.47563580906421393
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 796
+      },
+      "0.2": {
+        "date_matched_up_rate": 0.2088216942827412,
+        "dates_with_calls": 31,
+        "effective_independent_observations": 103.96213542900212,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.033,
+        "fpr_two_sided": 0.064,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.02197742225652988,
+        "mean_lift_under_null": -0.0001615247912157714,
+        "power_curve": [
+          {
+            "detection_rate": 0.033,
+            "flip_fraction": 0.0,
+            "mean_lift": -0.0001615247912157714
+          },
+          {
+            "detection_rate": 0.673,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.015492712496919822
+          },
+          {
+            "detection_rate": 0.979,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.031117288768106263
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.0471232209714961
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.06280288198844525
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07852915317488592
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09815881419183507
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.11776559385285203
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.15732661080200455
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.1966935599545469
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.23594355995454694
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.31544694978505544
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.39424017012403845
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.47354864470030966
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1180
+      }
+    },
+    "primary/h28/N50": {
+      "0.05": {
+        "date_matched_up_rate": 0.2401394078758264,
+        "dates_with_calls": 23,
+        "effective_independent_observations": 62.8595807700114,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.028,
+        "fpr_two_sided": 0.056,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.0532598995710649,
+        "mean_lift_under_null": -4.785858005175136e-05,
+        "power_curve": [
+          {
+            "detection_rate": 0.028,
+            "flip_fraction": 0.0,
+            "mean_lift": -4.785858005175136e-05
+          },
+          {
+            "detection_rate": 0.162,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.01506833860304684
+          },
+          {
+            "detection_rate": 0.431,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.030184535786145432
+          },
+          {
+            "detection_rate": 0.706,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.045325380856567975
+          },
+          {
+            "detection_rate": 0.887,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.06060354987065247
+          },
+          {
+            "detection_rate": 0.966,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07621622592699048
+          },
+          {
+            "detection_rate": 0.991,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09539228226501868
+          },
+          {
+            "detection_rate": 0.998,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.114244394941075
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.15210354987065247
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.1897549583213567
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.22790284564530036
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.30296270480022996
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3789204512791032
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.455688056912906
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 284
+      },
+      "0.1": {
+        "date_matched_up_rate": 0.2256354819155385,
+        "dates_with_calls": 27,
+        "effective_independent_observations": 64.1798631503219,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.034,
+        "fpr_two_sided": 0.057,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.040131732305883655,
+        "mean_lift_under_null": 0.0004363002626793244,
+        "power_curve": [
+          {
+            "detection_rate": 0.034,
+            "flip_fraction": 0.0,
+            "mean_lift": 0.0004363002626793244
+          },
+          {
+            "detection_rate": 0.295,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.016139270559709026
+          },
+          {
+            "detection_rate": 0.669,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.03168630026267932
+          },
+          {
+            "detection_rate": 0.911,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04728778541119419
+          },
+          {
+            "detection_rate": 0.984,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.06273828046069914
+          },
+          {
+            "detection_rate": 0.993,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07839669630228328
+          },
+          {
+            "detection_rate": 0.999,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.0978422408567387
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.11725313194584762
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.15536946857951103
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.19444372600525356
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.23306501313396644
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.31046847848050113
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.38752540917357037
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.464849666599313
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 404
+      },
+      "0.2": {
+        "date_matched_up_rate": 0.22399153641389666,
+        "dates_with_calls": 31,
+        "effective_independent_observations": 105.3651793182089,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.025,
+        "fpr_two_sided": 0.055,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.029916159651640146,
+        "mean_lift_under_null": -0.00043133574500034237,
+        "power_curve": [
+          {
+            "detection_rate": 0.025,
+            "flip_fraction": 0.0,
+            "mean_lift": -0.00043133574500034237
+          },
+          {
+            "detection_rate": 0.376,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.015053614087775577
+          },
+          {
+            "detection_rate": 0.821,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.030652276295133434
+          },
+          {
+            "detection_rate": 0.975,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04608873114463178
+          },
+          {
+            "detection_rate": 0.999,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.06172585489045116
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07756531977339433
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09703856392055149
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.11648839669647124
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.15546498532523378
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.19442317930516687
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.23317903214797622
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.31065060405433076
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3881355538871067
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.46508705890382906
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 598
+      }
+    },
+    "primary/h7/N100": {
+      "0.05": {
+        "date_matched_up_rate": 0.2909787818323087,
+        "dates_with_calls": 84,
+        "effective_independent_observations": 131.69170193396195,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.022,
+        "fpr_two_sided": 0.056,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.01907455307459356,
+        "mean_lift_under_null": -0.00020534851682927962,
+        "power_curve": [
+          {
+            "detection_rate": 0.022,
+            "flip_fraction": 0.0,
+            "mean_lift": -0.00020534851682927962
+          },
+          {
+            "detection_rate": 0.694,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.01395801516822696
+          },
+          {
+            "detection_rate": 0.989,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.02819743670009627
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.0424427500370004
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05674912389881079
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07074162523785739
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.08852095035837158
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10632812764814126
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.1416505700691375
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.17702871682864474
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21233776878365276
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.28348934885863947
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.35432652079222265
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.4252499273267701
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1867
+      },
+      "0.1": {
+        "date_matched_up_rate": 0.2795311384275908,
+        "dates_with_calls": 99,
+        "effective_independent_observations": 141.70049032375843,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.03,
+        "fpr_two_sided": 0.056,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.013155579484755021,
+        "mean_lift_under_null": 0.00013046764512191205,
+        "power_curve": [
+          {
+            "detection_rate": 0.03,
+            "flip_fraction": 0.0,
+            "mean_lift": 0.00013046764512191205
+          },
+          {
+            "detection_rate": 0.871,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014356596290747163
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.028700583506088753
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04316242929114668
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.0575903158273033
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07208092709378353
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09004976448890938
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10808132661435883
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14395827427716346
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.1798440113926249
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.215848006598378
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.28765184199590094
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.35987717160037563
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.4320413745568278
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 2503
+      },
+      "0.2": {
+        "date_matched_up_rate": 0.2700095003379694,
+        "dates_with_calls": 105,
+        "effective_independent_observations": 144.72001111986154,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.033,
+        "fpr_two_sided": 0.058,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.011863154148486595,
+        "mean_lift_under_null": 2.8027878734900943e-05,
+        "power_curve": [
+          {
+            "detection_rate": 0.033,
+            "flip_fraction": 0.0,
+            "mean_lift": 2.8027878734900943e-05
+          },
+          {
+            "detection_rate": 0.977,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014594337133813908
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.029226673476929033
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04384744097128569
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05857797144532632
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07319648160333986
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09140472088099225
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.109711436456613
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14633163961688386
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.18274783600514577
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21931724909769654
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.2922949579013082
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.36540472088099224
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.43835703465074394
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 3544
+      }
+    },
+    "primary/h7/N50": {
+      "0.05": {
+        "date_matched_up_rate": 0.2744807121661721,
+        "dates_with_calls": 69,
+        "effective_independent_observations": 155.38158244103656,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.021,
+        "fpr_two_sided": 0.043,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.02491352000037502,
+        "mean_lift_under_null": 1.088031651829871e-05,
+        "power_curve": [
+          {
+            "detection_rate": 0.021,
+            "flip_fraction": 0.0,
+            "mean_lift": 1.088031651829871e-05
+          },
+          {
+            "detection_rate": 0.499,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014590504451038577
+          },
+          {
+            "detection_rate": 0.921,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.02906330365974283
+          },
+          {
+            "detection_rate": 0.998,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04344213649851632
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05806429277942631
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07268842729970326
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09073293768545995
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.10908506429277944
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14543026706231452
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.18155885262116717
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.21800791295746785
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.28996636993076164
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.36220375865479726
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.43448961424332344
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1011
+      },
+      "0.1": {
+        "date_matched_up_rate": 0.26669470276446505,
+        "dates_with_calls": 77,
+        "effective_independent_observations": 156.99640526994037,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.017,
+        "fpr_two_sided": 0.051,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.022485838814530475,
+        "mean_lift_under_null": 6.42396927666813e-05,
+        "power_curve": [
+          {
+            "detection_rate": 0.017,
+            "flip_fraction": 0.0,
+            "mean_lift": 6.42396927666813e-05
+          },
+          {
+            "detection_rate": 0.611,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014764084171771346
+          },
+          {
+            "detection_rate": 0.968,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.02934962071920525
+          },
+          {
+            "detection_rate": 0.999,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.04412256006601707
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05887994731329545
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07342116037705906
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.09181307328530167
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.11015832989494398
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14700125368965627
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.18376641698670135
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.2204032754625956
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.29344993176119594
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.36669176690894084
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.43987372647348205
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1286
+      },
+      "0.2": {
+        "date_matched_up_rate": 0.2613433963967013,
+        "dates_with_calls": 96,
+        "effective_independent_observations": 182.84778207362598,
+        "fpr_b2_pred_comparator_positive": 0.0,
+        "fpr_b2_pred_comparator_two_sided": 0.0,
+        "fpr_positive_side": 0.026,
+        "fpr_two_sided": 0.045,
+        "fpr_within_bounds": true,
+        "mde_note": "smallest paired lift (precision points over the date-matched UP rate) detected in at least 80% of replicates; null means above the grid",
+        "mde_paired_lift": 0.014540588650670363,
+        "mean_lift_under_null": -3.429564197148516e-06,
+        "power_curve": [
+          {
+            "detection_rate": 0.026,
+            "flip_fraction": 0.0,
+            "mean_lift": -3.429564197148516e-06
+          },
+          {
+            "detection_rate": 0.817,
+            "flip_fraction": 0.02,
+            "mean_lift": 0.014860030911203626
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.04,
+            "mean_lift": 0.029764397964824413
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.06,
+            "mean_lift": 0.044526144786272724
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.08,
+            "mean_lift": 0.05926467436062319
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.1,
+            "mean_lift": 0.07422100382441534
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.125,
+            "mean_lift": 0.0926394670637741
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.15,
+            "mean_lift": 0.11106677496869395
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.2,
+            "mean_lift": 0.14814914091673154
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.25,
+            "mean_lift": 0.18484621112126445
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.3,
+            "mean_lift": 0.2219617445651561
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.4,
+            "mean_lift": 0.29576716192281227
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.5,
+            "mean_lift": 0.3696737401428233
+          },
+          {
+            "detection_rate": 1.0,
+            "flip_fraction": 0.6,
+            "mean_lift": 0.44363836148057895
+          }
+        ],
+        "replicates": 1000,
+        "status": "OK",
+        "total_calls": 1809
+      }
+    }
+  },
+  "power": "power_v1"
+}

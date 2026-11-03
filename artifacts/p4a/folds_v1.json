@@ -1,0 +1,600 @@
+{
+  "anchor": "2018-10-01",
+  "embargo_days": 29,
+  "folds": [
+    {
+      "fold": 0,
+      "partitions": [
+        {
+          "end_exclusive": "2021-10-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2021-09-02",
+          "name": "train",
+          "start": "2018-10-01"
+        },
+        {
+          "end_exclusive": "2022-04-01",
+          "kept_days": 153,
+          "kept_end_exclusive": "2022-03-03",
+          "name": "selection",
+          "start": "2021-10-01"
+        },
+        {
+          "end_exclusive": "2022-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2022-06-02",
+          "name": "calibration",
+          "start": "2022-04-01"
+        },
+        {
+          "end_exclusive": "2022-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2022-09-02",
+          "name": "test",
+          "start": "2022-07-01"
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "partitions": [
+        {
+          "end_exclusive": "2022-01-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2021-12-03",
+          "name": "train",
+          "start": "2019-01-01"
+        },
+        {
+          "end_exclusive": "2022-07-01",
+          "kept_days": 152,
+          "kept_end_exclusive": "2022-06-02",
+          "name": "selection",
+          "start": "2022-01-01"
+        },
+        {
+          "end_exclusive": "2022-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2022-09-02",
+          "name": "calibration",
+          "start": "2022-07-01"
+        },
+        {
+          "end_exclusive": "2023-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2022-12-03",
+          "name": "test",
+          "start": "2022-10-01"
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "partitions": [
+        {
+          "end_exclusive": "2022-04-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2022-03-03",
+          "name": "train",
+          "start": "2019-04-01"
+        },
+        {
+          "end_exclusive": "2022-10-01",
+          "kept_days": 154,
+          "kept_end_exclusive": "2022-09-02",
+          "name": "selection",
+          "start": "2022-04-01"
+        },
+        {
+          "end_exclusive": "2023-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2022-12-03",
+          "name": "calibration",
+          "start": "2022-10-01"
+        },
+        {
+          "end_exclusive": "2023-04-01",
+          "kept_days": 61,
+          "kept_end_exclusive": "2023-03-03",
+          "name": "test",
+          "start": "2023-01-01"
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "partitions": [
+        {
+          "end_exclusive": "2022-07-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2022-06-02",
+          "name": "train",
+          "start": "2019-07-01"
+        },
+        {
+          "end_exclusive": "2023-01-01",
+          "kept_days": 155,
+          "kept_end_exclusive": "2022-12-03",
+          "name": "selection",
+          "start": "2022-07-01"
+        },
+        {
+          "end_exclusive": "2023-04-01",
+          "kept_days": 61,
+          "kept_end_exclusive": "2023-03-03",
+          "name": "calibration",
+          "start": "2023-01-01"
+        },
+        {
+          "end_exclusive": "2023-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2023-06-02",
+          "name": "test",
+          "start": "2023-04-01"
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "partitions": [
+        {
+          "end_exclusive": "2022-10-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2022-09-02",
+          "name": "train",
+          "start": "2019-10-01"
+        },
+        {
+          "end_exclusive": "2023-04-01",
+          "kept_days": 153,
+          "kept_end_exclusive": "2023-03-03",
+          "name": "selection",
+          "start": "2022-10-01"
+        },
+        {
+          "end_exclusive": "2023-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2023-06-02",
+          "name": "calibration",
+          "start": "2023-04-01"
+        },
+        {
+          "end_exclusive": "2023-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2023-09-02",
+          "name": "test",
+          "start": "2023-07-01"
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "partitions": [
+        {
+          "end_exclusive": "2023-01-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2022-12-03",
+          "name": "train",
+          "start": "2020-01-01"
+        },
+        {
+          "end_exclusive": "2023-07-01",
+          "kept_days": 152,
+          "kept_end_exclusive": "2023-06-02",
+          "name": "selection",
+          "start": "2023-01-01"
+        },
+        {
+          "end_exclusive": "2023-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2023-09-02",
+          "name": "calibration",
+          "start": "2023-07-01"
+        },
+        {
+          "end_exclusive": "2024-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2023-12-03",
+          "name": "test",
+          "start": "2023-10-01"
+        }
+      ]
+    },
+    {
+      "fold": 6,
+      "partitions": [
+        {
+          "end_exclusive": "2023-04-01",
+          "kept_days": 1066,
+          "kept_end_exclusive": "2023-03-03",
+          "name": "train",
+          "start": "2020-04-01"
+        },
+        {
+          "end_exclusive": "2023-10-01",
+          "kept_days": 154,
+          "kept_end_exclusive": "2023-09-02",
+          "name": "selection",
+          "start": "2023-04-01"
+        },
+        {
+          "end_exclusive": "2024-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2023-12-03",
+          "name": "calibration",
+          "start": "2023-10-01"
+        },
+        {
+          "end_exclusive": "2024-04-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2024-03-03",
+          "name": "test",
+          "start": "2024-01-01"
+        }
+      ]
+    },
+    {
+      "fold": 7,
+      "partitions": [
+        {
+          "end_exclusive": "2023-07-01",
+          "kept_days": 1066,
+          "kept_end_exclusive": "2023-06-02",
+          "name": "train",
+          "start": "2020-07-01"
+        },
+        {
+          "end_exclusive": "2024-01-01",
+          "kept_days": 155,
+          "kept_end_exclusive": "2023-12-03",
+          "name": "selection",
+          "start": "2023-07-01"
+        },
+        {
+          "end_exclusive": "2024-04-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2024-03-03",
+          "name": "calibration",
+          "start": "2024-01-01"
+        },
+        {
+          "end_exclusive": "2024-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2024-06-02",
+          "name": "test",
+          "start": "2024-04-01"
+        }
+      ]
+    },
+    {
+      "fold": 8,
+      "partitions": [
+        {
+          "end_exclusive": "2023-10-01",
+          "kept_days": 1066,
+          "kept_end_exclusive": "2023-09-02",
+          "name": "train",
+          "start": "2020-10-01"
+        },
+        {
+          "end_exclusive": "2024-04-01",
+          "kept_days": 154,
+          "kept_end_exclusive": "2024-03-03",
+          "name": "selection",
+          "start": "2023-10-01"
+        },
+        {
+          "end_exclusive": "2024-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2024-06-02",
+          "name": "calibration",
+          "start": "2024-04-01"
+        },
+        {
+          "end_exclusive": "2024-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2024-09-02",
+          "name": "test",
+          "start": "2024-07-01"
+        }
+      ]
+    },
+    {
+      "fold": 9,
+      "partitions": [
+        {
+          "end_exclusive": "2024-01-01",
+          "kept_days": 1066,
+          "kept_end_exclusive": "2023-12-03",
+          "name": "train",
+          "start": "2021-01-01"
+        },
+        {
+          "end_exclusive": "2024-07-01",
+          "kept_days": 153,
+          "kept_end_exclusive": "2024-06-02",
+          "name": "selection",
+          "start": "2024-01-01"
+        },
+        {
+          "end_exclusive": "2024-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2024-09-02",
+          "name": "calibration",
+          "start": "2024-07-01"
+        },
+        {
+          "end_exclusive": "2025-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2024-12-03",
+          "name": "test",
+          "start": "2024-10-01"
+        }
+      ]
+    },
+    {
+      "fold": 10,
+      "partitions": [
+        {
+          "end_exclusive": "2024-04-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2024-03-03",
+          "name": "train",
+          "start": "2021-04-01"
+        },
+        {
+          "end_exclusive": "2024-10-01",
+          "kept_days": 154,
+          "kept_end_exclusive": "2024-09-02",
+          "name": "selection",
+          "start": "2024-04-01"
+        },
+        {
+          "end_exclusive": "2025-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2024-12-03",
+          "name": "calibration",
+          "start": "2024-10-01"
+        },
+        {
+          "end_exclusive": "2025-04-01",
+          "kept_days": 61,
+          "kept_end_exclusive": "2025-03-03",
+          "name": "test",
+          "start": "2025-01-01"
+        }
+      ]
+    },
+    {
+      "fold": 11,
+      "partitions": [
+        {
+          "end_exclusive": "2024-07-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2024-06-02",
+          "name": "train",
+          "start": "2021-07-01"
+        },
+        {
+          "end_exclusive": "2025-01-01",
+          "kept_days": 155,
+          "kept_end_exclusive": "2024-12-03",
+          "name": "selection",
+          "start": "2024-07-01"
+        },
+        {
+          "end_exclusive": "2025-04-01",
+          "kept_days": 61,
+          "kept_end_exclusive": "2025-03-03",
+          "name": "calibration",
+          "start": "2025-01-01"
+        },
+        {
+          "end_exclusive": "2025-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2025-06-02",
+          "name": "test",
+          "start": "2025-04-01"
+        }
+      ]
+    },
+    {
+      "fold": 12,
+      "partitions": [
+        {
+          "end_exclusive": "2024-10-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2024-09-02",
+          "name": "train",
+          "start": "2021-10-01"
+        },
+        {
+          "end_exclusive": "2025-04-01",
+          "kept_days": 153,
+          "kept_end_exclusive": "2025-03-03",
+          "name": "selection",
+          "start": "2024-10-01"
+        },
+        {
+          "end_exclusive": "2025-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2025-06-02",
+          "name": "calibration",
+          "start": "2025-04-01"
+        },
+        {
+          "end_exclusive": "2025-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2025-09-02",
+          "name": "test",
+          "start": "2025-07-01"
+        }
+      ]
+    },
+    {
+      "fold": 13,
+      "partitions": [
+        {
+          "end_exclusive": "2025-01-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2024-12-03",
+          "name": "train",
+          "start": "2022-01-01"
+        },
+        {
+          "end_exclusive": "2025-07-01",
+          "kept_days": 152,
+          "kept_end_exclusive": "2025-06-02",
+          "name": "selection",
+          "start": "2025-01-01"
+        },
+        {
+          "end_exclusive": "2025-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2025-09-02",
+          "name": "calibration",
+          "start": "2025-07-01"
+        },
+        {
+          "end_exclusive": "2026-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2025-12-03",
+          "name": "test",
+          "start": "2025-10-01"
+        }
+      ]
+    }
+  ],
+  "folds_excluded_for_holdout": [
+    {
+      "excluded_for_holdout": true,
+      "fold": 14,
+      "overlapping_partitions": [
+        "test"
+      ],
+      "partitions": [
+        {
+          "end_exclusive": "2025-04-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2025-03-03",
+          "name": "train",
+          "start": "2022-04-01"
+        },
+        {
+          "end_exclusive": "2025-10-01",
+          "kept_days": 154,
+          "kept_end_exclusive": "2025-09-02",
+          "name": "selection",
+          "start": "2025-04-01"
+        },
+        {
+          "end_exclusive": "2026-01-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2025-12-03",
+          "name": "calibration",
+          "start": "2025-10-01"
+        },
+        {
+          "end_exclusive": "2026-04-01",
+          "kept_days": 61,
+          "kept_end_exclusive": "2026-03-03",
+          "name": "test",
+          "start": "2026-01-01"
+        }
+      ]
+    },
+    {
+      "excluded_for_holdout": true,
+      "fold": 15,
+      "overlapping_partitions": [
+        "calibration",
+        "test"
+      ],
+      "partitions": [
+        {
+          "end_exclusive": "2025-07-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2025-06-02",
+          "name": "train",
+          "start": "2022-07-01"
+        },
+        {
+          "end_exclusive": "2026-01-01",
+          "kept_days": 155,
+          "kept_end_exclusive": "2025-12-03",
+          "name": "selection",
+          "start": "2025-07-01"
+        },
+        {
+          "end_exclusive": "2026-04-01",
+          "kept_days": 61,
+          "kept_end_exclusive": "2026-03-03",
+          "name": "calibration",
+          "start": "2026-01-01"
+        },
+        {
+          "end_exclusive": "2026-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2026-06-02",
+          "name": "test",
+          "start": "2026-04-01"
+        }
+      ]
+    },
+    {
+      "excluded_for_holdout": true,
+      "fold": 16,
+      "overlapping_partitions": [
+        "selection",
+        "calibration",
+        "test"
+      ],
+      "partitions": [
+        {
+          "end_exclusive": "2025-10-01",
+          "kept_days": 1067,
+          "kept_end_exclusive": "2025-09-02",
+          "name": "train",
+          "start": "2022-10-01"
+        },
+        {
+          "end_exclusive": "2026-04-01",
+          "kept_days": 153,
+          "kept_end_exclusive": "2026-03-03",
+          "name": "selection",
+          "start": "2025-10-01"
+        },
+        {
+          "end_exclusive": "2026-07-01",
+          "kept_days": 62,
+          "kept_end_exclusive": "2026-06-02",
+          "name": "calibration",
+          "start": "2026-04-01"
+        },
+        {
+          "end_exclusive": "2026-10-01",
+          "kept_days": 63,
+          "kept_end_exclusive": "2026-09-02",
+          "name": "test",
+          "start": "2026-07-01"
+        }
+      ]
+    }
+  ],
+  "folds_sha256": "4b8d7ebeac2abff62786ae0ba66f19717b119f448615df7c9c41c1bcc6956a29",
+  "holdout": {
+    "end": "2026-09-30",
+    "start": "2026-03-01",
+    "status": "HOLDOUT_LOCKED"
+  },
+  "label_tail_days": 28,
+  "protocol": "split_protocol_v1",
+  "rule": "the last 29 days of every partition are dropped (purge of the 28-day label tail plus embargo); all coins of a date share a partition",
+  "windows_months": {
+    "calibration": 3,
+    "selection": 6,
+    "step": 3,
+    "test": 3,
+    "train": 36
+  }
+}

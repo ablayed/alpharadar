@@ -1,0 +1,70 @@
+{
+  "btc_ma_days": 200,
+  "btc_vol_days": 30,
+  "censor_codes": [
+    "",
+    "CENSORED_BY_GAP",
+    "CENSORED_END_OF_SERIES",
+    "IMMATURE",
+    "NO_DATA"
+  ],
+  "class": "UP if r > theta; DOWN if r < -theta; else SIDEWAYS; theta = max(delta, k * sigma_past * sqrt(h))",
+  "class_names": [
+    "DOWN",
+    "SIDEWAYS",
+    "UP"
+  ],
+  "decision_clock": "decision_clock_v1: one decision per UTC day D at t = D 00:15 UTC",
+  "diagnostics": [
+    "sign_r",
+    "rel_outcome (r_i - r_BTC)",
+    "xs_rank (pct among eligible, observed rows of the date)",
+    "mae",
+    "mfe (log, canonical bars only)"
+  ],
+  "endpoint": "close of the last canonical bar known at t+h (slot 24*(d+h)-1)",
+  "evaluation_quality_codes": [
+    "OK",
+    "REFERENCE_PRICE_DISPUTED",
+    "ENDPOINT_PRICE_DISPUTED"
+  ],
+  "gap_threshold_hours": 24,
+  "history_lookback_days": 90,
+  "holdout": {
+    "end": "2026-09-30",
+    "start": "2026-03-01",
+    "status": "HOLDOUT_LOCKED"
+  },
+  "horizons_days": [
+    7,
+    14,
+    28
+  ],
+  "inputs": [
+    "candles_1h_v4",
+    "gap_ledger_v4",
+    "candles_1h_partial_observations (never bars)",
+    "price_disputed_days",
+    "universe_membership_v2 (top 100; flag in_top_50)",
+    "availability_v1"
+  ],
+  "label_spec_sha256": "8465ed03e1013de8cff2fe3a38379902ef42906104739bf0a59f65954bf995a8",
+  "outcome": "r = log(C(t+h) / C(t))",
+  "primary": {
+    "delta": 0.02,
+    "k": 0.5
+  },
+  "reason_codes": [
+    "ELIGIBLE",
+    "STALE_INPUT",
+    "INSUFFICIENT_HISTORY"
+  ],
+  "reference_price": "close of the last canonical 1h bar known at t (open D-1 23:00); the bar before it may stand in; older is STALE_INPUT",
+  "secondary": {
+    "delta": 0.02,
+    "k": 0.25,
+    "note": "reported, never used to choose a winner"
+  },
+  "sigma_past": "sample std of 60 contiguous daily log returns of reference prices (61 contiguous prices); gap returns are never bridged",
+  "spec": "label_spec_v1"
+}

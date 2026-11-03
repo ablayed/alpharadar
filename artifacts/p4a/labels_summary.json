@@ -1,0 +1,60 @@
+{
+  "asof_ineligible_by_reason": {
+    "ELIGIBLE": 702261,
+    "INSUFFICIENT_HISTORY": 5076,
+    "STALE_INPUT": 1533
+  },
+  "censoring_by_code": {
+    "14": {
+      "CENSORED_BY_GAP": 26,
+      "CENSORED_END_OF_SERIES": 350,
+      "IMMATURE": 0,
+      "NO_DATA": 0,
+      "OBSERVED": 233711
+    },
+    "28": {
+      "CENSORED_BY_GAP": 52,
+      "CENSORED_END_OF_SERIES": 666,
+      "IMMATURE": 0,
+      "NO_DATA": 0,
+      "OBSERVED": 233369
+    },
+    "7": {
+      "CENSORED_BY_GAP": 12,
+      "CENSORED_END_OF_SERIES": 181,
+      "IMMATURE": 0,
+      "NO_DATA": 0,
+      "OBSERVED": 233894
+    }
+  },
+  "evaluation_quality_by_code": {
+    "14": {
+      "ENDPOINT_PRICE_DISPUTED": 22,
+      "OK": 233664,
+      "REFERENCE_PRICE_DISPUTED": 25
+    },
+    "28": {
+      "ENDPOINT_PRICE_DISPUTED": 23,
+      "OK": 233321,
+      "REFERENCE_PRICE_DISPUTED": 25
+    },
+    "7": {
+      "ENDPOINT_PRICE_DISPUTED": 23,
+      "OK": 233846,
+      "REFERENCE_PRICE_DISPUTED": 25
+    }
+  },
+  "first_day": 17532,
+  "holdout_file_sha256": "c0e2d8dbe116eee7afc46b76fcf2723e435409d6c804450c40b35247b154db03",
+  "holdout_rows_locked": 73800,
+  "label_spec_sha256": "8465ed03e1013de8cff2fe3a38379902ef42906104739bf0a59f65954bf995a8",
+  "labels_v1_rows": 708870,
+  "labels_v1_sha256": "15770fab0e46ebdf60447de295822d3fc442d83b4d2cd2227ecf7a030d793b96",
+  "last_day": 20512,
+  "rows_by_horizon": {
+    "14": 236290,
+    "28": 236290,
+    "7": 236290
+  },
+  "symbols": 491
+}

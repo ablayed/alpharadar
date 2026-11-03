@@ -1,0 +1,59 @@
+{
+  "block_days": 28,
+  "cell": "primary/h14/N100/cov0.1",
+  "demonstration_b2_as_x": {
+    "controlled": {
+      "calls_per_selector": 1447,
+      "ci95": [
+        -0.031642178234103154,
+        -0.0015299019317572462
+      ],
+      "classification": "NEGATIVE_LIFT_DETECTED",
+      "dates": 49,
+      "difference_x_minus_b3": -0.0165860400829302,
+      "precision_b3": 0.3061506565307533,
+      "precision_x": 0.2895646164478231,
+      "status": "OK"
+    },
+    "natural": {
+      "calls_b3": 1447,
+      "calls_x": 4274,
+      "ci95": [
+        -0.2629216098028896,
+        0.029656328561691897
+      ],
+      "classification": "INSUFFICIENT_EVIDENCE",
+      "coverage_b3": 0.20799195055339945,
+      "coverage_x": 0.6143452637631163,
+      "dates_selected_by_both": 29,
+      "dates_selected_only_by_b3": 20,
+      "dates_selected_only_by_x": 14,
+      "difference_x_minus_b3": -0.11663264062059886,
+      "precision_b3": 0.3061506565307533,
+      "precision_x": 0.18951801591015444,
+      "status": "OK"
+    }
+  },
+  "equal_skill_null": {
+    "mean_difference": 0.00020110573600552864,
+    "rejection_rate_positive": 0.027,
+    "rejection_rate_two_sided": 0.054,
+    "sign_flip_permutation_rejection_rate": 0.039,
+    "within_2_to_9_percent": true
+  },
+  "identity_b3_vs_b3": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "classification": "INSUFFICIENT_EVIDENCE",
+    "difference": 0.0
+  },
+  "noise_scale_sd_multiple": 1.0,
+  "power_random_within_date_vs_b3": {
+    "b3_advantage_detected_rate": 0.378,
+    "mean_x_minus_b3": -0.015130615065653075,
+    "note": "power, not a false-positive rate: B3 has skill, so a correct test should reject"
+  },
+  "replicates": 1000
+}

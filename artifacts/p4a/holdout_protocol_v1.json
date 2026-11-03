@@ -1,0 +1,20 @@
+{
+  "consulted_periods": "earlier projects inspected BTC daily history through 2026-02; the data work inspected 2026 coverage; development folds are therefore not unseen. The holdout and prospective logging after the freeze are the only genuinely unseen evidence.",
+  "description": "protected from predictive evaluation and model selection",
+  "folds_sha256": "4b8d7ebeac2abff62786ae0ba66f19717b119f448615df7c9c41c1bcc6956a29",
+  "holdout_decisions": {
+    "end": "2026-09-30",
+    "start": "2026-03-01"
+  },
+  "locked_file": "data/research/labels/labels_v1_holdout_locked.parquet",
+  "locked_file_content_sha256": "c0e2d8dbe116eee7afc46b76fcf2723e435409d6c804450c40b35247b154db03",
+  "protocol": "holdout_protocol_v1",
+  "rules": [
+    "no partition of any fold, nor any purge or embargo span, touches the holdout",
+    "a fold whose last 28-day label tail reaches the holdout is excluded, never trimmed",
+    "holdout labels live only in labels_v1_holdout_locked.parquet",
+    "the file is readable only with --open-holdout and a reason; every access is logged",
+    "holdout labels never appear in summaries, exports, diagnostics or registry metrics"
+  ],
+  "status": "HOLDOUT_LOCKED"
+}
