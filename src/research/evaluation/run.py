@@ -71,9 +71,15 @@ def x_matrix(rows: dict[str, Array], mask: Array) -> Array:
 # ---------------------------------------------------------------------------------------------
 
 def fit_and_predict(rows: dict[str, Array], folds: list[F.Fold],
-                    train_on_all: bool = False) -> dict[str, Any]:
+                    train_on_all: bool = False,
+                    predict_rows: dict[str, Array] | None = None) -> dict[str, Any]:
     """Refit per fold on train only. ``train_on_all`` is the declared sensitivity run that also
-    uses evaluation_quality != OK rows in train, selection and calibration (test is unchanged)."""
+    uses evaluation_quality != OK rows in train, selection and calibration (test is unchanged).
+
+    ``predict_rows`` (P4b) additionally scores *those* rows with each fold's frozen model, for
+    every decision day of the fold's test window, purge excluded (the last 29 days are dropped only
+    when scoring labels; a forecast at t needs training data from before t only). The result gains
+    ``forecast`` (idx into predict_rows, fold, raw and calibrated scores, raw thresholds)."""
     day = rows["day"]
     ok = np.ones(len(day), dtype=bool) if train_on_all else rows["quality"] == 0
     pooled: dict[str, list[Array]] = {k: [] for k in
@@ -81,6 +87,8 @@ def fit_and_predict(rows: dict[str, Array], folds: list[F.Fold],
                                        "cell")}
     fold_info: list[dict[str, Any]] = []
     thresholds: list[dict[str, dict[float, float]]] = []
+    fc: dict[str, list[Array]] = {k: [] for k in ("idx", "fold", "p3raw", "p3cal")}
+    fc_thr: dict[int, dict[str, dict[float, float]]] = {}
     for fold in folds:
         part = {p.name: F.purge(day, p) for p in fold.partitions}
         train, sel, cal = part["train"] & ok, part["selection"] & ok, part["calibration"] & ok
@@ -104,6 +112,17 @@ def fit_and_predict(rows: dict[str, Array], folds: list[F.Fold],
         cal_scores = {"B2": b2.predict(rows["btc_above_ma200"][cal], rows["btc_vol30"][cal])[:, B.UP],
                       "B3": b3.predict_calibrated(x_matrix(rows, cal))[:, B.UP]}
         thresholds.append({s: B.coverage_thresholds(cal_scores[s]) for s in SELECTORS})
+        if predict_rows is not None:
+            tp = fold.part("test")
+            pmask = (predict_rows["day"] >= tp.start) & (predict_rows["day"] < tp.end)
+            xp = x_matrix(predict_rows, pmask)
+            fc["idx"].append(np.nonzero(pmask)[0])
+            fc["fold"].append(np.full(int(pmask.sum()), fold.index))
+            fc["p3raw"].append(b3.predict_raw(xp)[:, B.UP])
+            fc["p3cal"].append(b3.predict_calibrated(xp)[:, B.UP])
+            fc_thr[fold.index] = {
+                "B3": thresholds[-1]["B3"],
+                "B3raw": B.coverage_thresholds(b3.predict_raw(x_matrix(rows, cal))[:, B.UP])}
         idx = np.nonzero(test)[0]
         pooled["idx"].append(idx)
         pooled["fold"].append(np.full(n_t, fold.index))
@@ -119,14 +138,18 @@ def fit_and_predict(rows: dict[str, Array], folds: list[F.Fold],
             "chosen_c": info["chosen_c"], "temperature": info["temperature"],
             "c_selection_log_loss": info["c_selection_log_loss"], "b2_cuts": list(b2.cuts),
             "thresholds": {s: {str(k): v for k, v in thresholds[-1][s].items()} for s in SELECTORS}})
+    forecast = None
+    if predict_rows is not None and fc["idx"]:
+        forecast = {k: np.concatenate(v) for k, v in fc.items()}
+        forecast["thresholds"] = fc_thr  # type: ignore[assignment]
     if not pooled["idx"]:
-        return {"fold_info": fold_info, "pooled": None}
+        return {"fold_info": fold_info, "pooled": None, "forecast": forecast}
     cat = {k: np.concatenate(v) for k, v in pooled.items()}
     ordering = np.argsort(day[cat["idx"]], kind="stable")
     cat = {k: v[ordering] for k, v in cat.items()}
     fold_thr = {i["fold"]: t for i, t in zip([i for i in fold_info if i["status"] == "OK"], thresholds,
                                               strict=True)}
-    return {"fold_info": fold_info, "pooled": cat, "fold_thresholds": fold_thr}
+    return {"fold_info": fold_info, "pooled": cat, "fold_thresholds": fold_thr, "forecast": forecast}
 
 
 # ---------------------------------------------------------------------------------------------

@@ -1,0 +1,146 @@
+{
+  "co_primary_error_control": {
+    "claim_rule": "X improves on B3 only if its Holm-adjusted p_joint <= 0.05",
+    "method": "intersection-union, then Holm",
+    "ordering": "the controlled test may run first, purely to skip natural-policy work for candidates that cannot qualify; this has no effect on the decision rule",
+    "step_1": "p_joint(c) = max(p_controlled(c), p_natural(c)); tests 'c improves on B3 under BOTH comparisons'; valid however the two tests depend on each other",
+    "step_2": "Holm across the candidate family on p_joint"
+  },
+  "freeze": {
+    "note": "no P5 model, run or artifact existed when this file was written",
+    "p5_artifacts_present_when_written": [],
+    "written_before_any_p5_result": true,
+    "written_before_any_simulation": true
+  },
+  "gate": "p5_gate_v1.1",
+  "hypothesis_family": {
+    "budget_max_candidates": 20,
+    "budget_source": "spec section 10.1",
+    "correction": "Holm step-down within the family, alpha = 0.05",
+    "definition": "the P5 candidate configurations tested on the primary cell",
+    "p4a_status": "P4a results remain EXPLORATORY: real data was examined before evaluation_v1.1 was fixed (see the PROTOCOL_AMENDMENT in the registry)",
+    "registry_entries_at_p4a_freeze": 43,
+    "registry_entries_visible_but_outside_the_family": "all registry entries stay visible and are reported; they are not family members"
+  },
+  "p5_gate_v1_sha256": "d2892be483eb0f0e1f334b11d2d752c2215e1ad0af23fa903e325e7aafaac18f",
+  "planning_mde": {
+    "cells": {
+      "primary/h14/N100/cov0.05": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.025151422655718323,
+        "planning_mde": 0.03126569489902899,
+        "z2_8_x_paired_se": 0.03126569489902899
+      },
+      "primary/h14/N100/cov0.1": {
+        "binding": "mde_injection",
+        "mde_injection": 0.020464181097331016,
+        "planning_mde": 0.020464181097331016,
+        "z2_8_x_paired_se": 0.017788021524610044
+      },
+      "primary/h14/N100/cov0.2": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.013645938055885872,
+        "planning_mde": 0.015130415332781644,
+        "z2_8_x_paired_se": 0.015130415332781644
+      },
+      "primary/h14/N50/cov0.05": {
+        "binding": "mde_injection",
+        "mde_injection": 0.03455763011166301,
+        "planning_mde": 0.03455763011166301,
+        "z2_8_x_paired_se": 0.03286232942659846
+      },
+      "primary/h14/N50/cov0.1": {
+        "binding": "mde_injection",
+        "mde_injection": 0.027158810263235744,
+        "planning_mde": 0.027158810263235744,
+        "z2_8_x_paired_se": 0.026356374744878338
+      },
+      "primary/h14/N50/cov0.2": {
+        "binding": "mde_injection",
+        "mde_injection": 0.022485208719497243,
+        "planning_mde": 0.022485208719497243,
+        "z2_8_x_paired_se": 0.021710377441055834
+      },
+      "primary/h28/N100/cov0.05": {
+        "binding": "mde_injection",
+        "mde_injection": 0.03813563406059522,
+        "planning_mde": 0.03813563406059522,
+        "z2_8_x_paired_se": 0.03474354910913955
+      },
+      "primary/h28/N100/cov0.1": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.027683234412665254,
+        "planning_mde": 0.02990885672569325,
+        "z2_8_x_paired_se": 0.02990885672569325
+      },
+      "primary/h28/N100/cov0.2": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.02197742225652988,
+        "planning_mde": 0.028999377141089404,
+        "z2_8_x_paired_se": 0.028999377141089404
+      },
+      "primary/h28/N50/cov0.05": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.0532598995710649,
+        "planning_mde": 0.06078822642250659,
+        "z2_8_x_paired_se": 0.06078822642250659
+      },
+      "primary/h28/N50/cov0.1": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.040131732305883655,
+        "planning_mde": 0.05277898438316844,
+        "z2_8_x_paired_se": 0.05277898438316844
+      },
+      "primary/h28/N50/cov0.2": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.029916159651640146,
+        "planning_mde": 0.03743277609292956,
+        "z2_8_x_paired_se": 0.03743277609292956
+      },
+      "primary/h7/N100/cov0.05": {
+        "binding": "mde_injection",
+        "mde_injection": 0.01907455307459356,
+        "planning_mde": 0.01907455307459356,
+        "z2_8_x_paired_se": 0.017208157992204924
+      },
+      "primary/h7/N100/cov0.1": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.013155579484755021,
+        "planning_mde": 0.01504617251362781,
+        "z2_8_x_paired_se": 0.01504617251362781
+      },
+      "primary/h7/N100/cov0.2": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.011863154148486595,
+        "planning_mde": 0.01378711219400543,
+        "z2_8_x_paired_se": 0.01378711219400543
+      },
+      "primary/h7/N50/cov0.05": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.02491352000037502,
+        "planning_mde": 0.028198576106930547,
+        "z2_8_x_paired_se": 0.028198576106930547
+      },
+      "primary/h7/N50/cov0.1": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.022485838814530475,
+        "planning_mde": 0.023160014273799757,
+        "z2_8_x_paired_se": 0.023160014273799757
+      },
+      "primary/h7/N50/cov0.2": {
+        "binding": "z2_8_x_paired_se",
+        "mde_injection": 0.014540588650670363,
+        "planning_mde": 0.017810395114306966,
+        "z2_8_x_paired_se": 0.017810395114306966
+      }
+    },
+    "rule": "per cell, max(injection-based MDE, 2.8 x paired SE)"
+  },
+  "primary_cell": {
+    "N": 100,
+    "horizon_days": 14,
+    "target_coverage": 0.1
+  },
+  "supersedes": "p5_gate_v1",
+  "v1_status": "unchanged and still on disk; v1.1 amends the multiplicity rule only"
+}

@@ -1,0 +1,538 @@
+{
+  "branch": "phase/p4b-portfolio",
+  "capital_sensitivity_net_economic_pnl": {
+    "BH-BTC": {
+      "10000": {
+        "0": 32779.99,
+        "10": 32359.99,
+        "30": 31519.99
+      },
+      "2000": {
+        "0": 6556.0,
+        "10": 6136.0,
+        "30": 5296.0
+      },
+      "500": {
+        "0": 1639.0,
+        "10": 1219.0,
+        "30": 379.0
+      },
+      "50000": {
+        "0": 163899.93,
+        "10": 163479.93,
+        "30": 162639.93
+      }
+    },
+    "BTC-TREND": {
+      "10000": {
+        "0": 9902.16,
+        "10": 9482.16,
+        "30": 8642.16
+      },
+      "2000": {
+        "0": 1980.43,
+        "10": 1560.43,
+        "30": 720.43
+      },
+      "500": {
+        "0": 495.11,
+        "10": 75.11,
+        "30": -764.89
+      },
+      "50000": {
+        "0": 49510.79,
+        "10": 49090.79,
+        "30": 48250.79
+      }
+    },
+    "MOM": {
+      "10000": {
+        "0": -9718.09,
+        "10": -10138.09,
+        "30": -10978.09
+      },
+      "2000": {
+        "0": -1934.0,
+        "10": -2354.0,
+        "30": -3194.0
+      },
+      "500": {
+        "0": -458.91,
+        "10": -878.91,
+        "30": -1718.91
+      },
+      "50000": {
+        "0": -47908.32,
+        "10": -48328.32,
+        "30": -49168.32
+      }
+    },
+    "P-B3": {
+      "10000": {
+        "0": -7546.28,
+        "10": -7966.28,
+        "30": -8806.28
+      },
+      "2000": {
+        "0": -1504.13,
+        "10": -1924.13,
+        "30": -2764.13
+      },
+      "500": {
+        "0": -376.06,
+        "10": -796.06,
+        "30": -1636.06
+      },
+      "50000": {
+        "0": -34184.71,
+        "10": -34604.71,
+        "30": -35444.71
+      }
+    }
+  },
+  "cost_breakdown": {
+    "BH-BASKET": {
+      "fees": 351.3359337222253,
+      "fills": 670,
+      "gross_traded": 43916.99171527816,
+      "slippage": 65.87192629060227
+    },
+    "BH-BTC": {
+      "fees": 15.873015872959597,
+      "fills": 1,
+      "gross_traded": 1984.1269841199494,
+      "slippage": 2.9717328768646274
+    },
+    "BTC-50/200": {
+      "fees": 223.63147597640622,
+      "fills": 8,
+      "gross_traded": 27953.934497050777,
+      "slippage": 41.93600679536987
+    },
+    "BTC-TREND": {
+      "fees": 447.6947600308108,
+      "fills": 16,
+      "gross_traded": 55961.845003851355,
+      "slippage": 83.94841967446506
+    },
+    "EXPO-MATCH-CAUSAL": {
+      "fees": 720.9881421429019,
+      "fills": 85,
+      "gross_traded": 90123.51776786274,
+      "slippage": 135.19101663798153
+    },
+    "EXPO-MATCH-RETRO": {
+      "fees": 10.084164331204667,
+      "fills": 1,
+      "gross_traded": 1260.5205414005834,
+      "slippage": 1.8879488887677234
+    },
+    "MOM": {
+      "fees": 1007.069140801007,
+      "fills": 870,
+      "gross_traded": 125883.64260012588,
+      "slippage": 188.82365482915176
+    },
+    "P-B3": {
+      "fees": 1000.7625633849264,
+      "fills": 588,
+      "gross_traded": 125095.3204231158,
+      "slippage": 187.6420486985041
+    },
+    "P-B3-raw": {
+      "fees": 1039.609291706449,
+      "fills": 587,
+      "gross_traded": 129951.16146330613,
+      "slippage": 194.92605359681312
+    }
+  },
+  "forecast_coverage": {
+    "consistency_with_p4a": {
+      "compared": 86892,
+      "max_abs_difference": 0.0,
+      "meaning": "forecasts reproduce the P4a out-of-sample scores on every row both score"
+    },
+    "days_without_forecast": 0,
+    "reasons": {},
+    "signal_days": 1280
+  },
+  "hand_audit": {
+    "all_match": true,
+    "checked": 22,
+    "trade_summary": {
+      "cash_paid": "403.1999999999999526544668000",
+      "cash_received": "305.4048718136907044025646400",
+      "fills": 2,
+      "ledger_cash_move_over_span_minus_other_fills": "-97.795128186309248251902160",
+      "net_pnl": "-97.7951281863092482519021600",
+      "qty_bought": "2763.063982373033",
+      "qty_sold": "2763.063982373033",
+      "reconciles_exactly": true,
+      "symbol": "ANCUSDT"
+    }
+  },
+  "head_sha": "44a3aadeb01984c2295b688c15bcda9bc2dc4e1e",
+  "holdout_access_count": 0,
+  "holdout_locked": true,
+  "incomplete_steps": [],
+  "invariant_violations": 0,
+  "kind": "simulator verdict: a correct, reconciled and reproducible simulator; economics are reported without promises",
+  "known_failure_unchanged": true,
+  "ledger_reconciled": true,
+  "limitations": [
+    "SOURCE-MARKET SIMULATION: Binance USDT archive prices with hypothetical Kraken / Coinbase fee schedules. It is not a historical Kraken or Coinbase result and no GBP figure is given.",
+    "Consulted development periods: earlier work inspected BTC history through 2026-02, so these periods are not unseen. This is not a strategy approval and not financial advice.",
+    "Execution at the next bar open is a proxy for an executable price; the archives hold no historical spread or depth. Slippage and liquidity caps are scenario assumptions.",
+    "The fill-time volume cap is a HYPOTHETICAL_FILL_APPROXIMATION using realised volume; it is retrospective and never affects a decision or a signal.",
+    "Fee schedules are supplied by the task and not independently verified (no network); account-specific; verify before live use. The dynamic tier threshold is an assumption.",
+    "Passive (maker) fills are not assumed. The maker scenario is an UNVALIDATED_OPTIMISTIC bound.",
+    "Stablecoin depeg is not modelled; cash is USDT and earns 0.",
+    "Fees are charged in USDT; quantities are rounded down to 1e-12 and no exchange lot size, price tick or network fee is modelled.",
+    "Equity at the end is marked as-of; open positions are not liquidated, so final exit costs are not deducted for any policy.",
+    "The stranded-holding haircut of 50% is a modelling assumption, not evidence of a sale price.",
+    "Operating costs are subtracted outside the ledger; the account never receives external funding.",
+    "P-B3 uses B3 at 14 d / N=100 / the 10% natural threshold; B3 uses calibrated scores in P-B3 and raw scores in the registered variant P-B3-raw.",
+    "Rows are UNSCREENED: every trade is tagged SIMULATION_ONLY_UNSCREENED; no Shariah screening.",
+    "The three registered corporate-action events all predate the 2022-07 window and are URL_SUPPLIED_BY_REVIEWER (unverified); no successor asset is credited anywhere."
+  ],
+  "maker_bound": {
+    "final_equity_b": 996.2520862344281,
+    "label": "UNVALIDATED_OPTIMISTIC_MAKER",
+    "maker_to_taker_ratio": 0.5,
+    "net_return": -0.5018739568827859,
+    "note": "maker fees on the same fills: no passive fill, queue position or adverse selection is modelled, so this is an upper bound on what lower fees could do",
+    "status": "BOUND_ONLY_NOT_A_RESULT"
+  },
+  "p5_gate_v1_1_sha256": "67c7aa1f1612b9ae5eced626636bb2b338026dc492440bce6437321b0496f174",
+  "p5_gate_v1_1_written_before_any_simulation_or_p5_result": true,
+  "policy_summary": {
+    "BH-BASKET": {
+      "annualised_return": -0.11152190413897856,
+      "exposure_mean": 0.9947577278600628,
+      "hit_rate": 0.3067484662576687,
+      "max_drawdown": -0.7101367879347326,
+      "net_return": -0.33944071112780927,
+      "total_fees": 351.3359337222253,
+      "trades_closed": 163
+    },
+    "BH-BTC": {
+      "annualised_return": 0.5135689570069193,
+      "exposure_mean": 0.9992193598732771,
+      "hit_rate": null,
+      "max_drawdown": -0.35432082803729825,
+      "net_return": 3.2779985532277287,
+      "total_fees": 15.873015872959597,
+      "trades_closed": 0
+    },
+    "BTC-50/200": {
+      "annualised_return": 0.21883259188658233,
+      "exposure_mean": 0.6502732240371422,
+      "hit_rate": 0.75,
+      "max_drawdown": -0.3292306634343495,
+      "net_return": 1.001671768325239,
+      "total_fees": 223.63147597640622,
+      "trades_closed": 4
+    },
+    "BTC-TREND": {
+      "annualised_return": 0.21683938385453305,
+      "exposure_mean": 0.6666666666604842,
+      "hit_rate": 0.5,
+      "max_drawdown": -0.4610047048846526,
+      "net_return": 0.9902158963758745,
+      "total_fees": 447.6947600308108,
+      "trades_closed": 8
+    },
+    "EXPO-MATCH-CAUSAL": {
+      "annualised_return": 0.26879079596245226,
+      "exposure_mean": 0.6294282193862993,
+      "hit_rate": 0.4,
+      "max_drawdown": -0.4083798918151913,
+      "net_return": 1.3044814637020625,
+      "total_fees": 720.9881421429019,
+      "trades_closed": 15
+    },
+    "EXPO-MATCH-RETRO": {
+      "annualised_return": 0.3785247940357084,
+      "exposure_mean": 0.7864145216053473,
+      "hit_rate": null,
+      "max_drawdown": -0.2926172826130874,
+      "net_return": 2.082520193563956,
+      "total_fees": 10.084164331204667,
+      "trades_closed": 0
+    },
+    "MOM": {
+      "annualised_return": -0.6219473890679975,
+      "exposure_mean": 0.9264773113852426,
+      "hit_rate": 0.4,
+      "max_drawdown": -0.9724985834406493,
+      "net_return": -0.9669980677515786,
+      "total_fees": 1007.069140801007,
+      "trades_closed": 430
+    },
+    "P-B3": {
+      "annualised_return": -0.32811978849758316,
+      "exposure_mean": 0.6302602707091339,
+      "hit_rate": 0.436426116838488,
+      "max_drawdown": -0.8014188058485583,
+      "net_return": -0.7520645977290175,
+      "total_fees": 1000.7625633849264,
+      "trades_closed": 291
+    },
+    "P-B3-raw": {
+      "annualised_return": -0.29975281505904605,
+      "exposure_mean": 0.6286429723883855,
+      "hit_rate": 0.4413793103448276,
+      "max_drawdown": -0.7744132144428855,
+      "net_return": -0.7133711650168947,
+      "total_fees": 1039.609291706449,
+      "trades_closed": 290
+    }
+  },
+  "primary_comparison": {
+    "comparisons": {
+      "BTC-TREND": {
+        "annualised_arithmetic_difference": -0.388500249342883,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.3423139461903964,
+        "ci95_annualised": [
+          -1.0594232605739973,
+          0.2824227618882311
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": -0.001064384244775022,
+        "replicates": 2000
+      },
+      "EXPO-MATCH-CAUSAL": {
+        "annualised_arithmetic_difference": -0.43038191918780516,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.30451378536320123,
+        "ci95_annualised": [
+          -1.0272179760034066,
+          0.16645413762779623
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": -0.001179128545720014,
+        "replicates": 2000
+      },
+      "MOM": {
+        "annualised_arithmetic_difference": 0.4247182388597177,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.32026838367711763,
+        "ci95_annualised": [
+          -0.20299626348562047,
+          1.052432741205056
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": 0.0011636116133142951,
+        "replicates": 2000
+      }
+    },
+    "configuration": "Kraken entry tier (0.80% taker), 15 bps per side, no delay, terminal scenario (b), capital 2,000 USDT, operating cost 10 USDT per month (outside the ledger)",
+    "cost_hurdle": {
+      "gross_return_minus_hurdle": -0.0035240513806935065,
+      "p_b3_mean_gross_return_per_trade_mid": 0.015475948619306493,
+      "p_b3_mean_net_return_per_trade": -0.0036362987078840886,
+      "round_trip_cost_hurdle": 0.019,
+      "slippage_per_side": 0.0015,
+      "taker_fee_per_side": 0.008
+    },
+    "interval": "point +- 1.96 moving-block-bootstrap SE over dates, block 28 days (evaluation_v1.1)",
+    "random_percentiles": {
+      "RANDOM-SAMEDATE": 0.506,
+      "RANDOM-TIMING": 0.618
+    },
+    "reading_rule": "no economic claim; INSUFFICIENT_EVIDENCE means the interval contains zero",
+    "statistic": "mean daily as-of return of P-B3 minus the comparator, annualised arithmetically",
+    "table": {
+      "BTC-TREND": {
+        "final_equity": 3980.431792751749,
+        "max_drawdown": -0.4610047048846526,
+        "net_return": 0.9902158963758745
+      },
+      "EXPO-MATCH-CAUSAL": {
+        "final_equity": 4608.962927404125,
+        "max_drawdown": -0.4083798918151913,
+        "net_return": 1.3044814637020625
+      },
+      "MOM": {
+        "final_equity": 66.00386449684285,
+        "max_drawdown": -0.9724985834406493,
+        "net_return": -0.9669980677515786
+      },
+      "P-B3": {
+        "final_equity": 495.8708045419651,
+        "max_drawdown": -0.8014188058485583,
+        "net_return": -0.7520645977290175
+      }
+    }
+  },
+  "random_distributions": {
+    "RANDOM-SAMEDATE": {
+      "max_drawdown": {
+        "mean": -0.8227047448323666,
+        "median": -0.83187868230268,
+        "n": 1000.0,
+        "q05": -0.9146735382233926,
+        "q25": -0.8693894496384614,
+        "q75": -0.7838430429991725,
+        "q95": -0.7128469715995608,
+        "sd": 0.06407460249724092
+      },
+      "net_return": {
+        "mean": -0.7174243158966779,
+        "median": -0.7554496294605895,
+        "n": 1000.0,
+        "q05": -0.8847402369694962,
+        "q25": -0.8196814637017624,
+        "q75": -0.6580983060216079,
+        "q95": -0.42377666338925274,
+        "sd": 0.15472167069628265
+      },
+      "p_b3_percentile": 0.506,
+      "runs_holding_symbol_top": {
+        "AVAXUSDT": 954,
+        "BNBUSDT": 954,
+        "BTCUSDT": 955,
+        "DOTUSDT": 961,
+        "DYDXUSDT": 964,
+        "FILUSDT": 955,
+        "GALAUSDT": 968,
+        "NEARUSDT": 953,
+        "RUNEUSDT": 961,
+        "XRPUSDT": 956
+      },
+      "share_of_runs_below_zero": 0.996
+    },
+    "RANDOM-TIMING": {
+      "max_drawdown": {
+        "mean": -0.8288058207871425,
+        "median": -0.8454551442291337,
+        "n": 1000.0,
+        "q05": -0.9441110774687531,
+        "q25": -0.8936535599946307,
+        "q75": -0.7753235430871507,
+        "q95": -0.6537041765657625,
+        "sd": 0.09022271346892112
+      },
+      "net_return": {
+        "mean": -0.7395442867772549,
+        "median": -0.793781575315027,
+        "n": 1000.0,
+        "q05": -0.9319101762483221,
+        "q25": -0.8672544920311067,
+        "q75": -0.6820716038188026,
+        "q95": -0.3746329941332959,
+        "sd": 0.21770830532120267
+      },
+      "p_b3_percentile": 0.618,
+      "runs_holding_symbol_top": {
+        "ADAUSDT": 926,
+        "BCHUSDT": 929,
+        "BNBUSDT": 931,
+        "BTCUSDT": 927,
+        "ETCUSDT": 929,
+        "HBARUSDT": 934,
+        "ICPUSDT": 926,
+        "LTCUSDT": 927,
+        "SHIBUSDT": 932,
+        "UNIUSDT": 927
+      },
+      "share_of_runs_below_zero": 0.985
+    },
+    "p_b3_mondays": 183,
+    "p_b3_mondays_with_call": 115,
+    "p_b3_net_return": -0.7520645977290175,
+    "seeds": 1000,
+    "timing_minus_samedate": {
+      "ci95": [
+        -0.03867422203319151,
+        -0.005565719727962579
+      ],
+      "mean_difference": -0.022119970880577045,
+      "median_difference": -0.038331945854437555,
+      "reading": "RANDOM-TIMING minus RANDOM-SAMEDATE isolates the value of P-B3's timing; P-B3's percentile in RANDOM-SAMEDATE tests coin selection given its dates",
+      "se_of_mean_difference": 0.008446046506435951
+    },
+    "timing_rate": 0.6284153005464481
+  },
+  "random_percentile": {
+    "RANDOM-SAMEDATE": 0.506,
+    "RANDOM-TIMING": 0.618
+  },
+  "registry_entries": {
+    "p4a_registry_entries_inherited": 43,
+    "scenario_entries": 92,
+    "v2_total_lines": 94
+  },
+  "run_counts": {
+    "cache_hits": 52,
+    "primary_policy_runs": 9,
+    "random_simulations": 2000,
+    "sensitivity_scenario_configs": 80,
+    "simulations_executed": 53,
+    "wall_time_seconds": 191.9
+  },
+  "simulation_window": {
+    "first_decision": "2022-07-01",
+    "last_decision": "2025-12-31"
+  },
+  "status": "PASSED_WITH_LIMITATIONS",
+  "terminal_scenario_spread": {
+    "BH-BASKET": {
+      "a": 1379.8686540617832,
+      "b": 1321.1185777443814,
+      "c": 1262.3685014269793
+    },
+    "BH-BTC": {
+      "a": 8555.997106455457,
+      "b": 8555.997106455457,
+      "c": 8555.997106455457
+    },
+    "BTC-50/200": {
+      "a": 4003.3435366504777,
+      "b": 4003.3435366504777,
+      "c": 4003.3435366504777
+    },
+    "BTC-TREND": {
+      "a": 3980.431792751749,
+      "b": 3980.431792751749,
+      "c": 3980.431792751749
+    },
+    "EXPO-MATCH-CAUSAL": {
+      "a": 4608.962927404125,
+      "b": 4608.962927404125,
+      "c": 4608.962927404125
+    },
+    "EXPO-MATCH-RETRO": {
+      "a": 6165.040387127912,
+      "b": 6165.040387127912,
+      "c": 6165.040387127912
+    },
+    "MOM": {
+      "a": 66.00386449684285,
+      "b": 66.00386449684285,
+      "c": 66.00386449684285
+    },
+    "P-B3": {
+      "a": 495.8708045419651,
+      "b": 495.8708045419651,
+      "c": 495.8708045419651
+    },
+    "P-B3-raw": {
+      "a": 573.2576699662106,
+      "b": 573.2576699662106,
+      "c": 573.2576699662106
+    }
+  },
+  "tests_after": {
+    "failed": 1,
+    "passed": 466
+  },
+  "tests_before": {
+    "failed": 1,
+    "passed": 434
+  }
+}
