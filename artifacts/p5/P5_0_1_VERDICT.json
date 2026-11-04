@@ -1,0 +1,163 @@
+{
+  "block": "P5.0.1",
+  "status": "COMPLETED_WITH_UNRELATED_FAILURES",
+  "branch": "phase/p5-0-1-successors",
+  "baseline_head": "7cdcef35ddabb5427eca2c8f60c34c274cb2e6cf",
+  "baseline_tree_clean": true,
+  "network_access": [
+    "data.binance.vision",
+    "s3-ap-northeast-1.amazonaws.com/data.binance.vision"
+  ],
+  "model_training": "none",
+  "holdout": "LOCKED",
+  "asset_screening": "UNSCREENED",
+  "protocol_sha256": {
+    "artifacts/p5/track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+    "artifacts/p5/track_b_protocol_v1.json": "376bc4ef7305a169803ba7a840857317f3c0cff34f17dc091d817e90c840d0a6",
+    "artifacts/p5/holdout_final_protocol_v1.json": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa"
+  },
+  "user_verified_events_v2": {
+    "sha256": "364da9b724375756921330c979d020c0184e07d9817514f8afa16e3a461ac73c",
+    "unchanged_from_baseline": true
+  },
+  "baseline_tests": {
+    "file": ".tmp/p501_baseline_tests.txt",
+    "passed": 488,
+    "failed": 2,
+    "skipped": 2,
+    "known_failure": "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array",
+    "cache_expiry_flake": "failed in full baseline; isolated rerun passed"
+  },
+  "after_tests": {
+    "file": ".tmp/p501_after_tests.txt",
+    "passed": 494,
+    "failed": 3,
+    "skipped": 2,
+    "known_failure": "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array",
+    "additional_unrelated_failures": [
+      "tests/test_agents.py::test_agent_pipeline_builds_analysis_from_mock_llm",
+      "tests/test_agents.py::test_agent_pipeline_handles_raw_llm_payloads_without_crashing"
+    ],
+    "additional_failure_reason": "Both fail with AttributeError: FakeLLM has no mark_usage; reproduced by isolated rerun. No agent code or tests were changed.",
+    "test_cache_expiry_logic": "passed in isolated rerun",
+    "focused_successor_and_p4b_regressions": "20 passed"
+  },
+  "code_quality": {
+    "ruff": "All checks passed",
+    "mypy": "Success: no issues found"
+  },
+  "dry_run": {
+    "successor_tradeable_time": {
+      "BEAMXUSDT": "2023-11-14T08:00:00Z",
+      "VICUSDT": "2023-11-24T00:00:00Z"
+    },
+    "latest_exit_cap": "2025-12",
+    "months_per_symbol": 26,
+    "months": [
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "estimated_total_bytes": 1822855,
+    "cap_bytes": 20000000
+  },
+  "successor_dataset": {
+    "path": "data/research/successors/successor_candles_1h_v1",
+    "manifest": "data/research/successors/successor_candles_1h_v1/manifest.json",
+    "manifest_sha256": "39fc6a0fc0fcf78f0d202e569345052828868b067ffb5902fd9fce7928685780",
+    "content_sha256": "bd49f0fcc7b60bd313807f8fe9b100206ca8e1c29b43aab4be07b3329667b0bb",
+    "partition_sha256_set_sha256": "df3dc77b8d4d242235e3621bd9a135d8c9b3df63e3fd49cc3cb2246620b1e65b",
+    "symbols": [
+      "BEAMXUSDT",
+      "VICUSDT"
+    ],
+    "months_validated_per_symbol": 26,
+    "months_unresolved": [],
+    "rows": 37136,
+    "archives_checksum_verified": 52,
+    "raw_zip_and_checksum_bytes": 1723808,
+    "total_bytes_fetched_charged_including_listings_and_overhead": 1868654,
+    "candles_1h_v4_sha256": "01ee6e7545d3863ba5d93e55d3b438281eccd327e1c1c1be15e558262b3f18f4",
+    "candles_1h_v4_unchanged": true,
+    "timestamp_boundary": "2024-12-31 23:00 UTC ms and 2025-01-01 00:00 UTC us; one unique bar per hour for both symbols"
+  },
+  "portfolio_sim_v1_2_r1": {
+    "simulator_version": "portfolio_sim_v1.2",
+    "primary_policies_affected": [],
+    "affected_sensitivity_configs": [
+      "05cabde53933efcf422f"
+    ],
+    "affected_random_samedate_seeds": 87,
+    "affected_random_timing_seeds": 51,
+    "affected_random_seeds_by_source": {
+      "MCUSDT": {
+        "RANDOM-SAMEDATE": 43,
+        "RANDOM-TIMING": 24
+      },
+      "TOMOUSDT": {
+        "RANDOM-SAMEDATE": 45,
+        "RANDOM-TIMING": 27
+      }
+    },
+    "random_percentiles_v1_2": {
+      "as_recorded": {
+        "RANDOM-SAMEDATE": 0.507,
+        "RANDOM-TIMING": 0.617
+      },
+      "credited_if_verified": {
+        "RANDOM-SAMEDATE": 0.498,
+        "RANDOM-TIMING": 0.617
+      }
+    },
+    "random_percentiles_v1_2_r1": {
+      "as_recorded": {
+        "RANDOM-SAMEDATE": 0.507,
+        "RANDOM-TIMING": 0.617
+      },
+      "credited_if_verified": {
+        "RANDOM-SAMEDATE": 0.497,
+        "RANDOM-TIMING": 0.611
+      }
+    },
+    "classification_changes": {},
+    "primary_table_unchanged": true,
+    "diff_rows": 278,
+    "user_verification_state_unchanged": true
+  },
+  "registry": {
+    "path": "artifacts/p5/experiment_registry_v1.jsonl",
+    "run_id": "p5-0-1-successor-coverage",
+    "started": true,
+    "completed": true,
+    "output_hashes_match": true
+  },
+  "outputs": {
+    "results": "artifacts/p5/portfolio_results_v1_2_r1.json",
+    "diff": "artifacts/p5/v1_2_to_v1_2_r1_diff.csv",
+    "window_series_ends": "artifacts/p5/window_series_ends_v1_2_r1.csv",
+    "handover": "docs/research/P5_0_1_SUCCESSORS.md"
+  }
+}

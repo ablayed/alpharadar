@@ -1,0 +1,1603 @@
+{
+  "archive_verification": [
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2023-11.zip",
+      "official_sha256": "3421975c8d888dab04d13e3cbebdc4d51a1ecf40951bb916efe09dddafeb43c5",
+      "zip_sha256": "3421975c8d888dab04d13e3cbebdc4d51a1ecf40951bb916efe09dddafeb43c5"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2023-12.zip",
+      "official_sha256": "0566abfa7c25f1008c00806985ceb94347c3bf721099bb59d16c09e8a3d1ea48",
+      "zip_sha256": "0566abfa7c25f1008c00806985ceb94347c3bf721099bb59d16c09e8a3d1ea48"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-01.zip",
+      "official_sha256": "84dbe2a8e4dabd7b4aecd78004f697cc12d3fd49110f12df1f0225966013f0f1",
+      "zip_sha256": "84dbe2a8e4dabd7b4aecd78004f697cc12d3fd49110f12df1f0225966013f0f1"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-02.zip",
+      "official_sha256": "b4786135d3e0fcfef0eda75308050fe8c73059e1705961c9fccb65927bf3787f",
+      "zip_sha256": "b4786135d3e0fcfef0eda75308050fe8c73059e1705961c9fccb65927bf3787f"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-03.zip",
+      "official_sha256": "ce7f0efa796478672f768c3e88029b1612c39c92593afaf69748700c56c60ce3",
+      "zip_sha256": "ce7f0efa796478672f768c3e88029b1612c39c92593afaf69748700c56c60ce3"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-04.zip",
+      "official_sha256": "5355ef9d1dbe7a6558a9cc4ba7b527cbe6e76b714825c49998b0e8ff0b5a8422",
+      "zip_sha256": "5355ef9d1dbe7a6558a9cc4ba7b527cbe6e76b714825c49998b0e8ff0b5a8422"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-05.zip",
+      "official_sha256": "510fa07e1039154e105a7201ac1291b069eacc11308df087d3fb471e97a9394a",
+      "zip_sha256": "510fa07e1039154e105a7201ac1291b069eacc11308df087d3fb471e97a9394a"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-06.zip",
+      "official_sha256": "74601a2f05da6239bba34f8187f8ab2252a34022ac09641a1927a0e8ee6d56d9",
+      "zip_sha256": "74601a2f05da6239bba34f8187f8ab2252a34022ac09641a1927a0e8ee6d56d9"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-07.zip",
+      "official_sha256": "06ea3bd9f360e3ff0d16c6d9a1909602415476bfe29daf5a04e2f71e83595f06",
+      "zip_sha256": "06ea3bd9f360e3ff0d16c6d9a1909602415476bfe29daf5a04e2f71e83595f06"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-08.zip",
+      "official_sha256": "63d083594b226fa0b374221bff67635290525ffe92e5bbcb890e641e3f75c0d3",
+      "zip_sha256": "63d083594b226fa0b374221bff67635290525ffe92e5bbcb890e641e3f75c0d3"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-09.zip",
+      "official_sha256": "02054a7f9af0401e5981a46b66f86b46eb1005027b719a3488b5dd4e49009cb9",
+      "zip_sha256": "02054a7f9af0401e5981a46b66f86b46eb1005027b719a3488b5dd4e49009cb9"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-10.zip",
+      "official_sha256": "0a7d00fb9918af587d3a6e8d81d1d1d3fa611df9ebf3ae212e0e2025377f65b5",
+      "zip_sha256": "0a7d00fb9918af587d3a6e8d81d1d1d3fa611df9ebf3ae212e0e2025377f65b5"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-11.zip",
+      "official_sha256": "e114779f19b0390b8e254dfaf1e43218a9f37a5ba2a364ed55029e8ed2d476e6",
+      "zip_sha256": "e114779f19b0390b8e254dfaf1e43218a9f37a5ba2a364ed55029e8ed2d476e6"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2024-12.zip",
+      "official_sha256": "4245cfe917b1a0ab86584c3464b3bbb3e0a0ccf3779959663fb902b51f3f845a",
+      "zip_sha256": "4245cfe917b1a0ab86584c3464b3bbb3e0a0ccf3779959663fb902b51f3f845a"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-01.zip",
+      "official_sha256": "9444d50f171603b24b6b06e1338fb3fe51fff56fbac189ccc869255e7ffa8398",
+      "zip_sha256": "9444d50f171603b24b6b06e1338fb3fe51fff56fbac189ccc869255e7ffa8398"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-02.zip",
+      "official_sha256": "ff2195f6caf7121849c75c5aa60440a2ebe4f7471e685cf9e956e5cb5a9c1682",
+      "zip_sha256": "ff2195f6caf7121849c75c5aa60440a2ebe4f7471e685cf9e956e5cb5a9c1682"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-03.zip",
+      "official_sha256": "69f9a1985c4e8d0fae7b87c396b8edeb5640938e87ec8285a37d1952c99c9b8d",
+      "zip_sha256": "69f9a1985c4e8d0fae7b87c396b8edeb5640938e87ec8285a37d1952c99c9b8d"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-04.zip",
+      "official_sha256": "0b4ca8ce68220186f6f857b0f2083e4b5f112d9ffd992c7155bfd8eda82c0b02",
+      "zip_sha256": "0b4ca8ce68220186f6f857b0f2083e4b5f112d9ffd992c7155bfd8eda82c0b02"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-05.zip",
+      "official_sha256": "3de056ff2ebd1e410e6346de870d0eaa75461cab9bf35f1e025cccdf42269ad2",
+      "zip_sha256": "3de056ff2ebd1e410e6346de870d0eaa75461cab9bf35f1e025cccdf42269ad2"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-06.zip",
+      "official_sha256": "c48efb19b7877e2d06db8f294fe34a882dc5897f7fb1b8d0418a123e3e606c05",
+      "zip_sha256": "c48efb19b7877e2d06db8f294fe34a882dc5897f7fb1b8d0418a123e3e606c05"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-07.zip",
+      "official_sha256": "882c2a94abaf0f61dcee31a2dda25190f077c081bfb36ea1e67ab7beb99765dd",
+      "zip_sha256": "882c2a94abaf0f61dcee31a2dda25190f077c081bfb36ea1e67ab7beb99765dd"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-08.zip",
+      "official_sha256": "f7f0b42657a0abd5c1a63a12f93ac5c2ebe84f22fc393ead37c10f506ab34112",
+      "zip_sha256": "f7f0b42657a0abd5c1a63a12f93ac5c2ebe84f22fc393ead37c10f506ab34112"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-09.zip",
+      "official_sha256": "ac3658fb07e985eed2bf0cdedd30dca5012a6c505f128d0e926f2e84eb8d4264",
+      "zip_sha256": "ac3658fb07e985eed2bf0cdedd30dca5012a6c505f128d0e926f2e84eb8d4264"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-10.zip",
+      "official_sha256": "b2bc2bc1cb7e25ea5ca99f977795cafaecf06c135a5a4cfbd7affa9e742d680e",
+      "zip_sha256": "b2bc2bc1cb7e25ea5ca99f977795cafaecf06c135a5a4cfbd7affa9e742d680e"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-11.zip",
+      "official_sha256": "470a68ce349dacd6864dbf2d579c22fb99c1d215ea18a7ca078fd9ec20a96764",
+      "zip_sha256": "470a68ce349dacd6864dbf2d579c22fb99c1d215ea18a7ca078fd9ec20a96764"
+    },
+    {
+      "checksum_passed": true,
+      "file": "BEAMXUSDT-1h-2025-12.zip",
+      "official_sha256": "e21e09b1e1356d96596f506bc8bfe0a409e61ceace30395297c5850152866880",
+      "zip_sha256": "e21e09b1e1356d96596f506bc8bfe0a409e61ceace30395297c5850152866880"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2023-11.zip",
+      "official_sha256": "02e5797eba6e42c5f83d171f7535cb3162032a8f32d36cb6ec8dbd0d3715924b",
+      "zip_sha256": "02e5797eba6e42c5f83d171f7535cb3162032a8f32d36cb6ec8dbd0d3715924b"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2023-12.zip",
+      "official_sha256": "670c5550384c91777971b89a19b080d411801e3b06a68e58f4a11664c350cc42",
+      "zip_sha256": "670c5550384c91777971b89a19b080d411801e3b06a68e58f4a11664c350cc42"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-01.zip",
+      "official_sha256": "a184ea2f6f32cf50176c1e61f8381d0cfe048db461ad50b30553de1b6108884a",
+      "zip_sha256": "a184ea2f6f32cf50176c1e61f8381d0cfe048db461ad50b30553de1b6108884a"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-02.zip",
+      "official_sha256": "ce80cc0c7237621021f873c32a58a106bfc7fac743c271d85c9abac8647052e4",
+      "zip_sha256": "ce80cc0c7237621021f873c32a58a106bfc7fac743c271d85c9abac8647052e4"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-03.zip",
+      "official_sha256": "80faa08f3625ea7104e798ec9ad3bfc526a757e13b431e22ad1ceaa7035428e2",
+      "zip_sha256": "80faa08f3625ea7104e798ec9ad3bfc526a757e13b431e22ad1ceaa7035428e2"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-04.zip",
+      "official_sha256": "f3a9d6d3f7dcbafdaaa6efc53aae4e0061525956e86f069cbcdef857aeec8be9",
+      "zip_sha256": "f3a9d6d3f7dcbafdaaa6efc53aae4e0061525956e86f069cbcdef857aeec8be9"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-05.zip",
+      "official_sha256": "8fdb9f50a713e9c49d3826eb6cb0205688885ac8ff70b98222108fc4ed5626b5",
+      "zip_sha256": "8fdb9f50a713e9c49d3826eb6cb0205688885ac8ff70b98222108fc4ed5626b5"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-06.zip",
+      "official_sha256": "f82f480eb17133f7d1de3004ceb536978c6506123fdf854b146fd4e835ea3ced",
+      "zip_sha256": "f82f480eb17133f7d1de3004ceb536978c6506123fdf854b146fd4e835ea3ced"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-07.zip",
+      "official_sha256": "b17deb0f6d98dd51fd768b6dab5a2aabccd6f464588ceea8f90f9d0e136e565d",
+      "zip_sha256": "b17deb0f6d98dd51fd768b6dab5a2aabccd6f464588ceea8f90f9d0e136e565d"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-08.zip",
+      "official_sha256": "9fd404ac1ea5943b7776bb7dd179d4fb53d9b8d219ffbd46487a4125fc172e44",
+      "zip_sha256": "9fd404ac1ea5943b7776bb7dd179d4fb53d9b8d219ffbd46487a4125fc172e44"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-09.zip",
+      "official_sha256": "845e9a7df8a4a3981cad6407e48aca8470e5f5294a43b6c3da71bf6c822ab4af",
+      "zip_sha256": "845e9a7df8a4a3981cad6407e48aca8470e5f5294a43b6c3da71bf6c822ab4af"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-10.zip",
+      "official_sha256": "737e47d366c76e42d81e3fbbfcea1892e734b7d9c00037534cafac2db09cc690",
+      "zip_sha256": "737e47d366c76e42d81e3fbbfcea1892e734b7d9c00037534cafac2db09cc690"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-11.zip",
+      "official_sha256": "8527754b649f91815ede2e15cd827a81efaeae77234f598c55d6531315cd543a",
+      "zip_sha256": "8527754b649f91815ede2e15cd827a81efaeae77234f598c55d6531315cd543a"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2024-12.zip",
+      "official_sha256": "092189a0266d6d4999e5e3e332d95f05e9c61e5256fa9731defcd68e22708060",
+      "zip_sha256": "092189a0266d6d4999e5e3e332d95f05e9c61e5256fa9731defcd68e22708060"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-01.zip",
+      "official_sha256": "a6cfcd4ec1a3de32bc636c377bd7bf9b6472c3eb510f5e20a7b4225bd97ab58f",
+      "zip_sha256": "a6cfcd4ec1a3de32bc636c377bd7bf9b6472c3eb510f5e20a7b4225bd97ab58f"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-02.zip",
+      "official_sha256": "5c2a7dce232e898dcf0d8fd51c0156a3f45820a2603493cd74f59157cc22b991",
+      "zip_sha256": "5c2a7dce232e898dcf0d8fd51c0156a3f45820a2603493cd74f59157cc22b991"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-03.zip",
+      "official_sha256": "001bc35ac2705f5cfe7994c6ccd968da01f1e04e0c560362a58d6e53e24bef26",
+      "zip_sha256": "001bc35ac2705f5cfe7994c6ccd968da01f1e04e0c560362a58d6e53e24bef26"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-04.zip",
+      "official_sha256": "60817faeeafcc2eeec3e21ddd815df530a9f0a29983b33eb978d7596865ff989",
+      "zip_sha256": "60817faeeafcc2eeec3e21ddd815df530a9f0a29983b33eb978d7596865ff989"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-05.zip",
+      "official_sha256": "1fa6ab1f6ad7737fe5d1ab809fe4d2e58eba05428aa46f81d48ae0843d175135",
+      "zip_sha256": "1fa6ab1f6ad7737fe5d1ab809fe4d2e58eba05428aa46f81d48ae0843d175135"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-06.zip",
+      "official_sha256": "ec5ae5dd6a359e28e5108d2291a06d6d9a8415a88a2964e95f70c4899f9ddd0e",
+      "zip_sha256": "ec5ae5dd6a359e28e5108d2291a06d6d9a8415a88a2964e95f70c4899f9ddd0e"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-07.zip",
+      "official_sha256": "268500d162224c0dde45146bbf22216f253a65e816b75c955fde76334405ad7f",
+      "zip_sha256": "268500d162224c0dde45146bbf22216f253a65e816b75c955fde76334405ad7f"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-08.zip",
+      "official_sha256": "1d0cad4dca0f19367677250a75ee1586861edcb9ad941a4829303142487848cb",
+      "zip_sha256": "1d0cad4dca0f19367677250a75ee1586861edcb9ad941a4829303142487848cb"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-09.zip",
+      "official_sha256": "7dc06740cedf79ef391a90f4e856a1d4716fd1f5d9f59c5b23ce93d18409b6e4",
+      "zip_sha256": "7dc06740cedf79ef391a90f4e856a1d4716fd1f5d9f59c5b23ce93d18409b6e4"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-10.zip",
+      "official_sha256": "b55ed737b8da6a19a04505c0e64c739ad657f2c6cab38946b7ba00668446918c",
+      "zip_sha256": "b55ed737b8da6a19a04505c0e64c739ad657f2c6cab38946b7ba00668446918c"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-11.zip",
+      "official_sha256": "afd9fdb3492a55edf38164600f6efbfc7bfaf108f3d2a53b127703ffbdcb73b5",
+      "zip_sha256": "afd9fdb3492a55edf38164600f6efbfc7bfaf108f3d2a53b127703ffbdcb73b5"
+    },
+    {
+      "checksum_passed": true,
+      "file": "VICUSDT-1h-2025-12.zip",
+      "official_sha256": "a767e820a02b0f2e6222ac80ab4aab4f58d4db808f5b7118462e272932bca1c7",
+      "zip_sha256": "a767e820a02b0f2e6222ac80ab4aab4f58d4db808f5b7118462e272932bca1c7"
+    }
+  ],
+  "budget": {
+    "cap_bytes": 20000000,
+    "download_bytes_including_overhead": 1822855,
+    "listing_bytes_including_prior_dry_run": 45799,
+    "total_bytes": 1868654
+  },
+  "bytes_fetched_actual_total": 1868654,
+  "checksum": "official Binance companion SHA-256; hard-fail on mismatch",
+  "dataset": "successor_candles_1h_v1",
+  "dataset_content_sha256": "bd49f0fcc7b60bd313807f8fe9b100206ca8e1c29b43aab4be07b3329667b0bb",
+  "dataset_parquet_sha256": "df3dc77b8d4d242235e3621bd9a135d8c9b3df63e3fd49cc3cb2246620b1e65b",
+  "download_report": {
+    "changed": [],
+    "downloaded": [
+      "BEAMXUSDT-1h-2023-11.zip",
+      "BEAMXUSDT-1h-2023-12.zip",
+      "BEAMXUSDT-1h-2024-01.zip",
+      "BEAMXUSDT-1h-2024-02.zip",
+      "BEAMXUSDT-1h-2024-03.zip",
+      "BEAMXUSDT-1h-2024-04.zip",
+      "BEAMXUSDT-1h-2024-05.zip",
+      "BEAMXUSDT-1h-2024-06.zip",
+      "BEAMXUSDT-1h-2024-07.zip",
+      "BEAMXUSDT-1h-2024-08.zip",
+      "BEAMXUSDT-1h-2024-09.zip",
+      "BEAMXUSDT-1h-2024-10.zip",
+      "BEAMXUSDT-1h-2024-11.zip",
+      "BEAMXUSDT-1h-2024-12.zip",
+      "BEAMXUSDT-1h-2025-01.zip",
+      "BEAMXUSDT-1h-2025-02.zip",
+      "BEAMXUSDT-1h-2025-03.zip",
+      "BEAMXUSDT-1h-2025-04.zip",
+      "BEAMXUSDT-1h-2025-05.zip",
+      "BEAMXUSDT-1h-2025-06.zip",
+      "BEAMXUSDT-1h-2025-07.zip",
+      "BEAMXUSDT-1h-2025-08.zip",
+      "BEAMXUSDT-1h-2025-09.zip",
+      "BEAMXUSDT-1h-2025-10.zip",
+      "BEAMXUSDT-1h-2025-11.zip",
+      "BEAMXUSDT-1h-2025-12.zip",
+      "VICUSDT-1h-2023-11.zip",
+      "VICUSDT-1h-2023-12.zip",
+      "VICUSDT-1h-2024-01.zip",
+      "VICUSDT-1h-2024-02.zip",
+      "VICUSDT-1h-2024-03.zip",
+      "VICUSDT-1h-2024-04.zip",
+      "VICUSDT-1h-2024-05.zip",
+      "VICUSDT-1h-2024-06.zip",
+      "VICUSDT-1h-2024-07.zip",
+      "VICUSDT-1h-2024-08.zip",
+      "VICUSDT-1h-2024-09.zip",
+      "VICUSDT-1h-2024-10.zip",
+      "VICUSDT-1h-2024-11.zip",
+      "VICUSDT-1h-2024-12.zip",
+      "VICUSDT-1h-2025-01.zip",
+      "VICUSDT-1h-2025-02.zip",
+      "VICUSDT-1h-2025-03.zip",
+      "VICUSDT-1h-2025-04.zip",
+      "VICUSDT-1h-2025-05.zip",
+      "VICUSDT-1h-2025-06.zip",
+      "VICUSDT-1h-2025-07.zip",
+      "VICUSDT-1h-2025-08.zip",
+      "VICUSDT-1h-2025-09.zip",
+      "VICUSDT-1h-2025-10.zip",
+      "VICUSDT-1h-2025-11.zip",
+      "VICUSDT-1h-2025-12.zip"
+    ],
+    "missing": [],
+    "skipped_verified": []
+  },
+  "estimated_archive_and_overhead_bytes": 1777056,
+  "listing": {
+    "BEAMXUSDT": {
+      "months_available": [
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "months_missing_from_listing": [],
+      "sizes_bytes": {
+        "2023-11": {
+          "checksum": 90,
+          "zip": 20205
+        },
+        "2023-12": {
+          "checksum": 90,
+          "zip": 38020
+        },
+        "2024-01": {
+          "checksum": 90,
+          "zip": 37242
+        },
+        "2024-02": {
+          "checksum": 90,
+          "zip": 35062
+        },
+        "2024-03": {
+          "checksum": 90,
+          "zip": 37825
+        },
+        "2024-04": {
+          "checksum": 90,
+          "zip": 35993
+        },
+        "2024-05": {
+          "checksum": 90,
+          "zip": 36740
+        },
+        "2024-06": {
+          "checksum": 90,
+          "zip": 35178
+        },
+        "2024-07": {
+          "checksum": 90,
+          "zip": 33662
+        },
+        "2024-08": {
+          "checksum": 90,
+          "zip": 33543
+        },
+        "2024-09": {
+          "checksum": 90,
+          "zip": 32397
+        },
+        "2024-10": {
+          "checksum": 90,
+          "zip": 34032
+        },
+        "2024-11": {
+          "checksum": 90,
+          "zip": 33785
+        },
+        "2024-12": {
+          "checksum": 90,
+          "zip": 35305
+        },
+        "2025-01": {
+          "checksum": 90,
+          "zip": 34488
+        },
+        "2025-02": {
+          "checksum": 90,
+          "zip": 30876
+        },
+        "2025-03": {
+          "checksum": 90,
+          "zip": 33790
+        },
+        "2025-04": {
+          "checksum": 90,
+          "zip": 31801
+        },
+        "2025-05": {
+          "checksum": 90,
+          "zip": 33452
+        },
+        "2025-06": {
+          "checksum": 90,
+          "zip": 31065
+        },
+        "2025-07": {
+          "checksum": 90,
+          "zip": 32738
+        },
+        "2025-08": {
+          "checksum": 90,
+          "zip": 33585
+        },
+        "2025-09": {
+          "checksum": 90,
+          "zip": 34168
+        },
+        "2025-10": {
+          "checksum": 90,
+          "zip": 35425
+        },
+        "2025-11": {
+          "checksum": 90,
+          "zip": 33297
+        },
+        "2025-12": {
+          "checksum": 90,
+          "zip": 32656
+        }
+      }
+    },
+    "VICUSDT": {
+      "months_available": [
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12"
+      ],
+      "months_missing_from_listing": [],
+      "sizes_bytes": {
+        "2023-11": {
+          "checksum": 88,
+          "zip": 7383
+        },
+        "2023-12": {
+          "checksum": 88,
+          "zip": 32472
+        },
+        "2024-01": {
+          "checksum": 88,
+          "zip": 31796
+        },
+        "2024-02": {
+          "checksum": 88,
+          "zip": 29515
+        },
+        "2024-03": {
+          "checksum": 88,
+          "zip": 35756
+        },
+        "2024-04": {
+          "checksum": 88,
+          "zip": 33896
+        },
+        "2024-05": {
+          "checksum": 88,
+          "zip": 35341
+        },
+        "2024-06": {
+          "checksum": 88,
+          "zip": 33462
+        },
+        "2024-07": {
+          "checksum": 88,
+          "zip": 34387
+        },
+        "2024-08": {
+          "checksum": 88,
+          "zip": 34191
+        },
+        "2024-09": {
+          "checksum": 88,
+          "zip": 33950
+        },
+        "2024-10": {
+          "checksum": 88,
+          "zip": 33708
+        },
+        "2024-11": {
+          "checksum": 88,
+          "zip": 33399
+        },
+        "2024-12": {
+          "checksum": 88,
+          "zip": 34946
+        },
+        "2025-01": {
+          "checksum": 88,
+          "zip": 34505
+        },
+        "2025-02": {
+          "checksum": 88,
+          "zip": 31381
+        },
+        "2025-03": {
+          "checksum": 88,
+          "zip": 35425
+        },
+        "2025-04": {
+          "checksum": 88,
+          "zip": 32810
+        },
+        "2025-05": {
+          "checksum": 88,
+          "zip": 33956
+        },
+        "2025-06": {
+          "checksum": 88,
+          "zip": 32014
+        },
+        "2025-07": {
+          "checksum": 88,
+          "zip": 35782
+        },
+        "2025-08": {
+          "checksum": 88,
+          "zip": 34484
+        },
+        "2025-09": {
+          "checksum": 88,
+          "zip": 31891
+        },
+        "2025-10": {
+          "checksum": 88,
+          "zip": 33471
+        },
+        "2025-11": {
+          "checksum": 88,
+          "zip": 31554
+        },
+        "2025-12": {
+          "checksum": 88,
+          "zip": 31375
+        }
+      }
+    }
+  },
+  "manifest_sha256": "31db0bbb6860c9d2148666936872b45e6dbacb311da0727ada962bf4cabc6371",
+  "months_requested": [
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12",
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12"
+  ],
+  "months_unresolved": {},
+  "months_validated": {
+    "BEAMXUSDT": [
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "VICUSDT": [
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ]
+  },
+  "outcomes": [
+    {
+      "month": "2023-11",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 400,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2023-12",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-01",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-02",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 696,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-03",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-04",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-05",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-06",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-07",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-08",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-09",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-10",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-11",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2024-12",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-01",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-02",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 672,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-03",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-04",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-05",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-06",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-07",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-08",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-09",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-10",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-11",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2025-12",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "month": "2023-11",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 160,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2023-12",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-01",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-02",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 696,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-03",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-04",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-05",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-06",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-07",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-08",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-09",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-10",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-11",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2024-12",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-01",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-02",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 672,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-03",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-04",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-05",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-06",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-07",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-08",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-09",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-10",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-11",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 720,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    },
+    {
+      "month": "2025-12",
+      "partial_observation_count": 0,
+      "rejected_row_count": 0,
+      "row_count": 744,
+      "status": "VALIDATED",
+      "symbol": "VICUSDT"
+    }
+  ],
+  "parsing": "existing parse_hourly_file + evaluate_hourly_file; P2 timestamp normalization",
+  "partition_sha256": {
+    "symbol=BEAMXUSDT/year=2023/month=11/part.parquet": "0daf207b4f5146655cccbbb07641a6f16e59ee32c65dcf1c0d609fc5d4f7ebe3",
+    "symbol=BEAMXUSDT/year=2023/month=12/part.parquet": "d4ff8698a9019fb86c06a5514ffd88a464df00909c600b08057c50f042c34e26",
+    "symbol=BEAMXUSDT/year=2024/month=01/part.parquet": "ad6125ba7e7bc690d210d9df967321bcf993cfe7d7e370841aec41347c9afe09",
+    "symbol=BEAMXUSDT/year=2024/month=02/part.parquet": "bca52372c13b2687d3886e5b82983566f51b4b42bd33962e698835fe05ad89a3",
+    "symbol=BEAMXUSDT/year=2024/month=03/part.parquet": "7dd9b30e23b615788922932c8b09f5e680266fbff6d043f774cca171c337a2d3",
+    "symbol=BEAMXUSDT/year=2024/month=04/part.parquet": "244e2b853aca6e9464c667781706bccf7af891f9017adfa0c3c1e0c509b65432",
+    "symbol=BEAMXUSDT/year=2024/month=05/part.parquet": "d06aa466411715dcb40b0c0f3ac771f8e791a47d5e020cdc350463272f60b701",
+    "symbol=BEAMXUSDT/year=2024/month=06/part.parquet": "e5a525ff7de501d9b19e6c3ef0816e545be1bb216c73e46ba7f5def784fcde04",
+    "symbol=BEAMXUSDT/year=2024/month=07/part.parquet": "442d4d2830393b8cf360568365d7d902fc91d2bb928746ae498b6988c220e81c",
+    "symbol=BEAMXUSDT/year=2024/month=08/part.parquet": "1e7bd4fef85d8c81a88e1c475df841a2968c88a01cf85ba6b79da344a2430da4",
+    "symbol=BEAMXUSDT/year=2024/month=09/part.parquet": "d6f6346f8ccc53e577574753d3b856dba210d72b4c34dad66502dc4dbdec484b",
+    "symbol=BEAMXUSDT/year=2024/month=10/part.parquet": "b1baa280d54f81c77c71a3b422a3c1b0265797cf7d85d7d42988b0a9105729fb",
+    "symbol=BEAMXUSDT/year=2024/month=11/part.parquet": "72b498834a89513830f59dc716e67fee4d55df899daa0c3086a82e9f0ec65368",
+    "symbol=BEAMXUSDT/year=2024/month=12/part.parquet": "5cafb92837544ba0769de8e5ed1e72498257c4e0f5681e5aea38d45f775a642c",
+    "symbol=BEAMXUSDT/year=2025/month=01/part.parquet": "80e134371e1808cf414ad582127cf90ede6716cc3bf1327107077377bcdce661",
+    "symbol=BEAMXUSDT/year=2025/month=02/part.parquet": "6215f800d94abf3ebf7678413ec3df3919e911b1375cefe4f2aba88249c6c273",
+    "symbol=BEAMXUSDT/year=2025/month=03/part.parquet": "177a3cb4785375f35ebd723ecb84d566aae47bfc8542f91a01d2718ef9f55235",
+    "symbol=BEAMXUSDT/year=2025/month=04/part.parquet": "6b72e819b13603dcf12dbef3b71c8408c1da90a62aa8350dc1b27e1f2e34ae16",
+    "symbol=BEAMXUSDT/year=2025/month=05/part.parquet": "74ce416198ec3ffacde093c2f72259cb7ae5e8c90c24117993c81b885432cbd7",
+    "symbol=BEAMXUSDT/year=2025/month=06/part.parquet": "f4d81c487d72ef4f513cb5d7d74b46fa16ba1bcd12e004532805873b9ba53827",
+    "symbol=BEAMXUSDT/year=2025/month=07/part.parquet": "dd2d92617058fa0ea77668cecfef8ae620d7062c124f581a09de5230bdd2959d",
+    "symbol=BEAMXUSDT/year=2025/month=08/part.parquet": "b6ca0cc135483a2848cf75b17e58036133c6eb553af082de27b0a99ee750bf7b",
+    "symbol=BEAMXUSDT/year=2025/month=09/part.parquet": "83997debf6d51d215561166111c84a7d9909beb0b3009e962f906c8c97598e7a",
+    "symbol=BEAMXUSDT/year=2025/month=10/part.parquet": "b26aae621f18ced21d57d2a6317937fb1cf39aecca13cc310b2c565451273b54",
+    "symbol=BEAMXUSDT/year=2025/month=11/part.parquet": "e90947dd21322fd2f47a1f1105fc2ba3b71e7026b8fc55e614b22dc540d051f0",
+    "symbol=BEAMXUSDT/year=2025/month=12/part.parquet": "77dc1f02b7cea5439521ba29e46dbcb4afc40a4f71ba327ef65ef8ea1b60adfc",
+    "symbol=VICUSDT/year=2023/month=11/part.parquet": "5b039cea6267d5f1220a60f1b038f34c94f129e78db87cf79502538fefad98a4",
+    "symbol=VICUSDT/year=2023/month=12/part.parquet": "8723d6ea2e29a1b8ff5fe2ed86c853fd3381ee9d840d9a4ab7ce4b1e9cc970d9",
+    "symbol=VICUSDT/year=2024/month=01/part.parquet": "447e31832bd27a0b6880acee17290cad25490d8ec4a5b59e486ade52b140c1d7",
+    "symbol=VICUSDT/year=2024/month=02/part.parquet": "e94cc5e928f1de26dc657bf155bbc473e428189b3e0dd59e9f5b0954f069adea",
+    "symbol=VICUSDT/year=2024/month=03/part.parquet": "c2fdd92260a9b161fde355b188bc693ee1490ef8ead9b86a86e5df26138eacf1",
+    "symbol=VICUSDT/year=2024/month=04/part.parquet": "ce9cf0f8295e31aa141496c75a744ac6759263a89727ddc81e5d5d0b4f28b45a",
+    "symbol=VICUSDT/year=2024/month=05/part.parquet": "7285219db42a20e54da3f26c8af0be911e5d9672c6e85d0d6ac8a07946d0e7c9",
+    "symbol=VICUSDT/year=2024/month=06/part.parquet": "a1349b4f4ebdd2a20853dcff114ddbd0fa3362d143c0cd471507dcd5dfef1463",
+    "symbol=VICUSDT/year=2024/month=07/part.parquet": "f3af5b9b7d1851b4262e1a9233853ffb70d85f458b651de949fa2fe3628a19a1",
+    "symbol=VICUSDT/year=2024/month=08/part.parquet": "38fd72534bbf6b49039d8e4a4424635037b7c88b8bfa287f93cb0daa8e6455fb",
+    "symbol=VICUSDT/year=2024/month=09/part.parquet": "ba9c68c4e73768283254500eeb821161526adf2d340514a7ae889f156e6d1eb5",
+    "symbol=VICUSDT/year=2024/month=10/part.parquet": "d8fdab9e9151608db33ff8316e3cb8643cf40edd675bbabeb0a1bfcf3df7d39c",
+    "symbol=VICUSDT/year=2024/month=11/part.parquet": "2cf64e943a157d4cb8edad5dc72c002ef3f218ca01459915f35297b35259a838",
+    "symbol=VICUSDT/year=2024/month=12/part.parquet": "bb23fddb6983889d3186d770404a41e301d38eba1960e27c44d933df01ae62db",
+    "symbol=VICUSDT/year=2025/month=01/part.parquet": "cffbc31444219b13e56b3dc0f3f0a5c645a0c2444219766ff67eea17af44a7ca",
+    "symbol=VICUSDT/year=2025/month=02/part.parquet": "51fac404f465120dd19d07a3a60ebc56aba48f5807a0e9ed1d9bdb09663ccf56",
+    "symbol=VICUSDT/year=2025/month=03/part.parquet": "479bcd5feda759792fee0521c3e59e403a47fbc4bb9a4bde1449e214b0c0cd8e",
+    "symbol=VICUSDT/year=2025/month=04/part.parquet": "faa61c8e7ea25dd38d26e20d1d5f96a8683c182e5c483d8d6c7be62af0b5a4bb",
+    "symbol=VICUSDT/year=2025/month=05/part.parquet": "e23fdf887eb35bbf4a71f6ad5929ba1670c8c8b19ceb82a02e89fd5ea906d3c9",
+    "symbol=VICUSDT/year=2025/month=06/part.parquet": "161ef1ade436dac5349dfe5523494c2165f5ef63a3af630dc551b7892e5d0724",
+    "symbol=VICUSDT/year=2025/month=07/part.parquet": "f2531eb46d2f54eea7c0155bbcd3161382106cbb66c52cadae32ec5826a5dea9",
+    "symbol=VICUSDT/year=2025/month=08/part.parquet": "48306dc6339d571e7522ff40ef7f9e2d002093fe161ca0a338baeb0ee45ac252",
+    "symbol=VICUSDT/year=2025/month=09/part.parquet": "91cd987b81b42d3b485fde63281b1a84c6f47227c8be98a49c280ce33cbfb489",
+    "symbol=VICUSDT/year=2025/month=10/part.parquet": "6ec5ee472ed330a4855b97a561248a0edddcd43eac64ca80f746131efd803f4c",
+    "symbol=VICUSDT/year=2025/month=11/part.parquet": "d94c6fc8d3b92a58a837f374f27fdf2a4ace93718ae75bf547cefa28594c28c3",
+    "symbol=VICUSDT/year=2025/month=12/part.parquet": "9332f0e8cc2f916ba79cb9cf94379ff812d1dfa50b5f61750550ba445c423383"
+  },
+  "row_quarantine_policy": "row_quarantine_policy_v1",
+  "rows": 37136,
+  "symbols": [
+    "BEAMXUSDT",
+    "VICUSDT"
+  ],
+  "systemic_row_policy": "systemic_row_defect_policy_v1 using frozen p3b4 signatures",
+  "write_partitions_summary": {
+    "dataset": "successor_candles_1h_v1",
+    "dataset_hash": "bd49f0fcc7b60bd313807f8fe9b100206ca8e1c29b43aab4be07b3329667b0bb",
+    "partitions": [
+      {
+        "content_hash": "6f2ffcc6938b3d066da2aa9013a0f569580ae8436611af270f1fff4a424f6787",
+        "month": 11,
+        "row_count": 400,
+        "symbol": "BEAMXUSDT",
+        "year": 2023
+      },
+      {
+        "content_hash": "b1b076162dc42c182e4993fb840594b00b5b5773c211bd81ec0742a97a0c48d1",
+        "month": 12,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2023
+      },
+      {
+        "content_hash": "fbff9c6199b3939de652e1d71cd09e236b27220e4e1918cf6172688f9f74ab0a",
+        "month": 1,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "fa039b969bd7cedf41b06a59f0436fe5d0ce6aa735ce6c9f941138ebc5e082e5",
+        "month": 2,
+        "row_count": 696,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "1b25d3309fa7dcb93dc92d218c17905ef7189e32b67cd140f93e8406fea96991",
+        "month": 3,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "6f9ff1cf22e4a2688b9e16b362203bee94af09b0d17ac277e410d03a062d7e2b",
+        "month": 4,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "e5c24af87cb69d85ad8b15946543e51eddf7d0035ccce8ca3d1281b5b0f5ee3d",
+        "month": 5,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "176c61e61ca82af28aa535d32fa74c856ecfa85f933109ea1272a9436ee2db3f",
+        "month": 6,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "bdf1e1d22bde3395f3f69515f493d1c964f64c4c0659687cfca92d56aca897d2",
+        "month": 7,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "e23beff180924f32d861d8b7b759ef44915c9aa929eea7ec2a095ac6fd1ff253",
+        "month": 8,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "b5f4e22f8ce6a3f40a7a100c502f9e582ab8a5cb591e24ab7925963bcbe0c8f8",
+        "month": 9,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "da5f23d8ea34364c4b743346e99f704512f570f548c8c0efbf5fe4050f1736b0",
+        "month": 10,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "54d892985f7dbc2dcf2e0c7cd748311b5ceea780c201062efa7692336e36cc4e",
+        "month": 11,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "a3d7df7652bc74187395d846224e088c975865ae2aa949cc86ce19e4ab04c77d",
+        "month": 12,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "82d40e21ab42208225fa44742ef76235e27dd57c46d42cbe2d3b5230f14b30b8",
+        "month": 1,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "f505dff5fac82edcf3a10b578733fb8a3d73abd10cb93b00da7a9695200b1389",
+        "month": 2,
+        "row_count": 672,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "0aa85818e797410a13abb57a2b3a539d915b0a2708734152694e5b5cbb14ebe5",
+        "month": 3,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "10a4e581181cf5c5deb138ced50af07f07b5a00913beba7341fbad7893ce6421",
+        "month": 4,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "55888bd9bf8ed9fd92fed16144d5ac90fed321491f1d2553c31dbfa1cd270788",
+        "month": 5,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "776b74048364728266c4b6a832f8f44dee11b5f9dec3f71c60c8a9c00327e3f6",
+        "month": 6,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "9f7e2489039d03749b0659431c235adc5ce68a3ec485b0ffa3004e7c1cbd1cf0",
+        "month": 7,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "23d4164785f56d75af41d5dca646151d8ec626ae947d275ee519be361440f46c",
+        "month": 8,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "03df81925d4ebf74af15d621900067c80b091936d8bbef5522b7ec2c54f53e25",
+        "month": 9,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "4825f710bf7b947e316500a32ed1fd7402fff1414db5a49dd2d8dd5b9b22f9b3",
+        "month": 10,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "152430b6a1e876a74495bc7a02160a405d2b736020a86b672379847839fb536e",
+        "month": 11,
+        "row_count": 720,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "17d54c4f7c727286a77997a61b6d63c22da64068856179ea41ade1c5a8637c5b",
+        "month": 12,
+        "row_count": 744,
+        "symbol": "BEAMXUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "bccde41345b8cd44802d17163cbb60439def5f70706a9fe05cc8602a8a311757",
+        "month": 11,
+        "row_count": 160,
+        "symbol": "VICUSDT",
+        "year": 2023
+      },
+      {
+        "content_hash": "c51f3ea310f8c59deaa2cfae091b23b25fc93af8beebb818f941e10a13fcfb90",
+        "month": 12,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2023
+      },
+      {
+        "content_hash": "11a4fc4c0b6327275cb6a34a7e8859a53c16a1d3b72d3dd980999ae00425c238",
+        "month": 1,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "bb00c081e175795cd3d93db593f5bca2e73e987766f4b17b05f16b5f505b066d",
+        "month": 2,
+        "row_count": 696,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "ca0cb181ed7982d27391a1f544fc0bd2dba27c365fbe277ec6882585b149f73b",
+        "month": 3,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "ed2bce4d6998584c27094506d0649d602e7bf771fb861c1a7a93ab7c30b112e9",
+        "month": 4,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "6c5f86c479cd0537092f58e5cd7779066ed19c158a047860548f50605ab6e89d",
+        "month": 5,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "3f95bf85d27cfde0caf9c47c8a80ca1ca4c642e444045d3cbf645687ea8b296e",
+        "month": 6,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "beb9962b4a5bf2875d9b566662694981bb67ef0cab16e0523f492b233a716917",
+        "month": 7,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "cc0763c3fc7a2b6aecb80dff783685ca552f83a6da2a8818b2a3f25b9daa5185",
+        "month": 8,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "f8355066b0966714c365076b267041d9e63c7293dd54858795008881e228914e",
+        "month": 9,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "b534d6e1bdf83e0ecfb46c6e661d87868664d575e72c4abf5aec065a81dc1200",
+        "month": 10,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "170437ede2e7a8e84bdaa91275d6422e7063d28b711eb5faab586ea261678440",
+        "month": 11,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "dd948cd93e495c81012aae75e3764e74863a568b957fc772d57ae4d58709b2de",
+        "month": 12,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2024
+      },
+      {
+        "content_hash": "3e2b82b6628746e57d614e8e9fdfd655e5213d119c7f2d981f2dc7caaf041fec",
+        "month": 1,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "197db6184febc2caaabc78da5039072fa12b5729f98753195e12e8b724ee3814",
+        "month": 2,
+        "row_count": 672,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "7dbb2a245b168787ed67e949b2426be258226cca8a29c8c62f86f0b3db1bb488",
+        "month": 3,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "c64e965755cb9b931e05d1b9762b69edaefbd909885a3c020206a69c43ac9f12",
+        "month": 4,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "f751912a2c90d9e5794a36f1452ef9c5a13942da535e0f6ddab50e8666c145d0",
+        "month": 5,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "4693eb44444f8496c4872b4b167fbcb91307adc6b7f007958bb0fba47d5b4bcf",
+        "month": 6,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "4cb265515114106be3399cbdd229ee6142c189909725f905eef32f859cf8fcaf",
+        "month": 7,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "0b03e318736f2ee9e5c170389da75bdb84b5a75a3a65196b1fb534a2ece6247d",
+        "month": 8,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "b6b3ec3ae7603793c0d98a3c79297e91e0bf2d09b051e07abe4f23ea491895ab",
+        "month": 9,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "f6523a7770b6ba8543bebeff43d8cfb37ded8f1a768ef7724283df8ec1ad5613",
+        "month": 10,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "c1796d9877d2efca2c0bf77d159b02e9b35cb7c72312f750d3b37d2287982dbc",
+        "month": 11,
+        "row_count": 720,
+        "symbol": "VICUSDT",
+        "year": 2025
+      },
+      {
+        "content_hash": "9122307b4f66a418ca6c1b4e74df9ffaa074ce3568468eb86a67c8cd02452749",
+        "month": 12,
+        "row_count": 744,
+        "symbol": "VICUSDT",
+        "year": 2025
+      }
+    ],
+    "row_count": 37136,
+    "schema_version": "candles-v2"
+  }
+}

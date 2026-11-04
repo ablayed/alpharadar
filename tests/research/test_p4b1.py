@@ -21,6 +21,7 @@ from src.research.economics import reporting as RP
 from src.research.economics import run as RN
 from src.research.economics import v11 as V
 from src.research.evaluation import registry as REG
+from src.research.evaluation.p501a import write_p501a_verdict
 from src.research.history.store import Layout, RunLog, write_atomic
 
 from test_p4b import D0, Script, buy, cfg_test, run, sell, series
@@ -308,12 +309,25 @@ def test_t106_every_artifact_writer_produces_lf(tmp_path: Path) -> None:
     log.log("e1", a=1)
     log.log("e2", a=2)
     no_crlf(log.path)
+    source_verdict = json.loads((ROOT / "artifacts/p5/P5_0_1_VERDICT.json").read_text("utf-8"))
+    p501a_verdict = tmp_path / "P5_0_1_VERDICT.json"
+    write_p501a_verdict(p501a_verdict, source_verdict)
+    no_crlf(p501a_verdict)
+    assert json.loads(p501a_verdict.read_text("utf-8")) == source_verdict
 
 
 def test_t106_no_text_mode_writer_in_the_research_code_lacks_an_explicit_lf() -> None:
     bad = []
     pattern = re.compile(r"""(\.open\(\s*["'][wa]t?["']|\bopen\([^)]*["'][wa]t?["']|\.write_text\()""")
-    for path in sorted((ROOT / "src/research").rglob("*.py")):
+    scanned_paths = sorted((ROOT / "src/research").rglob("*.py"))
+    p5_writers = {
+        ROOT / "src/research/evaluation/p501a.py",
+        ROOT / "src/research/economics/v12_r1.py",
+        ROOT / "src/research/history/successors.py",
+        ROOT / "src/research/history/lifecycle.py",
+    }
+    assert p5_writers <= set(scanned_paths)
+    for path in scanned_paths:
         for n, line in enumerate(path.read_text("utf-8").splitlines(), 1):
             if pattern.search(line) and 'newline="\\n"' not in line and "newline='\\n'" not in line:
                 nxt = path.read_text("utf-8").splitlines()[n:n + 2]
