@@ -21,6 +21,7 @@ import numpy as np
 from ..evaluation import registry as R
 from ..evaluation import run as RUN
 from ..history.store import Layout, canonical_json, write_atomic
+from ..history.lifecycle import load_lifecycle
 from . import market as MK
 from . import policies as PO
 from . import reporting as RP
@@ -106,26 +107,32 @@ def build_world(cfg: Config) -> World:
 
 
 def load_corporate_events() -> list[dict[str, Any]]:
-    """Registered corporate actions (P3b-2). A successor is credited only when the evidence status
-    is FETCHED or another official verification; URL_SUPPLIED_BY_REVIEWER is not."""
-    import csv
+    """Compatibility view over the one canonical lifecycle source."""
     from datetime import datetime
+    from .lifecycle import user_verified_mappings
 
     out = []
-    with Path("artifacts/p3b2/corporate_actions.csv").open(newline="", encoding="utf-8") as handle:
-        for r in csv.DictReader(handle):
-            end = datetime.fromisoformat(r["old_last_candle_close"].replace("Z", "+00:00"))
-            slot = int(end.timestamp()) // 3600
-            verified = r["evidence_status"] in ("FETCHED", "VERIFIED_OFFICIAL")
-            succ = r["successor_symbols"].split("+")
-            try:
-                old_u, new_u = float(r["old_units"]), float(r["new_units"])
-            except ValueError:
-                old_u, new_u, verified = 1.0, 0.0, False
-            out.append({"event_id": r["event_id"], "old_symbol": r["old_symbol"], "successor": succ[0],
-                        "old_units": old_u, "new_units": new_u, "old_last_slot": slot,
-                        "successor_first_slot": slot, "verified": verified and len(succ) == 1,
-                        "evidence_status": r["evidence_status"], "ratio_text": r["ratio_text"]})
+    verified_ids = user_verified_mappings()
+    for r in load_lifecycle("v3"):
+        if not r["successor_symbol"] or not r["ratio"]:
+            continue
+        def slot(value: str) -> int:
+            if not value or value == "UNKNOWN":
+                return -1
+            return int(datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp()) // 3600
+        try:
+            ratio = Decimal(r["ratio"])
+        except Exception:
+            continue
+        out.append({"event_id": r["event_id"], "mapping_id": r["mapping_id"],
+                    "old_symbol": r["source_symbol"],
+                    "successor": r["successor_symbol"], "old_units": Decimal(1),
+                    "new_units": ratio, "old_last_slot": slot(r["source_last_candle"]),
+                    "successor_first_slot": slot(r["successor_first_candle"]),
+                    "verified": r["evidence_status"] in ("VERIFIED_BY_ANNOUNCEMENT", "FETCHED")
+                    or r["mapping_id"] in verified_ids,
+                    "evidence_status": r["evidence_status"], "ratio_text": r["ratio"],
+                    "type": r["type"]})
     return out
 
 

@@ -5,12 +5,242 @@ predecessor/successor fields, never a stitched price series.
 """
 from __future__ import annotations
 
+import csv
+import json
 from dataclasses import dataclass
 from datetime import UTC, datetime
-from typing import Any
+from decimal import Decimal
+from pathlib import Path
+from typing import Any, cast
+
+import pyarrow as pa  # type: ignore[import-untyped]
+import pyarrow.parquet as pq  # type: ignore[import-untyped]
 
 from .archive import split_symbol
 from .timestamps import INTERVAL_MS, ArchiveError
+
+LIFECYCLE_V3 = Path("data/research/lifecycle/lifecycle_v3.parquet")
+LIFECYCLE_V3_CSV = Path("artifacts/p5/lifecycle_v3.csv")
+USER_VERIFIED_V2 = Path("artifacts/p5/user_verified_events_v2.json")
+LIFECYCLE_V3_COLUMNS = (
+    "event_id", "mapping_id", "type", "source_symbol", "successor_symbol", "ratio",
+    "announcement_publication_time", "entitlement_time", "source_last_candle",
+    "successor_first_candle", "interruption_or_overlap", "evidence_status", "provenance",
+    "urls", "terminal_status", "rounding_rule",
+)
+
+
+def load_lifecycle(version: str) -> list[dict[str, Any]]:
+    """Load the single canonical lifecycle table for a requested version."""
+    if version != "v3":
+        raise ValueError(f"unsupported lifecycle version: {version!r}")
+    if not LIFECYCLE_V3.exists():
+        raise FileNotFoundError(f"lifecycle {version} has not been built: {LIFECYCLE_V3}")
+    return cast(list[dict[str, Any]], pq.read_table(LIFECYCLE_V3).to_pylist())
+
+
+def _archive_bounds(symbol: str, interval: str = "1h") -> tuple[str, str]:
+    """Return archive first/last open timestamps for a symbol, without network access."""
+    import glob
+
+    root = Path("data/research/canonical") / f"candles_{interval}_v4" / f"symbol={symbol}"
+    paths = sorted(glob.glob(str(root / "year=*" / "month=*" / "part.parquet")))
+    if not paths and interval == "1h":
+        root = Path("data/research/canonical/candles_1d_archive") / f"symbol={symbol}"
+        paths = sorted(glob.glob(str(root / "year=*" / "month=*" / "part.parquet")))
+    if not paths:
+        return "UNKNOWN", "UNKNOWN"
+    table = pq.read_table(paths, columns=["open_time_utc"])
+    values = table.column("open_time_utc").to_numpy()
+    if not len(values):
+        return "UNKNOWN", "UNKNOWN"
+    return iso_ms(int(values.min())), iso_ms(int(values.max()))
+
+
+def _parse_ratio(old_units: str, new_units: str) -> str:
+    """Normalize an integer/decimal pair as an exact Decimal string."""
+    return format((Decimal(new_units) / Decimal(old_units)).normalize(), "f")
+
+
+def _read_csv(path: Path) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def build_lifecycle_v3() -> list[dict[str, str]]:
+    """Merge frozen lifecycle/corporate-action ledgers with the reviewer-supplied mappings.
+
+    This builder reads only local archives and frozen CSV inputs. It never fetches URLs and never
+    assigns reviewer-supplied rows a fetched evidence status.
+    """
+    rows: list[dict[str, str]] = []
+    seen: set[str] = set()
+
+    def add(row: dict[str, str]) -> None:
+        if row["mapping_id"] not in seen:
+            seen.add(row["mapping_id"])
+            rows.append(row)
+
+    p3a = _read_csv(Path("artifacts/p3a/lifecycle_events.csv"))
+    for r in p3a:
+        typ = r["event_type"]
+        if typ in ("MIGRATION_PREDECESSOR", "MIGRATION_SUCCESSOR"):
+            continue
+        if typ == "ARCHIVE_ABSENCE_OBSERVATION":
+            continue
+        if typ == "FULL_SPOT_DELISTING":
+            mapping = r["exchange_symbol"] + "_DELISTING"
+            add(_row(r["canonical_asset_id"], mapping, "DELISTING", r["exchange_symbol"], "",
+                     "", r["publication_time_utc"], r["effective_time_utc"],
+                     r["observed_last_candle"], "UNKNOWN", "UNKNOWN", r["evidence_quality"],
+                     "P3A_LIFECYCLE_EVENTS", r["source_url"], "CONFIRMED_DELISTING"))
+    for source, successor, event, status, url, provenance in (
+        ("RNDRUSDT", "RENDERUSDT", "RNDR_TO_RENDER", "VERIFIED_BY_ANNOUNCEMENT",
+         "https://www.binance.com/en/support/announcement/detail/d1f2ae8d99b24439a7a900caa9bb6b3b",
+         "EXTERNALLY_VERIFIED_OFFICIAL_SOURCE"),
+        ("FRONTUSDT", "SLFUSDT", "FRONT_TO_SLF", "VERIFIED_BY_ANNOUNCEMENT",
+         "https://www.binance.com/en/support/announcement/detail/3ab5488a00e04d4fb338c77ea28326a8",
+         "P3A_LIFECYCLE_EVENTS"),
+    ):
+        old_last = next((r["observed_last_candle"] for r in p3a if r["exchange_symbol"] == source), "UNKNOWN")
+        new_first = next((r["observed_first_candle"] for r in p3a
+                          if r["exchange_symbol"] == successor), "UNKNOWN")
+        publication = next((r["publication_time_utc"] for r in p3a
+                            if r["exchange_symbol"] == source), "UNKNOWN")
+        add(_row(event, event, "TOKEN_SWAP", source, successor, "1", publication, old_last,
+                 old_last, new_first, _interval(old_last, new_first), status, provenance, url))
+
+    p3b = _read_csv(Path("artifacts/p3b2/corporate_actions.csv"))
+    p4b = _read_csv(Path("artifacts/p4b/corporate_actions_v2.csv"))
+    reviewer_event_ids = {"EOS_TO_A_2025", "MATIC_TO_POL_2024", "FTM_TO_S_2025"}
+    combined = {r["event_id"]: r for r in p3b}
+    combined.update({r["event_id"]: r for r in p4b})
+    for r in combined.values():
+        if r["event_id"] in reviewer_event_ids:
+            continue
+        successors = r["successor_symbols"].split("+")
+        source_last = r["old_last_candle_close"] or "UNKNOWN"
+        first_map = dict((part.split("=", 1) for part in r["successor_first_candles"].split("; ") if "=" in part))
+        for idx, successor in enumerate(successors):
+            successor = successor.strip()
+            new_first = first_map.get(successor, "UNKNOWN")
+            old_units, new_units = r["old_units"], r["new_units"]
+            if r["event_type"] == "FORK_DISTRIBUTION":
+                ratio = "1"
+            else:
+                ratio = _parse_ratio(old_units, new_units)
+            typ = r["event_type"]
+            evidence = r["evidence_status"]
+            if evidence == "VERIFIED_OFFICIAL":
+                evidence = "VERIFIED_BY_ANNOUNCEMENT"
+            prov = "EXTERNALLY_VERIFIED_OFFICIAL_SOURCE" if evidence == "URL_SUPPLIED_BY_REVIEWER" else "P4B_ARCHIVE_TABLE"
+            add(_row(r["event_id"], f"{r['event_id']}_{successor}", typ, r["old_symbol"], successor,
+                     ratio, "UNKNOWN", source_last, source_last, new_first,
+                     r["interruption_hours"] + "h interruption; " + r["overlap_hours"] + "h overlap",
+                     evidence, prov, r.get("source_urls", r.get("source_url", ""))))
+
+    reviewer = (
+        ("EOS_TO_A_2025", "TOKEN_SWAP", "EOSUSDT", "AUSDT", "1", "2025-05-26T02:59:59.999Z",
+         "https://www.binance.com/en/support/announcement/detail/f5a19fab8c5d4078a1235a17f542dfc5"),
+        ("MATIC_TO_POL_2024", "TOKEN_SWAP", "MATICUSDT", "POLUSDT", "1", "2024-09-10T02:59:59.999Z",
+         "https://www.binance.com/en/support/announcement/detail/619c4929fc3f4a0d9df7f9ae1d4519a5"),
+        ("FTM_TO_S_2025", "TOKEN_SWAP", "FTMUSDT", "SUSDT", "1", "2025-01-13T02:59:59.999Z",
+         "https://www.binance.com/en/support/announcement/detail/30f60a488b224e0b89f24569348da205"),
+        ("TOMO_TO_VIC", "TOKEN_SWAP", "TOMOUSDT", "VICUSDT", "1", "UNKNOWN",
+         "https://www.binance.com/en/support/announcement/detail/034eee2293964e26b915b1ec5c42972a"),
+        ("MC_TO_BEAMX", "REDENOMINATION", "MCUSDT", "BEAMXUSDT", "100", "UNKNOWN",
+         "https://www.binance.com/en/support/announcement/detail/c8705b752c7c47fc814a373a0f1856ee"),
+        ("ASI_MERGER_2024", "MERGER", "AGIXUSDT", "FETUSDT", "0.433350", "UNKNOWN",
+         "https://www.binance.com/en/support/announcement/detail/3dc0eae584cd4accb34cb914dacf670d"),
+        ("ASI_MERGER_2024", "MERGER", "OCEANUSDT", "FETUSDT", "0.433226", "UNKNOWN",
+         "https://www.binance.com/en/support/announcement/detail/3dc0eae584cd4accb34cb914dacf670d"),
+    )
+    for event, typ, source, successor, ratio, entitlement, url in reviewer:
+        source_first, source_last = _archive_bounds(source)
+        successor_first, _ = _archive_bounds(successor)
+        if entitlement == "UNKNOWN":
+            entitlement = source_last
+        add(_row(event, f"{event}_{source}", typ, source, successor, ratio, "UNKNOWN", entitlement,
+                 source_last, successor_first, _interval(source_last, successor_first),
+                 "PENDING_USER_VERIFICATION", "EXTERNALLY_VERIFIED_OFFICIAL_SOURCE", url))
+
+    # Preserve an archive gap as an interruption of the same series.  FTT resumes in the local
+    # archive after a long gap; this is not a delisting and does not create a successor mapping.
+    import glob
+
+    ftt_paths = sorted(glob.glob(
+        "data/research/canonical/candles_1h_v4/symbol=FTTUSDT/year=*/month=*/part.parquet"))
+    if ftt_paths:
+        values = pq.read_table(ftt_paths, columns=["open_time_utc"]).column("open_time_utc").to_numpy()
+        values.sort()
+        gaps = values[1:] - values[:-1]
+        if len(gaps):
+            gap_i = int(gaps.argmax())
+            if gaps[gap_i] > 2 * HOUR_MS:
+                left, right = iso_ms(int(values[gap_i])), iso_ms(int(values[gap_i + 1]))
+                add(_row("FTT_ARCHIVE_GAP", "FTT_ARCHIVE_GAP", "ARCHIVE_INTERRUPTION", "FTTUSDT",
+                         "FTTUSDT", "", "UNKNOWN", left, left, right,
+                         _interval(left, right), "ARCHIVE_DERIVED", "LOCAL_ARCHIVE",
+                         "", ""))
+
+    rows.sort(key=lambda row: (row["event_id"], row["mapping_id"]))
+    return rows
+
+
+def _row(event: str, mapping: str, typ: str, source: str, successor: str, ratio: str,
+         publication: str, entitlement: str, source_last: str, successor_first: str,
+         interval: str, evidence: str, provenance: str, urls: str,
+         terminal_status: str = "") -> dict[str, str]:
+    return {"event_id": event, "mapping_id": mapping, "type": typ, "source_symbol": source,
+            "successor_symbol": successor, "ratio": ratio, "announcement_publication_time": publication or "UNKNOWN",
+            "entitlement_time": entitlement or "UNKNOWN", "source_last_candle": source_last or "UNKNOWN",
+            "successor_first_candle": successor_first or "UNKNOWN", "interruption_or_overlap": interval,
+            "evidence_status": evidence, "provenance": provenance, "urls": urls,
+            "terminal_status": terminal_status, "rounding_rule": "NONE"}
+
+
+def _interval(source_last: str, successor_first: str) -> str:
+    if source_last in ("", "UNKNOWN") or successor_first in ("", "UNKNOWN"):
+        return "UNKNOWN"
+    left, right = datetime.fromisoformat(source_last.replace("Z", "+00:00")), datetime.fromisoformat(
+        successor_first.replace("Z", "+00:00"))
+    hours = (right - left).total_seconds() / 3600
+    return f"{abs(hours):g}h {'interruption' if hours > 0 else 'overlap' if hours < 0 else 'touch'}"
+
+
+def write_lifecycle_v3(rows: list[dict[str, str]]) -> None:
+    """Persist the versioned Parquet and review-friendly CSV plus false verification placeholders."""
+    LIFECYCLE_V3.parent.mkdir(parents=True, exist_ok=True)
+    LIFECYCLE_V3_CSV.parent.mkdir(parents=True, exist_ok=True)
+    table = pa.Table.from_pylist(rows, schema=pa.schema([(name, pa.string()) for name in LIFECYCLE_V3_COLUMNS]))
+    pq.write_table(table, LIFECYCLE_V3, compression="zstd")
+    with LIFECYCLE_V3_CSV.open("w", encoding="utf-8", newline="\n") as handle:
+        writer = csv.DictWriter(handle, fieldnames=LIFECYCLE_V3_COLUMNS, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    existing: dict[str, dict[str, Any]] = {str(x.get("mapping_id")): x for x in
+        json.loads(USER_VERIFIED_V2.read_text("utf-8")).get("events", [])} if USER_VERIFIED_V2.exists() else {}
+    events = []
+    for row in rows:
+        if row["provenance"] != "EXTERNALLY_VERIFIED_OFFICIAL_SOURCE":
+            continue
+        urls = [x.rsplit("=", 1)[-1] for x in row["urls"].split(" | ") if x]
+        old = existing.get(row["mapping_id"], {})
+        events.append({"event_id": row["event_id"], "mapping_id": row["mapping_id"],
+                       "ratio": row["ratio"], "urls": urls,
+                       "verified": old.get("verified") is True,
+                       **({k: old[k] for k in ("check_date", "verified_ratio", "verified_urls") if k in old})})
+    USER_VERIFIED_V2.write_text(json.dumps({"schema": "user_verified_events_v2", "events": events},
+                                           indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+def terminal_status(*, archived_candle_exists: bool, official_source_url: str | None) -> str:
+    """Keep archive termination separate from an officially confirmed delisting."""
+    if official_source_url and official_source_url.startswith("https://"):
+        return "CONFIRMED_DELISTING"
+    if archived_candle_exists:
+        return "LAST_ARCHIVED_CANDLE"
+    return "UNKNOWN"
 
 EVIDENCE_QUALITIES = ("VERIFIED_BY_ANNOUNCEMENT", "VERIFIED_BY_ARCHIVE", "ARCHIVE_ABSENCE_ONLY")
 HOUR_MS = INTERVAL_MS["1h"]

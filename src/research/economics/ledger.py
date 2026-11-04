@@ -125,7 +125,36 @@ class Ledger:
         if qty_new > 0:
             self.holdings[new] = self.held(new) + qty_new
         self.conversions.append({"old": old, "new": new, "qty_old": qty_old, "qty_new": qty_new,
-                                 "note": note})
+                                 "note": note, "source_debit": True})
+
+    def convert_ratio(self, old: str, new: str, ratio: Decimal, note: str) -> Decimal:
+        """Apply an exact mapping ratio without float conversion or quantity rounding."""
+        if ratio <= 0:
+            raise InvariantViolation("lifecycle ratio must be positive")
+        qty_old = self.held(old)
+        if qty_old <= 0:
+            return ZERO
+        qty_new = qty_old * ratio
+        self.convert(old, new, qty_old, qty_new, note)
+        return qty_new
+
+    def distribute(self, old: str, credits: list[tuple[str, Decimal]], note: str) -> dict[str, Decimal]:
+        """Credit each fork entitlement while debiting the source quantity exactly once."""
+        qty_old = self.held(old)
+        if qty_old <= 0 or not credits or any(ratio <= 0 for _, ratio in credits):
+            raise InvariantViolation("fork distribution requires a held source and positive entitlements")
+        if len({symbol for symbol, _ in credits}) != len(credits):
+            raise InvariantViolation("fork distribution contains duplicate successors")
+        self.holdings.pop(old, None)
+        outputs: dict[str, Decimal] = {}
+        for index, (new, ratio) in enumerate(credits):
+            qty_new = qty_old * ratio
+            outputs[new] = outputs.get(new, ZERO) + qty_new
+            self.holdings[new] = self.held(new) + qty_new
+            self.conversions.append({"old": old, "new": new, "qty_old": qty_old if index == 0 else ZERO,
+                                     "qty_new": qty_new, "note": note,
+                                     "source_debit": index == 0})
+        return outputs
 
     def equity(self, marks: dict[str, Decimal]) -> Decimal:
         with localcontext(CTX):
@@ -149,7 +178,8 @@ class Ledger:
                     held[f.symbol] = held.get(f.symbol, ZERO) - f.qty
                 fees += f.fee
             for c in self.conversions:
-                held[str(c["old"])] = held.get(str(c["old"]), ZERO) - Decimal(str(c["qty_old"]))
+                if c.get("source_debit", True):
+                    held[str(c["old"])] = held.get(str(c["old"]), ZERO) - Decimal(str(c["qty_old"]))
                 held[str(c["new"])] = held.get(str(c["new"]), ZERO) + Decimal(str(c["qty_new"]))
             held = {k: v for k, v in held.items() if v != 0}
         ok = (cash == self.cash and held == self.holdings and fees == self.fees_paid

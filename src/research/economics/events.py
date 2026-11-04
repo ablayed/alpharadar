@@ -1,12 +1,7 @@
-"""Corporate-action events inside the simulation window (``portfolio_sim_v1.1``).
+"""Offline compatibility helpers for lifecycle v3 and existing P4b simulation interfaces.
 
-* The lifecycle table v2 (``artifacts/p4b/corporate_actions_v2.csv``) contains the three frozen v1
-  events plus three TOKEN_SWAP events; v1 (``artifacts/p3b2/corporate_actions.csv``) stays frozen.
-* Dates, interruption and overlap are derived from the archive's own first and last hourly candles.
-* A successor is credited ONLY when the evidence status is ``FETCHED`` or
-  ``OFFICIAL_URL_USER_VERIFIED``. The user records the second status in
-  ``artifacts/p4b/user_verified_events.json``; this code writes ``verified: false`` placeholders and
-  never sets ``true``.
+The canonical lifecycle source is loaded through ``history.lifecycle.load_lifecycle``. URL fetching
+helpers remain for legacy P4b reproduction only and are not used by the P5.0 rerun.
 """
 from __future__ import annotations
 
@@ -24,6 +19,7 @@ import numpy as np
 import pyarrow.parquet as pq  # type: ignore[import-untyped]
 
 from ..history.archive import BodyCapExceeded, BudgetedClient, HttpxTransport
+from ..history.lifecycle import load_lifecycle
 from ..history.store import Layout, write_atomic
 from ..targets.panel import HOUR_MS
 from .config import DAY_START
@@ -32,7 +28,6 @@ ART = Path("artifacts/p4b")
 EVENTS_CSV = ART / "corporate_actions_v2.csv"
 EVIDENCE_JSON = ART / "corporate_actions_evidence_v2.json"
 USER_FILE = ART / "user_verified_events.json"
-V1_TABLE = Path("artifacts/p3b2/corporate_actions.csv")
 FETCH_BUDGET_BYTES = 2_000_000
 PER_PAGE_CAP = 600_000
 DOWNLOAD_CAP_BYTES = 20_000_000
@@ -223,37 +218,21 @@ def evidence_status(event_id: str, urls: tuple[str, ...], records: list[dict[str
 # ------------------------------------------------------------------------------------ table
 def build_table(layout: Layout, cap_slot: int, evidence: dict[str, Any], user: dict[str, Any],
                 ) -> list[dict[str, Any]]:
+    """Compatibility view of lifecycle v3; no legacy event table is read here."""
     rows: list[dict[str, Any]] = []
-    with V1_TABLE.open(newline="", encoding="utf-8") as handle:
-        for r in csv.DictReader(handle):
-            rows.append({**{k: r[k] for k in ("event_id", "event_type", "old_symbol", "successor_symbols",
-                                              "ratio_text", "old_units", "new_units",
-                                              "old_last_candle_open", "old_last_candle_close",
-                                              "successor_first_candles", "interruption_hours",
-                                              "overlap_hours", "granularity")},
-                         "source_urls": r["source_url"], "evidence_status": r["evidence_status"],
-                         "series_stitched": "false", "usage_rule": USAGE_RULE,
-                         "table_version": TABLE_VERSION})
-    for ev in NEW_EVENTS:
-        old, new = hourly_bounds(layout, ev.old_symbol, cap_slot), hourly_bounds(layout, ev.successor, cap_slot)
-        gap_h = None
-        if old and new:
-            gap_h = (new["first_open_ms"] - (old["last_open_ms"] + HOUR_MS)) / HOUR_MS
-        urls = tuple(u for _, u in ev.urls)
-        rows.append({
-            "event_id": ev.event_id, "event_type": "TOKEN_SWAP", "old_symbol": ev.old_symbol,
-            "successor_symbols": ev.successor, "ratio_text": ev.ratio_text, "old_units": ev.old_units,
-            "new_units": f"{ev.new_units:g}",
-            "old_last_candle_open": iso_ms(old["last_open_ms"]) if old else "",
-            "old_last_candle_close": iso_ms(old["last_open_ms"] + HOUR_MS - 1) if old else "",
-            "successor_first_candles": f"{ev.successor}={iso_ms(new['first_open_ms'])}" if new
-            else f"{ev.successor}=UNKNOWN",
-            "interruption_hours": "" if gap_h is None else f"{max(0.0, gap_h):.2f}",
-            "overlap_hours": "" if gap_h is None else f"{max(0.0, -gap_h):.2f}",
-            "granularity": "1h candles of candles_1h_v4 (first/last stored candle)",
-            "source_urls": " | ".join(f"{role}={u}" for role, u in ev.urls),
-            "evidence_status": evidence_status(ev.event_id, urls, evidence["records"], user),
-            "series_stitched": "false", "usage_rule": USAGE_RULE, "table_version": TABLE_VERSION})
+    for r in load_lifecycle("v3"):
+        rows.append({"event_id": r["event_id"], "mapping_id": r["mapping_id"],
+                     "event_type": r["type"],
+                     "old_symbol": r["source_symbol"], "successor_symbols": r["successor_symbol"],
+                     "ratio_text": r["ratio"], "old_units": "1", "new_units": r["ratio"],
+                     "old_last_candle_open": r["source_last_candle"],
+                     "old_last_candle_close": r["entitlement_time"],
+                     "successor_first_candles": (f"{r['successor_symbol']}={r['successor_first_candle']}"
+                                                  if r["successor_symbol"] else ""),
+                     "interruption_hours": r["interruption_or_overlap"], "overlap_hours": "",
+                     "granularity": "archive-derived; see lifecycle v3", "source_urls": r["urls"],
+                     "evidence_status": r["evidence_status"], "series_stitched": "false",
+                     "usage_rule": USAGE_RULE, "table_version": "lifecycle_v3"})
     return rows
 
 
@@ -284,15 +263,17 @@ def sim_events(rows: list[dict[str, Any]], layout: Layout, cap_slot: int, mode: 
         cov = (successor_coverage(layout, succ[0], new_b["first_slot"], cap_slot)
                if new_b else {"status": "UNRESOLVED", "months_missing": ["ALL"]})
         status = r["evidence_status"]
-        allowed = status in CREDITING
+        allowed = status in CREDITING or status == "VERIFIED_BY_ANNOUNCEMENT"
         if mode == "credited_if_verified":
-            allowed = status in CREDITING or status == PENDING
+            allowed = status in CREDITING or status in (PENDING, "VERIFIED_BY_ANNOUNCEMENT")
         elif mode == "uncredited":
             allowed = False
         credit = bool(allowed and parse_ok and len(succ) == 1 and cov["status"] == "COMPLETE"
                       and in_window and old_b is not None and new_b is not None)
-        out.append({"event_id": r["event_id"], "old_symbol": r["old_symbol"], "successor": succ[0],
+        out.append({"event_id": r["event_id"], "mapping_id": r.get("mapping_id", r["event_id"]),
+                    "type": r.get("event_type", "TOKEN_SWAP"), "old_symbol": r["old_symbol"], "successor": succ[0],
                     "old_units": ou, "new_units": nu, "ratio_text": r["ratio_text"],
+                    "ratio": r["new_units"],
                     "old_last_slot": old_b["last_slot"] if old_b else -1,
                     "successor_first_slot": new_b["first_slot"] if new_b else -1,
                     "verified": credit, "evidence_status": status,

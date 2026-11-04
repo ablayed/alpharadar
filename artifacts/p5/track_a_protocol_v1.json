@@ -1,0 +1,60 @@
+{
+  "protocol_id": "track_a_protocol_v1",
+  "status": "REGISTERED_BEFORE_P5_TRAINING",
+  "objective": "P5 forecasting objective; exploratory development evaluation followed by one holdout confirmation hypothesis.",
+  "gate": {
+    "version": "p5_gate_v1.1",
+    "primary_cell": {"horizon_days": 14, "top_n": 100, "coverage": 0.1},
+    "comparisons": ["controlled_vs_B3", "natural_vs_B3"],
+    "joint_p_value": "p_joint",
+    "multiplicity": "Holm"
+  },
+  "model": {
+    "family": "pooled LightGBM multiclass, one model per horizon",
+    "fit": "Fit each fold on train only. Set boosting rounds by early stopping on the selection window only.",
+    "lightgbm_grid": {
+      "num_leaves": [15, 31],
+      "min_data_in_leaf": [200, 1000],
+      "lambda_l2": [0, 5],
+      "fixed": {"learning_rate": 0.05, "feature_fraction": 0.8, "bagging_fraction": 0.8, "bagging_freq": 1, "seed": 42, "deterministic": true, "num_threads": 1},
+      "feasibility_note": "min_data_in_leaf=1000 is feasible with roughly 50,000 or more pooled train rows per fold."
+    },
+    "calibration": ["raw", "temperature"],
+    "logistic_regression": {"family": "regularised multinomial logistic on full features", "C": [0.01, 1]},
+    "candidate_count": 18,
+    "candidate_budget": 18,
+    "candidate_absolute_cap": 20
+  },
+  "features": {
+    "version": "features_v1",
+    "as_of_only": true,
+    "names": [
+      "log_return_7d", "log_return_14d", "log_return_28d", "log_return_56d", "log_return_90d",
+      "return_28d_over_sigma_past", "distance_from_90d_high", "price_over_sma_20d", "price_over_sma_50d", "price_over_sma_200d",
+      "realised_volatility_14d_contiguous", "realised_volatility_60d_contiguous", "downside_volatility_60d",
+      "maximum_drawdown_90d", "quote_volume_change_7d_vs_90d", "quote_volume_change_28d_vs_90d",
+      "relative_volume_median_eligible_same_date", "relative_strength_btc_7d", "relative_strength_btc_28d", "relative_strength_btc_90d",
+      "rank_return_28d_within_date", "rank_volatility_adjusted_momentum_within_date", "rank_relative_volume_within_date",
+      "btc_log_return_28d", "btc_above_sma_200d", "btc_volatility_30d", "eligible_coin_breadth_above_sma_50d",
+      "eligible_coin_dispersion_return_28d", "listing_age", "trade_count_change_28d"
+    ],
+    "normalisation": "Within-date normalisation uses only eligible rows on that date.",
+    "missing_values": "Unavailable lookbacks remain NaN. LightGBM native missing-value handling is used. Never zero-fill or impute. Report missing-value rates.",
+    "excluded": ["lifecycle", "news", "text"]
+  },
+  "evaluation": {
+    "development": {"folds": "14 P4a folds", "every_candidate_gets": "p_joint", "multiplicity": "Holm", "label": "EXPLORATORY; the period has already been consulted."},
+    "selection": {"count": 1, "criterion": "best pooled development controlled lift against B3 in the primary cell", "tie_break": ["smaller num_leaves", "larger min_data_in_leaf", "raw calibration"]},
+    "holdout_confirmation": {"hypotheses": 1, "comparison": "selected model vs B3 in primary cell", "statistic": "p_joint", "alpha": 0.025, "operation": "separate later block after explicit user approval"},
+    "final_pre_holdout_fit": {
+      "shape": "P4a 36/6/3",
+      "calibration_window_ends": "2026-01-31",
+      "train": ["2022-05-01", "2025-04-30"],
+      "selection": ["2025-05-01", "2025-10-31"],
+      "calibration": ["2025-11-01", "2026-01-31"],
+      "purge": "Drop the last 29 days of every partition; no fitting, selection, or calibration label matures on or after 2026-03-01.",
+      "holdout_isolation": "No holdout row or outcome is used."
+    }
+  },
+  "reported_not_gated": ["absolute precision", "calibration", "stability by year and regime", "global SHAP importance per fold and rank stability", "P-B3 policy with selected-model picks through portfolio_sim_v1.2 vs the 1.9% hurdle"]
+}

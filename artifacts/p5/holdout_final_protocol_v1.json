@@ -1,0 +1,20 @@
+{
+  "protocol_id": "holdout_final_protocol_v1",
+  "status": "REGISTERED_BEFORE_P5_TRAINING",
+  "holdout_state": "LOCKED",
+  "opening": {"count": 1, "mechanism": "explicit command in a separate later block", "requires_explicit_user_approval": true, "P5_0_may_open": false},
+  "hypotheses": [
+    {"track": "A", "hypothesis": "The single selected Track A model exceeds B3 in the primary cell under p_joint.", "alpha": 0.025},
+    {"track": "B", "hypothesis": "The single selected Track B candidate has higher mean daily net log return than BTC-TREND under the registered moving-block bootstrap.", "alpha": 0.025}
+  ],
+  "shared_data": "Both tracks use the same 2026 market path. The 0.025 + 0.025 split controls family-wise error across the two hypotheses.",
+  "required_manifest": {
+    "path": "artifacts/p5/holdout_model_manifest_v1.json",
+    "created_after": ["P5A", "P5B"],
+    "must_predate_holdout_opening": true,
+    "holdout_command_refuses_without_manifest": true,
+    "hashes_required": ["Track A and Track B model files", "feature versions", "frozen thresholds (tau and coverage thresholds)", "REL model", "final training cutoffs", "simulator version"]
+  },
+  "post_opening_freeze": ["no refit", "no re-threshold", "no reselection"],
+  "p5_0_hashes": "Not recorded yet: no model exists in P5.0."
+}

@@ -1,0 +1,113 @@
+{
+  "schema": "user_verified_events_v2",
+  "events": [
+    {
+      "event_id": "ASI_MERGER_2024",
+      "mapping_id": "ASI_MERGER_2024_AGIXUSDT",
+      "ratio": "0.433350",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/3dc0eae584cd4accb34cb914dacf670d"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "ASI_MERGER_2024",
+      "mapping_id": "ASI_MERGER_2024_OCEANUSDT",
+      "ratio": "0.433226",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/3dc0eae584cd4accb34cb914dacf670d"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "BCC_FORK_2018",
+      "mapping_id": "BCC_FORK_2018_BCHABCUSDT",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/360019875411"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "BCC_FORK_2018",
+      "mapping_id": "BCC_FORK_2018_BCHSVUSDT",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/360019875411"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "EOS_TO_A_2025",
+      "mapping_id": "EOS_TO_A_2025_EOSUSDT",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/f5a19fab8c5d4078a1235a17f542dfc5"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "FTM_TO_S_2025",
+      "mapping_id": "FTM_TO_S_2025_FTMUSDT",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/30f60a488b224e0b89f24569348da205"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "MATIC_TO_POL_2024",
+      "mapping_id": "MATIC_TO_POL_2024_MATICUSDT",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/619c4929fc3f4a0d9df7f9ae1d4519a5"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "MC_TO_BEAMX",
+      "mapping_id": "MC_TO_BEAMX_MCUSDT",
+      "ratio": "100",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/c8705b752c7c47fc814a373a0f1856ee"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "NPXS_TO_PUNDIX_2021",
+      "mapping_id": "NPXS_TO_PUNDIX_2021_PUNDIXUSDT",
+      "ratio": "0.001",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/8bdcb060635b491d912247fb00603d4d"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "RNDR_TO_RENDER",
+      "mapping_id": "RNDR_TO_RENDER",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/d1f2ae8d99b24439a7a900caa9bb6b3b"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "TOMO_TO_VIC",
+      "mapping_id": "TOMO_TO_VIC_TOMOUSDT",
+      "ratio": "1",
+      "urls": [
+        "https://www.binance.com/en/support/announcement/detail/034eee2293964e26b915b1ec5c42972a"
+      ],
+      "verified": false
+    },
+    {
+      "event_id": "VEN_TO_VET_2018",
+      "mapping_id": "VEN_TO_VET_2018_VETUSDT",
+      "ratio": "100",
+      "urls": [
+        "https://www.binance.com/en-ZA/support/announcement/detail/360008162992"
+      ],
+      "verified": false
+    }
+  ]
+}

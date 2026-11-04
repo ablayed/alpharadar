@@ -1,0 +1,31 @@
+{
+  "protocol_id": "track_b_protocol_v1",
+  "status": "REGISTERED_BEFORE_P5_TRAINING",
+  "objective": "Economic allocation objective. Design was informed by P4b; development evidence is exploratory.",
+  "setup": {"universe": ["BTC", "ETH", "USDT cash"], "cash_return": 0, "cadence": "every Monday", "rebalance_threshold_percentage_points": 25, "turnover_cap_round_trips_per_year_per_asset": 12},
+  "candidate_budget": 6,
+  "candidate_absolute_cap": 8,
+  "candidates": {
+    "TB1": "Hold BTC at min(1, 0.6 / annualised contiguous BTC 60-day volatility) while BTC is above its 200-day moving average; otherwise cash.",
+    "TB2": {"model": "L2 logistic regression", "C": 1, "standardisation": "train only", "target": "P(DOWN at 28 days) on BTC", "inputs": "features_v1 BTC rows plus breadth and dispersion", "decision": "Hold BTC when P(DOWN) < tau; otherwise cash."},
+    "TB3": {"model": "LightGBM", "target": "P(DOWN at 28 days) on BTC", "inputs": "same as TB2", "decision": "Hold BTC when P(DOWN) < tau; otherwise cash.", "settings": {"num_leaves": 7, "min_data_in_leaf": 50, "lambda_l2": 5, "learning_rate": 0.05, "bagging_fraction": 0.8, "bagging_freq": 1, "calibration": "raw", "early_stopping": "selection window only"}, "degeneracy": "Mark DEGENERATE if test-window P(DOWN) standard deviation < 1e-4 or every tree has fewer than 2 leaves. Report and never select."},
+    "tau": {"value": 0.7, "rule": "70th percentile of selection-window P(DOWN) scores", "uses_outcomes": false},
+    "REL": {"role": "shared fixed model, not a candidate", "model": "Ridge regression", "alpha": 1.0, "target": "P4a stored relative outcome for ETH: 28-day ETH-minus-BTC log return", "standardisation": "train only", "fit": "per fold on train only with the same purge", "inputs": ["ETH-minus-BTC log return 7d", "ETH-minus-BTC log return 28d", "ETH-minus-BTC log return 90d", "ETH/BTC price ratio vs its own 200-day moving average", "ETH/BTC ratio of 60-day contiguous volatility", "breadth", "BTC above its 200-day moving average"], "missing": "Any row with a missing input has no relative signal and defaults to BTC.", "search": "none"},
+    "TB4": "TB2 plus REL switch: when the DOWN rule permits BTC exposure, hold ETH instead of BTC if REL predicted return > 2 x round-trip cost (3.8%); otherwise BTC. Cash when DOWN rule fires.",
+    "TB5": "TB3 plus the TB4 REL switch rule.",
+    "TB6": "TB1 plus the same REL switch rule."
+  },
+  "benchmarks": ["BTC-TREND (primary comparator)", "BTC-50/200", "BH-BTC", "cash", "EXPO-MATCH-CAUSAL", "RANDOM-TIMING at the same exposure rate"],
+  "simulator": {"version": "portfolio_sim_v1.2", "costs": "P4b primary costs"},
+  "selection": {"metric": "paired annualised as-of log-return difference against BTC-TREND", "risk_constraint": "max drawdown <= BTC-TREND max drawdown + 5 percentage points", "ties": "lower turnover"},
+  "holdout_confirmation": {
+    "selected_candidates": 1,
+    "statistical_test": {"type": "one-sided paired moving-block bootstrap over dates", "paired_with": "BTC-TREND daily net log returns", "block_days": 14, "alternative": "candidate mean daily net log-return difference > 0", "alpha": 0.025},
+    "risk_gate": {"rule": "observed max drawdown <= BTC-TREND observed max drawdown", "is_test": false, "report": "drawdown difference and its bootstrap interval"},
+    "claim_if_both_pass": "Evidence of a higher net return than BTC-TREND on this holdout, without a worse observed drawdown. This does not claim statistically that drawdown risk is no worse.",
+    "interpretation": "Failing to reject is not evidence of no harm.",
+    "duration_limit": "Seven months cannot reliably confirm a return difference; prospective paper logging is required after the holdout."
+  },
+  "not_allowed": ["reinforcement learning", "LLM inputs", "leverage", "shorting"],
+  "development_label": "EXPLORATORY; Track B design was informed by P4b."
+}

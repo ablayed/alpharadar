@@ -25,7 +25,7 @@ from typing import Any, Protocol
 
 import numpy as np
 
-from ..history.usage import convert_holding, terminal_scenarios
+from ..history.usage import terminal_scenarios
 from .config import FEE_ASSET, TAG, Config, execution_eligibility
 from .ledger import CTX, ZERO, InvariantViolation, Ledger, d, floor_qty
 from .market import Market
@@ -33,6 +33,17 @@ from .market import Market
 BPS = Decimal(10_000)
 EXIT_KINDS = ("EXIT", "TRIM")
 SCENARIOS = ("a", "b", "c")
+
+
+def scale_position_cost_for_ratio(position: dict[str, Decimal], ratio: Decimal) -> dict[str, Decimal]:
+    """Scale units for a redenomination while preserving aggregate basis and fees exactly."""
+    if ratio <= 0:
+        raise ValueError("lifecycle ratio must be positive")
+    scaled = dict(position)
+    for key in ("qty", "bought_qty", "sold_qty"):
+        if key in scaled:
+            scaled[key] *= ratio
+    return scaled
 
 
 @dataclass
@@ -417,42 +428,83 @@ class Simulator:
 
     # ------------------------------------------------------------------ corporate actions
     def _corporate(self, day: int) -> None:
+        groups: dict[tuple[str, str], list[dict[str, Any]]] = {}
+        for ev in self.corp:
+            if ev.get("type") == "FORK_DISTRIBUTION":
+                groups.setdefault((str(ev["event_id"]), str(ev["old_symbol"])), []).append(ev)
+        handled_forks: set[tuple[str, str]] = set()
         for ev in self.corp:
             old = ev["old_symbol"]
-            q = self.ledger.held(old)
-            if q <= 0 or ev["event_id"] in self.converted:
+            event_id = str(ev["event_id"])
+            operation = str(ev.get("type", "TOKEN_SWAP"))
+            mapping_id = str(ev.get("mapping_id", event_id))
+            if operation == "FORK_DISTRIBUTION":
+                fork_key = (event_id, old)
+                if fork_key in handled_forks:
+                    continue
+                handled_forks.add(fork_key)
+                mappings = groups[fork_key]
+                if any(not row.get("verified") for row in mappings):
+                    continue
+                due_slot = max(int(row["old_last_slot"]) for row in mappings)
+                if day * 24 <= due_slot or self.ledger.held(old) <= 0:
+                    continue
+                if any(not self.m.has(str(row["successor"])) or self.m.asof(str(row["successor"]), day) is None
+                       or day * 24 < int(row.get("successor_first_slot", -1)) for row in mappings):
+                    continue
+                credits = [(str(row["successor"]), d(row.get("ratio", row["new_units"])))
+                           for row in mappings]
+                q = self.ledger.held(old)
+                outputs = self.ledger.distribute(old, credits, event_id)
+                for row in mappings:
+                    mid = str(row.get("mapping_id", row["event_id"]))
+                    self.converted.add(mid)
+                    new = str(row["successor"])
+                    self.entry_day[new] = min(self.entry_day.get(new, day), self.entry_day.get(old, day))
+                for o in [x for x in self.orders if x.symbol == old]:
+                    self.orders.remove(o)
+                self.position_cost.pop(old, None)
+                self.credited_pending.discard(old)
+                self._log("CORPORATE_ACTION_APPLIED", day, event_id=event_id, old=old,
+                          successors={k: str(v) for k, v in outputs.items()}, qty_old=str(q),
+                          trading_during_interruption=False)
                 continue
-            if day * 24 <= ev["old_last_slot"]:
+
+            q = self.ledger.held(old)
+            if q <= 0 or mapping_id in self.converted or day * 24 <= int(ev["old_last_slot"]):
                 continue
             if not ev["verified"]:
-                if ev["event_id"] not in self.warned_unverified:
-                    self.warned_unverified.add(ev["event_id"])
-                    self._log("CORPORATE_ACTION_UNVERIFIED", day, event_id=ev["event_id"], symbol=old,
-                              status=ev["evidence_status"],
-                              result="no successor asset created; position handled as terminal "
-                                     "stranded holding")
+                if mapping_id not in self.warned_unverified:
+                    self.warned_unverified.add(mapping_id)
+                    self._log("CORPORATE_ACTION_UNVERIFIED", day, event_id=event_id, symbol=old,
+                              status=ev["evidence_status"], result="no successor asset created; position remains stranded")
                 continue
-            new, old_units, new_units = ev["successor"], d(ev["old_units"]), d(ev["new_units"])
-            if not self.m.has(new) or self.m.asof(new, day) is None:
-                continue  # the successor has not started trading: nothing is assumed in between
-            with localcontext(CTX):
-                qty_new = Decimal(str(convert_holding(q, old_units, new_units)))  # type: ignore[arg-type]
-            self.ledger.convert(old, new, q, qty_new, f"{ev['event_id']} {ev.get('ratio_text', '')}")
-            self.converted.add(ev["event_id"])
+            new = str(ev["successor"])
+            if (not self.m.has(new) or self.m.asof(new, day) is None
+                    or day * 24 < int(ev.get("successor_first_slot", -1))):
+                continue
+            ratio = d(ev.get("ratio", d(ev["new_units"]) / d(ev["old_units"])))
+            qty_new = self.ledger.convert_ratio(old, new, ratio, f"{event_id} {ev.get('ratio_text', ratio)}")
+            self.converted.add(mapping_id)
             for o in [x for x in self.orders if x.symbol == old]:
                 self.orders.remove(o)
                 self._log("ORDER_CANCELLED_CORPORATE_ACTION", day, order_id=o.order_id, symbol=old)
             pos = self.position_cost.pop(old, None)
-            if pos is not None:  # the trade continues in the successor: quantities scale by the ratio
-                ratio = d(ev["new_units"]) / d(ev["old_units"])
-                for key in ("qty", "bought_qty", "sold_qty"):
-                    pos[key] = pos[key] * ratio
-                self.position_cost.setdefault(new, pos)
+            if pos is not None:
+                pos = scale_position_cost_for_ratio(pos, ratio)
+                current = self.position_cost.get(new)
+                if current is None:
+                    self.position_cost[new] = pos
+                else:
+                    for field in ("qty", "cost", "fees", "mid_buy", "mid_sell", "proceeds", "sold_qty", "bought_qty"):
+                        current[field] += pos[field]
+                    current["entry_day"] = min(current["entry_day"], pos["entry_day"])
             self.credited_pending.discard(old)
-            self.entry_day[new] = self.entry_day.get(old, day)
-            self._log("CORPORATE_ACTION_APPLIED", day, event_id=ev["event_id"], old=old, new=new,
-                      qty_old=str(q), qty_new=str(qty_new), trading_during_interruption=False,
-                      interruption_slots=max(0, int(self.m.series[new].hours[0]) - ev["old_last_slot"] - 1))
+            self.entry_day[new] = min(self.entry_day.get(new, day), self.entry_day.get(old, day))
+            self._log("CORPORATE_ACTION_APPLIED", day, event_id=event_id, mapping_id=mapping_id,
+                      old=old, new=new, qty_old=str(q), qty_new=str(qty_new),
+                      trading_during_interruption=False,
+                      interruption_slots=max(0, int(self.m.series[new].hours[0]) - int(ev["old_last_slot"]) - 1))
 
     # ------------------------------------------------------------------ main loop
     def run(self) -> SimResult:

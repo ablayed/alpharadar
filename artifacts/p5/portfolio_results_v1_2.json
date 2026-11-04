@@ -1,0 +1,500 @@
+{
+  "baseline_artifact": "portfolio_sim_v1.1",
+  "classification_changes": {
+    "AGIXUSDT": {
+      "changed": true,
+      "v1_1": "CANDIDATE_UNRESOLVED",
+      "v1_2": "CORPORATE_ACTION_REGISTERED"
+    },
+    "FRONTUSDT": {
+      "changed": true,
+      "v1_1": "CANDIDATE_UNRESOLVED",
+      "v1_2": "CORPORATE_ACTION_REGISTERED"
+    },
+    "MCUSDT": {
+      "changed": true,
+      "v1_1": "CANDIDATE_UNRESOLVED",
+      "v1_2": "CORPORATE_ACTION_REGISTERED"
+    },
+    "OCEANUSDT": {
+      "changed": true,
+      "v1_1": "CANDIDATE_UNRESOLVED",
+      "v1_2": "CORPORATE_ACTION_REGISTERED"
+    },
+    "RNDRUSDT": {
+      "changed": true,
+      "v1_1": "CANDIDATE_UNRESOLVED",
+      "v1_2": "CORPORATE_ACTION_REGISTERED"
+    },
+    "TOMOUSDT": {
+      "changed": true,
+      "v1_1": "CANDIDATE_UNRESOLVED",
+      "v1_2": "CORPORATE_ACTION_REGISTERED"
+    }
+  },
+  "credited_if_verified_rows": 6,
+  "deterministic": true,
+  "diff_rows": 321,
+  "event_modes": {
+    "as_recorded": [
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "ASI_MERGER_2024_AGIXUSDT",
+        "ratio": "0.433350",
+        "source": "AGIXUSDT",
+        "successor": "FETUSDT",
+        "type": "MERGER",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "ASI_MERGER_2024_OCEANUSDT",
+        "ratio": "0.433226",
+        "source": "OCEANUSDT",
+        "successor": "FETUSDT",
+        "type": "MERGER",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "BCC_FORK_2018_BCHABCUSDT",
+        "ratio": "1",
+        "source": "BCCUSDT",
+        "successor": "BCHABCUSDT",
+        "type": "FORK_DISTRIBUTION",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "BCC_FORK_2018_BCHSVUSDT",
+        "ratio": "1",
+        "source": "BCCUSDT",
+        "successor": "BCHSVUSDT",
+        "type": "FORK_DISTRIBUTION",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "EOS_TO_A_2025_EOSUSDT",
+        "ratio": "1",
+        "source": "EOSUSDT",
+        "successor": "AUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "FRONT_TO_SLF",
+        "ratio": "1",
+        "source": "FRONTUSDT",
+        "successor": "SLFUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "FTM_TO_S_2025_FTMUSDT",
+        "ratio": "1",
+        "source": "FTMUSDT",
+        "successor": "SUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "MATIC_TO_POL_2024_MATICUSDT",
+        "ratio": "1",
+        "source": "MATICUSDT",
+        "successor": "POLUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "MC_TO_BEAMX_MCUSDT",
+        "ratio": "100",
+        "source": "MCUSDT",
+        "successor": "BEAMXUSDT",
+        "type": "REDENOMINATION",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "NPXS_TO_PUNDIX_2021_PUNDIXUSDT",
+        "ratio": "0.001",
+        "source": "NPXSUSDT",
+        "successor": "PUNDIXUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "RNDR_TO_RENDER",
+        "ratio": "1",
+        "source": "RNDRUSDT",
+        "successor": "RENDERUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": true
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "TOMO_TO_VIC_TOMOUSDT",
+        "ratio": "1",
+        "source": "TOMOUSDT",
+        "successor": "VICUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "VEN_TO_VET_2018_VETUSDT",
+        "ratio": "100",
+        "source": "VENUSDT",
+        "successor": "VETUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      }
+    ],
+    "credited_if_verified": [
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "ASI_MERGER_2024_AGIXUSDT",
+        "ratio": "0.433350",
+        "source": "AGIXUSDT",
+        "successor": "FETUSDT",
+        "type": "MERGER",
+        "verified": true
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "ASI_MERGER_2024_OCEANUSDT",
+        "ratio": "0.433226",
+        "source": "OCEANUSDT",
+        "successor": "FETUSDT",
+        "type": "MERGER",
+        "verified": true
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "BCC_FORK_2018_BCHABCUSDT",
+        "ratio": "1",
+        "source": "BCCUSDT",
+        "successor": "BCHABCUSDT",
+        "type": "FORK_DISTRIBUTION",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "BCC_FORK_2018_BCHSVUSDT",
+        "ratio": "1",
+        "source": "BCCUSDT",
+        "successor": "BCHSVUSDT",
+        "type": "FORK_DISTRIBUTION",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "EOS_TO_A_2025_EOSUSDT",
+        "ratio": "1",
+        "source": "EOSUSDT",
+        "successor": "AUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": true
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "FRONT_TO_SLF",
+        "ratio": "1",
+        "source": "FRONTUSDT",
+        "successor": "SLFUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "FTM_TO_S_2025_FTMUSDT",
+        "ratio": "1",
+        "source": "FTMUSDT",
+        "successor": "SUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": true
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "MATIC_TO_POL_2024_MATICUSDT",
+        "ratio": "1",
+        "source": "MATICUSDT",
+        "successor": "POLUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": true
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "MC_TO_BEAMX_MCUSDT",
+        "ratio": "100",
+        "source": "MCUSDT",
+        "successor": "BEAMXUSDT",
+        "type": "REDENOMINATION",
+        "verified": false
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "NPXS_TO_PUNDIX_2021_PUNDIXUSDT",
+        "ratio": "0.001",
+        "source": "NPXSUSDT",
+        "successor": "PUNDIXUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "RNDR_TO_RENDER",
+        "ratio": "1",
+        "source": "RNDRUSDT",
+        "successor": "RENDERUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": true
+      },
+      {
+        "coverage": "UNRESOLVED",
+        "mapping_id": "TOMO_TO_VIC_TOMOUSDT",
+        "ratio": "1",
+        "source": "TOMOUSDT",
+        "successor": "VICUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      },
+      {
+        "coverage": "COMPLETE",
+        "mapping_id": "VEN_TO_VET_2018_VETUSDT",
+        "ratio": "100",
+        "source": "VENUSDT",
+        "successor": "VETUSDT",
+        "type": "TOKEN_SWAP",
+        "verified": false
+      }
+    ]
+  },
+  "event_seed_exposures": {
+    "FET_0_43": {
+      "RANDOM-SAMEDATE": [],
+      "RANDOM-TIMING": [
+        "RANDOM-TIMING#100",
+        "RANDOM-TIMING#101",
+        "RANDOM-TIMING#115",
+        "RANDOM-TIMING#163",
+        "RANDOM-TIMING#204",
+        "RANDOM-TIMING#235",
+        "RANDOM-TIMING#260",
+        "RANDOM-TIMING#274",
+        "RANDOM-TIMING#29",
+        "RANDOM-TIMING#292",
+        "RANDOM-TIMING#4",
+        "RANDOM-TIMING#420",
+        "RANDOM-TIMING#423",
+        "RANDOM-TIMING#460",
+        "RANDOM-TIMING#474",
+        "RANDOM-TIMING#482",
+        "RANDOM-TIMING#501",
+        "RANDOM-TIMING#524",
+        "RANDOM-TIMING#589",
+        "RANDOM-TIMING#593",
+        "RANDOM-TIMING#633",
+        "RANDOM-TIMING#634",
+        "RANDOM-TIMING#666",
+        "RANDOM-TIMING#712",
+        "RANDOM-TIMING#723",
+        "RANDOM-TIMING#74",
+        "RANDOM-TIMING#747",
+        "RANDOM-TIMING#751",
+        "RANDOM-TIMING#986"
+      ],
+      "credited_if_verified": true,
+      "source_mappings": [
+        "AGIXUSDT -> FETUSDT (0.433350)",
+        "OCEANUSDT -> FETUSDT (0.433226)"
+      ]
+    },
+    "MCUSDT_1_to_100": {
+      "RANDOM-SAMEDATE": [
+        14,
+        33,
+        98,
+        105,
+        120,
+        139,
+        151,
+        168,
+        178,
+        227,
+        289,
+        311,
+        336,
+        363,
+        369,
+        400,
+        414,
+        423,
+        442,
+        464,
+        479,
+        507,
+        526,
+        534,
+        579,
+        597,
+        620,
+        663,
+        685,
+        725,
+        728,
+        740,
+        785,
+        787,
+        887,
+        912,
+        917,
+        960,
+        965,
+        969,
+        983,
+        985,
+        987
+      ],
+      "RANDOM-TIMING": [
+        34,
+        44,
+        65,
+        137,
+        165,
+        176,
+        192,
+        219,
+        223,
+        292,
+        295,
+        468,
+        577,
+        623,
+        664,
+        665,
+        701,
+        703,
+        739,
+        745,
+        774,
+        825,
+        927,
+        941
+      ],
+      "as_recorded_credited": false,
+      "coverage": "UNRESOLVED",
+      "credited_if_verified_credited": false
+    }
+  },
+  "mapping_count": 16,
+  "model_training": "none",
+  "network_access": "none",
+  "primary_comparison": {
+    "as_recorded": {
+      "BTC-TREND": {
+        "annualised_arithmetic_difference": -0.388500249342883,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.3423139461903964,
+        "ci95_annualised": [
+          -1.0594232605739973,
+          0.2824227618882311
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": -0.001064384244775022,
+        "replicates": 2000
+      },
+      "EXPO-MATCH-CAUSAL": {
+        "annualised_arithmetic_difference": -0.43038191918780516,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.30451378536320123,
+        "ci95_annualised": [
+          -1.0272179760034066,
+          0.16645413762779623
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": -0.001179128545720014,
+        "replicates": 2000
+      },
+      "MOM": {
+        "annualised_arithmetic_difference": 0.4247182388597177,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.32026838367711763,
+        "ci95_annualised": [
+          -0.20299626348562047,
+          1.052432741205056
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": 0.0011636116133142951,
+        "replicates": 2000
+      }
+    },
+    "credited_if_verified": {
+      "BTC-TREND": {
+        "annualised_arithmetic_difference": -0.388500249342883,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.3423139461903964,
+        "ci95_annualised": [
+          -1.0594232605739973,
+          0.2824227618882311
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": -0.001064384244775022,
+        "replicates": 2000
+      },
+      "EXPO-MATCH-CAUSAL": {
+        "annualised_arithmetic_difference": -0.43038191918780516,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.30451378536320123,
+        "ci95_annualised": [
+          -1.0272179760034066,
+          0.16645413762779623
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": -0.001179128545720014,
+        "replicates": 2000
+      },
+      "MOM": {
+        "annualised_arithmetic_difference": 0.4247182388597177,
+        "block_days": 28,
+        "bootstrap_se_annualised": 0.32026838367711763,
+        "ci95_annualised": [
+          -0.20299626348562047,
+          1.052432741205056
+        ],
+        "classification": "INSUFFICIENT_EVIDENCE",
+        "days": 1280,
+        "mean_daily_difference": 0.0011636116133142951,
+        "replicates": 2000
+      }
+    }
+  },
+  "random_percentiles": {
+    "as_recorded": {
+      "RANDOM-SAMEDATE": 0.507,
+      "RANDOM-TIMING": 0.617
+    },
+    "credited_if_verified": {
+      "RANDOM-SAMEDATE": 0.498,
+      "RANDOM-TIMING": 0.617
+    }
+  },
+  "random_runs": 1000,
+  "rows": 16,
+  "seeds": {
+    "audit": 20260403,
+    "bootstrap": 20260401,
+    "random": 20260402
+  },
+  "version": "portfolio_sim_v1.2"
+}
