@@ -1,0 +1,1046 @@
+{
+  "lgb_l15_m1000_l20_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6471774271010708,
+    "candidate_ece_10": 0.05925398934896113,
+    "candidate_up_precision": 0.3523035230352303,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.02073255010366275,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.04615286650447703,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3658256880733945,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.3021276595744681,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.18181818181818182,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.5483870967741935,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.34718100890207715,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.24290220820189273,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m1000_l20_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6589754971902085,
+    "candidate_ece_10": 0.07905649277404174,
+    "candidate_up_precision": 0.3563636363636364,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.019350380096751902,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.05021297983288309,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3697674418604651,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.30833333333333335,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.19727891156462585,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.5509554140127388,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3507692307692308,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.24203821656050956,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m1000_l25_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6425548924961966,
+    "candidate_ece_10": 0.06858821788280231,
+    "candidate_up_precision": 0.3629955947136564,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.014512785072563926,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.05684493818290309,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3704545454545455,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.33725490196078434,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.2389937106918239,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.5298013245033113,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3695652173913043,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.2549019607843137,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m1000_l25_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6521071916006508,
+    "candidate_ece_10": 0.08134048514402901,
+    "candidate_up_precision": 0.36282394995531725,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.015894955079474776,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.05667329342456395,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3716915995397008,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.332,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.22727272727272727,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.5361842105263158,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3626373626373626,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.2558922558922559,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m200_l20_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6411488563753994,
+    "candidate_ece_10": 0.04653615325714632,
+    "candidate_up_precision": 0.3922413793103448,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.014512785072563926,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.08609072277959151,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.35432230522945574,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.5515695067264574,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.39080459770114945,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.4954954954954955,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.33856502242152464,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.35714285714285715,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m200_l20_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6509062610371079,
+    "candidate_ece_10": 0.06906495485068852,
+    "candidate_up_precision": 0.3878787878787879,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.013821700069108501,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.08172813134803458,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3554603854389722,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.5248868778280543,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.37037037037037035,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.49258160237388726,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3273542600896861,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.3642611683848797,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m200_l25_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6444930091037459,
+    "candidate_ece_10": 0.04214588773104051,
+    "candidate_up_precision": 0.36115843270868825,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.01796821008984105,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.05500777617793495,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3306205493387589,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.518324607329843,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.34177215189873417,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.4969512195121951,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3161764705882353,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.2924791086350975,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l15_m200_l25_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6580765372022827,
+    "candidate_ece_10": 0.07189473543354663,
+    "candidate_up_precision": 0.3559322033898305,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.015894955079474776,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.04978154685907721,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3292806484295846,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.49222797927461137,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.32432432432432434,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.48955223880597015,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3075060532687651,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.29329608938547486,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m1000_l20_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6459667510833359,
+    "candidate_ece_10": 0.07544477939077299,
+    "candidate_up_precision": 0.3676716917922948,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.019350380096751902,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.06152103526154151,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.35570469798657717,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.4033333333333333,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.24861878453038674,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.5015015015015015,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3760217983651226,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.28434504792332266,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m1000_l20_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6552550849048812,
+    "candidate_ece_10": 0.06630216555485569,
+    "candidate_up_precision": 0.36486486486486486,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.019350380096751902,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.05871420833411156,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3550561797752809,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.3945578231292517,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.23163841807909605,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.49850746268656715,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.37604456824512533,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.28434504792332266,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m1000_l25_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6438775442607163,
+    "candidate_ece_10": 0.07439660431039816,
+    "candidate_up_precision": 0.33125,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.014512785072563926,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.025099343469246693,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.31985731272294887,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.3655913978494624,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.26136363636363635,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.43727598566308246,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.34806629834254144,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.25412541254125415,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m1000_l25_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6516001358642097,
+    "candidate_ece_10": 0.06827985769108699,
+    "candidate_up_precision": 0.35238907849829354,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.013821700069108501,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.046238421967540244,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.34855233853006684,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.36496350364963503,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.24550898203592814,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.4824561403508772,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3526170798898072,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.2633333333333333,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m200_l20_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.645659053092272,
+    "candidate_ece_10": 0.062176996391382626,
+    "candidate_up_precision": 0.36524537409493163,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.015894955079474776,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.059094717564178334,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.34201954397394135,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.43167701863354035,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.2222222222222222,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.47368421052631576,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.34182590233545646,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.3103448275862069,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m200_l20_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6561157503207719,
+    "candidate_ece_10": 0.07062053973490075,
+    "candidate_up_precision": 0.35436893203883496,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.01520387007601935,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.048218275508081665,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.34054054054054056,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.3954983922829582,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.1896551724137931,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.4673913043478261,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3159041394335512,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.31339031339031337,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m200_l25_raw": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6442744570969415,
+    "candidate_ece_10": 0.053615130304794756,
+    "candidate_up_precision": 0.37193575655114114,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.0165860400829302,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.06578510002038784,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.36599099099099097,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.3898305084745763,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.2676056338028169,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.4733893557422969,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.3491686460807601,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.3143712574850299,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "lgb_l31_m200_l25_temperature": {
+    "b3_brier": 0.654031954814817,
+    "b3_ece_10": 0.06571646120990385,
+    "b3_up_precision": 0.3061506565307533,
+    "candidate_brier": 0.6532124199161935,
+    "candidate_ece_10": 0.06633596950799137,
+    "candidate_up_precision": 0.3684654300168634,
+    "common_scoreable_rows": 6957,
+    "date_matched_realized_up_rate": 0.22940922811556705,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.01796821008984105,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.06231477348611009,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 0,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.2833168805528134,
+        "candidate_precision": 0.3654708520179372,
+        "realized_up_rate": 0.20921343794005232,
+        "rows": 4971
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.35944700460829493,
+        "candidate_precision": 0.37755102040816324,
+        "realized_up_rate": 0.2799597180261833,
+        "rows": 1986
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3670886075949367,
+        "candidate_precision": 0.23943661971830985,
+        "realized_up_rate": 0.17831813576494426,
+        "rows": 987
+      },
+      "2023": {
+        "b3_precision": 0.3002028397565923,
+        "candidate_precision": 0.4733893557422969,
+        "realized_up_rate": 0.26448362720403024,
+        "rows": 1985
+      },
+      "2024": {
+        "b3_precision": 0.21543408360128619,
+        "candidate_precision": 0.34285714285714286,
+        "realized_up_rate": 0.27395885599598596,
+        "rows": 1993
+      },
+      "2025": {
+        "b3_precision": 0.35051546391752575,
+        "candidate_precision": 0.3165680473372781,
+        "realized_up_rate": 0.17520080321285142,
+        "rows": 1992
+      }
+    }
+  },
+  "logistic_c0.01": {
+    "b3_brier": 0.6527724782675887,
+    "b3_ece_10": 0.04829794612029407,
+    "b3_up_precision": 0.31590739357729647,
+    "candidate_brier": 0.7535460808052954,
+    "candidate_ece_10": 0.13503824376138826,
+    "candidate_up_precision": 0.388412017167382,
+    "common_scoreable_rows": 5982,
+    "date_matched_realized_up_rate": 0.24389836175192242,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.04690117252931323,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.0822613606366287,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 975,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.29368421052631577,
+        "candidate_precision": 0.3230769230769231,
+        "realized_up_rate": 0.228564488705368,
+        "rows": 4117
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.37017994858611825,
+        "candidate_precision": 0.5390070921985816,
+        "realized_up_rate": 0.2777479892761394,
+        "rows": 1865
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3829787234042553,
+        "candidate_precision": 0.4264705882352941,
+        "realized_up_rate": 0.18036286019210246,
+        "rows": 937
+      },
+      "2023": {
+        "b3_precision": 0.3067226890756303,
+        "candidate_precision": 0.6829268292682927,
+        "realized_up_rate": 0.3253689388615601,
+        "rows": 1423
+      },
+      "2024": {
+        "b3_precision": 0.21631205673758866,
+        "candidate_precision": 0.3483709273182957,
+        "realized_up_rate": 0.27759197324414714,
+        "rows": 1794
+      },
+      "2025": {
+        "b3_precision": 0.36818181818181817,
+        "candidate_precision": 0.375,
+        "realized_up_rate": 0.1799781181619256,
+        "rows": 1828
+      }
+    }
+  },
+  "logistic_c1": {
+    "b3_brier": 0.6527724782675887,
+    "b3_ece_10": 0.04829794612029407,
+    "b3_up_precision": 0.31590739357729647,
+    "candidate_brier": 0.7877659109367949,
+    "candidate_ece_10": 0.1528793102313991,
+    "candidate_up_precision": 0.3797979797979798,
+    "common_scoreable_rows": 5982,
+    "date_matched_realized_up_rate": 0.24389836175192242,
+    "disputed_row_sensitivity": {
+      "controlled_lift_all_quality": 0.06365159128978225,
+      "eligible_rows_all_quality": 6957,
+      "natural_lift_all_quality": 0.0736473232672265,
+      "rows_removed_disputed": 0
+    },
+    "eligible_rows": 6957,
+    "rows_removed": 975,
+    "stability_by_btc_regime": {
+      "BTC_ABOVE_200D": {
+        "b3_precision": 0.29368421052631577,
+        "candidate_precision": 0.32083958020989506,
+        "realized_up_rate": 0.228564488705368,
+        "rows": 4117
+      },
+      "BTC_NOT_ABOVE_200D": {
+        "b3_precision": 0.37017994858611825,
+        "candidate_precision": 0.5015479876160991,
+        "realized_up_rate": 0.2777479892761394,
+        "rows": 1865
+      }
+    },
+    "stability_by_year": {
+      "2022": {
+        "b3_precision": 0.3829787234042553,
+        "candidate_precision": 0.3958333333333333,
+        "realized_up_rate": 0.18036286019210246,
+        "rows": 937
+      },
+      "2023": {
+        "b3_precision": 0.3067226890756303,
+        "candidate_precision": 0.7368421052631579,
+        "realized_up_rate": 0.3253689388615601,
+        "rows": 1423
+      },
+      "2024": {
+        "b3_precision": 0.21631205673758866,
+        "candidate_precision": 0.34976525821596244,
+        "realized_up_rate": 0.27759197324414714,
+        "rows": 1794
+      },
+      "2025": {
+        "b3_precision": 0.36818181818181817,
+        "candidate_precision": 0.36363636363636365,
+        "realized_up_rate": 0.1799781181619256,
+        "rows": 1828
+      }
+    }
+  }
+}

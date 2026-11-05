@@ -1,0 +1,21 @@
+{
+  "clarification_id": "D4",
+  "gap_audit_path": "artifacts/p5a/bootstrap_gap_audit_v1.json",
+  "gap_audit_sha256": "eb1cce6b2662b0295c9b91f4cd5a59608f400b949b0c35c0f353a68416d78f60",
+  "kind": "historical_implementation_behavior",
+  "registered_utc": "2026-11-05T16:00:27Z",
+  "source_functions": [
+    "src/research/evaluation/diagnostics.py::cmd_p4a1",
+    "src/research/evaluation/run.py::evaluate_cell",
+    "src/research/evaluation/metrics.py::block_weights"
+  ],
+  "source_sha256": {
+    "compare.py": "a452d37507200050447d728b90376ce210462a0d78b5e73ca34cc14933a22db9",
+    "diagnostics.py": "6caf38480230a964e35004199b821adcfcb5faf9dcb02681e77cfac5eb91c621",
+    "metrics.py": "47645816a07e3a22dbe59ee28b260d5f1f7b23590a110aa765bc759b5c24c688",
+    "run.py": "9eaa24bf170ce8af78ca95e018ad861ae7a6bb6e73aee53cc452931187499312",
+    "track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949"
+  },
+  "text": "The authoritative P4a evaluation_v1.1 path constructs grid = np.unique(day) from the full scored daily panel before applying the episode mask, then calls the existing metrics.block_weights on that grid. A block contains 28 consecutive scored-date positions, not necessarily 28 consecutive calendar days. Scored dates without episode observations remain on the grid; calendar dates absent from the scored panel are not inserted. Blocks may cross fold boundaries and span more than 28 calendar days. The earlier description as a 28-calendar-day block bootstrap was inaccurate. This clarification documents historical behavior; it does not claim the difference is statistically harmless. Frozen P4a code, outputs, estimands, and bootstrap implementation remain unchanged.",
+  "version": "p5a_bootstrap_axis_clarification_v1"
+}

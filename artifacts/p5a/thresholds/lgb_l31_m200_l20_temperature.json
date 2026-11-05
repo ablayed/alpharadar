@@ -1,0 +1,1041 @@
+{
+  "candidate_id": "lgb_l31_m200_l20_temperature",
+  "config": {
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "calibration": "temperature",
+    "deterministic": true,
+    "family": "lightgbm",
+    "feature_fraction": 0.8,
+    "lambda_l2": 0,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 200,
+    "num_class": 3,
+    "num_leaves": 31,
+    "num_threads": 1,
+    "objective": "multiclass",
+    "seed": 42
+  },
+  "feature_definition_sha256": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+  "inputs": {
+    "feature_definition": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+    "feature_manifest": "7fc45780fd31b60df092d1d9947f095825dc89c50f24c5623b37775d94ca6739",
+    "features_v1": "8f99f19167621fdeafa6bbb6dfe069c33b3730fee4fb6db553b61e001b99898f",
+    "folds_v1": "4b8d7ebeac2abff62786ae0ba66f19717b119f448615df7c9c41c1bcc6956a29",
+    "labels_v1": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac"
+  },
+  "prediction_cache_keys": {
+    "h14/N100/fold0": "687bb77cd3acc84c7850348e52b27e3345158782139a3cb3599d3432c183afb5",
+    "h14/N100/fold1": "133f313f45607b2d139914fc3453bc98e153f16ed1c362a0e42aea51bb9f014c",
+    "h14/N100/fold10": "c819c3a389ea102977db0ba2cbf1dafe199c835435fca642903e75d894ea3770",
+    "h14/N100/fold11": "ccdd0538f59252c65f7889fc1b1c84cceca5b5447264a555259c12c5f985258f",
+    "h14/N100/fold12": "e67453c2b59c71a238ba53c7d55469693865538e8a5d0d1184d89eb490085db9",
+    "h14/N100/fold13": "eabcb042028225006d1e7d70055fa81161c106439edf8dae8f975e69faa5e60d",
+    "h14/N100/fold2": "06c8a57dc19b0c47be4c4928da1bfd80261440184824e20e58b79f8d8fcf095a",
+    "h14/N100/fold3": "69aedc019f16f66215cec2adb9d45c92b52d75186748756f11bd77e6bb842e28",
+    "h14/N100/fold4": "eda782ab013a1bc760ff9f0f5c759b04d24c65ba193d9f13bf5509b8d3600e6e",
+    "h14/N100/fold5": "76a5a95d8acf741aa3bcdfccf941160f5c4568bf99a934fdb410ff62b39e9b4f",
+    "h14/N100/fold6": "319d0daf6d6e5db6a600a91f73dab839f7492593705a68ffd7f13fc6a1a832de",
+    "h14/N100/fold7": "7143e1058a536ee98b654fae2d2b68cf150092ef3e142d82fe583506074d31e8",
+    "h14/N100/fold8": "521f9ecbfd259db1208318976f22fd260d1b14e753628db0dfba4240354a822e",
+    "h14/N100/fold9": "ffa10114aac349c632771cb847f0857cc87ab4ee1f76df950ae8ecca20f90698",
+    "h14/N50/fold0": "e4c5f4ba7ad177f62e869873b4d12780d46d64b3d7d738cb927f5ee1239ad924",
+    "h14/N50/fold1": "c34c9d021c817c8073f93f3f448968aebffc2692fd7a9935d20ea6f608aa9daf",
+    "h14/N50/fold10": "38fbc1068f2c913ac822e9e23af016d84f1b9c8639c480cba08da2f2fc11a0c3",
+    "h14/N50/fold11": "0e53fa83b17a6fb2e90747e89eae68efb3d98287f40f9f404c83530a5830e875",
+    "h14/N50/fold12": "7a174b68b16e3907d74277b30f5f80616037e1ce8716c8cf292cff2b55b31af6",
+    "h14/N50/fold13": "16a307434eb3936264ba3f9f4d54047c3928a007fbc3bf4947efad7cb1628a18",
+    "h14/N50/fold2": "a0c3dd7875b519cb86cf70c42decf68a08032856e14c15267b9413124f34879e",
+    "h14/N50/fold3": "bda303d80b5f095ad50952e8fe369740d45b5b3ed03157fec76f48dac354f61e",
+    "h14/N50/fold4": "bf7d5f60bc91c7cda836e0c5dc02576165dd5948e0986e7db35e9dec80ebe697",
+    "h14/N50/fold5": "636dcc43fc35f849720ea051aef933ac3283f95d8d7621ccdfb321a43b17158a",
+    "h14/N50/fold6": "7d3cd05ed60914487b1154a5d415f9ca8ba2df9a4c2038eba0e444747df7e869",
+    "h14/N50/fold7": "e9d761f2cf0670df9a693bd1190b82ac98b30d1662c331c867da46a9c6994861",
+    "h14/N50/fold8": "fd233e39a24fe6c0a7d0e9f5ca69d2de2cad585a1a2d86a515acc792bb90dedc",
+    "h14/N50/fold9": "e7abbd7d942b712986136c70fa69d4a23342727a642e3b99eea7214d86456291",
+    "h28/N100/fold0": "9d7b3021e21f5e2c7712f885213c19e73e78324d645b1ffd0388d036971c51aa",
+    "h28/N100/fold1": "e6a38a490bc972476b804130f6202fd0dfd59c182e4d7e11105a3fda3520c390",
+    "h28/N100/fold10": "9b7603a87b1b0943a5c7c9cd95b0f00c79028d08ede0663172808113e04d1c7b",
+    "h28/N100/fold11": "2aaa932b085d7b4315e8bda8177504d73f9a7befd2baf092aefe2f75417a35f0",
+    "h28/N100/fold12": "2dde5bc7ad6f794caeeec32f8ea60c0e5c42b7cb526b23f4b877aae9121e8893",
+    "h28/N100/fold13": "4592eb47d0e9f7d36398b8a8a8c15eb951e0d94f169bc8e747d5db44e6c30878",
+    "h28/N100/fold2": "ffadbf394f9a17793894e78215b820571d59ab39e41c9a4132489844308e7b06",
+    "h28/N100/fold3": "70467d6225924e0d3216c743200e297d924a7f00ff89058ce0d25db2ea9d62f0",
+    "h28/N100/fold4": "189b6059a4f2256ffc94a97dc15f4b625d259f6561e9f9253ee3cbfa356bb243",
+    "h28/N100/fold5": "f14acdf58acc2347351fd8ef5607086434ec1efedf7bd1e8e09030629f351490",
+    "h28/N100/fold6": "c5af7c9c39c1c9226f525df5b3100a91a9cca5758af4913a461257b3e28f0eba",
+    "h28/N100/fold7": "6721b92eda5da3c73678c30c3f7f8db04623a05ac0e6236d338b67ef6ca9192c",
+    "h28/N100/fold8": "5ef023dff13b49100535b41570d55df379bb5d7f72c8b80ed360dc70bd960bd9",
+    "h28/N100/fold9": "0e0d582b30ebbbc3b05694da35a2a7e0bdf56acea2ee1279d92e8918002c0878",
+    "h28/N50/fold0": "597fcd136599692eaa57cc63ed0df919eb95d9bce676a18af5588b87932e613f",
+    "h28/N50/fold1": "168f2fc2f9f298bf3f66faa20196bbd23bb0d9cbee466b2bcbb5af05a0f9dce6",
+    "h28/N50/fold10": "65a61780913bae7b4c9c3cc9ed2bc25ebbe0793cecfd06542db872221d69e6cd",
+    "h28/N50/fold11": "ed4c28f5e216f52f8dea97556d4642d57b1081211341d057e8205b8ee99c4286",
+    "h28/N50/fold12": "925642faa00903d432a4008ba3d072ed165b823d9ef446cb79b9b05c2c5445f6",
+    "h28/N50/fold13": "aab44ccb44e8cd3d2bf60fb049c145eab85af5444340ff7575b84a57011ec95e",
+    "h28/N50/fold2": "f4bc9cc879f5a8609677fdf73f03ef49ba92e3bb8204e152aa8e293d0023de5a",
+    "h28/N50/fold3": "4bd3c5b071b71eba0d79032fa3b92d773acfc00cd93ced80b3c0e8ef3ff2bae0",
+    "h28/N50/fold4": "9b5af57ed25ae3dfc835809fe5627de2587da8ad4f02733d5abf1ac46f15e47a",
+    "h28/N50/fold5": "2f03f1d6fa8e621a15b65e099a20ad797331626b8c9bb46cc82135c949c05825",
+    "h28/N50/fold6": "00b48a5eb0ac3760ea07499af475bee7147b064417c431c51b7509be38f28fcf",
+    "h28/N50/fold7": "6da98f5583755e54fe0b6a8e2ce34d4b63f10e6d75b4ae70455f9fbdfa85e094",
+    "h28/N50/fold8": "7d5c29b7153870de46f84066b0b67f58b4a6e8674cd1971b33fa10bbc2be89fc",
+    "h28/N50/fold9": "dc5e391f6e2858cd8cefe3e26487775455e62c349a1d3d1567f9eb077e57a4d8",
+    "h7/N100/fold0": "7399d7d1925ba793a74bfafc9ed7ee20ee67cfc31ad7200853befab003689749",
+    "h7/N100/fold1": "102189dcc2b55e19750df6e3a8a826c7c2c6d554033dc4e0a9a25cd2e60a5fa8",
+    "h7/N100/fold10": "7652dd86b02093ff26bb14d154423a509f23599b9ad79e604caead08154c8062",
+    "h7/N100/fold11": "aa88a3ca5104c64b87ebae0eb87344b5db88ced65bb945576afd7f8970d88adf",
+    "h7/N100/fold12": "866192268b03f658ec0455011d62d70dcd8856ac0ffc5ef269d0a9261d41d71f",
+    "h7/N100/fold13": "877b2f195c90606f685060d7590eea5c072b4c3a357d6166cca6040994eaa527",
+    "h7/N100/fold2": "5d7ce6e95fa3338f325d9a6f6b54b7e7609ddb0e271ed4aa5084ce33fd552b07",
+    "h7/N100/fold3": "4de80e062ec4d1af628d885eb46a878c37681ece860592a85e8761b33d634f71",
+    "h7/N100/fold4": "03d0ebf1705cc7f0660dd9cbeb8145c3884b48816cf95e3980940218a5569403",
+    "h7/N100/fold5": "33caffaaec8978dcc1a3a177a1eb53909e775b3a4b04e0dc22c4074a9077a38e",
+    "h7/N100/fold6": "0d54d57c91d70e6d05ffe002361e52a72a5704b3e759862c89e8a920e842c842",
+    "h7/N100/fold7": "6be83f53647c20bf26f11292a4be042835d9d4be243329bfecd44d418b28234a",
+    "h7/N100/fold8": "52b75fbcc9cd72ccf6a288a16124ae38cb8115cd3b2e6b822fc344ed6b5d86de",
+    "h7/N100/fold9": "222b623667777a9affa1ad8274878a034b90528c1bebe5ad6891148f0c0c20b3",
+    "h7/N50/fold0": "67a30f71d8b6ba7969937eec77bf5e38c2eea761a9a365380b55f72592f893ce",
+    "h7/N50/fold1": "4dfdc3704d9494016a6e1e5c37fef7d6dc7a7d9eb0468421c738fb465eda2830",
+    "h7/N50/fold10": "853f47edbc814d23259431313bf9b3f53d18a8eaba86ac414af1ff304b1762a7",
+    "h7/N50/fold11": "3eec50dcf757874bcaa6383238590c814e0a7f6df778e608f7149f9249df89d0",
+    "h7/N50/fold12": "9d3ffe168ffe274258ea0f8acd1051cbe7e1d065c376b067a179a89845120cbd",
+    "h7/N50/fold13": "49adaf163ab5927948c65d0369bd95179ed0803f9fb0283364d422cfd736957e",
+    "h7/N50/fold2": "cf02878ae17628dff21a8f5511fce3c554570dcbf5cff11aeb9e462209fcad4c",
+    "h7/N50/fold3": "9cda95aba6cb3d11c7a0353cd49b0b246dc385d81792bbf355a84ffb1842af54",
+    "h7/N50/fold4": "0b9d2bc997ffd71c5a9495d6ab2d7bc30f00e47e27cfe919981a456342fa7292",
+    "h7/N50/fold5": "224866e80778b984b04c1ce1dc6730ba060f51f3d93f943247a5dfffc7a7d5d7",
+    "h7/N50/fold6": "17d05d6d5659626d85aa4e62665ad2a898b16449ed9c994141d3bda43de60a99",
+    "h7/N50/fold7": "d15a537da66b37c1bc6c846d9035114fefd35fbed1edcd2c6a596a11f1a843dc",
+    "h7/N50/fold8": "961fae5440e0dc117b6514ef52ff6a2ccb06fd2c0a908732829bf33d60edcb2e",
+    "h7/N50/fold9": "2b9f50977d32d54fe1e45a0792bee120d81dc1a5b9da50fee50d24d68862d9fc"
+  },
+  "prediction_sha256": "046862242ce092c9310102b492400cb8eb0b758820972313d30a3720b170864e",
+  "rows": 519033,
+  "thresholds": {
+    "h14/N100/fold0": {
+      "best_iteration": 22,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999897396233,
+      "thresholds": {
+        "0.05": 0.38199859152321725,
+        "0.1": 0.3706477405121369,
+        "0.2": 0.35436621239902794
+      }
+    },
+    "h14/N100/fold1": {
+      "best_iteration": 2,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 0.6868743991416615,
+      "thresholds": {
+        "0.05": 0.3208537392051975,
+        "0.1": 0.3110910799409161,
+        "0.2": 0.30422351419170307
+      }
+    },
+    "h14/N100/fold10": {
+      "best_iteration": 10,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 1.2960052741709602,
+      "thresholds": {
+        "0.05": 0.3454992072240991,
+        "0.1": 0.3338548500188271,
+        "0.2": 0.3173439593956443
+      }
+    },
+    "h14/N100/fold11": {
+      "best_iteration": 10,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 1.429126606206716,
+      "thresholds": {
+        "0.05": 0.2820743749511121,
+        "0.1": 0.2759381458978193,
+        "0.2": 0.2674212785056559
+      }
+    },
+    "h14/N100/fold12": {
+      "best_iteration": 54,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999881696038,
+      "thresholds": {
+        "0.05": 0.36685237836777407,
+        "0.1": 0.3541613057384633,
+        "0.2": 0.33549590133215307
+      }
+    },
+    "h14/N100/fold13": {
+      "best_iteration": 2,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 0.9132670576229363,
+      "thresholds": {
+        "0.05": 0.27123736234614365,
+        "0.1": 0.25378170426089075,
+        "0.2": 0.25378170426089075
+      }
+    },
+    "h14/N100/fold2": {
+      "best_iteration": 2,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 0.6345818496628007,
+      "thresholds": {
+        "0.05": 0.2747262902894622,
+        "0.1": 0.2643845012191532,
+        "0.2": 0.25467900481450917
+      }
+    },
+    "h14/N100/fold3": {
+      "best_iteration": 4,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999899639907,
+      "thresholds": {
+        "0.05": 0.334478491262527,
+        "0.1": 0.32925619615780244,
+        "0.2": 0.3196848410889759
+      }
+    },
+    "h14/N100/fold4": {
+      "best_iteration": 13,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 0.5033063809660121,
+      "thresholds": {
+        "0.05": 0.3336165749974862,
+        "0.1": 0.2886398850106003,
+        "0.2": 0.2484133624532811
+      }
+    },
+    "h14/N100/fold5": {
+      "best_iteration": 26,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 1.0810906812187167,
+      "thresholds": {
+        "0.05": 0.3570241110620366,
+        "0.1": 0.33432412837574094,
+        "0.2": 0.30963442443084055
+      }
+    },
+    "h14/N100/fold6": {
+      "best_iteration": 1,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 3.057986402863034,
+      "thresholds": {
+        "0.05": 0.3220601586009573,
+        "0.1": 0.32100942410384936,
+        "0.2": 0.3173006841493692
+      }
+    },
+    "h14/N100/fold7": {
+      "best_iteration": 1,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 1.1061888999770575,
+      "thresholds": {
+        "0.05": 0.2746631341297621,
+        "0.1": 0.2712687799524849,
+        "0.2": 0.2655512271216419
+      }
+    },
+    "h14/N100/fold8": {
+      "best_iteration": 11,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 0.5843601013031093,
+      "thresholds": {
+        "0.05": 0.1689639811731619,
+        "0.1": 0.15742368969232445,
+        "0.2": 0.14661165042487534
+      }
+    },
+    "h14/N100/fold9": {
+      "best_iteration": 14,
+      "calibration_rows": 233711,
+      "complete_case_share": 1.0,
+      "temperature": 0.9344324710412559,
+      "thresholds": {
+        "0.05": 0.2531487761384989,
+        "0.1": 0.24278346056563666,
+        "0.2": 0.22862313985587823
+      }
+    },
+    "h14/N50/fold0": {
+      "best_iteration": 9,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999999068062495,
+      "thresholds": {
+        "0.05": 0.3589032436256206,
+        "0.1": 0.35050916436371926,
+        "0.2": 0.3449574500111614
+      }
+    },
+    "h14/N50/fold1": {
+      "best_iteration": 1,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 0.6218483144378965,
+      "thresholds": {
+        "0.05": 0.28266321979169406,
+        "0.1": 0.2783945485845413,
+        "0.2": 0.276239567086853
+      }
+    },
+    "h14/N50/fold10": {
+      "best_iteration": 10,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 1.7839335331986959,
+      "thresholds": {
+        "0.05": 0.3423975377892559,
+        "0.1": 0.326407391472802,
+        "0.2": 0.3117127613273261
+      }
+    },
+    "h14/N50/fold11": {
+      "best_iteration": 10,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 1.1293791849919326,
+      "thresholds": {
+        "0.05": 0.2847170942653653,
+        "0.1": 0.2684177741083286,
+        "0.2": 0.25390888871595135
+      }
+    },
+    "h14/N50/fold12": {
+      "best_iteration": 46,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999999349888475,
+      "thresholds": {
+        "0.05": 0.35519366110057043,
+        "0.1": 0.34358339932154014,
+        "0.2": 0.3266213360539624
+      }
+    },
+    "h14/N50/fold13": {
+      "best_iteration": 3,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 1.2701130564140957,
+      "thresholds": {
+        "0.05": 0.2793625817362923,
+        "0.1": 0.27371730176255654,
+        "0.2": 0.2683260620229716
+      }
+    },
+    "h14/N50/fold2": {
+      "best_iteration": 1,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 0.7840626684739646,
+      "thresholds": {
+        "0.05": 0.27483937765423766,
+        "0.1": 0.27148414759137435,
+        "0.2": 0.2670069131453076
+      }
+    },
+    "h14/N50/fold3": {
+      "best_iteration": 3,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 1.5381321077638515,
+      "thresholds": {
+        "0.05": 0.31616455752110517,
+        "0.1": 0.3018903598725695,
+        "0.2": 0.2970754293475187
+      }
+    },
+    "h14/N50/fold4": {
+      "best_iteration": 11,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 0.47838123548936595,
+      "thresholds": {
+        "0.05": 0.34774862800022127,
+        "0.1": 0.2975456614227897,
+        "0.2": 0.23335860593901417
+      }
+    },
+    "h14/N50/fold5": {
+      "best_iteration": 18,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 0.7452693929729994,
+      "thresholds": {
+        "0.05": 0.37528423501553676,
+        "0.1": 0.3492945402563877,
+        "0.2": 0.30237840568812246
+      }
+    },
+    "h14/N50/fold6": {
+      "best_iteration": 1,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 2.200043700592839,
+      "thresholds": {
+        "0.05": 0.3149426157026449,
+        "0.1": 0.31478278466407567,
+        "0.2": 0.3120124633192448
+      }
+    },
+    "h14/N50/fold7": {
+      "best_iteration": 1,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 1.0276204454265596,
+      "thresholds": {
+        "0.05": 0.26391993580494194,
+        "0.1": 0.26259295804821975,
+        "0.2": 0.2574663574265651
+      }
+    },
+    "h14/N50/fold8": {
+      "best_iteration": 31,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 0.7793560018468982,
+      "thresholds": {
+        "0.05": 0.23053517610712215,
+        "0.1": 0.19478724654524662,
+        "0.2": 0.17028423028041081
+      }
+    },
+    "h14/N50/fold9": {
+      "best_iteration": 15,
+      "calibration_rows": 125101,
+      "complete_case_share": 1.0,
+      "temperature": 0.8976326095143721,
+      "thresholds": {
+        "0.05": 0.2662820432617068,
+        "0.1": 0.25493322222427306,
+        "0.2": 0.2407898021448034
+      }
+    },
+    "h28/N100/fold0": {
+      "best_iteration": 13,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999999289220867,
+      "thresholds": {
+        "0.05": 0.3762473565570716,
+        "0.1": 0.3727131725098332,
+        "0.2": 0.3664428422227741
+      }
+    },
+    "h28/N100/fold1": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.8042015021402948,
+      "thresholds": {
+        "0.05": 0.35205873844341584,
+        "0.1": 0.34761086254976503,
+        "0.2": 0.3393822485958577
+      }
+    },
+    "h28/N100/fold10": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999897142499,
+      "thresholds": {
+        "0.05": 0.309170515539713,
+        "0.1": 0.30841011636361615,
+        "0.2": 0.30838802234642576
+      }
+    },
+    "h28/N100/fold11": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.8301377672504584,
+      "thresholds": {
+        "0.05": 0.23409058289357274,
+        "0.1": 0.2295137329893867,
+        "0.2": 0.21406760373064376
+      }
+    },
+    "h28/N100/fold12": {
+      "best_iteration": 11,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999881434097,
+      "thresholds": {
+        "0.05": 0.323385690821673,
+        "0.1": 0.318718300596467,
+        "0.2": 0.30774859569125884
+      }
+    },
+    "h28/N100/fold13": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.38717333778933394,
+      "thresholds": {
+        "0.05": 0.13695452622547286,
+        "0.1": 0.13695452622547286,
+        "0.2": 0.13695452622547286
+      }
+    },
+    "h28/N100/fold2": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 3.1682069046856616,
+      "thresholds": {
+        "0.05": 0.32990073866917463,
+        "0.1": 0.3273123403118348,
+        "0.2": 0.3267101171933395
+      }
+    },
+    "h28/N100/fold3": {
+      "best_iteration": 4,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.5550230486229139,
+      "thresholds": {
+        "0.05": 0.32783647949235095,
+        "0.1": 0.308665114379464,
+        "0.2": 0.2737483642975526
+      }
+    },
+    "h28/N100/fold4": {
+      "best_iteration": 10,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.7010903615522769,
+      "thresholds": {
+        "0.05": 0.4034734582179127,
+        "0.1": 0.3873957864245245,
+        "0.2": 0.3566823125046424
+      }
+    },
+    "h28/N100/fold5": {
+      "best_iteration": 10,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.5743610092308832,
+      "thresholds": {
+        "0.05": 0.3585611211578205,
+        "0.1": 0.32401567182881696,
+        "0.2": 0.28885915604998186
+      }
+    },
+    "h28/N100/fold6": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999999058165967,
+      "thresholds": {
+        "0.05": 0.3217653278221732,
+        "0.1": 0.3204314171892798,
+        "0.2": 0.3204314171892798
+      }
+    },
+    "h28/N100/fold7": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999883827666,
+      "thresholds": {
+        "0.05": 0.3147752762168393,
+        "0.1": 0.31375487589424894,
+        "0.2": 0.3133758047573949
+      }
+    },
+    "h28/N100/fold8": {
+      "best_iteration": 6,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.522598779971267,
+      "thresholds": {
+        "0.05": 0.17625984003943465,
+        "0.1": 0.1673251900643062,
+        "0.2": 0.153726299548335
+      }
+    },
+    "h28/N100/fold9": {
+      "best_iteration": 1,
+      "calibration_rows": 233369,
+      "complete_case_share": 1.0,
+      "temperature": 0.41821836344327823,
+      "thresholds": {
+        "0.05": 0.16388318497402454,
+        "0.1": 0.16127137109167325,
+        "0.2": 0.15786761024095716
+      }
+    },
+    "h28/N50/fold0": {
+      "best_iteration": 5,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999933769911,
+      "thresholds": {
+        "0.05": 0.35035892241567246,
+        "0.1": 0.3488689863470801,
+        "0.2": 0.34537496939886664
+      }
+    },
+    "h28/N50/fold1": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.5766149149912032,
+      "thresholds": {
+        "0.05": 0.3354180218552062,
+        "0.1": 0.3338431472561807,
+        "0.2": 0.32407264281398684
+      }
+    },
+    "h28/N50/fold10": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999897692075,
+      "thresholds": {
+        "0.05": 0.3075342573531967,
+        "0.1": 0.30632685788821684,
+        "0.2": 0.3045559681649258
+      }
+    },
+    "h28/N50/fold11": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.7839702480216387,
+      "thresholds": {
+        "0.05": 0.2157185407243246,
+        "0.1": 0.2141111643741596,
+        "0.2": 0.20106216894443643
+      }
+    },
+    "h28/N50/fold12": {
+      "best_iteration": 5,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999929952209,
+      "thresholds": {
+        "0.05": 0.3064375555001218,
+        "0.1": 0.30399815693280646,
+        "0.2": 0.30041174761745326
+      }
+    },
+    "h28/N50/fold13": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.4778500933710198,
+      "thresholds": {
+        "0.05": 0.17805316160349538,
+        "0.1": 0.1650298515783525,
+        "0.2": 0.16487861649522187
+      }
+    },
+    "h28/N50/fold2": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.9471339410243165,
+      "thresholds": {
+        "0.05": 0.31699492141166236,
+        "0.1": 0.3142539899528746,
+        "0.2": 0.300180087982728
+      }
+    },
+    "h28/N50/fold3": {
+      "best_iteration": 3,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.8067759640597346,
+      "thresholds": {
+        "0.05": 0.30325898342760554,
+        "0.1": 0.2901691175357631,
+        "0.2": 0.2749426059925233
+      }
+    },
+    "h28/N50/fold4": {
+      "best_iteration": 11,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.8450423704714883,
+      "thresholds": {
+        "0.05": 0.4371624418370478,
+        "0.1": 0.41341239707887173,
+        "0.2": 0.36080425776652447
+      }
+    },
+    "h28/N50/fold5": {
+      "best_iteration": 10,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.4780493976530468,
+      "thresholds": {
+        "0.05": 0.4310792211582551,
+        "0.1": 0.37735590636923666,
+        "0.2": 0.30826266099585503
+      }
+    },
+    "h28/N50/fold6": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999998840488664,
+      "thresholds": {
+        "0.05": 0.3230467645349196,
+        "0.1": 0.32195147760778076,
+        "0.2": 0.31949544871296787
+      }
+    },
+    "h28/N50/fold7": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999893958676,
+      "thresholds": {
+        "0.05": 0.3148534536065506,
+        "0.1": 0.31278616807614457,
+        "0.2": 0.31142035614454966
+      }
+    },
+    "h28/N50/fold8": {
+      "best_iteration": 10,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.5749684359415317,
+      "thresholds": {
+        "0.05": 0.17462877731035278,
+        "0.1": 0.15846332644513195,
+        "0.2": 0.1431748901343496
+      }
+    },
+    "h28/N50/fold9": {
+      "best_iteration": 1,
+      "calibration_rows": 124919,
+      "complete_case_share": 1.0,
+      "temperature": 0.47813401267662814,
+      "thresholds": {
+        "0.05": 0.1588006056829698,
+        "0.1": 0.15608441487068167,
+        "0.2": 0.15399919808090465
+      }
+    },
+    "h7/N100/fold0": {
+      "best_iteration": 36,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999937252009,
+      "thresholds": {
+        "0.05": 0.3938941383261406,
+        "0.1": 0.3824490617309746,
+        "0.2": 0.3659966384091025
+      }
+    },
+    "h7/N100/fold1": {
+      "best_iteration": 10,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 0.7428813797872243,
+      "thresholds": {
+        "0.05": 0.37294036322928925,
+        "0.1": 0.34482754710671104,
+        "0.2": 0.3157949408675628
+      }
+    },
+    "h7/N100/fold10": {
+      "best_iteration": 1,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 2.6673496897421325,
+      "thresholds": {
+        "0.05": 0.2995852555616909,
+        "0.1": 0.2987282705023353,
+        "0.2": 0.2982744213744547
+      }
+    },
+    "h7/N100/fold11": {
+      "best_iteration": 5,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 1.1824149003006592,
+      "thresholds": {
+        "0.05": 0.26691807897207476,
+        "0.1": 0.26215987851580236,
+        "0.2": 0.25666624075857536
+      }
+    },
+    "h7/N100/fold12": {
+      "best_iteration": 13,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 2.182146203653612,
+      "thresholds": {
+        "0.05": 0.32777732979571106,
+        "0.1": 0.31787566234266423,
+        "0.2": 0.302928432362569
+      }
+    },
+    "h7/N100/fold13": {
+      "best_iteration": 4,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 1.301915059048991,
+      "thresholds": {
+        "0.05": 0.2920487501123715,
+        "0.1": 0.28389107888952586,
+        "0.2": 0.276123111644312
+      }
+    },
+    "h7/N100/fold2": {
+      "best_iteration": 1,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 0.6903566676544735,
+      "thresholds": {
+        "0.05": 0.2708503921529587,
+        "0.1": 0.25991358485483385,
+        "0.2": 0.2532031745564904
+      }
+    },
+    "h7/N100/fold3": {
+      "best_iteration": 1,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999998933654464,
+      "thresholds": {
+        "0.05": 0.3230852948253192,
+        "0.1": 0.3198181131574895,
+        "0.2": 0.3190976370698107
+      }
+    },
+    "h7/N100/fold4": {
+      "best_iteration": 21,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 0.5429159266150934,
+      "thresholds": {
+        "0.05": 0.3597413099875673,
+        "0.1": 0.2974449682498501,
+        "0.2": 0.24400681821055337
+      }
+    },
+    "h7/N100/fold5": {
+      "best_iteration": 11,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 0.4940070507829996,
+      "thresholds": {
+        "0.05": 0.3299653835005426,
+        "0.1": 0.3011393131937564,
+        "0.2": 0.26485075352436244
+      }
+    },
+    "h7/N100/fold6": {
+      "best_iteration": 1,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 1.4351516047975175,
+      "thresholds": {
+        "0.05": 0.3028045684477585,
+        "0.1": 0.3004923001027146,
+        "0.2": 0.29452221575973947
+      }
+    },
+    "h7/N100/fold7": {
+      "best_iteration": 1,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 0.8345544897281316,
+      "thresholds": {
+        "0.05": 0.24840756350177895,
+        "0.1": 0.24697153368853916,
+        "0.2": 0.24294755231406254
+      }
+    },
+    "h7/N100/fold8": {
+      "best_iteration": 12,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 0.7255952042449654,
+      "thresholds": {
+        "0.05": 0.23314048007643917,
+        "0.1": 0.22199514305647608,
+        "0.2": 0.20747630709686019
+      }
+    },
+    "h7/N100/fold9": {
+      "best_iteration": 24,
+      "calibration_rows": 233894,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999998949770874,
+      "thresholds": {
+        "0.05": 0.319070881538195,
+        "0.1": 0.31486802025298727,
+        "0.2": 0.3096713515753685
+      }
+    },
+    "h7/N50/fold0": {
+      "best_iteration": 5,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999999110463755,
+      "thresholds": {
+        "0.05": 0.3393397878745264,
+        "0.1": 0.3370424257160785,
+        "0.2": 0.33346480467281875
+      }
+    },
+    "h7/N50/fold1": {
+      "best_iteration": 2,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 0.674089816401105,
+      "thresholds": {
+        "0.05": 0.27426688146238737,
+        "0.1": 0.26920047091793337,
+        "0.2": 0.2596299459963806
+      }
+    },
+    "h7/N50/fold10": {
+      "best_iteration": 1,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 2.1784234374378073,
+      "thresholds": {
+        "0.05": 0.29368602374292924,
+        "0.1": 0.29368602374292924,
+        "0.2": 0.29338569325127517
+      }
+    },
+    "h7/N50/fold11": {
+      "best_iteration": 5,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 1.0919779937588092,
+      "thresholds": {
+        "0.05": 0.2670967495752317,
+        "0.1": 0.26143589409919327,
+        "0.2": 0.25467590114426375
+      }
+    },
+    "h7/N50/fold12": {
+      "best_iteration": 26,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 2.614474892310199,
+      "thresholds": {
+        "0.05": 0.3494607396640354,
+        "0.1": 0.33829285974244505,
+        "0.2": 0.32265285632058444
+      }
+    },
+    "h7/N50/fold13": {
+      "best_iteration": 13,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 1.559629931615329,
+      "thresholds": {
+        "0.05": 0.3394490352766979,
+        "0.1": 0.31107672104558115,
+        "0.2": 0.2958419608690216
+      }
+    },
+    "h7/N50/fold2": {
+      "best_iteration": 2,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 0.7239347853992665,
+      "thresholds": {
+        "0.05": 0.28667005753804164,
+        "0.1": 0.28293874269818425,
+        "0.2": 0.2541355632635511
+      }
+    },
+    "h7/N50/fold3": {
+      "best_iteration": 9,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 3.9999998960838195,
+      "thresholds": {
+        "0.05": 0.3415800191753899,
+        "0.1": 0.33809245635057766,
+        "0.2": 0.33405991880801816
+      }
+    },
+    "h7/N50/fold4": {
+      "best_iteration": 12,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 0.5571120625218653,
+      "thresholds": {
+        "0.05": 0.35014713833727024,
+        "0.1": 0.32465823204162864,
+        "0.2": 0.2877146393944986
+      }
+    },
+    "h7/N50/fold5": {
+      "best_iteration": 11,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 0.5554463042291212,
+      "thresholds": {
+        "0.05": 0.309886271990472,
+        "0.1": 0.2656719666665396,
+        "0.2": 0.22944826329371262
+      }
+    },
+    "h7/N50/fold6": {
+      "best_iteration": 1,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 1.4760768800839166,
+      "thresholds": {
+        "0.05": 0.2965662014931095,
+        "0.1": 0.2946345231541531,
+        "0.2": 0.2919495536192595
+      }
+    },
+    "h7/N50/fold7": {
+      "best_iteration": 1,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 0.8477879174132426,
+      "thresholds": {
+        "0.05": 0.24792091739369587,
+        "0.1": 0.24642613783374787,
+        "0.2": 0.2430455029531968
+      }
+    },
+    "h7/N50/fold8": {
+      "best_iteration": 33,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 0.9757845070786242,
+      "thresholds": {
+        "0.05": 0.2939780296579704,
+        "0.1": 0.2555487354210683,
+        "0.2": 0.2324250776655126
+      }
+    },
+    "h7/N50/fold9": {
+      "best_iteration": 10,
+      "calibration_rows": 125206,
+      "complete_case_share": 1.0,
+      "temperature": 3.999999921952016,
+      "thresholds": {
+        "0.05": 0.31695073623734293,
+        "0.1": 0.31335504842409084,
+        "0.2": 0.30943496993065184
+      }
+    }
+  }
+}

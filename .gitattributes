@@ -1,3 +1,7 @@
 artifacts/** text eol=lf
 src/research/** text eol=lf
 tests/research/** text eol=lf
+
+*.parquet binary
+*.zip binary
+artifacts/p5a/final/*.txt -text

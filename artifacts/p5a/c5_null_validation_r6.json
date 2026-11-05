@@ -1,0 +1,98 @@
+{
+  "b3_self_check": {
+    "controlled": {
+      "bootstrap_se": 0.0,
+      "diagnostic": "DEGENERATE_SE",
+      "lift": 0.0,
+      "p": 1.0
+    },
+    "natural": {
+      "bootstrap_se": 0.0,
+      "diagnostic": "DEGENERATE_SE",
+      "lift": 0.0,
+      "p": 1.0
+    },
+    "pass": true
+  },
+  "block_days": 28,
+  "bootstrap_axis": "D4 observed scored-date grid; unique full-panel dates before episode mask",
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20274201,
+  "bootstrap_seed_base": 20260101,
+  "controlled": {
+    "0.025": {
+      "ci95_clopper_pearson": [
+        0.021158171970208632,
+        0.043715085006238906
+      ],
+      "pass": true,
+      "rate": 0.031,
+      "rejected": 31,
+      "required_rate_bounds": [
+        0.01,
+        0.05
+      ]
+    },
+    "0.05": {
+      "ci95_clopper_pearson": [
+        0.04257554968661718,
+        0.07210774628325273
+      ],
+      "pass": true,
+      "rate": 0.056,
+      "rejected": 56,
+      "required_rate_bounds": [
+        0.02,
+        0.09
+      ]
+    }
+  },
+  "dates": 874,
+  "episode_dates": 70,
+  "gap_audit_sha256": "eb1cce6b2662b0295c9b91f4cd5a59608f400b949b0c35c0f353a68416d78f60",
+  "input_sha256": {
+    "b3_reconstruction": "5fa1adee05c2db30fc69d0b6925ad6abf19705d4228c00aa213f04d587d4e497",
+    "baseline_metrics": "05b0bfffbf012a81d4042a4be2b59ae89552d56dc8b61a87498a21dfb8bc64bb",
+    "labels_v1": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac"
+  },
+  "natural": {
+    "0.025": {
+      "ci95_clopper_pearson": [
+        0.01786690592524969,
+        0.03904174680597016
+      ],
+      "pass": true,
+      "rate": 0.027,
+      "rejected": 27,
+      "required_rate_bounds": [
+        0.01,
+        0.05
+      ]
+    },
+    "0.05": {
+      "ci95_clopper_pearson": [
+        0.0408233511256307,
+        0.06987400557706731
+      ],
+      "pass": true,
+      "rate": 0.054,
+      "rejected": 54,
+      "required_rate_bounds": [
+        0.02,
+        0.09
+      ]
+    }
+  },
+  "natural_coverage_summary": {
+    "candidate_mean": 0.1042144602558574,
+    "candidate_sd": 0.003428714333176864,
+    "shared_comparator_mean": 0.10436323127784965,
+    "shared_comparator_sd": 0.003412602407135848
+  },
+  "noise_sd": 0.05968169583611124,
+  "noise_sd_multiple": 1.0,
+  "replicates": 1000,
+  "seed": 20260202,
+  "specification": "C5 two symmetric selectors with independently perturbed selection/test scores",
+  "test_rows": 6957
+}

@@ -1,0 +1,493 @@
+{
+  "costs": {
+    "band": "0.05",
+    "basket_n": 20,
+    "capital": 2000,
+    "deferred_exit_slip_mult": 2,
+    "delay_days": 0,
+    "entry_expiry_hours": 24,
+    "extra": [],
+    "fee": "kraken_entry",
+    "fee_side": "taker",
+    "first_day": 19174,
+    "haircut": "0.5",
+    "hold_days": 14,
+    "k": 5,
+    "last_day": 20453,
+    "liq_fill_cap": "0.01",
+    "liq_lookback_days": 7,
+    "liq_min_bars": 48,
+    "liq_order_cap": "0.01",
+    "max_weight": "0.20",
+    "min_notional": 10,
+    "slippage_bps": 15,
+    "stale_gap_hours": 24
+  },
+  "decision_days": 1280,
+  "input_dataset_sha256": {
+    "b3_reconstruction": "5fa1adee05c2db30fc69d0b6925ad6abf19705d4228c00aa213f04d587d4e497",
+    "candles_1h_v4": "01ee6e7545d3863ba5d93e55d3b438281eccd327e1c1c1be15e558262b3f18f4",
+    "successor_candles_1h_v1": "bd49f0fcc7b60bd313807f8fe9b100206ca8e1c29b43aab4be07b3329667b0bb",
+    "successor_manifest": "39fc6a0fc0fcf78f0d202e569345052828868b067ffb5902fd9fce7928685780"
+  },
+  "passes": {
+    "as_recorded": {
+      "B3": {
+        "annualised_return": -0.32811978849758316,
+        "by_btc_regime": {
+          "BTC_ABOVE_MA200": {
+            "annualised_arithmetic": -0.15461459996539637,
+            "compounded_return": -0.6347318029082134,
+            "days": 854,
+            "mean_daily_return": -0.00042360164374081197
+          },
+          "BTC_NOT_ABOVE_MA200": {
+            "annualised_arithmetic": -0.04813436917385308,
+            "compounded_return": -0.32122368099656806,
+            "days": 426,
+            "mean_daily_return": -0.00013187498403795364
+          }
+        },
+        "exposure_mean": 0.6302602707091339,
+        "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+        "fees_share_of_gross_pnl": null,
+        "fills": 588,
+        "final_equity": 495.8708045419651,
+        "gross_pnl_before_fees": -503.3666320731086,
+        "hit_rate": 0.436426116838488,
+        "ledger_reconciled": true,
+        "max_drawdown": -0.8014188058485583,
+        "max_drawdown_duration_days": 1252,
+        "mean_gross_return_per_trade_mid": 0.015475948619306493,
+        "mean_net_return_per_trade": -0.0036362987078840886,
+        "net_return": -0.7520645977290175,
+        "payoff_ratio": 1.2452590990959034,
+        "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+        "sharpe_daily": -0.1585240171657113,
+        "sortino": -0.24185263727023892,
+        "start_equity": 2000.0,
+        "time_in_market": 0.8220140515222483,
+        "total_fees": 1000.7625633849264,
+        "total_slippage_cost": 187.6420486985041,
+        "trades_closed": 291,
+        "turnover_gross_traded_over_avg_equity": 118.87104905443947,
+        "turnover_per_year": 33.89682258193,
+        "volatility_annualised": 0.7517892259221887,
+        "worst_trade_net_return": -0.6159194764219739,
+        "yearly": {
+          "2022": {
+            "days": 183,
+            "max_drawdown": -0.6862094314049403,
+            "return": -0.5344680235202107
+          },
+          "2023": {
+            "days": 365,
+            "max_drawdown": -0.5500263709017222,
+            "return": 0.3045568576389537
+          },
+          "2024": {
+            "days": 366,
+            "max_drawdown": -0.7624249190108969,
+            "return": -0.21852418055945932
+          },
+          "2025": {
+            "days": 365,
+            "max_drawdown": -0.5609287618569508,
+            "return": -0.4770279104429318
+          },
+          "2026": {
+            "days": 1,
+            "max_drawdown": -0.001077126291922581,
+            "return": -0.001077126291922581
+          }
+        }
+      },
+      "candidate_clears_1_9_percent_hurdle": true,
+      "candidate_minus_b3_net_return": 1.4160132911359693,
+      "random_percentiles": {
+        "RANDOM-SAMEDATE": 0.507,
+        "RANDOM-TIMING": 0.617
+      },
+      "selected_candidate": {
+        "annualised_return": 0.156270467658558,
+        "by_btc_regime": {
+          "BTC_ABOVE_MA200": {
+            "annualised_arithmetic": 0.43096153891157235,
+            "compounded_return": 1.0784396516369168,
+            "days": 854,
+            "mean_daily_return": 0.001180716544963212
+          },
+          "BTC_NOT_ABOVE_MA200": {
+            "annualised_arithmetic": 0.005502177857381133,
+            "compounded_return": -0.1994241006244898,
+            "days": 426,
+            "mean_daily_return": 1.507445988323598e-05
+          }
+        },
+        "exposure_mean": 0.4816581727129792,
+        "fees_share_note": null,
+        "fees_share_of_gross_pnl": 0.4571685089619507,
+        "fills": 367,
+        "final_equity": 3327.8973868139037,
+        "gross_pnl_before_fees": 2446.2423583322034,
+        "hit_rate": 0.5113636363636364,
+        "ledger_reconciled": true,
+        "max_drawdown": -0.5662373204674656,
+        "max_drawdown_duration_days": 843,
+        "mean_gross_return_per_trade_mid": 0.054729913533258075,
+        "mean_net_return_per_trade": 0.03487886831821169,
+        "net_return": 0.6639486934069518,
+        "payoff_ratio": 1.4767221311332277,
+        "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+        "sharpe_daily": 0.5404891867159581,
+        "sortino": 0.7933005548287593,
+        "start_equity": 2000.0,
+        "time_in_market": 0.750975800156128,
+        "total_fees": 1118.3449715182994,
+        "total_slippage_cost": 209.6951447122339,
+        "trades_closed": 176,
+        "turnover_gross_traded_over_avg_equity": 70.66108298617927,
+        "turnover_per_year": 20.149449445277682,
+        "volatility_annualised": 0.5353730517143402,
+        "worst_trade_net_return": -0.9455541835084286,
+        "yearly": {
+          "2022": {
+            "days": 183,
+            "max_drawdown": -0.5662373204674656,
+            "return": -0.4786580428097823
+          },
+          "2023": {
+            "days": 365,
+            "max_drawdown": -0.13990962722146427,
+            "return": 0.6956150426510388
+          },
+          "2024": {
+            "days": 366,
+            "max_drawdown": -0.4046959401414658,
+            "return": 0.1735418374388702
+          },
+          "2025": {
+            "days": 365,
+            "max_drawdown": -0.29445008489970004,
+            "return": 0.6039521764788685
+          },
+          "2026": {
+            "days": 1,
+            "max_drawdown": 0.0,
+            "return": 0.0
+          }
+        }
+      },
+      "successor_coverage": {
+        "MC_TO_BEAMX_MCUSDT": {
+          "first_slot": 472208,
+          "first_tradeable_ms": 1699948800000,
+          "last_slot": 490895,
+          "months_missing": [],
+          "months_needed": [
+            "2023-11",
+            "2023-12",
+            "2024-01",
+            "2024-02",
+            "2024-03",
+            "2024-04",
+            "2024-05",
+            "2024-06",
+            "2024-07",
+            "2024-08",
+            "2024-09",
+            "2024-10",
+            "2024-11",
+            "2024-12",
+            "2025-01",
+            "2025-02",
+            "2025-03",
+            "2025-04",
+            "2025-05",
+            "2025-06",
+            "2025-07",
+            "2025-08",
+            "2025-09",
+            "2025-10",
+            "2025-11",
+            "2025-12"
+          ],
+          "status": "COMPLETE",
+          "successor": "BEAMXUSDT"
+        },
+        "TOMO_TO_VIC_TOMOUSDT": {
+          "first_slot": 472440,
+          "first_tradeable_ms": 1700784000000,
+          "last_slot": 490895,
+          "months_missing": [],
+          "months_needed": [
+            "2023-11",
+            "2023-12",
+            "2024-01",
+            "2024-02",
+            "2024-03",
+            "2024-04",
+            "2024-05",
+            "2024-06",
+            "2024-07",
+            "2024-08",
+            "2024-09",
+            "2024-10",
+            "2024-11",
+            "2024-12",
+            "2025-01",
+            "2025-02",
+            "2025-03",
+            "2025-04",
+            "2025-05",
+            "2025-06",
+            "2025-07",
+            "2025-08",
+            "2025-09",
+            "2025-10",
+            "2025-11",
+            "2025-12"
+          ],
+          "status": "COMPLETE",
+          "successor": "VICUSDT"
+        }
+      }
+    },
+    "credited_if_verified": {
+      "B3": {
+        "annualised_return": -0.32811978849758316,
+        "by_btc_regime": {
+          "BTC_ABOVE_MA200": {
+            "annualised_arithmetic": -0.15461459996539637,
+            "compounded_return": -0.6347318029082134,
+            "days": 854,
+            "mean_daily_return": -0.00042360164374081197
+          },
+          "BTC_NOT_ABOVE_MA200": {
+            "annualised_arithmetic": -0.04813436917385308,
+            "compounded_return": -0.32122368099656806,
+            "days": 426,
+            "mean_daily_return": -0.00013187498403795364
+          }
+        },
+        "exposure_mean": 0.6302602707091339,
+        "fees_share_note": "gross P&L is not positive, the ratio is undefined",
+        "fees_share_of_gross_pnl": null,
+        "fills": 588,
+        "final_equity": 495.8708045419651,
+        "gross_pnl_before_fees": -503.3666320731086,
+        "hit_rate": 0.436426116838488,
+        "ledger_reconciled": true,
+        "max_drawdown": -0.8014188058485583,
+        "max_drawdown_duration_days": 1252,
+        "mean_gross_return_per_trade_mid": 0.015475948619306493,
+        "mean_net_return_per_trade": -0.0036362987078840886,
+        "net_return": -0.7520645977290175,
+        "payoff_ratio": 1.2452590990959034,
+        "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+        "sharpe_daily": -0.1585240171657113,
+        "sortino": -0.24185263727023892,
+        "start_equity": 2000.0,
+        "time_in_market": 0.8220140515222483,
+        "total_fees": 1000.7625633849264,
+        "total_slippage_cost": 187.6420486985041,
+        "trades_closed": 291,
+        "turnover_gross_traded_over_avg_equity": 118.87104905443947,
+        "turnover_per_year": 33.89682258193,
+        "volatility_annualised": 0.7517892259221887,
+        "worst_trade_net_return": -0.6159194764219739,
+        "yearly": {
+          "2022": {
+            "days": 183,
+            "max_drawdown": -0.6862094314049403,
+            "return": -0.5344680235202107
+          },
+          "2023": {
+            "days": 365,
+            "max_drawdown": -0.5500263709017222,
+            "return": 0.3045568576389537
+          },
+          "2024": {
+            "days": 366,
+            "max_drawdown": -0.7624249190108969,
+            "return": -0.21852418055945932
+          },
+          "2025": {
+            "days": 365,
+            "max_drawdown": -0.5609287618569508,
+            "return": -0.4770279104429318
+          },
+          "2026": {
+            "days": 1,
+            "max_drawdown": -0.001077126291922581,
+            "return": -0.001077126291922581
+          }
+        }
+      },
+      "candidate_clears_1_9_percent_hurdle": true,
+      "candidate_minus_b3_net_return": 1.760789613693044,
+      "random_percentiles": {
+        "RANDOM-SAMEDATE": 0.497,
+        "RANDOM-TIMING": 0.611
+      },
+      "selected_candidate": {
+        "annualised_return": 0.2200557342548095,
+        "by_btc_regime": {
+          "BTC_ABOVE_MA200": {
+            "annualised_arithmetic": 0.4499351149074607,
+            "compounded_return": 1.1267535191698146,
+            "days": 854,
+            "mean_daily_return": 0.0012326989449519472
+          },
+          "BTC_NOT_ABOVE_MA200": {
+            "annualised_arithmetic": 0.1701158216258974,
+            "compounded_return": -0.055497029694283606,
+            "days": 426,
+            "mean_daily_return": 0.00046607074418054083
+          }
+        },
+        "exposure_mean": 0.41251286278349303,
+        "fees_share_note": null,
+        "fees_share_of_gross_pnl": 0.40766166801613074,
+        "fills": 395,
+        "final_equity": 4017.4500319280537,
+        "gross_pnl_before_fees": 3405.9082841577665,
+        "hit_rate": 0.5157894736842106,
+        "ledger_reconciled": true,
+        "max_drawdown": -0.5662373204674656,
+        "max_drawdown_duration_days": 825,
+        "mean_gross_return_per_trade_mid": 0.05681199435435851,
+        "mean_net_return_per_trade": 0.03692176234846573,
+        "net_return": 1.0087250159640266,
+        "payoff_ratio": 1.4870407538158943,
+        "sharpe_caveat": "daily Sharpe, annualised by sqrt(365): crypto trades every day; daily returns are autocorrelated and heavy-tailed, so the ratio is a descriptive number, not a test statistic, and is unreliable over 3.5 years",
+        "sharpe_daily": 0.6354035323518293,
+        "sortino": 0.9519539545031783,
+        "start_equity": 2000.0,
+        "time_in_market": 0.45901639344262296,
+        "total_fees": 1388.4582522297128,
+        "total_slippage_cost": 260.3441713610961,
+        "trades_closed": 190,
+        "turnover_gross_traded_over_avg_equity": 77.48790973712876,
+        "turnover_per_year": 22.096161760978124,
+        "volatility_annualised": 0.5615451255700956,
+        "worst_trade_net_return": -0.9455541835084286,
+        "yearly": {
+          "2022": {
+            "days": 183,
+            "max_drawdown": -0.5662373204674656,
+            "return": -0.4786580428097823
+          },
+          "2023": {
+            "days": 365,
+            "max_drawdown": -0.13534489917458525,
+            "return": 0.8266487977449102
+          },
+          "2024": {
+            "days": 366,
+            "max_drawdown": -0.44364290679008767,
+            "return": 0.35057553536241715
+          },
+          "2025": {
+            "days": 365,
+            "max_drawdown": -0.31660557907067444,
+            "return": 0.5617944537772825
+          },
+          "2026": {
+            "days": 1,
+            "max_drawdown": 0.0,
+            "return": 0.0
+          }
+        }
+      },
+      "successor_coverage": {
+        "MC_TO_BEAMX_MCUSDT": {
+          "first_slot": 472208,
+          "first_tradeable_ms": 1699948800000,
+          "last_slot": 490895,
+          "months_missing": [],
+          "months_needed": [
+            "2023-11",
+            "2023-12",
+            "2024-01",
+            "2024-02",
+            "2024-03",
+            "2024-04",
+            "2024-05",
+            "2024-06",
+            "2024-07",
+            "2024-08",
+            "2024-09",
+            "2024-10",
+            "2024-11",
+            "2024-12",
+            "2025-01",
+            "2025-02",
+            "2025-03",
+            "2025-04",
+            "2025-05",
+            "2025-06",
+            "2025-07",
+            "2025-08",
+            "2025-09",
+            "2025-10",
+            "2025-11",
+            "2025-12"
+          ],
+          "status": "COMPLETE",
+          "successor": "BEAMXUSDT"
+        },
+        "TOMO_TO_VIC_TOMOUSDT": {
+          "first_slot": 472440,
+          "first_tradeable_ms": 1700784000000,
+          "last_slot": 490895,
+          "months_missing": [],
+          "months_needed": [
+            "2023-11",
+            "2023-12",
+            "2024-01",
+            "2024-02",
+            "2024-03",
+            "2024-04",
+            "2024-05",
+            "2024-06",
+            "2024-07",
+            "2024-08",
+            "2024-09",
+            "2024-10",
+            "2024-11",
+            "2024-12",
+            "2025-01",
+            "2025-02",
+            "2025-03",
+            "2025-04",
+            "2025-05",
+            "2025-06",
+            "2025-07",
+            "2025-08",
+            "2025-09",
+            "2025-10",
+            "2025-11",
+            "2025-12"
+          ],
+          "status": "COMPLETE",
+          "successor": "VICUSDT"
+        }
+      }
+    }
+  },
+  "random_percentiles_reference": {
+    "as_recorded": {
+      "RANDOM-SAMEDATE": 0.507,
+      "RANDOM-TIMING": 0.617
+    },
+    "credited_if_verified": {
+      "RANDOM-SAMEDATE": 0.497,
+      "RANDOM-TIMING": 0.611
+    }
+  },
+  "round_trip_hurdle": 0.019,
+  "same_decision_calendar": true,
+  "selected_candidate": "lgb_l15_m1000_l20_raw",
+  "simulator_version": "portfolio_sim_v1.2"
+}

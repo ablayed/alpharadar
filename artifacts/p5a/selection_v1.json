@@ -1,0 +1,11 @@
+{
+  "development_alpha_one_sided": 0.05,
+  "exploratory": true,
+  "headline": "No candidate beat B3 after Holm",
+  "holdout_alpha_track_a": 0.025,
+  "holm_rejections": [],
+  "selected_candidate": "lgb_l15_m1000_l20_raw",
+  "selected_controlled_lift": 0.02073255010366275,
+  "selection_rule": "best pooled primary-cell controlled lift; registered and D3 tie-breaks",
+  "survived_holm": false
+}

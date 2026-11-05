@@ -1,0 +1,149 @@
+{
+  "absent_calendar_dates": 377,
+  "calendar_span_days": 1251,
+  "first_scored_date": "2022-07-01",
+  "grid_dates": 874,
+  "grid_source": "b3_reconstruction_v1.parquet primary/h14/N100 P4A_PURGED_TEST scored rows, all quality states, unique day before episode mask",
+  "inputs_sha256": {
+    "folds_v1": "f9eed66f7b37f13ba3f36711ca4298f3adc3762544deac8bf12bbf3d81880c10",
+    "reconstruction": "5fa1adee05c2db30fc69d0b6925ad6abf19705d4228c00aa213f04d587d4e497"
+  },
+  "interpretation": "All 13 gaps are the final 29 purged days of one test partition before the next fold begins. Their absence follows folds_v1; no other >7-day gaps were found. This records historical bootstrap behavior and does not claim the gap effect is statistically harmless.",
+  "last_scored_date": "2025-12-02",
+  "long_gaps_count": 13,
+  "long_gaps_gt_7_days": [
+    {
+      "duration_days": 29,
+      "end": "2022-09-30",
+      "next_fold": 1,
+      "next_scored_date": "2022-10-01",
+      "previous_fold": 0,
+      "previous_scored_date": "2022-09-01",
+      "previous_test_kept_end_exclusive": "2022-09-02",
+      "start": "2022-09-02"
+    },
+    {
+      "duration_days": 29,
+      "end": "2022-12-31",
+      "next_fold": 2,
+      "next_scored_date": "2023-01-01",
+      "previous_fold": 1,
+      "previous_scored_date": "2022-12-02",
+      "previous_test_kept_end_exclusive": "2022-12-03",
+      "start": "2022-12-03"
+    },
+    {
+      "duration_days": 29,
+      "end": "2023-03-31",
+      "next_fold": 3,
+      "next_scored_date": "2023-04-01",
+      "previous_fold": 2,
+      "previous_scored_date": "2023-03-02",
+      "previous_test_kept_end_exclusive": "2023-03-03",
+      "start": "2023-03-03"
+    },
+    {
+      "duration_days": 29,
+      "end": "2023-06-30",
+      "next_fold": 4,
+      "next_scored_date": "2023-07-01",
+      "previous_fold": 3,
+      "previous_scored_date": "2023-06-01",
+      "previous_test_kept_end_exclusive": "2023-06-02",
+      "start": "2023-06-02"
+    },
+    {
+      "duration_days": 29,
+      "end": "2023-09-30",
+      "next_fold": 5,
+      "next_scored_date": "2023-10-01",
+      "previous_fold": 4,
+      "previous_scored_date": "2023-09-01",
+      "previous_test_kept_end_exclusive": "2023-09-02",
+      "start": "2023-09-02"
+    },
+    {
+      "duration_days": 29,
+      "end": "2023-12-31",
+      "next_fold": 6,
+      "next_scored_date": "2024-01-01",
+      "previous_fold": 5,
+      "previous_scored_date": "2023-12-02",
+      "previous_test_kept_end_exclusive": "2023-12-03",
+      "start": "2023-12-03"
+    },
+    {
+      "duration_days": 29,
+      "end": "2024-03-31",
+      "next_fold": 7,
+      "next_scored_date": "2024-04-01",
+      "previous_fold": 6,
+      "previous_scored_date": "2024-03-02",
+      "previous_test_kept_end_exclusive": "2024-03-03",
+      "start": "2024-03-03"
+    },
+    {
+      "duration_days": 29,
+      "end": "2024-06-30",
+      "next_fold": 8,
+      "next_scored_date": "2024-07-01",
+      "previous_fold": 7,
+      "previous_scored_date": "2024-06-01",
+      "previous_test_kept_end_exclusive": "2024-06-02",
+      "start": "2024-06-02"
+    },
+    {
+      "duration_days": 29,
+      "end": "2024-09-30",
+      "next_fold": 9,
+      "next_scored_date": "2024-10-01",
+      "previous_fold": 8,
+      "previous_scored_date": "2024-09-01",
+      "previous_test_kept_end_exclusive": "2024-09-02",
+      "start": "2024-09-02"
+    },
+    {
+      "duration_days": 29,
+      "end": "2024-12-31",
+      "next_fold": 10,
+      "next_scored_date": "2025-01-01",
+      "previous_fold": 9,
+      "previous_scored_date": "2024-12-02",
+      "previous_test_kept_end_exclusive": "2024-12-03",
+      "start": "2024-12-03"
+    },
+    {
+      "duration_days": 29,
+      "end": "2025-03-31",
+      "next_fold": 11,
+      "next_scored_date": "2025-04-01",
+      "previous_fold": 10,
+      "previous_scored_date": "2025-03-02",
+      "previous_test_kept_end_exclusive": "2025-03-03",
+      "start": "2025-03-03"
+    },
+    {
+      "duration_days": 29,
+      "end": "2025-06-30",
+      "next_fold": 12,
+      "next_scored_date": "2025-07-01",
+      "previous_fold": 11,
+      "previous_scored_date": "2025-06-01",
+      "previous_test_kept_end_exclusive": "2025-06-02",
+      "start": "2025-06-02"
+    },
+    {
+      "duration_days": 29,
+      "end": "2025-09-30",
+      "next_fold": 13,
+      "next_scored_date": "2025-10-01",
+      "previous_fold": 12,
+      "previous_scored_date": "2025-09-01",
+      "previous_test_kept_end_exclusive": "2025-09-02",
+      "start": "2025-09-02"
+    }
+  ],
+  "possible_nonwrapping_28_position_windows": 847,
+  "possible_windows_crossing_any_long_gap": 351,
+  "version": "p5a_bootstrap_gap_audit_v1"
+}

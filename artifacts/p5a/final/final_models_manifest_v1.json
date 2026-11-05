@@ -1,0 +1,111 @@
+{
+  "environment": {
+    "lightgbm": "4.7.0",
+    "mypy": "1.19.1",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "pyarrow": "23.0.1",
+    "python_executable": "C:\\Users\\diaab\\alpharadar\\.venv\\Scripts\\python.exe",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "feature_definition_sha256": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+  "files": {
+    "artifacts\\p5a\\final\\b3_inhouse_h14.json": {
+      "kind": "inhouse_b3_model",
+      "sha256": "62280847afd0f2430810758c60bcb1023eb6b63362367bfe146b2d2db5fd11a4"
+    },
+    "artifacts\\p5a\\final\\b3_inhouse_h28.json": {
+      "kind": "inhouse_b3_model",
+      "sha256": "426e202ea7726aeb09c0f7251e8f4e52be2819cbdeba1d1dbf85bbec490b208f"
+    },
+    "artifacts\\p5a\\final\\b3_inhouse_h7.json": {
+      "kind": "inhouse_b3_model",
+      "sha256": "04dba89e6af761af9807ab20cb2b5d8d373f2a049c13e39db71f004f34f5e75d"
+    },
+    "artifacts\\p5a\\final\\selected_lgb_l15_m1000_l20_raw_h14.json": {
+      "kind": "model_metadata",
+      "sha256": "1187658ff663cd3def8579ea04b6e3333d8080af0cf85c563068c78d6c030cbb"
+    },
+    "artifacts\\p5a\\final\\selected_lgb_l15_m1000_l20_raw_h14.txt": {
+      "kind": "lightgbm_model",
+      "sha256": "b116fa9adca2208432e2b7b1b2372bc1521c97fbb38b41ea7670c21bb7680f7c"
+    },
+    "artifacts\\p5a\\final\\selected_lgb_l15_m1000_l20_raw_h28.json": {
+      "kind": "model_metadata",
+      "sha256": "cf9b5cb5e1f6987618fcf4e40ef554582d40db49116cac24eac79fe0a438711a"
+    },
+    "artifacts\\p5a\\final\\selected_lgb_l15_m1000_l20_raw_h28.txt": {
+      "kind": "lightgbm_model",
+      "sha256": "bba9a4ba6df075f076f185c4410f5812700145c10f3280af31e8dbefa170dc80"
+    },
+    "artifacts\\p5a\\final\\selected_lgb_l15_m1000_l20_raw_h7.json": {
+      "kind": "model_metadata",
+      "sha256": "44b0a4c1c4005e81afc05d3b8640cc872e389c908162c088580f599a0a775290"
+    },
+    "artifacts\\p5a\\final\\selected_lgb_l15_m1000_l20_raw_h7.txt": {
+      "kind": "lightgbm_model",
+      "sha256": "2fbd98a42f09be0ad1ee85525303d3592f7b48ab0a79f5e93e5d8ad7a728df37"
+    }
+  },
+  "holdout_access": "NONE; no prediction or metric generated",
+  "holdout_proof": {
+    "holdout_start_day": 20513,
+    "horizons": {
+      "14": {
+        "max_decision_day": 20455,
+        "max_label_maturity_day": 20469,
+        "no_holdout_input": true,
+        "rows": {
+          "calibration": 6300,
+          "selection": 15435,
+          "train": 106062
+        }
+      },
+      "28": {
+        "max_decision_day": 20455,
+        "max_label_maturity_day": 20483,
+        "no_holdout_input": true,
+        "rows": {
+          "calibration": 6300,
+          "selection": 15395,
+          "train": 105910
+        }
+      },
+      "7": {
+        "max_decision_day": 20455,
+        "max_label_maturity_day": 20462,
+        "no_holdout_input": true,
+        "rows": {
+          "calibration": 6300,
+          "selection": 15456,
+          "train": 106158
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "features_v1": "8f99f19167621fdeafa6bbb6dfe069c33b3730fee4fb6db553b61e001b99898f",
+    "labels_v1": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac"
+  },
+  "registered_protocol_sha256": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+  "selected_candidate": "lgb_l15_m1000_l20_raw",
+  "training_windows": {
+    "calibration": {
+      "end_exclusive_day": 20485,
+      "purged_end_exclusive_day": 20456,
+      "start_day": 20393
+    },
+    "selection": {
+      "end_exclusive_day": 20393,
+      "purged_end_exclusive_day": 20364,
+      "start_day": 20209
+    },
+    "train": {
+      "end_exclusive_day": 20209,
+      "purged_end_exclusive_day": 20180,
+      "start_day": 19113
+    }
+  },
+  "version": "p5a_final_models_v1"
+}

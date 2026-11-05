@@ -1,0 +1,33 @@
+{
+  "best_iteration": 5,
+  "calibration_rows": 6300,
+  "candidate_id": "lgb_l15_m1000_l20_raw",
+  "configuration": {
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "calibration": "raw",
+    "deterministic": true,
+    "family": "lightgbm",
+    "feature_fraction": 0.8,
+    "lambda_l2": 0,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 1000,
+    "num_class": 3,
+    "num_leaves": 15,
+    "num_threads": 1,
+    "objective": "multiclass",
+    "seed": 42
+  },
+  "coverage_thresholds": {
+    "0.05": 0.260438474408272,
+    "0.1": 0.2563454296518059,
+    "0.2": 0.24841562103439702
+  },
+  "feature_definition_sha256": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+  "horizon": 7,
+  "input_sha256": {
+    "features_v1": "8f99f19167621fdeafa6bbb6dfe069c33b3730fee4fb6db553b61e001b99898f",
+    "labels_v1": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac"
+  },
+  "temperature": 1.0
+}

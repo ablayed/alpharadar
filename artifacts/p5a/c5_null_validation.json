@@ -1,0 +1,89 @@
+{
+  "b3_self_check": {
+    "controlled": {
+      "bootstrap_se": 0.0,
+      "diagnostic": "DEGENERATE_SE",
+      "lift": 0.0,
+      "p": 1.0
+    },
+    "natural": {
+      "bootstrap_se": 0.0,
+      "diagnostic": "DEGENERATE_SE",
+      "lift": 0.0,
+      "p": 1.0
+    },
+    "pass": true
+  },
+  "block_days": 28,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 20260101,
+  "controlled": {
+    "0.025": {
+      "ci95_clopper_pearson": [
+        0.07936447182936389,
+        0.11704784398028709
+      ],
+      "pass": false,
+      "rate": 0.097,
+      "rejected": 97,
+      "required_rate_bounds": [
+        0.01,
+        0.05
+      ]
+    },
+    "0.05": {
+      "ci95_clopper_pearson": [
+        0.11814585276496609,
+        0.1620045038554902
+      ],
+      "pass": false,
+      "rate": 0.139,
+      "rejected": 139,
+      "required_rate_bounds": [
+        0.02,
+        0.09
+      ]
+    }
+  },
+  "dates": 70,
+  "natural": {
+    "0.025": {
+      "ci95_clopper_pearson": [
+        0.08210533435558001,
+        0.12028793651869263
+      ],
+      "pass": false,
+      "rate": 0.1,
+      "rejected": 100,
+      "required_rate_bounds": [
+        0.01,
+        0.05
+      ]
+    },
+    "0.05": {
+      "ci95_clopper_pearson": [
+        0.12468203828937678,
+        0.16942537545385403
+      ],
+      "pass": false,
+      "rate": 0.146,
+      "rejected": 146,
+      "required_rate_bounds": [
+        0.02,
+        0.09
+      ]
+    }
+  },
+  "natural_coverage_summary": {
+    "candidate_mean": 0.1043300273106224,
+    "candidate_sd": 0.0035065818009876438,
+    "shared_comparator_mean": 0.1041845623113411,
+    "shared_comparator_sd": 0.00340103972656277
+  },
+  "noise_sd": 0.05968169583611124,
+  "noise_sd_multiple": 1.0,
+  "replicates": 1000,
+  "seed": 20260202,
+  "specification": "C5 two symmetric selectors with independently perturbed selection/test scores",
+  "test_rows": 6957
+}

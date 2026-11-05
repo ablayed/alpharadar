@@ -51,12 +51,18 @@ class Series:
         return int(self.hours[-1]) if len(self.hours) else -1
 
 
-def load_series(layout: Layout, symbol: str, dataset: str = "candles_1h_v4") -> Series | None:
+def load_series(layout: Layout, symbol: str, dataset: str = "candles_1h_v4", *,
+                before_open_time_ms: int | None = None) -> Series | None:
     root = layout.dataset_dir(dataset) / f"symbol={symbol}"
     paths = sorted(glob.glob(str(root / "year=*" / "month=*" / "part.parquet")))
     if not paths:
         return None
-    tables = [pq.read_table(p, columns=["open_time_utc", "open", "high", "low", "close"]) for p in paths]
+    filters = None if before_open_time_ms is None else [("open_time_utc", "<", before_open_time_ms)]
+    tables = [pq.read_table(p, columns=["open_time_utc", "open", "high", "low", "close"],
+                            filters=filters) for p in paths]
+    tables = [t for t in tables if t.num_rows]
+    if not tables:
+        return None
     cols: dict[str, Any] = {k: np.concatenate([t.column(k).to_numpy() for t in tables])
                             for k in ("open_time_utc", "open", "high", "low", "close")}
     order = np.argsort(cols["open_time_utc"], kind="stable")

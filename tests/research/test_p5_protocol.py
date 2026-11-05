@@ -41,8 +41,8 @@ def test_t112_protocol_files_hash_and_registration_precede_any_training() -> Non
     verdict = json.loads((ROOT / "artifacts/p5/P5_0_VERDICT.json").read_text("utf-8"))
     registry = [json.loads(line) for line in (ROOT / "artifacts/p5/experiment_registry_v1.jsonl")
                 .read_text("utf-8").splitlines() if line.strip()]
-    registrations = [e for e in registry if e["status"] == "PROTOCOL_REGISTRATION"]
-    training = [e for e in registry if str(e["status"]).startswith("TRAINING")]
+    registrations = [e for e in registry if e.get("status") == "PROTOCOL_REGISTRATION"]
+    training = [e for e in registry if str(e.get("status", "")).startswith("TRAINING")]
     assert {e["config"]["track"] for e in registrations} == {"A", "B", "holdout"}
     assert all(e["timestamp_utc"] < t["timestamp_utc"] for e in registrations for t in training)
     for entry in registrations:

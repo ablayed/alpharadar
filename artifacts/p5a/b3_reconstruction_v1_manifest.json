@@ -1,0 +1,51 @@
+{
+  "aggregate_metric_fields_compared": 17352,
+  "baseline_metrics_sha256": "05b0bfffbf012a81d4042a4be2b59ae89552d56dc8b61a87498a21dfb8bc64bb",
+  "created_utc": "2026-11-05T09:13:34Z",
+  "environment": {
+    "lightgbm": "4.7.0",
+    "mypy": "1.19.1",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "pyarrow": "23.0.1",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "exact_fields": [
+    "counts",
+    "eligible populations",
+    "fold membership",
+    "categorical classifications"
+  ],
+  "folds_v1_sha256": "4b8d7ebeac2abff62786ae0ba66f19717b119f448615df7c9c41c1bcc6956a29",
+  "labels_v1_sha256": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac",
+  "method_commit": "44a3aadeb01984c2295b688c15bcda9bc2dc4e1e",
+  "numeric_tolerance": {
+    "atol": 1e-12,
+    "rtol": 1e-10
+  },
+  "p4a_metrics_all_within_tolerance": true,
+  "p4a_registry_git_sha_limitation": "P4a registry SHA 33c6f27 was the parent before uncommitted P4a source was committed at 44a3aad.",
+  "p4b_full_calendar_check": {
+    "consistency": {
+      "compared": 86892,
+      "max_abs_difference": 0.0,
+      "meaning": "forecasts reproduce the P4a out-of-sample scores on every row both score"
+    },
+    "first_day": 17791,
+    "last_day": 20453,
+    "rows": 127548
+  },
+  "p4b_signal_commit": "3ab4c7fde24a024b0b85fd2ef3a6f07a466cc895",
+  "prediction_rows": 779187,
+  "prediction_sha256": "5fa1adee05c2db30fc69d0b6925ad6abf19705d4228c00aa213f04d587d4e497",
+  "registered_git_sha": "44a3aadeb01984c2295b688c15bcda9bc2dc4e1e",
+  "source_hashes": {
+    "artifacts/p4a/p5_gate_v1.json": "d2892be483eb0f0e1f334b11d2d752c2215e1ad0af23fa903e325e7aafaac18f",
+    "artifacts/p4b/p5_gate_v1.1.json": "67c7aa1f1612b9ae5eced626636bb2b338026dc492440bce6437321b0496f174",
+    "artifacts/p5/track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949"
+  },
+  "track_a_protocol_sha256": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+  "two_reconstructions_equal": true,
+  "version": "b3_reconstruction_v1"
+}

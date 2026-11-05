@@ -1,0 +1,109 @@
+{
+  "amendment_id": "p5a_statistical_method_amendment_v1",
+  "decisions": {
+    "A1": {
+      "development_familywise_alpha": 0.05,
+      "holdout_track_a_alpha_unchanged": 0.025,
+      "reason": "The registered p5_gate_v1.1 defines Holm alpha but not component sidedness.",
+      "sidedness": "one-sided",
+      "v1_sidedness": "two-sided by inference from the 1.96 SE interval and two-sided critical value; the new one-sided rule is more lenient than v1."
+    },
+    "C1": "Logistic candidates C=.01 and C=1 use sklearn LogisticRegression, lbfgs, multinomial three-class behavior, L2, max_iter=5000; complete-case rows only and standardization on complete-case train rows only; no imputation.",
+    "C2": "Controlled comparisons pair on candidate-scoreable rows; common per-date k at registered coverage; natural comparisons retain actual score availability and count missing scores as abstentions against the full eligible universe; logistic selection requires at least 90% primary-cell complete-case coverage; report common-population sensitivity.",
+    "C3": "Economic forecast rows cover every date in each fold test calendar including purge-tail dates; they are excluded from statistical evaluation.",
+    "C4": {
+      "bootstrap": {
+        "block_days": 28,
+        "evaluation": "evaluation_v1.1",
+        "replicates": 1000,
+        "seed": 20260101
+      },
+      "component_p": "z=lift/bootstrap_SE; p=scipy.stats.norm.sf(z); zero or non-finite SE gives p=1 with diagnostic",
+      "intervals": "95% bootstrap-SE intervals are descriptive, not the development gate",
+      "joint": "max(p_controlled,p_natural)",
+      "multiplicity": "Holm over 18 primary-cell candidates at one-sided development alpha .05"
+    },
+    "C5": {
+      "generator": "Two symmetric independent noisy copies of one underlying B3 score process; noise SD equals 1.0 times underlying B3 score SD.",
+      "natural": "Keep the historical calendar, eligible population, outcomes and target coverage; do not force equal realized coverage.",
+      "outer_replicates": 1000,
+      "thresholds": "Selector-specific thresholds are fitted on independently perturbed selection-partition scores, without outcomes, then frozen for test."
+    },
+    "C6": {
+      "family": "One shared synthetic B3 comparator and 18 independently noise-perturbed candidates per replicate; preserve shared dates, outcomes, eligible populations and dependencies; calculate component p, p_joint=max, and Holm over 18 at .05.",
+      "familywise_interval": "Two-sided 95% Clopper-Pearson exact binomial interval on k/1000; PASS iff lower bound <= .05.",
+      "outer_replicates": 1000,
+      "report": "observed rate, rejected replicate count, both interval bounds; conservative rates below .05 are acceptable.",
+      "seed": 20260202
+    },
+    "D1": {
+      "daily_prices": "Use existing as-of panel.Reference shared by labels_v1 and B3; do not build a parallel daily-bar path.",
+      "dispersion": "Cross-sectional sample standard deviation of finite eligible r28, ddof=1.",
+      "invalid_ratio": "If either operand is non-positive, missing or non-finite, emit NaN; never infinity or imputation.",
+      "listing_age": "Elapsed days since symbol first archived candle.",
+      "ranks": "Average-tie percentile rank divided by number of finite eligible observations.",
+      "regression": "r28, r90 and z28 match B3 inputs within atol=1e-12 on identical valid rows.",
+      "relative_volume": "log(trailing30_mean_volume / same_date_eligible_median_trailing30_mean_volume).",
+      "remaining": "Use the other approved preflight feature formulas; missing observations remain NaN.",
+      "trade_count_change": "log(sum_last28 / sum_previous28).",
+      "volume_change": "log(mean_recent / mean_trailing90), with trailing90 inclusive of recent period, for 7d and 28d."
+    },
+    "D2": {
+      "rule": "Reuse the existing P4a harness integer-k rule wherever defined. For candidate-specific paired populations without a harness rule, k=floor(coverage*n+0.5), applied identically to B3 and candidate on paired rows.",
+      "zero": "k=0 contributes no selections; do not force one."
+    },
+    "D3": {
+      "rule": "Apply registered tie-breaks first; residual exact tie prefers smaller C between logistic candidates, then logistic over LightGBM.",
+      "scope": "Deterministic final fallback only; does not override primary lift or registered tie-breaks."
+    },
+    "R5": {
+      "exact": [
+        "counts",
+        "eligible populations",
+        "fold membership",
+        "categorical classifications"
+      ],
+      "numeric_tolerance": {
+        "atol": 1e-12,
+        "rtol": 1e-10
+      },
+      "procedure": "Regenerate B3 with existing P4a/P4b code; reconstruct frozen aggregate metrics; preserve P4a files.",
+      "repeat": "Two reconstructions must produce identical prediction arrays and hashes; do not claim identity with a historical score artifact that does not exist."
+    },
+    "economic_check": {
+      "scope": "Preserve v1.2 code and fee assumptions; record simulator and input dataset hashes; keep economics separate from Track A selection.",
+      "simulator": "portfolio_sim_v1.2",
+      "successor_coverage": "versioned portfolio_sim_v1.2_r1 successor-data coverage"
+    },
+    "environment": {
+      "python": ".venv/Scripts/python.exe",
+      "versions": {
+        "lightgbm": "4.7.0",
+        "mypy": "1.19.1",
+        "numpy": "2.4.2",
+        "pandas": "3.0.1",
+        "pyarrow": "23.0.1",
+        "scikit_learn": "1.9.1",
+        "scipy": "1.18.1"
+      }
+    }
+  },
+  "development_alpha": {
+    "sidedness": "one-sided",
+    "value": 0.05
+  },
+  "holdout_track_a_alpha": {
+    "unchanged": true,
+    "value": 0.025
+  },
+  "original_v1_sidedness": "two-sided by inference from its 95% +/-1.96 bootstrap-SE interval and two-sided critical value; the amendment is more lenient than v1.",
+  "registered_utc": "2026-11-05T08:28:09Z",
+  "source_sha256": {
+    "artifacts/p4a/p5_gate_v1.json": "d2892be483eb0f0e1f334b11d2d752c2215e1ad0af23fa903e325e7aafaac18f",
+    "artifacts/p4b/p5_gate_v1.1.json": "67c7aa1f1612b9ae5eced626636bb2b338026dc492440bce6437321b0496f174",
+    "artifacts/p5/track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949"
+  },
+  "track_a_protocol_sha256": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+  "training_status_at_registration": "NO_P5A_MODEL_RESULTS_EXIST",
+  "why": "p5_gate_v1.1 specifies Holm alpha=.05 but not component sidedness; this pre-training amendment explicitly sets development alpha=.05 one-sided."
+}
