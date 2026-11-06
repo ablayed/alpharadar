@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "lightgbm": "4.7.0",
+    "mypy": "1.19.1",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "pyarrow": "23.0.1",
+    "pytest": "9.0.2",
+    "python": "3.14.2",
+    "python_executable": "C:\\Users\\diaab\\alpharadar\\.venv\\Scripts\\python.exe",
+    "ruff": "0.15.4",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "files": {
+    "artifacts\\p5b\\final\\trading_policy_final.json": {
+      "sha256": "7d5443888d7b67b0933c5f990ed1fcf9452cf9089df6086a426e275386e641ce"
+    }
+  },
+  "frozen": {
+    "candidate": "TB1",
+    "feature_definition_sha256": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+    "tau": {}
+  },
+  "holdout_access": "NONE; no prediction or metric generated",
+  "holdout_proof": {
+    "calibration": {
+      "first_day": 20393,
+      "label_matures_before_holdout": true,
+      "last_decision_day": 20455,
+      "max_label_maturity_day": 20483,
+      "rows": 63
+    },
+    "holdout_start_day": 20513,
+    "selection": {
+      "first_day": 20209,
+      "label_matures_before_holdout": true,
+      "last_decision_day": 20363,
+      "max_label_maturity_day": 20391,
+      "rows": 155
+    },
+    "train": {
+      "first_day": 19113,
+      "label_matures_before_holdout": true,
+      "last_decision_day": 20179,
+      "max_label_maturity_day": 20207,
+      "rows": 1067
+    }
+  },
+  "holdout_protocol_sha256": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa",
+  "input_sha256": {
+    "feature_definition": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+    "feature_manifest": "7fc45780fd31b60df092d1d9947f095825dc89c50f24c5623b37775d94ca6739",
+    "features_v1": "8f99f19167621fdeafa6bbb6dfe069c33b3730fee4fb6db553b61e001b99898f",
+    "folds_v1": "4b8d7ebeac2abff62786ae0ba66f19717b119f448615df7c9c41c1bcc6956a29",
+    "labels_v1": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac"
+  },
+  "models_required": [],
+  "reload_verification": {},
+  "selected_candidate": "TB1",
+  "simulator_version": "portfolio_sim_v1.2",
+  "status": "SELECTED_MODELS_FITTED",
+  "training_windows": {
+    "calibration": {
+      "end_exclusive_day": 20485,
+      "purged_end_exclusive_day": 20456,
+      "start_day": 20393
+    },
+    "selection": {
+      "end_exclusive_day": 20393,
+      "purged_end_exclusive_day": 20364,
+      "start_day": 20209
+    },
+    "train": {
+      "end_exclusive_day": 20209,
+      "purged_end_exclusive_day": 20180,
+      "start_day": 19113
+    }
+  },
+  "version": "p5b_final_models_v1"
+}

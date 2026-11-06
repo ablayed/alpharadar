@@ -1,0 +1,629 @@
+{
+  "10_exploratory_warning": "see 'warning'; p-values are reference information, not a selection rule",
+  "11_hashes": {
+    "artifact_files_sha256": {
+      "artifacts/p5b/b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+      "artifacts/p5b/baseline_reproduction.json": "19f7b86a3def5948a837a3ac3d876d3a9ecf28b563bbac9cf2b369ba4b2dd782",
+      "artifacts/p5b/benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+      "artifacts/p5b/bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+      "artifacts/p5b/candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+      "artifacts/p5b/candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+      "artifacts/p5b/daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+      "artifacts/p5b/dependency_audit.json": "7d5b17e2b9152b172e36afa9c9eef73772f4125b0888d093f4f25e6c1a4bf35a",
+      "artifacts/p5b/fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+      "artifacts/p5b/final/final_models_manifest_v1.json": "c5f32cfd67f43cce8700c14b160ca42a3230c7b0b98c744f872f1f9d610a04bf",
+      "artifacts/p5b/final/trading_policy_final.json": "7d5443888d7b67b0933c5f990ed1fcf9452cf9089df6086a426e275386e641ce",
+      "artifacts/p5b/fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+      "artifacts/p5b/forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+      "artifacts/p5b/headline_table.csv": "00d98e0fff89e80ea86d575942f70da97ad494e41e05a3070c184bd918203593",
+      "artifacts/p5b/protocol_clarification_v1.json": "e4080c434857833e819d1a62f33bdddc14023de95a015443bc8e06a2da6784b8",
+      "artifacts/p5b/protocol_clarification_v2.json": "7748c26888e5caa82ca05890963bb42d5c5339fed9c451147d6ed2fd01965394",
+      "artifacts/p5b/random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+      "artifacts/p5b/turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+      "artifacts/p5b/verification_checks.json": "5f4cbb9842a5df08e3b2f91d19bd7fe50f8f6f11afa1da80856c4883ee814321",
+      "artifacts/p5b/weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+      "artifacts/p5b/yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+    },
+    "final_manifest_sha256": "c5f32cfd67f43cce8700c14b160ca42a3230c7b0b98c744f872f1f9d610a04bf",
+    "protocol_sha256": {
+      "artifacts\\p5\\holdout_final_protocol_v1.json": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa",
+      "artifacts\\p5\\track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+      "artifacts\\p5\\track_b_protocol_v1.json": "376bc4ef7305a169803ba7a840857317f3c0cff34f17dc091d817e90c840d0a6"
+    },
+    "registry_completed_outputs": {
+      "p5b-baseline-reproduction-v1": null,
+      "p5b-baseline-reproduction-v2": {
+        "artifacts\\p5b\\baseline_reproduction.json": "19f7b86a3def5948a837a3ac3d876d3a9ecf28b563bbac9cf2b369ba4b2dd782"
+      },
+      "p5b-candidate-TB1-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      },
+      "p5b-candidate-TB2-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      },
+      "p5b-candidate-TB3-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      },
+      "p5b-candidate-TB4-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      },
+      "p5b-candidate-TB5-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      },
+      "p5b-candidate-TB6-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      },
+      "p5b-final-prefit-TB1-v1": {
+        "artifacts\\p5b\\final\\final_models_manifest_v1.json": "6958f1ad6a807db59c2c308c6db2a03346ea15a715df0c9f4b2265af7dcacc67",
+        "artifacts\\p5b\\final\\trading_policy_final.json": "071fe5dc1560d3af8ab58917c116baa9d9e8667b647a5355593f789c2df818c1"
+      },
+      "p5b-final-prefit-TB1-v2": {
+        "artifacts\\p5b\\final\\final_models_manifest_v1.json": "c5f32cfd67f43cce8700c14b160ca42a3230c7b0b98c744f872f1f9d610a04bf",
+        "artifacts\\p5b\\final\\trading_policy_final.json": "7d5443888d7b67b0933c5f990ed1fcf9452cf9089df6086a426e275386e641ce"
+      },
+      "p5b-track-b-evaluation-v1": {
+        "b13_statistics.csv": "035eda6656cfa6eabb4546141cf5cd179de505a4ffa3a4b153e87bf73ea76c0c",
+        "benchmark_metrics.csv": "630e38e348741d3402a9f29b04009290fb704ea914411064eaf59f53edf89218",
+        "bootstrap_manifest.json": "b989060fbd4d4de0534d6d08d4791594642fd283505ffe8279a3ae9c5a5b044c",
+        "candidate_eligibility.csv": "9a7bee092971d6a8c66e4b615c231079252d0e2cfc213238faee2bebdee11887",
+        "candidate_metrics.csv": "32c6e89c3e97ecdac1677376e17bae8c609cf05c893565fd583a3a907cf94353",
+        "daily_equity.parquet": "0371804dd57eed33c7494fb580f22973cda85ea20a891b20597fb0d2eb3ffd4d",
+        "fills.parquet": "4d714e4ca63e1c2b960ca8e0068c5c6a98d75590bef37e689a731e7951e1d85b",
+        "fold_models_v1.json": "3493a2f74bff2c6d283583c871930c779fc014cf8ea6e74c9d538301a2274c8e",
+        "forecasts_full_calendar.parquet": "aaf0f7c7cf1b2d1d2b12fca4e6b3f1dda9d41967e699343c8e51496ddc16747f",
+        "random_timing_summary.csv": "62445f269b640830a51edb8779c2719b69ad2f0153173ac62b5222f03eb42336",
+        "turnover_and_fills.csv": "a3ae4fef377485ee0a2d78652dd7b6ddcdf9d15146bc00d3d5865fcd521a3e67",
+        "weekly_decisions.parquet": "15eed68088e0df7239f3cf475d7b0300e0d65bb1bc94973b1b4e02e2808416b7",
+        "yearly_stability.csv": "83a46c13fd522f0f4f5fa53de50946cbb9ef90d0e88ad69f6ec992883b73843d"
+      }
+    },
+    "registry_rows": 182
+  },
+  "12_holdout_access": {
+    "holdout_access_log_entries": 0,
+    "holdout_protocol_sha256": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa",
+    "last_decision_day": "2025-12-31",
+    "last_equity_mark": "2026-01-01 (as-of D+1 after the last decision day)",
+    "max_label_maturity_day_in_final_fit_windows": "2026-01-30",
+    "statement": "NONE. No holdout (2026-03-01..2026-09-30) label, price, feature, prediction, decision or return was read, scored, traded or reported."
+  },
+  "13_checks": {
+    "baseline_reproduction": "PASS",
+    "deterministic_repeat_identical": true,
+    "evaluation_runtime_seconds_note": "see candidate run registry; ~3 minutes",
+    "mypy": "Success: no issues found in 14 source files",
+    "ruff": "All checks passed!",
+    "tests_full": {
+      "failed": [
+        "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array"
+      ],
+      "log": ".tmp\\p5b_after_tests.txt",
+      "only_known_failure": true,
+      "seconds": 241.24,
+      "summary": "1 failed, 555 passed, 2 skipped"
+    },
+    "tests_p5b": {
+      "failed": [],
+      "log": ".tmp\\p5b_focused_tests.txt",
+      "only_known_failure": true,
+      "seconds": 18.16,
+      "summary": "43 passed"
+    },
+    "verification_all_ok": true
+  },
+  "14_holdout_reconciliation": "Track B has a selected candidate (hypothesis B stays attached to it), but TB1 is almost identical to BTC-TREND on this sample (B13 about zero), so hypothesis B would have very little power; the frozen two-hypothesis plan is not rewritten here and any change needs a separate, explicit authorisation.",
+  "1_selection": {
+    "rule": "highest B13 among eligible (valid, not DEGENERATE, max drawdown <= BTC-TREND + 5pp); ties lower turnover then lower number; mechanical, not a profit test",
+    "selected_candidate": "TB1",
+    "status": "SELECTED"
+  },
+  "2_candidate_b13": {
+    "b13": -0.00028600213155,
+    "candidate": "TB1",
+    "ci95": [
+      -0.001326290741,
+      0.000754286477903
+    ],
+    "interval_contains_zero": true,
+    "one_sided_p_reference_only": 0.705002950912
+  },
+  "3_candidate": {
+    "avg_btc_exposure": 0.665408254132,
+    "avg_cash_share": 0.334591745868,
+    "avg_eth_exposure": 0.0,
+    "avg_risky_exposure": 0.665408254132,
+    "cagr": 0.216491414959,
+    "candidate": "TB1",
+    "fees_paid": 447.115067919,
+    "max_drawdown": 0.461004704885,
+    "round_trips": 8.0,
+    "sharpe_rf0": 0.701440435156,
+    "slippage_cost": 83.8397168766,
+    "total_net_return": 0.98822077743,
+    "total_trading_cost": 530.954784795,
+    "turnover_per_year": 4.58160478883,
+    "volatility_annualised": 0.383341728459
+  },
+  "4_btc_trend": {
+    "avg_btc_exposure": 0.66666666666,
+    "avg_cash_share": 0.33333333334,
+    "avg_eth_exposure": 0.0,
+    "avg_risky_exposure": 0.66666666666,
+    "cagr": 0.216839383855,
+    "fees_paid": 447.694760031,
+    "max_drawdown": 0.461004704885,
+    "round_trips": 8.0,
+    "sharpe_rf0": 0.70187119908,
+    "slippage_cost": 83.9484196745,
+    "total_net_return": 0.990215896376,
+    "total_trading_cost": 531.643179705,
+    "turnover_per_year": 4.58613899579,
+    "volatility_annualised": 0.383722257789
+  },
+  "5_bh_btc": {
+    "avg_btc_exposure": 0.999219359873,
+    "avg_cash_share": 0.000780640126723,
+    "avg_eth_exposure": 0.0,
+    "avg_risky_exposure": 0.999219359873,
+    "cagr": 0.513568957007,
+    "fees_paid": 15.873015873,
+    "max_drawdown": 0.354320828037,
+    "round_trips": 0.0,
+    "sharpe_rf0": 1.10149919704,
+    "slippage_cost": 2.97173287686,
+    "total_net_return": 3.27799855323,
+    "total_trading_cost": 18.8447487498,
+    "turnover_per_year": 0.0984608420957,
+    "volatility_annualised": 0.480963923335
+  },
+  "6_candidate_eligibility": [
+    {
+      "b13": -0.0002860021,
+      "candidate": "TB1",
+      "degenerate": false,
+      "drawdown_limit": 0.5110047049,
+      "eligible": true,
+      "max_drawdown": 0.4610047049,
+      "reasons": null,
+      "selected": true,
+      "turnover_per_year": 4.5816047888,
+      "valid": true
+    },
+    {
+      "b13": -0.1118958575,
+      "candidate": "TB2",
+      "degenerate": false,
+      "drawdown_limit": 0.5110047049,
+      "eligible": true,
+      "max_drawdown": 0.3202251526,
+      "reasons": null,
+      "selected": false,
+      "turnover_per_year": 2.4357651923,
+      "valid": true
+    },
+    {
+      "b13": -0.2344342769,
+      "candidate": "TB3",
+      "degenerate": false,
+      "drawdown_limit": 0.5110047049,
+      "eligible": true,
+      "max_drawdown": 0.4124443059,
+      "reasons": null,
+      "selected": false,
+      "turnover_per_year": 7.8497622505,
+      "valid": true
+    },
+    {
+      "b13": -0.2841745302,
+      "candidate": "TB4",
+      "degenerate": false,
+      "drawdown_limit": 0.5110047049,
+      "eligible": false,
+      "max_drawdown": 0.6622997487,
+      "reasons": "MAX_DRAWDOWN_ABOVE_BTC_TREND_PLUS_5PP",
+      "selected": false,
+      "turnover_per_year": 7.7184462264,
+      "valid": true
+    },
+    {
+      "b13": -0.2160459765,
+      "candidate": "TB5",
+      "degenerate": false,
+      "drawdown_limit": 0.5110047049,
+      "eligible": true,
+      "max_drawdown": 0.4136115745,
+      "reasons": null,
+      "selected": false,
+      "turnover_per_year": 12.0643379552,
+      "valid": true
+    },
+    {
+      "b13": -0.1611108074,
+      "candidate": "TB6",
+      "degenerate": false,
+      "drawdown_limit": 0.5110047049,
+      "eligible": false,
+      "max_drawdown": 0.7042320317,
+      "reasons": "MAX_DRAWDOWN_ABOVE_BTC_TREND_PLUS_5PP",
+      "selected": false,
+      "turnover_per_year": 9.8085713234,
+      "valid": true
+    }
+  ],
+  "6b_all_candidates_b13": {
+    "TB1": {
+      "b13": -0.00028600213155,
+      "ci95": [
+        -0.001326290741,
+        0.000754286477903
+      ],
+      "max_drawdown": 0.461004704885,
+      "p_reference_only": 0.705002950912,
+      "total_net_return": 0.98822077743
+    },
+    "TB2": {
+      "b13": -0.111895857527,
+      "ci95": [
+        -0.436435882969,
+        0.212644167915
+      ],
+      "max_drawdown": 0.320225152642,
+      "p_reference_only": 0.750404152711,
+      "total_net_return": 0.344256688274
+    },
+    "TB3": {
+      "b13": -0.234434276908,
+      "ci95": [
+        -0.644704427188,
+        0.175835873372
+      ],
+      "max_drawdown": 0.412444305914,
+      "p_reference_only": 0.868632822682,
+      "total_net_return": -0.12530721743
+    },
+    "TB4": {
+      "b13": -0.284174530224,
+      "ci95": [
+        -0.708843402907,
+        0.140494342458
+      ],
+      "max_drawdown": 0.662299748708,
+      "p_reference_only": 0.905162955718,
+      "total_net_return": -0.265315507023
+    },
+    "TB5": {
+      "b13": -0.216045976544,
+      "ci95": [
+        -0.663994377168,
+        0.231902424079
+      ],
+      "max_drawdown": 0.413611574485,
+      "p_reference_only": 0.827745258348,
+      "total_net_return": -0.0670443008112
+    },
+    "TB6": {
+      "b13": -0.161110807371,
+      "ci95": [
+        -0.463590858333,
+        0.141369243591
+      ],
+      "max_drawdown": 0.704232031668,
+      "p_reference_only": 0.851743698753,
+      "total_net_return": 0.131169212382
+    }
+  },
+  "7_benchmark_comparisons": {
+    "BH-BTC": {
+      "avg_btc_exposure": 0.999219359873,
+      "avg_cash_share": 0.000780640126723,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.999219359873,
+      "cagr": 0.513568957007,
+      "fees_paid": 15.873015873,
+      "max_drawdown": 0.354320828037,
+      "round_trips": 0.0,
+      "sharpe_rf0": 1.10149919704,
+      "slippage_cost": 2.97173287686,
+      "total_net_return": 3.27799855323,
+      "total_trading_cost": 18.8447487498,
+      "turnover_per_year": 0.0984608420957,
+      "volatility_annualised": 0.480963923335
+    },
+    "BTC-50/200": {
+      "avg_btc_exposure": 0.650273224037,
+      "avg_cash_share": 0.349726775963,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.650273224037,
+      "cagr": 0.218832591887,
+      "fees_paid": 223.631475976,
+      "max_drawdown": 0.329230663434,
+      "round_trips": 4.0,
+      "sharpe_rf0": 0.700335705874,
+      "slippage_cost": 41.9360067954,
+      "total_net_return": 1.00167176833,
+      "total_trading_cost": 265.567482772,
+      "turnover_per_year": 2.25027317397,
+      "volatility_annualised": 0.390510110833
+    },
+    "BTC-TREND": {
+      "avg_btc_exposure": 0.66666666666,
+      "avg_cash_share": 0.33333333334,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.66666666666,
+      "cagr": 0.216839383855,
+      "fees_paid": 447.694760031,
+      "max_drawdown": 0.461004704885,
+      "round_trips": 8.0,
+      "sharpe_rf0": 0.70187119908,
+      "slippage_cost": 83.9484196745,
+      "total_net_return": 0.990215896376,
+      "total_trading_cost": 531.643179705,
+      "turnover_per_year": 4.58613899579,
+      "volatility_annualised": 0.383722257789
+    },
+    "Cash": {
+      "avg_btc_exposure": 0.0,
+      "avg_cash_share": 1.0,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.0,
+      "cagr": 0.0,
+      "fees_paid": 0.0,
+      "max_drawdown": 0.0,
+      "round_trips": 0.0,
+      "slippage_cost": 0.0,
+      "total_net_return": 0.0,
+      "total_trading_cost": 0.0,
+      "turnover_per_year": 0.0,
+      "volatility_annualised": 0.0
+    },
+    "expo_match_causal_selected": {
+      "avg_btc_exposure": 0.665408254134,
+      "avg_cash_share": 0.334591745866,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.665408254134,
+      "cagr": 0.216491414962,
+      "fees_paid": 447.115067922,
+      "max_drawdown": 0.461004704886,
+      "round_trips": 7.0,
+      "sharpe_rf0": 0.70144043516,
+      "slippage_cost": 83.8397168772,
+      "total_net_return": 0.988220777446,
+      "total_trading_cost": 530.9547848,
+      "turnover_per_year": 4.58160478884,
+      "volatility_annualised": 0.38334172846
+    },
+    "selected_minus_bh_btc_max_drawdown": 0.10668387684800001,
+    "selected_minus_bh_btc_return": -2.2897777757999997,
+    "selected_minus_btc_trend_max_drawdown": 0.0,
+    "selected_minus_btc_trend_return": -0.0019951189460000185
+  },
+  "8_costs_exposure_turnover": {
+    "TB1": {
+      "avg_btc_exposure": 0.665408254132,
+      "avg_cash_share": 0.334591745868,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.665408254132,
+      "blocked_orders": 0.0,
+      "fees_paid": 447.115067919,
+      "round_trips": 8.0,
+      "slippage_cost": 83.8397168766,
+      "total_trading_cost": 530.954784795,
+      "turnover_per_year": 4.58160478883
+    },
+    "TB2": {
+      "avg_btc_exposure": 0.53786104605,
+      "avg_cash_share": 0.46213895395,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.53786104605,
+      "blocked_orders": 0.0,
+      "fees_paid": 161.648090036,
+      "round_trips": 4.0,
+      "slippage_cost": 30.304948776,
+      "total_trading_cost": 191.953038812,
+      "turnover_per_year": 2.43576519229
+    },
+    "TB3": {
+      "avg_btc_exposure": 0.395784543319,
+      "avg_cash_share": 0.604215456681,
+      "avg_eth_exposure": 0.0,
+      "avg_risky_exposure": 0.395784543319,
+      "blocked_orders": 0.0,
+      "fees_paid": 437.983424073,
+      "round_trips": 12.0,
+      "slippage_cost": 82.1185622432,
+      "total_trading_cost": 520.101986317,
+      "turnover_per_year": 7.84976225051
+    },
+    "TB4": {
+      "avg_btc_exposure": 0.198864843826,
+      "avg_cash_share": 0.462337341967,
+      "avg_eth_exposure": 0.338797814207,
+      "avg_risky_exposure": 0.537662658033,
+      "blocked_orders": 0.0,
+      "fees_paid": 433.352830263,
+      "round_trips": 13.0,
+      "slippage_cost": 81.2503135314,
+      "total_trading_cost": 514.603143795,
+      "turnover_per_year": 7.71844622641
+    },
+    "TB5": {
+      "avg_btc_exposure": 0.231617497676,
+      "avg_cash_share": 0.60445390781,
+      "avg_eth_exposure": 0.163928594514,
+      "avg_risky_exposure": 0.39554609219,
+      "blocked_orders": 0.0,
+      "fees_paid": 790.17478787,
+      "round_trips": 20.0,
+      "slippage_cost": 148.155383968,
+      "total_trading_cost": 938.330171838,
+      "turnover_per_year": 12.0643379552
+    },
+    "TB6": {
+      "avg_btc_exposure": 0.207093812876,
+      "avg_cash_share": 0.334379845417,
+      "avg_eth_exposure": 0.458526341707,
+      "avg_risky_exposure": 0.665620154583,
+      "blocked_orders": 0.0,
+      "fees_paid": 732.393250223,
+      "round_trips": 17.0,
+      "slippage_cost": 137.326281547,
+      "total_trading_cost": 869.71953177,
+      "turnover_per_year": 9.80857132345
+    }
+  },
+  "9_random_timing": {
+    "TB1": {
+      "candidate_avg_risky_exposure": 0.6654082541,
+      "candidate_net_return": 0.9882207774,
+      "candidate_percentile_max_drawdown": 0.659,
+      "candidate_percentile_net_return": 0.857,
+      "monday_rate": 0.6666666667,
+      "random_exposure_mean": 0.6298372018,
+      "random_exposure_q05": 0.540095165,
+      "random_exposure_q95": 0.7083080717,
+      "random_net_return_mean": 0.3553119159,
+      "random_net_return_q05": -0.4467631292,
+      "random_net_return_q95": 1.4866164114
+    },
+    "TB2": {
+      "candidate_avg_risky_exposure": 0.537861046,
+      "candidate_net_return": 0.3442566883,
+      "candidate_percentile_max_drawdown": 0.076,
+      "candidate_percentile_net_return": 0.795,
+      "monday_rate": 0.5409836066,
+      "random_exposure_mean": 0.4900772834,
+      "random_exposure_q05": 0.4153005464,
+      "random_exposure_q95": 0.5684231069,
+      "random_net_return_mean": 0.0160548196,
+      "random_net_return_q05": -0.5809672988,
+      "random_net_return_q95": 0.9320519586
+    },
+    "TB3": {
+      "candidate_avg_risky_exposure": 0.3957845433,
+      "candidate_net_return": -0.1253072174,
+      "candidate_percentile_max_drawdown": 0.396,
+      "candidate_percentile_net_return": 0.589,
+      "monday_rate": 0.3989071038,
+      "random_exposure_mean": 0.367049961,
+      "random_exposure_q05": 0.3114754098,
+      "random_exposure_q95": 0.4262295082,
+      "random_net_return_mean": -0.1233808939,
+      "random_net_return_q05": -0.610929604,
+      "random_net_return_q95": 0.6432458755
+    },
+    "TB4": {
+      "candidate_avg_risky_exposure": 0.537662658,
+      "candidate_net_return": -0.265315507,
+      "candidate_percentile_max_drawdown": 0.431,
+      "candidate_percentile_net_return": 0.724,
+      "monday_rate": 0.5409836066,
+      "random_exposure_mean": 0.5211620111,
+      "random_exposure_q05": 0.4641414959,
+      "random_exposure_q95": 0.5787572041,
+      "random_net_return_mean": -0.3986183476,
+      "random_net_return_q05": -0.8092483918,
+      "random_net_return_q95": 0.3180591468
+    },
+    "TB5": {
+      "candidate_avg_risky_exposure": 0.3955460922,
+      "candidate_net_return": -0.0670443008,
+      "candidate_percentile_max_drawdown": 0.106,
+      "candidate_percentile_net_return": 0.809,
+      "monday_rate": 0.3989071038,
+      "random_exposure_mean": 0.3937563514,
+      "random_exposure_q05": 0.3332689659,
+      "random_exposure_q95": 0.4501582782,
+      "random_net_return_mean": -0.3358227162,
+      "random_net_return_q05": -0.7723618932,
+      "random_net_return_q95": 0.3803169189
+    },
+    "TB6": {
+      "candidate_avg_risky_exposure": 0.6656201546,
+      "candidate_net_return": 0.1311692124,
+      "candidate_percentile_max_drawdown": 0.461,
+      "candidate_percentile_net_return": 0.899,
+      "monday_rate": 0.6666666667,
+      "random_exposure_mean": 0.6196729738,
+      "random_exposure_q05": 0.5558262192,
+      "random_exposure_q95": 0.6850279895,
+      "random_net_return_mean": -0.3811545224,
+      "random_net_return_q05": -0.8060925466,
+      "random_net_return_q95": 0.3919910116
+    }
+  },
+  "development_status": "EXPLORATORY",
+  "version": "p5b_verdict_v1",
+  "warning": "Track B was designed after P4b and the development period was consulted before; every number here is exploratory and none is evidence of a profitable edge."
+}

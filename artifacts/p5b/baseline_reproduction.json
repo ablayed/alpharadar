@@ -1,0 +1,134 @@
+{
+  "calendar_days": 1280,
+  "costs": {
+    "band": "0.05",
+    "basket_n": 20,
+    "capital": 2000,
+    "deferred_exit_slip_mult": 2,
+    "delay_days": 0,
+    "entry_expiry_hours": 24,
+    "extra": [],
+    "fee": "kraken_entry",
+    "fee_side": "taker",
+    "first_day": 19174,
+    "haircut": "0.5",
+    "hold_days": 14,
+    "k": 5,
+    "last_day": 20453,
+    "liq_fill_cap": "0.01",
+    "liq_lookback_days": 7,
+    "liq_min_bars": 48,
+    "liq_order_cap": "0.01",
+    "max_weight": "0.20",
+    "min_notional": 10,
+    "slippage_bps": 15,
+    "stale_gap_hours": 24
+  },
+  "difference_explanation": "none expected or observed: identical simulator source, calendar, costs and candles_1h_v4; P4b v1 curves and v1.2 table agree for BTC-only portfolios (lifecycle changes affect only altcoin baskets)",
+  "multiasset_funding_check": {
+    "events": {
+      "ENTRY_EXPIRED": 1,
+      "PARTIAL_FILL": 1
+    },
+    "fills": 14,
+    "ledger_reconciled": true,
+    "max_relative_equity_error": 0.0,
+    "min_cash": 1.27375568e-10,
+    "script": [
+      {
+        "BTCUSDT": 1.0
+      },
+      {
+        "ETHUSDT": 1.0
+      },
+      {},
+      {
+        "BTCUSDT": 0.6
+      },
+      {
+        "ETHUSDT": 0.6
+      },
+      {
+        "BTCUSDT": 1.0
+      },
+      {},
+      {
+        "ETHUSDT": 1.0
+      },
+      {
+        "BTCUSDT": 1.0
+      },
+      {}
+    ],
+    "sells_before_buys_same_slot": true,
+    "status": "PASS",
+    "symbols_traded": [
+      "BTCUSDT",
+      "ETHUSDT"
+    ]
+  },
+  "policies": {
+    "BH-BTC": {
+      "days_compared": 1281,
+      "fills": 1,
+      "final_equity": 8555.997106455457,
+      "final_equity_abs_diff_vs_v1_2_table": {
+        "credited_if_verified": 0.0,
+        "uncredited": 0.0
+      },
+      "final_equity_p4b_v1_2_table": {
+        "credited_if_verified": 8555.997106455457,
+        "uncredited": 8555.997106455457
+      },
+      "final_equity_p4b_v1_curve": 8555.997106455457,
+      "ledger_reconciled": true,
+      "max_abs_diff_vs_p4b_v1_daily_curve": 1.8189894035458565e-12,
+      "reference_days": 1281,
+      "replay_ok": true
+    },
+    "BTC-50/200": {
+      "days_compared": 1281,
+      "fills": 8,
+      "final_equity": 4003.3435366504777,
+      "final_equity_abs_diff_vs_v1_2_table": {
+        "credited_if_verified": 0.0,
+        "uncredited": 0.0
+      },
+      "final_equity_p4b_v1_2_table": {
+        "credited_if_verified": 4003.3435366504777,
+        "uncredited": 4003.3435366504777
+      },
+      "final_equity_p4b_v1_curve": 4003.3435366504777,
+      "ledger_reconciled": true,
+      "max_abs_diff_vs_p4b_v1_daily_curve": 9.094947017729282e-13,
+      "reference_days": 1281,
+      "replay_ok": true
+    },
+    "BTC-TREND": {
+      "days_compared": 1281,
+      "fills": 16,
+      "final_equity": 3980.431792751749,
+      "final_equity_abs_diff_vs_v1_2_table": {
+        "credited_if_verified": 0.0,
+        "uncredited": 0.0
+      },
+      "final_equity_p4b_v1_2_table": {
+        "credited_if_verified": 3980.431792751749,
+        "uncredited": 3980.431792751749
+      },
+      "final_equity_p4b_v1_curve": 3980.431792751749,
+      "ledger_reconciled": true,
+      "max_abs_diff_vs_p4b_v1_daily_curve": 9.094947017729282e-13,
+      "reference_days": 1281,
+      "replay_ok": true
+    }
+  },
+  "reproduction_status": "PASS",
+  "simulator": "portfolio_sim_v1.2",
+  "status": "PASS",
+  "trend_identity": {
+    "equity_identical": true,
+    "fills_identical": true
+  },
+  "version": "p5b_baseline_reproduction_v1"
+}

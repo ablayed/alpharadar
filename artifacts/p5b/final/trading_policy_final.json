@@ -1,0 +1,23 @@
+{
+  "annualisation_days": 365.0,
+  "cadence": "every Monday at the D 00:15 UTC decision clock",
+  "candidate": "TB1",
+  "costs": "P4b primary costs (Config() defaults)",
+  "long_only_fully_funded": true,
+  "missing_or_non_finite_volatility": "cash",
+  "rebalance_band_percentage_points": 25.0,
+  "round_trip_cap_per_asset_per_utc_year": 12,
+  "round_trip_definition": "entry from zero holdings and the later fill reaching zero holdings, counted in the year of the exit fill; exits are never blocked",
+  "simulator": "portfolio_sim_v1.2",
+  "trend_rule": "BTC reference price strictly above its 200-day simple mean (200 contiguous daily reference prices, current day included)",
+  "universe": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "USDT cash (0% yield)"
+  ],
+  "vol_estimator": "sample SD ddof=1 of 60 contiguous daily log returns",
+  "vol_target": 0.6,
+  "vol_window_days": 60,
+  "weight_rule": "min(1, 0.6 / (SD x sqrt(365))) in the risky asset, residual cash",
+  "zero_volatility": "weight 1.0"
+}

@@ -1,0 +1,243 @@
+{
+  "baseline_tests": {
+    "failed_tests": [
+      "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array"
+    ],
+    "known_unrelated_failure": "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array",
+    "only_known_failure": true,
+    "seconds": "186.27",
+    "summary": "1 failed, 512 passed, 2 skipped"
+  },
+  "calendar": {
+    "decision_days": 1280,
+    "first_decision_day": "2022-07-01",
+    "folds": 14,
+    "last_decision_day": "2025-12-31",
+    "matches_p5a": true,
+    "mondays": 183,
+    "p5a_reported_decision_days": 1280,
+    "test_windows_tile_without_gaps": true
+  },
+  "classification_counts": {
+    "IMPLEMENTATION_REQUIRED": 10,
+    "READY": 12
+  },
+  "conflicts": [],
+  "created_utc": "2026-11-06T09:27:54Z",
+  "data_checks": {
+    "b6_rel_target": {
+      "btc_vol60_vs_features_v1_max_abs_diff": 0.0,
+      "endpoint_max_rel_diff": 0.0,
+      "endpoint_rows_checked": 5850,
+      "eth_vol60_vs_features_v1_max_abs_diff": 0.0,
+      "reference_price_max_rel_diff": {
+        "BTC": 0.0,
+        "ETH": 0.0
+      },
+      "rel_target_rows_compared": 2926,
+      "rel_target_vs_asof_log_ratio_max_abs_diff": 0.0,
+      "tolerance_atol": 1e-12
+    },
+    "btc_eth_rows_per_day": 2981,
+    "btc_quality_flagged_rows": 0,
+    "btc_rows_not_eligible_in_calendar": 0,
+    "first_label_day": 17532,
+    "holdout_decision_rows_present": false,
+    "holdout_start": "2026-03-01",
+    "max_label_date": "2026-02-28",
+    "max_label_day": 20512,
+    "rel_incomplete_input_days_in_calendar": 0,
+    "rel_incomplete_input_mondays": 0,
+    "relative_strength_columns_constant_zero_for_btc": true,
+    "tb2_incomplete_feature_days_in_calendar": 90,
+    "tb2_incomplete_feature_mondays": 13
+  },
+  "decision": "PROCEED: no specification gap, conflict or unavailable critical input remains",
+  "environment": {
+    "lightgbm": "4.7.0",
+    "mypy": "1.19.1",
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "pyarrow": "23.0.1",
+    "pytest": "9.0.2",
+    "python": "3.14.2",
+    "python_executable": "C:\\Users\\diaab\\alpharadar\\.venv\\Scripts\\python.exe",
+    "ruff": "0.15.4",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "frozen_input_sha256": {
+    "feature_definition": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+    "feature_manifest": "7fc45780fd31b60df092d1d9947f095825dc89c50f24c5623b37775d94ca6739",
+    "features_v1": "8f99f19167621fdeafa6bbb6dfe069c33b3730fee4fb6db553b61e001b99898f",
+    "folds_v1": "4b8d7ebeac2abff62786ae0ba66f19717b119f448615df7c9c41c1bcc6956a29",
+    "labels_v1": "b352298f13e0ca9a7e999d6f8595ad1ea8bfd3a5b96c08c3ce264f3a087434ac"
+  },
+  "holdout_guard": {
+    "access_log_entries": 0,
+    "locked_file_opened_by_p5b_audit": false
+  },
+  "interpretations_requiring_registration": [
+    "I1 all 30 features_v1 columns of the BTC row feed TB2/TB3 (the protocol text 'features_v1 BTC rows plus breadth and dispersion' is read literally; breadth and dispersion are columns of that row)",
+    "I2 tau is computed from selection-window decision days with an eligible BTC row (and complete inputs for TB2), a population defined without outcomes",
+    "I3 a Monday with no TB2 score (incomplete inputs) is cash: 'otherwise cash'",
+    "I4 DEGENERATE is evaluated per candidate with the existing tb3_degeneracy helper on the pooled purged test-window P(DOWN) and all fold trees; per-fold flags are reported"
+  ],
+  "lock_check": "numpy/pandas/pyarrow/scikit-learn/lightgbm/scipy equal requirements-research.lock.txt; mypy, ruff and pytest are not pinned in the lock and are recorded separately",
+  "protocol_sha256": {
+    "artifacts\\p5\\holdout_final_protocol_v1.json": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa",
+    "artifacts\\p5\\track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+    "artifacts\\p5\\track_b_protocol_v1.json": "376bc4ef7305a169803ba7a840857317f3c0cff34f17dc091d817e90c840d0a6"
+  },
+  "registry": {
+    "p5b_entries": 0,
+    "rows": 151,
+    "track_b_candidate_registrations": 0
+  },
+  "repository": {
+    "branch": "phase/p5b-track-b",
+    "expected_start_head": "9f74f00",
+    "gitattributes": "artifacts/** text eol=lf; *.parquet binary; no rule for artifacts/p5b/final/*.txt, so LightGBM models are stored inside LF JSON (model string) to stay byte-stable",
+    "head": "9f74f00",
+    "tracked_changes_at_audit": [],
+    "tree_at_session_start": "clean on phase/p5a-track-a at 9f74f00; branch phase/p5b-track-b created from it"
+  },
+  "requirements": [
+    {
+      "group": "1",
+      "note": "Fully specified (B8). BTC 200-day trend flag and contiguous 60-day sigma already exist (economics.market.btc_moving_averages, targets.panel.rolling_sigma); weight rule is new code.",
+      "requirement": "TB1 trend plus 60-day volatility target",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "1",
+      "note": "Fully specified in track_b_protocol_v1.json plus B1-B8; no existing implementation.",
+      "requirement": "TB2-TB6 definitions",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "2",
+      "note": "Protocol + pre-resolved list; sklearn LogisticRegression/StandardScaler already used in evaluation.p5a_train with the same lbfgs/max_iter=5000 convention (C1).",
+      "requirement": "TB2 binary logistic, C=1, train-only standardisation, complete cases",
+      "status": "READY"
+    },
+    {
+      "group": "3",
+      "note": "All hyperparameters listed in protocol and pre-resolved list; early stopping on selection window binary_logloss, patience 100, max 2000 rounds (p5a_train convention).",
+      "requirement": "TB3 LightGBM binary configuration and early stopping",
+      "status": "READY"
+    },
+    {
+      "group": "4",
+      "note": "Protocol lists model, alpha, inputs, missing rule and 'search: none'.",
+      "requirement": "REL ridge alpha=1, 7 inputs, train-only standardisation",
+      "status": "READY"
+    },
+    {
+      "group": "5",
+      "note": "labels_v1 / features_v1 carry BTC and ETH rows for every development day; join by day is new code (p5b.data). Stored rel_outcome verified equal to the as-of log ratio (atol 1e-12).",
+      "requirement": "Labels, maturity, point-in-time features, BTC/ETH join",
+      "status": "READY"
+    },
+    {
+      "group": "5",
+      "note": "Not stored in features_v1; computed from the shared as-of daily reference (formulas in B7).",
+      "requirement": "ETH/BTC ratio vs 200-day SMA and 60-day volatility ratio",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "6",
+      "note": "artifacts/p4a/folds_v1.json via evaluation.run.load_folds / validation.folds.purge.",
+      "requirement": "14 folds, partitions, purge 29 d, embargo",
+      "status": "READY"
+    },
+    {
+      "group": "6",
+      "note": "p5b.models.fit_fold.",
+      "requirement": "Per-fold fits for TB2, TB3, REL",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "7",
+      "note": "Pattern exists in p5a_train (P4B_FULL_TEST_CALENDAR); BTC/ETH binary version is new.",
+      "requirement": "Full-calendar OOS forecasts incl. purge tail",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "8",
+      "note": "economics.policies.BtcSwitch; reproduced to ~1e-12 against the P4b v1 daily equity curves.",
+      "requirement": "Weekly BTC-TREND and BTC-50/200",
+      "status": "READY"
+    },
+    {
+      "group": "9",
+      "note": "economics.sim.Simulator (portfolio_sim_v1.2), multi-symbol, sells-before-buys, Decimal ledger.",
+      "requirement": "Simulator fills, fees, slippage, volume caps, partial fills, entry expiry",
+      "status": "READY"
+    },
+    {
+      "group": "9",
+      "note": "No band or round-trip cap exists in the simulator; implemented as a policy (p5b.engine.TargetWeightPolicy) without touching simulator source.",
+      "requirement": "BTC/ETH/cash target weights, 25 pp band, 12 round trips per asset per year",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "10",
+      "note": "Market.asof / first_bar; ETHUSDT hourly candles load alongside BTCUSDT.",
+      "requirement": "Causal BTC and ETH marks and execution hour",
+      "status": "READY"
+    },
+    {
+      "group": "11",
+      "note": "economics.stats.paired_difference is arithmetic with 28-day blocks; B13 (log, 14-day, seed 20260303) is new in p5b.stats.",
+      "requirement": "Daily equity returns and paired B13",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "12",
+      "note": "evaluation.metrics.block_weights reused; 14-day blocks, 1000 replicates, seed 20260303.",
+      "requirement": "Moving-block bootstrap, dates and seeds",
+      "status": "READY"
+    },
+    {
+      "group": "13",
+      "note": "economics.policies.ExpoMatchCausal reused per candidate with that candidate's planned exposure as the source.",
+      "requirement": "EXPO-MATCH-CAUSAL",
+      "status": "READY"
+    },
+    {
+      "group": "13",
+      "note": "P4b RandomTiming picks altcoin baskets; the BTC/ETH analogue keeps its rate-plus-empirical-pool convention and seed vector [20260402, 2, seed]. Resolved by the pre-authorised rule 'match each candidate's realised exposure rate' (clarification I13); not a new statistical test.",
+      "requirement": "RANDOM-TIMING per candidate",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "14",
+      "note": "evaluation.p5_protocol.tb3_degeneracy reused; B14 selection is new (p5b.stats).",
+      "requirement": "Degeneracy and mechanical selection",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "15",
+      "note": "Pattern: evaluation.p5a_final.",
+      "requirement": "Final pre-holdout fit and serialisation",
+      "status": "IMPLEMENTATION_REQUIRED"
+    },
+    {
+      "group": "16",
+      "note": "Append-only registry, p5_protocol.register_candidate (budget 6, cap 8), validation.holdout.",
+      "requirement": "Registry, candidate budget, hashes, holdout guards",
+      "status": "READY"
+    },
+    {
+      "group": "17",
+      "note": "Tooling installed in .venv; tests T131-T143 are new.",
+      "requirement": "Tests, ruff, mypy, output files",
+      "status": "READY"
+    }
+  ],
+  "simulator_source_sha256_equals_p5a_registration": true,
+  "specification_gaps": [],
+  "unavailable": [],
+  "version": "p5b_dependency_audit_v1"
+}

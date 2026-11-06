@@ -1,0 +1,231 @@
+{
+  "authority": "P5B task statement under explicit user authorisation; frozen files are unmodified",
+  "basis_sha256": {
+    "artifacts\\p5\\holdout_final_protocol_v1.json": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa",
+    "artifacts\\p5\\track_a_protocol_v1.json": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+    "artifacts\\p5\\track_b_protocol_v1.json": "376bc4ef7305a169803ba7a840857317f3c0cff34f17dc091d817e90c840d0a6"
+  },
+  "clarification_id": "p5b_protocol_clarification_v1",
+  "decisions": {
+    "B1": {
+      "frozen_reference": "REL: 'per fold on train only with the same purge'",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "TB2, TB3 and REL use the 14 frozen P4a folds with the registered partitions, 29-day purge and embargo. Models are fitted on allowed rows only. Forecasts cover the full test calendar of each fold including the purge tail; tail forecasts never enter training, tau or statistical populations. REL is fitted once per fold and shared by TB4-TB6."
+    },
+    "B10": {
+      "frozen_reference": "turnover_cap_round_trips_per_year_per_asset = 12",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "P5B_TASK_PROMPT",
+      "text": "At most 12 completed round trips per asset per UTC calendar year. A round trip is an entry from zero holdings and the later fill that brings holdings to zero, counted in the year of the exit fill; partial exits do not count. After 12, exposure-increasing orders in that asset are blocked until the next calendar year while exits continue. Counts come from actual fills; blocked orders are logged with the target-versus-executed shortfall."
+    },
+    "B11": {
+      "frozen_reference": "simulator.version = portfolio_sim_v1.2, costs = P4b primary costs",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "portfolio_sim_v1.2 with P4b primary costs (Config() defaults: 2,000 USDT, kraken_entry taker 0.80%, 15 bp slippage, 1% volume caps, 24 h entry expiry, delay 0). Orders fill no earlier than the first hourly open after the decision; sells are processed before buys; unfilled or partial orders leave the portfolio away from target. Simulator source is not modified."
+    },
+    "B12": {
+      "frozen_reference": "selection.risk_constraint",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "Maximum drawdown = max(1 - equity_t / running peak) on daily as-of net equity marks with the initial anchor, expressed as a non-negative fraction."
+    },
+    "B13": {
+      "frozen_reference": "selection.metric = paired annualised as-of log-return difference",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "d_t = log(E_cand,t/E_cand,t-1) - log(E_BTC-TREND,t/E_BTC-TREND,t-1) on the contiguous daily equity-date axis; B13 = mean(d_t) x 365. Moving-block bootstrap of paired differences: 14-day blocks, 1,000 replicates, seed 20260303; one-sided p = scipy.stats.norm.sf(B13/SE_boot); non-positive or non-finite SE gives p = 1 with a diagnostic. The p-value is reference information only and is not a selection rule. No Holm correction and no extra search."
+    },
+    "B14": {
+      "frozen_reference": "selection.ties = lower turnover; holdout hypotheses unchanged",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "Eligible = valid run, not DEGENERATE, max drawdown <= BTC-TREND max drawdown + 0.05. Select the highest B13; ties -> lower turnover -> lower candidate number. If none is eligible record NO_ELIGIBLE_TRACK_B_CANDIDATE, select no fallback and build no Track B holdout model. The holdout protocol's two-hypothesis plan is not rewritten; a separate reconciliation and explicit authorisation would be required."
+    },
+    "B15": {
+      "frozen_reference": "holdout_final_protocol_v1.required_manifest",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "If a candidate is selected, fit only its required models on the anchored windows (train 2022-05-01..2025-04-30, selection 2025-05-01..2025-10-31, calibration 2025-11-01..2026-01-31) with the 29-day terminal purge of each partition, freeze configuration, coefficients/trees, tau, REL objects and hashes, verify label maturity < 2026-03-01 and produce no holdout prediction. Otherwise write a NO_SELECTION manifest."
+    },
+    "B2": {
+      "frozen_reference": "setup.cadence = every Monday",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "Economic calendar = the P5A economic-check calendar 2022-07-01..2025-12-31 (1,280 decision days, 1,281 daily marks). Targets are computed on Mondays at D 00:15 UTC; executed positions are held and marked daily between Mondays."
+    },
+    "B3": {
+      "frozen_reference": "target: P(DOWN at 28 days) on BTC",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "TB2/TB3 target y = 1 when the stored BTC h=28 class_primary is DOWN (0), else 0. Censored, ineligible, unmature or quality-flagged label rows are not used for training or early stopping. The DOWN definition is unchanged."
+    },
+    "B4": {
+      "frozen_reference": "TB2.standardisation = train only",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "TB2: complete cases only, StandardScaler fitted on train rows only. TB3: LightGBM native missing-value handling. No future-normalised or outcome-derived feature filling."
+    },
+    "B5": {
+      "frozen_reference": "tau.value 0.7, uses_outcomes false (method 'higher' and '<' added)",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "P5B_TASK_PROMPT",
+      "text": "tau = np.quantile(selection-window P(DOWN) scores, 0.70, method='higher'), frozen per fold before the test window is scored. Risky only when P(DOWN) < tau; equality, a missing score and NaN belong to cash."
+    },
+    "B6": {
+      "frozen_reference": "REL.target = P4a stored relative outcome",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "REL target = log(ETH_{D+28}/ETH_D) - log(BTC_{D+28}/BTC_D) from the as-of daily reference. The stored labels_v1 rel_outcome (h=28, ETHUSDT row) is used and verified against the recomputed log ratio at atol=1e-12."
+    },
+    "B7": {
+      "frozen_reference": "TB4: 'REL predicted return > 2 x round-trip cost (3.8%)'",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PRE_RESOLVED_LIST",
+      "text": "REL inputs: ETH-minus-BTC log returns 7/28/90d (features_v1 relative strength), log(ratio/SMA200(ratio)) of the daily ETH/BTC reference ratio (all 200 values required, current day included), ETH/BTC ratio of 60-day contiguous volatilities (ddof=1), breadth, BTC above 200-day mean. Predicted 28-day ETH-minus-BTC LOG return is compared directly with 0.038 (2 x 1.9%): > 0.038 selects ETH, otherwise BTC. No log/simple conversion. Any missing REL input means no signal and BTC. An unfitted REL model raises an error and is never replaced by the BTC default."
+    },
+    "B8": {
+      "frozen_reference": "TB1/TB6 definitions",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "sigma = sample SD (ddof=1) of the last 60 contiguous BTC daily log returns x sqrt(365); weight = min(1, 0.6/sigma) while BTC is above its 200-day mean, otherwise cash. Insufficient or non-finite volatility history -> cash; sigma == 0 -> weight 1.0 (limit of the formula, never infinite). TB6 uses this BTC-volatility weight for the chosen risky asset."
+    },
+    "B9": {
+      "frozen_reference": "rebalance_threshold_percentage_points = 25",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "P5B_TASK_PROMPT",
+      "text": "Rebalance eligibility per asset: |target - current executed weight| >= 25 percentage points, judged on one pre-trade snapshot (as-of mark x executed quantity / as-of equity). Smaller differences, including price drift, produce no trade."
+    }
+  },
+  "development_status": "EXPLORATORY",
+  "implementation_clarifications": {
+    "I1": {
+      "frozen_reference": "TB2.inputs = features_v1 BTC rows plus breadth and dispersion",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "AUDIT",
+      "text": "TB2/TB3 inputs are all 30 features_v1 columns of the BTCUSDT row (breadth and dispersion are columns of that row). Columns that are constant for BTC (the three BTC-relative strengths) are kept; the scaler gives them zero variance and LightGBM ignores them. No feature selection."
+    },
+    "I10": {
+      "frozen_reference": "B9/B11",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "Full-weight buys use the simulator's 'all available cash' notional (as BTC-TREND does); fractional buys use (target - executed weight) x as-of equity; reductions are TRIM with a quantity or EXIT of the whole holding."
+    },
+    "I11": {
+      "frozen_reference": "B10",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "AUDIT",
+      "text": "The round-trip cap is checked at each Monday decision against fills completed before that decision (calendar year of the decision day); exits and ongoing positions are never blocked."
+    },
+    "I12": {
+      "frozen_reference": "required metrics",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "Metrics: total net return = E_T/E_0 - 1; CAGR = (E_T/E_0)^(365/1280) - 1; annualised volatility = SD(simple daily returns, ddof=1) x sqrt(365); Sharpe = mean/SD x sqrt(365) with rf = 0; turnover = gross traded / mean equity (also per year); exposures are means over the daily marks of the as-of value share of equity; cost totals = fees + slippage cost of executed fills."
+    },
+    "I13": {
+      "frozen_reference": "benchmarks: RANDOM-TIMING at the same exposure rate",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "P5B_TASK_PRE_RESOLVED_LIST",
+      "text": "RANDOM-TIMING per candidate: each Monday draw u then a pool member with the P4b seed vector [20260402, 2, seed], seeds 0-999. The rate is the candidate's share of Mondays with a risky target and the pool its empirical (asset, weight) targets, so expected risky exposure matches the candidate's; the same engine applies the band and the round-trip cap. Achieved exposure distribution and the candidate's percentile are reported; this is not a registered significance test."
+    },
+    "I14": {
+      "frozen_reference": "benchmarks",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "EXPO-MATCH-CAUSAL per candidate reuses the unchanged P4b class with that candidate's planned exposure as source (BTC only, 5% band); BTC-TREND, BTC-50/200 and BH-BTC reuse P4b policies unchanged; Cash is a constant 2,000 USDT."
+    },
+    "I15": {
+      "frozen_reference": "B13",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "The B13 95% interval is point +/- 1.959964 bootstrap SE (the repository's evaluation_v1.1 convention); the percentile interval is reported descriptively."
+    },
+    "I16": {
+      "frozen_reference": "B14.valid",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "A run is valid when the ledger reconciles, every replay and fill check passes (cash >= 0, holdings >= 0, equity identity, fees and slippage once, causal fill times, Monday-only orders), equity is finite and positive, the calendar is 1,280 days, in-loop and fill-derived round trips agree, and no holdout date is touched."
+    },
+    "I17": {
+      "frozen_reference": "B14",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "Tie tolerance for B13 and turnover and the drawdown boundary is 1e-12 (float noise)."
+    },
+    "I18": {
+      "frozen_reference": "registry",
+      "relation": "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL",
+      "source": "AUDIT",
+      "text": "Each candidate registers with the existing register_candidate guard (budget 6, cap 8; a seventh is refused) and a p5b-candidate-TBx-v1 RUN_STARTED entry before any fit; RUN_COMPLETED carries output hashes. A failed run stays in the registry and a rerun needs a new version suffix."
+    },
+    "I19": {
+      "frozen_reference": "development_label",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "All Track B development findings are EXPLORATORY: the design was informed by P4b, the same period was consulted before, and the p-values are reference information."
+    },
+    "I2": {
+      "frozen_reference": "tau.uses_outcomes = false",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "AUDIT",
+      "text": "The tau score population is every selection-partition decision day (after the 29-day purge) with an eligible BTC row (reason == 0) and, for TB2, complete inputs. It is defined without outcomes. Early stopping uses the labelled subset of the same days."
+    },
+    "I20": {
+      "frozen_reference": "holdout_state = LOCKED",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "No holdout date is read, scored, traded or reported. Final models are fitted on rows whose 28-day label matures before 2026-03-01 only."
+    },
+    "I3": {
+      "frozen_reference": "TB2.decision",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "AUDIT",
+      "text": "A Monday on which TB2 has no score (incomplete inputs) is cash, following 'BTC if below tau, otherwise cash'. The number of such Mondays is reported."
+    },
+    "I4": {
+      "frozen_reference": "TB3.degeneracy",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "AUDIT",
+      "text": "DEGENERATE uses the existing tb3_degeneracy helper per model-based candidate: pooled purged test-window P(DOWN) over the 14 folds (empty or SD < 1e-4) or every tree of every fold model with fewer than 2 leaves. The SD rule is also applied to TB2/TB4; TB4 inherits TB2, TB5 inherits TB3, TB1/TB6 are not applicable. Per-fold flags are reported."
+    },
+    "I5": {
+      "frozen_reference": "TB3.settings",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PRE_RESOLVED_LIST",
+      "text": "TB3 parameters are exactly objective=binary, metric=binary_logloss, num_leaves=7, min_data_in_leaf=50, lambda_l2=5, learning_rate=0.05, bagging_fraction=0.8, bagging_freq=1, seed=42, deterministic=true, num_threads=1; feature_fraction is not set (library default). Up to 2,000 rounds, early stopping patience 100 on the selection-window binary_logloss; predictions use the best iteration and are raw probabilities (no calibration)."
+    },
+    "I6": {
+      "frozen_reference": "TB2",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PRE_RESOLVED_LIST",
+      "text": "TB2 uses sklearn LogisticRegression(C=1, penalty=l2, solver=lbfgs, max_iter=5000) on StandardScaler-transformed complete-case train rows."
+    },
+    "I7": {
+      "frozen_reference": "REL",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PRE_RESOLVED_LIST",
+      "text": "REL = sklearn Ridge(alpha=1.0, intercept) on StandardScaler-transformed REL inputs fitted on train-partition ETH rows with finite inputs, mature uncensored targets and quality OK; no search, one fit per fold."
+    },
+    "I8": {
+      "frozen_reference": "B3",
+      "relation": "INTERPRETATION_OF_FROZEN_TEXT",
+      "source": "AUDIT",
+      "text": "Labelled rows = horizon 28, reason 0, censor 0, finite r, class >= 0, quality 0 (the rows_for convention plus the P5A quality filter)."
+    },
+    "I9": {
+      "frozen_reference": "candidates",
+      "relation": "CONSISTENT_WITH_FROZEN_PROTOCOL",
+      "source": "P5B_TASK_PROMPT",
+      "text": "Targets are non-negative weights summing to at most 1; cash is the residual. TB2-TB5 use weight 1 in the chosen asset."
+    }
+  },
+  "relation_legend": {
+    "ADDITION_NOT_CONTRADICTING_FROZEN_PROTOCOL": "adds a rule the frozen text does not contain; no contradiction",
+    "CONSISTENT_WITH_FROZEN_PROTOCOL": "restates frozen text",
+    "INTERPRETATION_OF_FROZEN_TEXT": "chooses between readings of frozen text without changing its intent"
+  },
+  "status": "REGISTERED_BEFORE_ANY_P5B_CANDIDATE_RESULT",
+  "substantive_changes_to_frozen_protocols": []
+}

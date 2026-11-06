@@ -1,0 +1,28 @@
+{
+  "axis": "simulator daily equity-date axis, contiguous, never compacted",
+  "block_days": 14,
+  "ci_method": "point +/- 1.959964 x bootstrap SE (evaluation_v1.1); percentile CI descriptive",
+  "equity_marks": 1281,
+  "first_equity_date": "2022-07-01",
+  "last_equity_date": "2026-01-01",
+  "p_value": "scipy.stats.norm.sf(B13 / SE); reference information only",
+  "random_timing": {
+    "runs": 1000,
+    "seed_vector": [
+      20260402,
+      2,
+      "seed"
+    ]
+  },
+  "replicates": 1000,
+  "return_days": 1280,
+  "seed": 20260303,
+  "statistic": "mean paired daily net log-return difference x 365",
+  "version": "p5b_bootstrap_v1",
+  "weights_dtype": "float32",
+  "weights_sha256": "1adac3b5347cbd3d3bf328fa0d7c6906ea4610e0a82282bc10da13b8f111ad94",
+  "weights_shape": [
+    1280,
+    1000
+  ]
+}

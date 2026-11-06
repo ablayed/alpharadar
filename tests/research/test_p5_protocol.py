@@ -25,7 +25,11 @@ def _copy_protocol_set(tmp_path: Path) -> Path:
     p5.mkdir(parents=True)
     for name in ("track_a_protocol_v1.json", "track_b_protocol_v1.json", "holdout_final_protocol_v1.json"):
         shutil.copy2(ROOT / "artifacts/p5" / name, p5 / name)
-    shutil.copy2(ROOT / "artifacts/p5/experiment_registry_v1.jsonl", p5 / "experiment_registry_v1.jsonl")
+    # The live registry now also holds real Track B candidate registrations (P5B). The budget test
+    # needs a fresh family, so candidate registrations are not copied; every other line is.
+    lines = [line for line in (ROOT / "artifacts/p5/experiment_registry_v1.jsonl").read_text("utf-8").splitlines()
+             if line.strip() and json.loads(line).get("status") != "CANDIDATE_REGISTRATION"]
+    (p5 / "experiment_registry_v1.jsonl").write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
     return tmp_path
 
 
