@@ -1,0 +1,178 @@
+{
+  "10_checks": {
+    "mypy": "Success: no issues found in 109 source files",
+    "ruff": "All checks passed!",
+    "tests_full": {
+      "failed": [
+        "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array"
+      ],
+      "log": ".tmp\\p5c1_after_tests.txt",
+      "only_known_failure": true,
+      "seconds": 229.54,
+      "summary": "1 failed, 616 passed, 2 skipped"
+    }
+  },
+  "11_remaining_technical_risks": [
+    "FINAL h14 MODEL IS COARSE: best_iteration=1 (3 class trees); rehearsal shows a median of 4.0 distinct scores per date over 100 rows; 87.3% of controlled candidate picks are decided by the historical alphabetical-symbol tie rule. The rule is deterministic and unchanged, but the controlled comparison is then partly a tie-order artefact.",
+    "HOLDOUT-mode code paths (locked-label read, protected hourly partitions, value/tail gates) cannot be executed end to end without protected data; they share every calculation with the rehearsal and are unit-tested with fixtures only.",
+    "A data deficiency found by the post-claim value gate consumes the one-time claim (fail closed, no retry).",
+    "Canonical hourly coverage, universe membership and outcome-tail availability are UNKNOWN_FROM_METADATA.",
+    "H_B compares two nearly identical policies (known and accepted low power)."
+  ],
+  "12_protected_value_accesses": 0,
+  "13_actual_holdout_opening_claims": 0,
+  "14_ready_for_review_and_commit": true,
+  "1_git_provenance": {
+    "branch": "phase/p5c-holdout-manifest",
+    "committed": false,
+    "head": "3efa8af20071ea50bdb416bef0bfc44027452dd5",
+    "staged": false
+  },
+  "2_frozen_model_identities": {
+    "artifacts/p5a/final/b3_inhouse_h14.json": "62280847afd0f2430810758c60bcb1023eb6b63362367bfe146b2d2db5fd11a4",
+    "artifacts/p5a/final/final_models_manifest_v1.json": "ba5a42ea65a6366a53b354b1e0fcd525466da734cf5fd1e46de335f06098988e",
+    "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.json": "1187658ff663cd3def8579ea04b6e3333d8080af0cf85c563068c78d6c030cbb",
+    "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.txt": "b116fa9adca2208432e2b7b1b2372bc1521c97fbb38b41ea7670c21bb7680f7c",
+    "artifacts/p5b/final/final_models_manifest_v1.json": "c5f32cfd67f43cce8700c14b160ca42a3230c7b0b98c744f872f1f9d610a04bf",
+    "artifacts/p5b/final/trading_policy_final.json": "7d5443888d7b67b0933c5f990ed1fcf9452cf9089df6086a426e275386e641ce"
+  },
+  "3_evaluation_spec_sha256": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "4_model_manifest_sha256": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+  "5_p5c2_dependency_list": {
+    "authorisation": "HOLDOUT_AUTHORISATION registry record (token_sha256, manifest_sha256, spec_sha256, authorised_utc) supplied by the P5C-2 workflow",
+    "entrypoint": "src.research.p5c.evaluate.holdout_entrypoint(token, requested)",
+    "files_in_manifest": [
+      "artifacts/p4a/holdout_protocol_v1.json",
+      "artifacts/p5/holdout_final_protocol_v1.json",
+      "artifacts/p5/track_a_protocol_v1.json",
+      "artifacts/p5/track_b_protocol_v1.json",
+      "artifacts/p5a/bootstrap_axis_clarification_v1.json",
+      "artifacts/p5a/final/b3_inhouse_h14.json",
+      "artifacts/p5a/final/final_models_manifest_v1.json",
+      "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.json",
+      "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.txt",
+      "artifacts/p5a/protocol_amendment_v1.json",
+      "artifacts/p5b/final/final_models_manifest_v1.json",
+      "artifacts/p5b/final/trading_policy_final.json",
+      "artifacts/p5b/protocol_clarification_v1.json",
+      "artifacts/p5b/protocol_clarification_v2.json",
+      "artifacts/p5c/holdout_evaluation_spec_v1.json",
+      "artifacts/p5c/prospective_clarifications_v1.json",
+      "data/research/features/features_v1.parquet",
+      "data/research/features/features_v1_manifest.json",
+      "data/research/labels/labels_v1.parquet",
+      "data/research/manifests/content/dataset_candles_1h_v4.json",
+      "requirements-research.lock.txt",
+      "src/research/__init__.py",
+      "src/research/economics/__init__.py",
+      "src/research/economics/config.py",
+      "src/research/economics/ledger.py",
+      "src/research/economics/market.py",
+      "src/research/economics/policies.py",
+      "src/research/economics/sim.py",
+      "src/research/evaluation/__init__.py",
+      "src/research/evaluation/audit.py",
+      "src/research/evaluation/baselines.py",
+      "src/research/evaluation/compare.py",
+      "src/research/evaluation/diagnostics.py",
+      "src/research/evaluation/metrics.py",
+      "src/research/evaluation/p5a_bootstrap.py",
+      "src/research/evaluation/p5a_evaluate.py",
+      "src/research/evaluation/p5a_protocol.py",
+      "src/research/evaluation/p5a_stats.py",
+      "src/research/evaluation/power.py",
+      "src/research/evaluation/registry.py",
+      "src/research/evaluation/run.py",
+      "src/research/evaluation/verify_p4a.py",
+      "src/research/features/__init__.py",
+      "src/research/features/features_v1.py",
+      "src/research/history/__init__.py",
+      "src/research/history/archive.py",
+      "src/research/history/catalogue.py",
+      "src/research/history/lifecycle.py",
+      "src/research/history/pipeline.py",
+      "src/research/history/resample.py",
+      "src/research/history/store.py",
+      "src/research/history/timestamps.py",
+      "src/research/history/universe.py",
+      "src/research/history/usage.py",
+      "src/research/history/valuation.py",
+      "src/research/history/verify.py",
+      "src/research/p5b/__init__.py",
+      "src/research/p5b/engine.py",
+      "src/research/p5b/integrity.py",
+      "src/research/p5b/protocol.py",
+      "src/research/p5b/stats.py",
+      "src/research/p5c/__init__.py",
+      "src/research/p5c/access.py",
+      "src/research/p5c/clarify.py",
+      "src/research/p5c/constants.py",
+      "src/research/p5c/evaluate.py",
+      "src/research/p5c/features.py",
+      "src/research/p5c/freeze.py",
+      "src/research/p5c/guard.py",
+      "src/research/p5c/ha.py",
+      "src/research/p5c/hb.py",
+      "src/research/p5c/readiness.py",
+      "src/research/p5c/rehearse.py",
+      "src/research/p5c/verdict.py",
+      "src/research/targets/__init__.py",
+      "src/research/targets/labels.py",
+      "src/research/targets/panel.py",
+      "src/research/validation/__init__.py",
+      "src/research/validation/folds.py",
+      "src/research/validation/holdout.py"
+    ],
+    "post_claim_gates": [
+      "H_A label coverage (value_gate)",
+      "H_B final-mark tail (tail_gate)",
+      "locked-file content hash vs artifacts/p4a/holdout_protocol_v1.json",
+      "hourly dataset/symbol hash check"
+    ]
+  },
+  "6_data_readiness": {
+    "metadata_only": true,
+    "missing_archives": [],
+    "ready_for_opening_claim": false,
+    "statuses_present": [
+      "AVAILABLE_BY_METADATA",
+      "UNKNOWN_FROM_METADATA"
+    ]
+  },
+  "7_rehearsal": {
+    "deterministic": true,
+    "evidence_label": "REHEARSAL_NOT_EVIDENCE",
+    "pass": true,
+    "summary": {
+      "H_B": {
+        "alpha": 0.025,
+        "condition_observed_drawdown_not_worse": true,
+        "condition_p_below_alpha": false,
+        "decision": "NON_REJECTION_OR_GATE_FAILED",
+        "p_one_sided": 1.0
+      },
+      "alpha": 0.025,
+      "decision": "DO_NOT_REJECT",
+      "p_joint": 0.40351008805535027
+    }
+  },
+  "8_benchmark_reproduction": true,
+  "9_opening_guard_tests": {
+    "failed": [],
+    "log": ".tmp\\p5c1_tests_p5c.txt",
+    "only_known_failure": true,
+    "seconds": 7.1,
+    "summary": "61 passed"
+  },
+  "checks": {
+    "benchmark_reproduction": true,
+    "feature_builder_equivalence": true,
+    "full_suite_only_known_failure": true,
+    "hashes_match": true,
+    "no_opening_claims": true,
+    "rehearsal_deterministic": true,
+    "zero_protected_reads": true
+  },
+  "status": "READY_FOR_P5C2_REVIEW",
+  "version": "p5c1_verdict_v1"
+}

@@ -1,0 +1,91 @@
+{
+  "G1_ha_outcome_tail": {
+    "censoring": "registered label_spec_v1 censoring and missing-data rules are preserved",
+    "decision_dates": [
+      "2026-03-01",
+      "2026-09-30",
+      "inclusive"
+    ],
+    "forbidden_for_post_september_values": [
+      "features",
+      "scores",
+      "trading decisions",
+      "eligibility",
+      "model fitting"
+    ],
+    "insufficient_coverage": "P5C-2 fails closed; the window is never shortened and the statistical test is never modified",
+    "last_outcome_bar_open": "2026-10-13T23:00:00Z",
+    "outcome_only_tail_exclusive_bar_open": "2026-10-14T00:00:00Z",
+    "p5c1_inspects_outcome_availability": false,
+    "use": "post-September values may only determine mature outcomes of authorised decisions"
+  },
+  "G2_hb_final_mark": {
+    "final_asof_mark": "2026-10-01T00:15:00Z",
+    "last_day": "2026-09-30",
+    "last_permitted_hourly_bar_open": "2026-09-30T23:00:00Z",
+    "last_trading_decision": "2026-09-28",
+    "loader_finding": "frozen economics.market.load_market_series keeps hours <= last_slot and build_world passes last_slot=(last_day+1)*24 (the 2026-10-01 00:00 bar) and month_paths then opens the October partition. The evaluator passes last_slot=(last_day+1)*24-1 explicitly through build_world(series=...); frozen files are not modified and development reproduction is tested.",
+    "refuse_bar_open_at_or_after": "2026-10-01T00:00:00Z",
+    "role_caps": {
+      "HA_FEATURES": "bar open < 2026-10-01T00:00Z",
+      "HA_OUTCOME": "outcome endpoint bar open < 2026-10-14T00:00Z; labels only",
+      "HB_MARKET": "bar open < 2026-10-01T00:00Z"
+    }
+  },
+  "G3_hypotheses": {
+    "H_A": "Track A lgb_l15_m1000_l20_raw (h14 model) versus in-house B3, one-sided alpha 0.025",
+    "H_B": "Track B TB1 versus BTC-TREND, one-sided alpha 0.025",
+    "known_low_power_of_H_B": "TB1 and BTC-TREND were nearly identical in development (B13 -0.0003); this low power was known and accepted before the protected holdout was opened",
+    "no_dropping_merging_replacement_or_alpha_reallocation": true
+  },
+  "G4_tie_rules": {
+    "controlled_topk": "evaluation.compare.topk_mask: np.lexsort((tiebreak, -score)) with a zero tiebreak; ties keep input row order (stable). Historical input order is day ascending then symbol ascending by code point (rows_for lexsort), verified on the stored P4A_PURGED_TEST frame",
+    "model": {
+      "boosting_iterations": 1,
+      "classes": 3,
+      "leaves_per_tree": [
+        15,
+        15,
+        15
+      ],
+      "note": "best_iteration=1 is one iteration of three class trees, not one tree",
+      "trees": 3
+    },
+    "natural_threshold": "p5a_evaluate._meets_threshold: finite score and score >= frozen threshold (equality selects); thresholds are quantiles with method='higher' of calibration scores",
+    "order_dependence": "topk_mask itself depends on input row order; the evaluator canonically sorts rows by (day, symbol) before selection, which reproduces the historical order exactly; no new tie rule or tolerance is introduced",
+    "tie_diagnostics_reported_in_rehearsal": true
+  },
+  "approved_by": "user (explicit written instruction, P5C-1 resolution of G1-G3 and G4 audit order)",
+  "authorisation_schema": {
+    "fields": [
+      "token_sha256",
+      "manifest_sha256",
+      "spec_sha256",
+      "window_start",
+      "window_end",
+      "authorised_utc"
+    ],
+    "plaintext_token_stored": false,
+    "registry_status": "HOLDOUT_AUTHORISATION"
+  },
+  "episode_anchor": {
+    "episodes": 16,
+    "first": "2026-03-01",
+    "last": "2026-09-27",
+    "rehearsal_rule": "(day - 2025-06-02) % 14 == 0 (stand-in only)",
+    "rule": "(day - 2026-03-01) % 14 == 0"
+  },
+  "frozen_protocol_sha256": {
+    "holdout": "2db3f3b9103d447126cbbd3d84e08341f15f8ea090c5447ef7a8f722eb70fafa",
+    "track_a": "ae1d29d63fe63f5b65c8be13fe3f83329598ce999234b71d082e23f31e407949",
+    "track_b": "376bc4ef7305a169803ba7a840857317f3c0cff34f17dc091d817e90c840d0a6"
+  },
+  "kind": "PROSPECTIVE_CLARIFICATION",
+  "manifest_path": {
+    "approved_path": "artifacts/p5c/holdout_model_manifest_v1.json",
+    "frozen_protocol_path": "artifacts/p5/holdout_model_manifest_v1.json",
+    "reason": "artifacts/p5 holds frozen hashed files; the user approved artifacts/p5c for preparation. The frozen protocol text is unchanged; this is a prospective versioned amendment of the location only. All hashes_required entries are satisfied by the p5c manifest (REL and tau recorded NOT_USED_BY_SELECTED_CANDIDATE for TB1; Track A coverage thresholds required)."
+  },
+  "protected_data_accessed_for_this_document": false,
+  "version": "p5c_prospective_clarifications_v1"
+}

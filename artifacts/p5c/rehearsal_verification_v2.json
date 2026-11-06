@@ -1,0 +1,132 @@
+{
+  "access": {
+    "access_log_sha256": "50e7d920e28adb2276d30be71f15f9f5db741b534ef2c3d1460df1cab6a9751c",
+    "classifications_seen": [
+      "DEVELOPMENT"
+    ],
+    "label_reads": [
+      {
+        "first_day": 20241,
+        "horizon": 14,
+        "last_day": 20453,
+        "path": "data\\research\\labels\\labels_v1.parquet"
+      }
+    ],
+    "max_hourly_bar_open_slot_requested": 490895,
+    "protected_first_slot": 492312,
+    "protected_value_reads": 0,
+    "reads": 169,
+    "trap_denials": []
+  },
+  "benchmark_reproduction": {
+    "atol_usdt": 1e-09,
+    "explicit_bar_cap_vs_frozen_default_loader_identical": true,
+    "initial_capital": 2000,
+    "note": "The fresh 2025-06-02 rehearsal portfolio starts at 2,000 USDT and is never compared in absolute terms with the 2022-07-01 P5B portfolio; only this full-origin replay is.",
+    "origin": "2022-07-01",
+    "overlap_start": "2025-06-02",
+    "pass": true,
+    "runs": {
+      "BTC-TREND": {
+        "days_compared": 1281,
+        "fills": 16,
+        "fills_identical_to_saved": true,
+        "max_abs_equity_diff_full": 0.0,
+        "max_abs_equity_diff_overlap": 0.0,
+        "max_position_share_diff": 0.0,
+        "overlap_days": 214,
+        "pass": true
+      },
+      "TB1": {
+        "days_compared": 1281,
+        "fills": 16,
+        "fills_identical_to_saved": true,
+        "max_abs_equity_diff_full": 0.0,
+        "max_abs_equity_diff_overlap": 0.0,
+        "max_position_share_diff": 0.0,
+        "overlap_days": 214,
+        "pass": true
+      }
+    }
+  },
+  "comparison_with_previous_rehearsal": {
+    "HA": {
+      "current_sha256": "db969223c552565eb3f63f6ec6ef9e77471f8a684190ddae2b00a88f1a6625e7",
+      "identical": true,
+      "previous_sha256": "db969223c552565eb3f63f6ec6ef9e77471f8a684190ddae2b00a88f1a6625e7"
+    },
+    "HB": {
+      "current_sha256": "5cbaea846888763de54bc0ab642e613ec20064fb5e9f1fb3e4162c9e31c31827",
+      "identical": true,
+      "previous_sha256": "5cbaea846888763de54bc0ab642e613ec20064fb5e9f1fb3e4162c9e31c31827"
+    },
+    "all_identical": true,
+    "explanation": "value_gate is evaluated only in HOLDOUT mode, so the corrected gate cannot change any rehearsal number; identical bytes are the expected result",
+    "summary": {
+      "current_sha256": "dad14a15c45b1b3e7fcda5ba0ea1123895784ccde073ee26b1065fd8f95e9c91",
+      "identical": true,
+      "previous_sha256": "dad14a15c45b1b3e7fcda5ba0ea1123895784ccde073ee26b1065fd8f95e9c91"
+    }
+  },
+  "deterministic_repeat": {
+    "first": {
+      "rehearsal_HA_v2.json": "db969223c552565eb3f63f6ec6ef9e77471f8a684190ddae2b00a88f1a6625e7",
+      "rehearsal_HB_v2.json": "5cbaea846888763de54bc0ab642e613ec20064fb5e9f1fb3e4162c9e31c31827",
+      "rehearsal_summary_v2.json": "dad14a15c45b1b3e7fcda5ba0ea1123895784ccde073ee26b1065fd8f95e9c91"
+    },
+    "identical": true,
+    "second": {
+      "rehearsal_HA_v2.json": "db969223c552565eb3f63f6ec6ef9e77471f8a684190ddae2b00a88f1a6625e7",
+      "rehearsal_HB_v2.json": "5cbaea846888763de54bc0ab642e613ec20064fb5e9f1fb3e4162c9e31c31827",
+      "rehearsal_summary_v2.json": "dad14a15c45b1b3e7fcda5ba0ea1123895784ccde073ee26b1065fd8f95e9c91"
+    }
+  },
+  "evidence_label": "REHEARSAL_NOT_EVIDENCE",
+  "evidence_labels_present": true,
+  "feature_builder_equivalence": {
+    "atol": 1e-12,
+    "feature_order_identical": true,
+    "max_abs_difference": 0.0,
+    "nan_masks_identical": true,
+    "pass": true,
+    "rows": 21300
+  },
+  "pass": true,
+  "seconds": 35.5,
+  "tie_diagnostics": {
+    "controlled_boundary_ties_b3": {
+      "dates_with_boundary_tie": 0,
+      "dates_with_k_positive": 16,
+      "pct_selected_affected": 0.0,
+      "rows_tied_at_boundary": 0,
+      "selected_rows_affected_by_boundary_ties": 0,
+      "selected_rows_total": 220
+    },
+    "controlled_boundary_ties_candidate": {
+      "dates_with_boundary_tie": 16,
+      "dates_with_k_positive": 16,
+      "pct_selected_affected": 87.27272727272727,
+      "rows_tied_at_boundary": 961,
+      "selected_rows_affected_by_boundary_ties": 192,
+      "selected_rows_total": 220
+    },
+    "distinct_b3_scores_per_date": {
+      "max": 100,
+      "median": 100.0,
+      "min": 98
+    },
+    "distinct_candidate_scores_per_date": {
+      "max": 16,
+      "median": 4.0,
+      "min": 3,
+      "rows_per_date_median": 100.0,
+      "scored_dates": 213
+    },
+    "realised_natural_coverage_b3": 0.13793103448275862,
+    "realised_natural_coverage_candidate": 0.25517241379310346,
+    "rows_exactly_at_natural_threshold_b3": 1,
+    "rows_exactly_at_natural_threshold_candidate": 66,
+    "tie_rule": "stable_sort_by_input_row_order_with_rows_ordered_day_then_symbol_codepoint"
+  },
+  "version": "p5c_rehearsal_verification_v2"
+}

@@ -1,0 +1,210 @@
+{
+  "items": {
+    "BTCUSDT_hourly_2026-03_to_2026-09": {
+      "canonical_candles_1h_v4_coverage": {
+        "dataset_hash_recorded": "01ee6e7545d3863ba5d93e55d3b438281eccd327e1c1c1be15e558262b3f18f4",
+        "partition_directory_names_present": {
+          "2026-03": true,
+          "2026-04": true,
+          "2026-05": true,
+          "2026-06": true,
+          "2026-07": true,
+          "2026-08": true,
+          "2026-09": true
+        },
+        "reason": "no per-month time range or row count is recorded in the dataset manifest; reading the partition files is prohibited in P5C-1",
+        "status": "UNKNOWN_FROM_METADATA",
+        "symbol_hash_recorded": "d65ecf234fe3f5dd5f8b00cb7bc52ff1f8c17195d963fc01e0c90dea869309b4"
+      },
+      "role": "H_B market + H_A features (bar open < 2026-10-01)",
+      "source_archive_inventory": {
+        "etag_recorded_months": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09"
+        ],
+        "expected_checksum_source": "<archive>.zip.CHECKSUM (has_checksum flag recorded)",
+        "months_absent_from_inventory": [],
+        "months_in_source_inventory": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09"
+        ],
+        "months_required": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09"
+        ],
+        "months_without_checksum_file": [],
+        "size_bytes_by_month": {
+          "2026-03": 44392,
+          "2026-04": 42394,
+          "2026-05": 43547,
+          "2026-06": 42265,
+          "2026-07": 43238,
+          "2026-08": 43110,
+          "2026-09": 41901
+        },
+        "status": "AVAILABLE_BY_METADATA"
+      },
+      "status": "UNKNOWN_FROM_METADATA"
+    },
+    "BTCUSDT_hourly_outcome_tail_2026-10": {
+      "note": "outcome availability is deliberately not inspected in P5C-1 (G1)",
+      "role": "outcome-only tail (labels only; never read as bars by the engine)",
+      "source_archive_inventory": {
+        "etag_recorded_months": [
+          "2026-10"
+        ],
+        "months_absent_from_inventory": [],
+        "months_in_source_inventory": [
+          "2026-10"
+        ],
+        "months_required": [
+          "2026-10"
+        ],
+        "months_without_checksum_file": [],
+        "size_bytes_by_month": {
+          "2026-10": 43248
+        },
+        "status": "AVAILABLE_BY_METADATA"
+      },
+      "status": "UNKNOWN_FROM_METADATA"
+    },
+    "ETHUSDT_hourly_2026-03_to_2026-09": {
+      "canonical_candles_1h_v4_coverage": {
+        "dataset_hash_recorded": "01ee6e7545d3863ba5d93e55d3b438281eccd327e1c1c1be15e558262b3f18f4",
+        "partition_directory_names_present": {
+          "2026-03": true,
+          "2026-04": true,
+          "2026-05": true,
+          "2026-06": true,
+          "2026-07": true,
+          "2026-08": true,
+          "2026-09": true
+        },
+        "reason": "no per-month time range or row count is recorded in the dataset manifest; reading the partition files is prohibited in P5C-1",
+        "status": "UNKNOWN_FROM_METADATA",
+        "symbol_hash_recorded": "d72b54d742fb521dfa455322fa2d0e1313375c53232188f12aa7e57bc9d3e116"
+      },
+      "role": "H_B market + H_A features (bar open < 2026-10-01)",
+      "source_archive_inventory": {
+        "etag_recorded_months": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09"
+        ],
+        "expected_checksum_source": "<archive>.zip.CHECKSUM (has_checksum flag recorded)",
+        "months_absent_from_inventory": [],
+        "months_in_source_inventory": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09"
+        ],
+        "months_required": [
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09"
+        ],
+        "months_without_checksum_file": [],
+        "size_bytes_by_month": {
+          "2026-03": 41894,
+          "2026-04": 40057,
+          "2026-05": 41042,
+          "2026-06": 40134,
+          "2026-07": 40988,
+          "2026-08": 40869,
+          "2026-09": 40030
+        },
+        "status": "AVAILABLE_BY_METADATA"
+      },
+      "status": "UNKNOWN_FROM_METADATA"
+    },
+    "ETHUSDT_hourly_outcome_tail_2026-10": {
+      "note": "outcome availability is deliberately not inspected in P5C-1 (G1)",
+      "role": "outcome-only tail (labels only; never read as bars by the engine)",
+      "source_archive_inventory": {
+        "etag_recorded_months": [
+          "2026-10"
+        ],
+        "months_absent_from_inventory": [],
+        "months_in_source_inventory": [
+          "2026-10"
+        ],
+        "months_required": [
+          "2026-10"
+        ],
+        "months_without_checksum_file": [],
+        "size_bytes_by_month": {
+          "2026-10": 41203
+        },
+        "status": "AVAILABLE_BY_METADATA"
+      },
+      "status": "UNKNOWN_FROM_METADATA"
+    },
+    "frozen_dependency_files": {
+      "role": "models, policy, protocols, simulator sources (hash-verified in the manifest)",
+      "status": "AVAILABLE_BY_METADATA"
+    },
+    "locked_labels_identity": {
+      "coverage_through_2026-09-30_and_tail": "UNKNOWN_FROM_METADATA",
+      "expected_content_sha256_recorded": "c0e2d8dbe116eee7afc46b76fcf2723e435409d6c804450c40b35247b154db03",
+      "file_listed": true,
+      "role": "H_A population, outcomes and B3 inputs (horizon 14, decisions 2026-03-01..2026-09-30)",
+      "status": "UNKNOWN_FROM_METADATA"
+    },
+    "pre_holdout_lookback_inputs": {
+      "evidence": {
+        "features_v1_manifest_last_day": 20512,
+        "features_v1_manifest_last_day_date": "2026-02-28",
+        "holdout_start_day": 20513
+      },
+      "role": "250-day feature history and 260-day BTC moving-average/volatility history before 2026-03-01",
+      "status": "AVAILABLE_BY_METADATA"
+    },
+    "successor_and_market_availability_inputs": {
+      "reason": "no coverage manifest by month for the protected range",
+      "role": "price-disputed days, partial observations, gap ledger (consumed through label quality flags)",
+      "status": "UNKNOWN_FROM_METADATA"
+    },
+    "universe_eligibility_2026-03_to_2026-09": {
+      "reason": "universe_membership files may contain protected-period values and are never opened in P5C-1",
+      "role": "point-in-time top-100 membership (consumed through the locked labels population)",
+      "status": "UNKNOWN_FROM_METADATA"
+    }
+  },
+  "metadata_only": true,
+  "missing_archives": [],
+  "protected_values_read": 0,
+  "ready_for_opening_claim": false,
+  "ready_note": "READY_FOR_OPENING is never concluded from names or inventories; the P5C-2 value gate runs after the durable claim and fails closed on any deficiency",
+  "statuses_present": [
+    "AVAILABLE_BY_METADATA",
+    "UNKNOWN_FROM_METADATA"
+  ],
+  "version": "p5c_data_readiness_v1"
+}

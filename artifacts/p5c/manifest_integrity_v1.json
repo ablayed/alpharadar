@@ -1,0 +1,18 @@
+{
+  "all_match": true,
+  "files_checked": 80,
+  "frozen_p2_to_p5b_files_hashed": 243,
+  "frozen_protocols_ok": true,
+  "holdout_access_log_entries": 0,
+  "manifest_sha256_now": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+  "mismatches": [],
+  "opening_claim_file_exists": false,
+  "opening_records_in_registry": 0,
+  "registered_hashes_match": true,
+  "registered_manifest_sha256": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+  "registered_spec_sha256": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "registry_append_only_vs_HEAD": true,
+  "registry_rows": 187,
+  "spec_sha256_now": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "version": "p5c_manifest_integrity_v1"
+}

@@ -1,0 +1,47 @@
+{
+  "approved_by": "user (explicit written instruction after the pre-commit contract audit)",
+  "approved_interpretation": {
+    "fatal": [
+      "eligible (reason==0) IMMATURE rows on authorised decision dates (global outcome data ends before 2026-10-13 23:00)",
+      "a missing BTCUSDT decision-date record among the 214 dates"
+    ],
+    "not_fatal": [
+      "censor codes 1, 2 and 4 on BTCUSDT or any symbol (excluded by rows_for)",
+      "quality flags",
+      "reason (as-of eligibility) codes"
+    ],
+    "present_but_censored_btc_rows": "reported as informational count only"
+  },
+  "kind": "PROSPECTIVE_IMPLEMENTATION_CORRECTION",
+  "manifest_resolution": "guard resolves the authoritative manifest from the latest non-superseded P5C_FREEZE_REGISTRATION registry entry; the registry is not hashed by the manifest (no cycle)",
+  "original_conflict": {
+    "defect": "the gate treated any censored BTCUSDT row (CENSORED_BY_GAP, CENSORED_END_OF_SERIES, NO_DATA) as a fatal deficiency",
+    "evidence": "development has 27 of 2,981 censored BTC h14 rows; audit test test_value_gate_censor_code_treatment_matches_the_frozen_rule_except_for_btc",
+    "frozen_contract": "label_spec_v1: censored rows keep their code and never reach metrics (excluded, not fatal); the frozen spec text lists only IMMATURE and the 214 BTC decision-date records",
+    "function": "src/research/p5c/ha.py::value_gate"
+  },
+  "pre_claim_parquet_footer_inspection": "NOT AUTHORISED; separate P5C-2 design issue (footers also carry outcome-column statistics)",
+  "protected_data_accessed": false,
+  "superseded_freeze": {
+    "manifest_v1_path": "artifacts/p5c/holdout_model_manifest_v1.json",
+    "manifest_v1_sha256": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+    "spec_sha256_unchanged": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5"
+  },
+  "unchanged_function_source_sha256": {
+    "evaluation.run.rows_for": "15e1baac39ee56557f2742efa178ab6eafb4340472081852fab823b3555eb64c",
+    "p5c.evaluate.overall": "b982702fd5c9e528c0cc3d40ad6407e64144cf3cafe6dff91f21740d67f0c8e9",
+    "p5c.ha.FrozenModels": "576af5ea93189ee24ddb1a27a61c0c453c21deef5bab44cf18d2f175f8117bfe",
+    "p5c.ha._boundary_ties": "4e8ab72eca0537bf518f96acdc5232b70f914fb8cfcda37caf91b1c82caadf9e",
+    "p5c.ha.build_frame": "9d417442af7bbf795d0cfb8ce28859caa9fe9703db3a2437ef40a8e4ba4a4e7d",
+    "p5c.ha.endpoint_bar_open_slot": "c30c8af63e630b0dfe9a6cf23505f55bd0edcd11540b49ade1fe8b19333aad25",
+    "p5c.ha.evaluate_cell": "4c4b52a95076d374dd98e62836391b69149117cd98a78860414153f28534c75d",
+    "p5c.ha.tie_diagnostics": "aef8d2a1b65e5549b5ab4707e3aa0eec94ceca58f6a7697c7add32537b09bb42"
+  },
+  "unchanged_scope": [
+    "label construction and labels",
+    "population eligibility and quality",
+    "thresholds, episode anchors, statistical methods, model predictions",
+    "evaluation spec v1 (hash preserved)"
+  ],
+  "version": "p5c_value_gate_correction_v1"
+}

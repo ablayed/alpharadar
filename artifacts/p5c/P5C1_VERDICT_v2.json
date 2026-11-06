@@ -1,0 +1,306 @@
+{
+  "10_holdout_unopened": {
+    "holdout_access_log_entries": 0,
+    "opening_claim_file_exists": false,
+    "opening_records_in_registry": 0,
+    "protected_value_accesses": 0
+  },
+  "11_remaining_technical_risks": [
+    "FINAL h14 MODEL IS COARSE: best_iteration=1 (3 class trees); rehearsal median 4.0 distinct scores per date over 100 rows; 87.3% of controlled candidate picks are decided by the historical alphabetical-symbol tie rule (deterministic, unchanged).",
+    "HOLDOUT-mode code paths cannot run end to end without protected data; they share every calculation with the rehearsal and are covered by fixtures.",
+    "A data deficiency found by the post-claim gate (IMMATURE tail, missing BTC date, bar tail) consumes the claim.",
+    "H_B compares two nearly identical policies (known and accepted low power)."
+  ],
+  "12_protected_value_accesses": 0,
+  "13_actual_holdout_opening_claims": 0,
+  "14_ready_for_review_and_commit": true,
+  "1_original_defect": "value_gate treated any censored BTCUSDT row (codes 1, 2, 4) as fatal although label_spec_v1 excludes censored rows; legitimate BTC censoring could have consumed the one-time opening claim (record: artifacts/p5c/value_gate_correction_v1.json)",
+  "2_corrected_behaviour": "fatal only for (a) an eligible IMMATURE row on an authorised decision date and (b) a missing BTCUSDT decision-date record; present-but-censored BTC rows are excluded by rows_for and reported as an informational count",
+  "3_changed_files": {
+    "new_records": [
+      "artifacts/p5c/value_gate_correction_v1.json",
+      "artifacts/p5c/holdout_model_manifest_v2.json"
+    ],
+    "source": [
+      "src/research/p5c/ha.py",
+      "src/research/p5c/guard.py",
+      "src/research/p5c/constants.py",
+      "src/research/p5c/freeze.py",
+      "src/research/p5c/evaluate.py",
+      "src/research/p5c/rehearse.py",
+      "src/research/p5c/readiness.py",
+      "src/research/p5c/verdict.py"
+    ],
+    "tests": [
+      "tests/research/test_p5c_contract_audit.py",
+      "tests/research/test_p5c_engine.py",
+      "tests/research/test_p5c_guard.py"
+    ]
+  },
+  "4_manifest_hashes": {
+    "v1_superseded": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+    "v2_authoritative": "b456869c9f3645047abeaedfe3f0135052d80b3904fb644cd7315875f6ec5c26"
+  },
+  "5_evaluation_spec_sha256_unchanged": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "5_p5c2_dependency_list": {
+    "authorisation": "HOLDOUT_AUTHORISATION registry record (token_sha256, manifest_sha256, spec_sha256, authorised_utc)",
+    "authoritative_manifest": "resolved by the guard from the latest non-superseded P5C_FREEZE_REGISTRATION",
+    "entrypoint": "src.research.p5c.evaluate.holdout_entrypoint(token, requested)",
+    "files_in_manifest": [
+      "artifacts/p4a/holdout_protocol_v1.json",
+      "artifacts/p5/holdout_final_protocol_v1.json",
+      "artifacts/p5/track_a_protocol_v1.json",
+      "artifacts/p5/track_b_protocol_v1.json",
+      "artifacts/p5a/bootstrap_axis_clarification_v1.json",
+      "artifacts/p5a/final/b3_inhouse_h14.json",
+      "artifacts/p5a/final/final_models_manifest_v1.json",
+      "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.json",
+      "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.txt",
+      "artifacts/p5a/protocol_amendment_v1.json",
+      "artifacts/p5b/final/final_models_manifest_v1.json",
+      "artifacts/p5b/final/trading_policy_final.json",
+      "artifacts/p5b/protocol_clarification_v1.json",
+      "artifacts/p5b/protocol_clarification_v2.json",
+      "artifacts/p5c/holdout_evaluation_spec_v1.json",
+      "artifacts/p5c/prospective_clarifications_v1.json",
+      "artifacts/p5c/value_gate_correction_v1.json",
+      "data/research/features/features_v1.parquet",
+      "data/research/features/features_v1_manifest.json",
+      "data/research/labels/labels_v1.parquet",
+      "data/research/manifests/content/dataset_candles_1h_v4.json",
+      "requirements-research.lock.txt",
+      "src/research/__init__.py",
+      "src/research/economics/__init__.py",
+      "src/research/economics/config.py",
+      "src/research/economics/ledger.py",
+      "src/research/economics/market.py",
+      "src/research/economics/policies.py",
+      "src/research/economics/sim.py",
+      "src/research/evaluation/__init__.py",
+      "src/research/evaluation/audit.py",
+      "src/research/evaluation/baselines.py",
+      "src/research/evaluation/compare.py",
+      "src/research/evaluation/diagnostics.py",
+      "src/research/evaluation/metrics.py",
+      "src/research/evaluation/p5a_bootstrap.py",
+      "src/research/evaluation/p5a_evaluate.py",
+      "src/research/evaluation/p5a_protocol.py",
+      "src/research/evaluation/p5a_stats.py",
+      "src/research/evaluation/power.py",
+      "src/research/evaluation/registry.py",
+      "src/research/evaluation/run.py",
+      "src/research/evaluation/verify_p4a.py",
+      "src/research/features/__init__.py",
+      "src/research/features/features_v1.py",
+      "src/research/history/__init__.py",
+      "src/research/history/archive.py",
+      "src/research/history/catalogue.py",
+      "src/research/history/lifecycle.py",
+      "src/research/history/pipeline.py",
+      "src/research/history/resample.py",
+      "src/research/history/store.py",
+      "src/research/history/timestamps.py",
+      "src/research/history/universe.py",
+      "src/research/history/usage.py",
+      "src/research/history/valuation.py",
+      "src/research/history/verify.py",
+      "src/research/p5b/__init__.py",
+      "src/research/p5b/engine.py",
+      "src/research/p5b/integrity.py",
+      "src/research/p5b/protocol.py",
+      "src/research/p5b/stats.py",
+      "src/research/p5c/__init__.py",
+      "src/research/p5c/access.py",
+      "src/research/p5c/clarify.py",
+      "src/research/p5c/constants.py",
+      "src/research/p5c/evaluate.py",
+      "src/research/p5c/features.py",
+      "src/research/p5c/freeze.py",
+      "src/research/p5c/guard.py",
+      "src/research/p5c/ha.py",
+      "src/research/p5c/hb.py",
+      "src/research/p5c/readiness.py",
+      "src/research/p5c/rehearse.py",
+      "src/research/p5c/verdict.py",
+      "src/research/targets/__init__.py",
+      "src/research/targets/labels.py",
+      "src/research/targets/panel.py",
+      "src/research/validation/__init__.py",
+      "src/research/validation/folds.py",
+      "src/research/validation/holdout.py"
+    ],
+    "post_claim_gates": [
+      "H_A label coverage (value_gate: IMMATURE / missing BTC dates)",
+      "H_B final-mark tail (tail_gate)",
+      "locked-file content hash vs artifacts/p4a/holdout_protocol_v1.json",
+      "hourly dataset/symbol hash check"
+    ]
+  },
+  "6_new_registry_entries": [
+    {
+      "run_id": "p5c1-prospective-clarifications-v1",
+      "status": "PROSPECTIVE_CLARIFICATION",
+      "timestamp_utc": "2026-11-06T17:52:44Z"
+    },
+    {
+      "run_id": "p5c1-freeze-v1",
+      "status": "P5C_FREEZE_REGISTRATION",
+      "timestamp_utc": "2026-11-06T18:06:32Z"
+    },
+    {
+      "run_id": "p5c1-rehearsal-v1",
+      "status": "RUN_STARTED",
+      "timestamp_utc": "2026-11-06T18:06:40Z"
+    },
+    {
+      "run_id": "p5c1-rehearsal-v1",
+      "status": "RUN_COMPLETED",
+      "timestamp_utc": "2026-11-06T18:07:05Z"
+    },
+    {
+      "run_id": "p5c1-handover-v1",
+      "status": "RUN_COMPLETED",
+      "timestamp_utc": "2026-11-06T18:12:38Z"
+    },
+    {
+      "run_id": "p5c1-value-gate-correction-v1",
+      "status": "PROSPECTIVE_CLARIFICATION",
+      "timestamp_utc": "2026-11-06T20:32:32Z"
+    },
+    {
+      "run_id": "p5c1-freeze-v2",
+      "status": "P5C_FREEZE_REGISTRATION",
+      "timestamp_utc": "2026-11-06T20:36:15Z"
+    },
+    {
+      "run_id": "p5c1-freeze-v1-superseded",
+      "status": "P5C_FREEZE_SUPERSEDED",
+      "timestamp_utc": "2026-11-06T20:36:15Z"
+    },
+    {
+      "run_id": "p5c1-rehearsal-v2",
+      "status": "RUN_STARTED",
+      "timestamp_utc": "2026-11-06T20:36:24Z"
+    },
+    {
+      "run_id": "p5c1-rehearsal-v2",
+      "status": "RUN_COMPLETED",
+      "timestamp_utc": "2026-11-06T20:37:00Z"
+    }
+  ],
+  "7_rehearsal_verification": {
+    "comparison_with_previous": {
+      "HA": {
+        "current_sha256": "db969223c552565eb3f63f6ec6ef9e77471f8a684190ddae2b00a88f1a6625e7",
+        "identical": true,
+        "previous_sha256": "db969223c552565eb3f63f6ec6ef9e77471f8a684190ddae2b00a88f1a6625e7"
+      },
+      "HB": {
+        "current_sha256": "5cbaea846888763de54bc0ab642e613ec20064fb5e9f1fb3e4162c9e31c31827",
+        "identical": true,
+        "previous_sha256": "5cbaea846888763de54bc0ab642e613ec20064fb5e9f1fb3e4162c9e31c31827"
+      },
+      "all_identical": true,
+      "explanation": "value_gate is evaluated only in HOLDOUT mode, so the corrected gate cannot change any rehearsal number; identical bytes are the expected result",
+      "summary": {
+        "current_sha256": "dad14a15c45b1b3e7fcda5ba0ea1123895784ccde073ee26b1065fd8f95e9c91",
+        "identical": true,
+        "previous_sha256": "dad14a15c45b1b3e7fcda5ba0ea1123895784ccde073ee26b1065fd8f95e9c91"
+      }
+    },
+    "deterministic": true,
+    "evidence_label": "REHEARSAL_NOT_EVIDENCE",
+    "pass": true,
+    "summary": {
+      "H_B": {
+        "alpha": 0.025,
+        "condition_observed_drawdown_not_worse": true,
+        "condition_p_below_alpha": false,
+        "decision": "NON_REJECTION_OR_GATE_FAILED",
+        "p_one_sided": 1.0
+      },
+      "alpha": 0.025,
+      "decision": "DO_NOT_REJECT",
+      "p_joint": 0.40351008805535027
+    }
+  },
+  "8_tests_and_integrity": {
+    "full_suite": {
+      "failed": [
+        "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array"
+      ],
+      "log": ".tmp\\p5c1_after_tests_v2.txt",
+      "only_known_failure": true,
+      "seconds": 209.68,
+      "summary": "1 failed, 639 passed, 2 skipped"
+    },
+    "integrity": {
+      "all_match": true,
+      "authoritative_manifest": "artifacts/p5c/holdout_model_manifest_v2.json",
+      "files_checked": 81,
+      "frozen_p2_to_p5b_files_hashed": 243,
+      "frozen_protocols_ok": true,
+      "holdout_access_log_entries": 0,
+      "manifest_sha256_now": "b456869c9f3645047abeaedfe3f0135052d80b3904fb644cd7315875f6ec5c26",
+      "mismatches": [],
+      "opening_claim_file_exists": false,
+      "opening_records_in_registry": 0,
+      "registered_hashes_match": true,
+      "registered_manifest_sha256": "b456869c9f3645047abeaedfe3f0135052d80b3904fb644cd7315875f6ec5c26",
+      "registered_spec_sha256": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+      "registry_append_only_vs_HEAD": true,
+      "registry_rows": 193,
+      "spec_sha256_now": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+      "spec_unchanged_since_v1": true,
+      "v1_manifest_file_unchanged": true,
+      "v1_manifest_sha256": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+      "v1_marked_superseded": true,
+      "version": "p5c_manifest_integrity_v2"
+    },
+    "mypy": "Success: no issues found in 109 source files",
+    "p5c_tests": {
+      "failed": [],
+      "log": ".tmp\\p5c1_tests_p5c_v2.txt",
+      "only_known_failure": true,
+      "seconds": 7.36,
+      "summary": "84 passed"
+    },
+    "ruff": "All checks passed!"
+  },
+  "9_remaining_data_readiness_uncertainty": {
+    "metadata_only": true,
+    "open_p5c2_design_issues": [
+      {
+        "issue": "pre-claim Parquet-footer inspection (row counts, timestamp min/max) of the 2026-03..2026-10 partitions and the locked label file",
+        "status": "NOT_AUTHORISED_IN_P5C1; separate P5C-2 design issue",
+        "why": "a footer also carries statistics of other columns, including outcome columns, so it is not a filename-only check; it would also change the guard's read order (claim before first protected read) and needs an explicit versioned decision"
+      }
+    ],
+    "statuses_present": [
+      "AVAILABLE_BY_METADATA",
+      "UNKNOWN_FROM_METADATA"
+    ],
+    "unknown": [
+      "canonical hourly coverage 2026-03..2026-10",
+      "locked-label coverage and tail maturity",
+      "universe membership",
+      "label-quality inputs"
+    ]
+  },
+  "checks": {
+    "benchmark_reproduction": true,
+    "feature_builder_equivalence": true,
+    "full_suite_only_known_failure": true,
+    "hashes_match": true,
+    "no_opening_claims": true,
+    "registry_append_only": true,
+    "rehearsal_deterministic": true,
+    "rehearsal_identical_to_previous": true,
+    "spec_unchanged": true,
+    "v1_superseded_and_unchanged": true,
+    "zero_protected_reads": true
+  },
+  "status": "READY_FOR_P5C2_REVIEW",
+  "supersedes_verdict": "artifacts/p5c/P5C1_VERDICT.json (retained unchanged)",
+  "version": "p5c1_verdict_v2"
+}

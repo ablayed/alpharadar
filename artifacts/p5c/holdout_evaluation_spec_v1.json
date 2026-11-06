@@ -1,0 +1,185 @@
+{
+  "evidence_labels": {
+    "HOLDOUT": "HOLDOUT_CONFIRMATORY_RESULT",
+    "REHEARSAL": "REHEARSAL_NOT_EVIDENCE"
+  },
+  "ha": {
+    "bootstrap": {
+      "block_positions": 28,
+      "implementation": "evaluation.metrics.block_weights via p5a_bootstrap.reference_weights",
+      "replicates": 1000,
+      "seed": 20274201,
+      "seed_rule": "SEED + 1000*horizon + N"
+    },
+    "controlled": "p5a_evaluate.paired_controlled(candidate_specific=False): k per date = B3 natural selected count on paired rows; both pick top-k on the same rows",
+    "decision_dates": "every UTC day 2026-03-01..2026-09-30 inclusive (214 days) with eligible labelled rows; missing dates are never inserted (D4)",
+    "episode": {
+      "anchor": "2026-03-01",
+      "episodes": 16,
+      "grid": "np.unique(day) of the full scored panel BEFORE the episode mask",
+      "last_episode_date": "2026-09-27",
+      "rule": "(day - 20513) % 14 == 0"
+    },
+    "features": {
+      "builder": "p5c.features.build_features (features_v1 formulas, explicit cap)",
+      "cap_bar_open_exclusive": "2026-10-01T00:00:00Z",
+      "feature_definition_sha256": "d9b393f6caad699a02304ebee058a0f92dce4a624e497c248c9c19fe14cb9547",
+      "feature_order": [
+        "log_return_7d",
+        "log_return_14d",
+        "log_return_28d",
+        "log_return_56d",
+        "log_return_90d",
+        "return_28d_over_sigma_past",
+        "distance_from_90d_high",
+        "price_over_sma_20d",
+        "price_over_sma_50d",
+        "price_over_sma_200d",
+        "realised_volatility_14d_contiguous",
+        "realised_volatility_60d_contiguous",
+        "downside_volatility_60d",
+        "maximum_drawdown_90d",
+        "quote_volume_change_7d_vs_90d",
+        "quote_volume_change_28d_vs_90d",
+        "relative_volume_median_eligible_same_date",
+        "relative_strength_btc_7d",
+        "relative_strength_btc_28d",
+        "relative_strength_btc_90d",
+        "rank_return_28d_within_date",
+        "rank_volatility_adjusted_momentum_within_date",
+        "rank_relative_volume_within_date",
+        "btc_log_return_28d",
+        "btc_above_sma_200d",
+        "btc_volatility_30d",
+        "eligible_coin_breadth_above_sma_50d",
+        "eligible_coin_dispersion_return_28d",
+        "listing_age",
+        "trade_count_change_28d"
+      ]
+    },
+    "inference": "p5a_stats.component_p: z=lift/bootstrap_SE, p=norm.sf(z), zero/non-finite SE -> p=1",
+    "label_maturity": {
+      "censoring": "registered label_spec_v1 codes; censored rows never reach metrics",
+      "endpoint_slot": "24*(D+14)-1 (close of the last canonical bar known at t+14)",
+      "function": "targets.labels.endpoint_arrays / history.valuation.endpoint_slots_v2",
+      "insufficient_coverage": "fail closed after the claim; never shorten the window or change the test",
+      "last_permitted_outcome_bar_open": "2026-10-13T23:00:00Z",
+      "outcome_tail_exclusive_bar_open": "2026-10-14T00:00:00Z",
+      "post_september_values": "outcomes only; never features/scores/decisions/eligibility/fitting"
+    },
+    "natural": "p5a_evaluate.natural_comparison: own thresholds; missing score = abstention; realised coverage reported, never forced to 10%",
+    "population": "evaluation.run.rows_for(labels, h=14, N=100, class_primary): reason==0, censor==0, finite r, class>=0; quality==0 rows form the estimand",
+    "scores": {
+      "b3": "B3Model.predict_calibrated(r28, r90, z28)[UP]",
+      "best_iteration": 1,
+      "candidate": "softmax(raw_score(best_iteration)/temperature)[UP]",
+      "temperature": 1.0
+    },
+    "thresholds": {
+      "b3": 0.23790325353392375,
+      "candidate": 0.22826034624717878,
+      "coverage": 0.1,
+      "equality": "score >= threshold selects (p5a_evaluate._meets_threshold)",
+      "source": "frozen model metadata; never recomputed"
+    },
+    "tie_rules": {
+      "controlled_topk": "evaluation.compare.topk_mask (np.lexsort((0, -score)) is stable); ties resolved by input row order; rows are ordered (day, symbol) codepoint ascending, the historical order",
+      "natural_threshold": "p5a_evaluate._meets_threshold (equality selects)",
+      "no_new_tolerance_or_secondary_key": true
+    }
+  },
+  "hb": {
+    "bar_open_cap_exclusive": "2026-10-01T00:00:00Z",
+    "bootstrap": {
+      "block_days": 14,
+      "implementation": "p5b.stats.paired_b13 over the contiguous daily equity axis",
+      "replicates": 1000,
+      "seed": 20260303
+    },
+    "config_note": "HoldoutConfig drops only the frozen 'window may not reach the holdout' check",
+    "drawdown_tolerance": 1e-12,
+    "equity_series": "SimResult.equity['b'] (identical for BTC/ETH-only runs)",
+    "execution": "next hourly bar open after the D 00:15 decision; sells before buys",
+    "final_mark_asof": "2026-10-01T00:15:00Z",
+    "first_day": "2026-03-01",
+    "first_decision": "2026-03-02 (Monday)",
+    "initial_capital_usdt": 2000,
+    "last_day": "2026-09-30",
+    "last_monday_decision": "2026-09-28",
+    "long_only_spot_zero_yield_cash": true,
+    "marking": "daily as-of D 00:15; STALE, unavailable-market, partial-fill and gap rules unchanged",
+    "p_value": "norm.sf(B13 / bootstrap_SE_annualised); SE <= 1e-12 -> p = 1",
+    "simulator": "portfolio_sim_v1.2 (unchanged); costs: Config() P4b primary (kraken_entry taker 0.80%, 15 bp slippage, 1% volume caps, 24 h entry expiry)",
+    "tb1": {
+      "REL": "NOT_USED_BY_SELECTED_CANDIDATE",
+      "policy_file": "artifacts/p5b/final/trading_policy_final.json",
+      "tau": "NOT_USED_BY_SELECTED_CANDIDATE"
+    }
+  },
+  "hypotheses": {
+    "H_A": {
+      "alpha_one_sided": 0.025,
+      "candidate": "lgb_l15_m1000_l20_raw",
+      "comparator": "in-house B3 h14",
+      "model": "artifacts/p5a/final/selected_lgb_l15_m1000_l20_raw_h14.txt",
+      "non_rejection_wording": "insufficient evidence of superiority; not equivalence",
+      "reject_when": "p_joint < 0.025",
+      "statistic": "p_joint = max(p_controlled, p_natural)"
+    },
+    "H_B": {
+      "alpha_one_sided": 0.025,
+      "candidate": "TB1",
+      "comparator": "BTC-TREND (P4b BtcSwitch)",
+      "drawdown_condition": "observed gate recorded separately; not a non-inferiority test",
+      "known_low_power": "accepted before opening (TB1 ~ BTC-TREND in development)",
+      "policy": "artifacts/p5b/final/trading_policy_final.json",
+      "statistic": "B13 = mean(daily paired net log-return difference) * 365",
+      "success": "p_one_sided < 0.025 AND observed TB1 max drawdown <= BTC-TREND max drawdown"
+    },
+    "familywise": "no alpha transfer; neither hypothesis is dropped"
+  },
+  "opening_guard": {
+    "claim": "exclusive O_EXCL claim file + fsync'd registry reservation before the first protected read",
+    "interrupted_attempt": "stays potentially opened; never retried automatically",
+    "on_deficiency": "write deficiency record, no result, no retry without a new decision",
+    "post_claim_value_gate": [
+      "all 214 decision days present for BTCUSDT in the h14 labels",
+      "no eligible row censored IMMATURE",
+      "locked-file table_hash equals artifacts/p4a/holdout_protocol_v1.json",
+      "BTCUSDT/ETHUSDT bars cover first_day-260d .. 2026-09-30 23:00 under the STALE rules"
+    ],
+    "preconditions": [
+      "final manifest exists and parses",
+      "all file hashes and environment contracts match",
+      "manifest created before the attempt",
+      "registry has no earlier opening record",
+      "no durable claim file",
+      "valid HOLDOUT_AUTHORISATION record",
+      "token hash matches",
+      "requested dates equal windows.holdout",
+      "metadata readiness gate"
+    ]
+  },
+  "outputs": [
+    "H_A result",
+    "H_B result",
+    "overall summary"
+  ],
+  "read_caps": {
+    "HA_FEATURES": "bar open < 2026-10-01T00:00Z",
+    "HA_OUTCOME": "labels only; endpoint bar open < 2026-10-14T00:00Z; October partitions are never opened by the engine",
+    "HB_MARKET": "bar open < 2026-10-01T00:00Z"
+  },
+  "version": "p5c_holdout_evaluation_spec_v1",
+  "windows": {
+    "holdout": {
+      "end": "2026-09-30",
+      "start": "2026-03-01"
+    },
+    "rehearsal_stand_in": {
+      "end": "2025-12-31",
+      "label": "REHEARSAL_NOT_EVIDENCE",
+      "start": "2025-06-02"
+    }
+  }
+}
