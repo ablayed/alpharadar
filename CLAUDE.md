@@ -13,3 +13,6 @@ Phase 2 ran against checksum-verified Binance archives. See
 Do not tune on that holdout and then use it to claim out-of-sample performance.
 
 For the Bath paper-only pilot, see docs/handoffs/BATH_PAPER_PILOT.md.
+
+Paper scan health is visible in `/paper_scan` and `/paper_status`. See
+`docs/handoffs/PAPER_SCAN_OBSERVABILITY.md` for behavior and verification.

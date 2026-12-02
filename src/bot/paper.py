@@ -6,14 +6,17 @@ import asyncio
 import html
 import logging
 import re
+import sqlite3
 import time
+from dataclasses import dataclass
 from datetime import UTC, datetime
 from decimal import Decimal, InvalidOperation
 from itertools import pairwise
-from typing import Any
+from typing import Any, Literal
 
 import httpx
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
+from telegram.error import TelegramError
 from telegram.ext import ContextTypes
 
 from src.paper import SYMBOL, PaperBook, Proposal, Quote, money
@@ -47,18 +50,84 @@ async def _quote(client: httpx.AsyncClient, symbol: str) -> Quote:
     return Quote(symbol, _now(), money(row["bidPrice"]), money(row["askPrice"]))
 
 
-def momentum_proposal(symbol: str, rows: list[list[Any]], now: int) -> Proposal | None:
-    """Fixed, experimental 4h breakout baseline; only fully closed bars are used."""
+BAR_SECONDS = 4 * 3600
+SCAN_WINDOW_SECONDS = 15 * 60
+ScanState = Literal["fresh", "outside_window", "stale", "incomplete", "feed_failure"]
+
+
+@dataclass(frozen=True)
+class FeedCheck:
+    state: ScanState
+    detail: str
+    latest_closed: int | None = None
+
+
+@dataclass(frozen=True)
+class ScanSummary:
+    completed: int
+    lines: tuple[str, ...]
+    alerts: int
+
+    def render(self, *, historical: bool = False) -> str:
+        timestamp = datetime.fromtimestamp(self.completed, tz=UTC).strftime("%Y-%m-%d %H:%M:%S UTC")
+        heading = (
+            "Last completed paper scan (since startup)" if historical else "Paper scan complete"
+        )
+        return "\n".join(
+            (f"{heading}: {timestamp}", *self.lines, f"New paper alerts: {self.alerts}")
+        )
+
+
+def _check_feed(rows: list[list[Any]], now: int) -> tuple[FeedCheck, list[list[Any]]]:
+    if not isinstance(rows, list):
+        raise TypeError("candle payload is not a list")
+    timestamps = []
+    for row in rows:
+        if not isinstance(row, list) or len(row) < 7:
+            raise ValueError("invalid candle row")
+        end = int(row[6])
+        if end < 0 or (end + 1) % (BAR_SECONDS * 1000):
+            raise ValueError("unexpected candle close timestamp")
+        timestamps.append(end)
+    if any(b <= a for a, b in pairwise(timestamps)):
+        raise ValueError("candles are not in strict chronological order")
     closed = [row for row in rows if int(row[6]) < now * 1000]
-    if len(closed) < 21:
-        return None
+    if not closed:
+        return FeedCheck("incomplete", "data unavailable: no closed candles"), []
+    last = int(closed[-1][6])
+    # Binance timestamps the candle close one millisecond before its UTC boundary.
+    close_time = (last + 1) // 1000
+    expected_end = (now // BAR_SECONDS) * BAR_SECONDS * 1000 - 1
+    if last < expected_end:
+        return FeedCheck("stale", "stale data: latest expected 4h candle missing", close_time), []
     recent = closed[-21:]
     endings = [int(row[6]) for row in recent]
-    if any(b - a != 4 * 3600 * 1000 for a, b in pairwise(endings)):
+    if len(recent) < 21 or any(b - a != BAR_SECONDS * 1000 for a, b in pairwise(endings)):
+        return FeedCheck(
+            "incomplete", "data unavailable: insufficient or gapped history", close_time
+        ), []
+    # Validate decision inputs without introducing new strategy filters.
+    money(recent[-1][4])
+    for row in recent[:-1]:
+        money(row[2])
+    # Preserve the v1 strategy's existing scan window, including its integer rounding.
+    if now - last // 1000 > SCAN_WINDOW_SECONDS:
+        return FeedCheck(
+            "outside_window", "latest candle present; outside the 15-minute scan window", close_time
+        ), []
+    return FeedCheck("fresh", "fresh data", close_time), recent
+
+
+def momentum_proposal(symbol: str, rows: list[list[Any]], now: int) -> Proposal | None:
+    """Fixed, experimental 4h breakout baseline; only fully closed bars are used."""
+    feed, recent = _check_feed(rows, now)
+    if feed.state != "fresh":
         return None
+    return _breakout_proposal(symbol, recent, now)
+
+
+def _breakout_proposal(symbol: str, recent: list[list[Any]], now: int) -> Proposal | None:
     latest = recent[-1]
-    if now - int(latest[6]) // 1000 > 15 * 60:
-        return None
     close = money(latest[4])
     breakout = max(money(bar[2]) for bar in recent[:-1])
     if close <= breakout:
@@ -80,7 +149,8 @@ async def _scan(context: ContextTypes.DEFAULT_TYPE, *, status: bool) -> None:
     owner = context.bot_data.get("paper_owner_id")
     if not book or not owner:
         return
-    sent = errors = 0
+    sent = 0
+    lines: list[str] = []
     async with httpx.AsyncClient(timeout=5) as client:
         for symbol in context.bot_data.get("paper_symbols", ()):
             try:
@@ -93,11 +163,38 @@ async def _scan(context: ContextTypes.DEFAULT_TYPE, *, status: bool) -> None:
                     },
                 )
                 response.raise_for_status()
-                proposal = momentum_proposal(symbol, response.json(), _now())
+                now = _now()
+                feed, recent = _check_feed(response.json(), now)
+            except (
+                httpx.HTTPError,
+                ValueError,
+                KeyError,
+                TypeError,
+                InvalidOperation,
+                OverflowError,
+            ) as exc:
+                LOGGER.warning("Paper market feed failed for %s (%s)", symbol, type(exc).__name__)
+                lines.append(f"{symbol}: feed failure ({type(exc).__name__})")
+                continue
+
+            close_label = (
+                datetime.fromtimestamp(feed.latest_closed, tz=UTC).strftime("%Y-%m-%d %H:%M UTC")
+                if feed.latest_closed is not None
+                else ""
+            )
+            detail = f" (last close: {close_label})" if close_label else ""
+            if feed.state != "fresh":
+                lines.append(f"{symbol}: {feed.detail}{detail}")
+                continue
+
+            try:
+                proposal = _breakout_proposal(symbol, recent, now)
                 if proposal is None:
+                    lines.append(f"{symbol}: fresh data, no setup{detail}")
                     continue
                 ident, notify = await asyncio.to_thread(book.propose, proposal)
                 if not notify:
+                    lines.append(f"{symbol}: setup already handled or already open{detail}")
                     continue
                 limit = book.limits
                 expiry = datetime.fromtimestamp(proposal.expires, tz=UTC).strftime("%H:%M UTC")
@@ -134,14 +231,16 @@ async def _scan(context: ContextTypes.DEFAULT_TYPE, *, status: bool) -> None:
                     raise
                 await asyncio.to_thread(book.record, ident, _now(), "alert_sent", "Telegram")
                 sent += 1
-            except Exception:
-                LOGGER.exception("Paper scan failed for %s", symbol)
-                errors += 1
+                lines.append(f"{symbol}: paper alert sent{detail}")
+            except (OSError, ValueError, sqlite3.Error, TelegramError) as exc:
+                LOGGER.error("Paper scan processing failed for %s (%s)", symbol, type(exc).__name__)
+                lines.append(
+                    f"{symbol}: scan processing or alert failed ({type(exc).__name__}){detail}"
+                )
+    summary = ScanSummary(_now(), tuple(lines), sent)
+    context.bot_data["paper_last_scan"] = summary
     if status:
-        await context.bot.send_message(
-            chat_id=owner,
-            text=f"Paper scan complete: {sent} new candidate(s), {errors} error(s).",
-        )
+        await context.bot.send_message(chat_id=owner, text=summary.render(), parse_mode=None)
 
 
 async def paper_scan_job(context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -165,10 +264,16 @@ async def paper_status_command(update: Update, context: ContextTypes.DEFAULT_TYP
         if isinstance(counts, dict)
         else ""
     )
+    summary = context.bot_data.get("paper_last_scan")
+    feed = (
+        summary.render(historical=True)
+        if isinstance(summary, ScanSummary)
+        else "No completed paper scan since startup. Run /paper_scan to check."
+    )
     await update.effective_message.reply_text(
         f"Paper only\n{status or 'No proposals'}\n"
         f"Realized P&L: {payload['realized_pnl_usdt']} USDT\n"
-        f"Closed-trade drawdown: {payload['closed_trade_drawdown_usdt']} USDT",
+        f"Closed-trade drawdown: {payload['closed_trade_drawdown_usdt']} USDT\n\n{feed}",
         parse_mode=None,
     )
 
