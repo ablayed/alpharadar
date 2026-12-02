@@ -10,6 +10,7 @@ from dataclasses import asdict, dataclass
 from scripts.research.phase2_backtest import BAR, HOUR, Context, Hour, candidates, features
 
 RULES = ("cash", "breakout", "momentum", "reversion", "rotation")
+DEVELOPMENT_RULES = (*RULES, "passive")
 COSTS = (15, 35)
 DELAYS = (0, 1, 2)
 
@@ -50,10 +51,16 @@ def _run(
     end: int,
     cost_bps: int,
     extra_delay_hours: int,
+    allocation_cap: float | None = None,
 ) -> Score:
     names = sorted(lookup)
     rotation = strategy == "rotation"
-    cash = {"pool": 1.0} if rotation else dict.fromkeys(names, 1 / len(names))
+    passive = strategy == "passive"
+    pooled = rotation or passive
+    cash = {"pool": 1.0} if pooled else dict.fromkeys(names, 1 / len(names))
+    if allocation_cap and not pooled:
+        cash = dict.fromkeys(names, allocation_cap)
+        cash["reserve"] = 1.0 - len(names) * allocation_cap
     positions: dict[str, tuple[float, float, int]] = {}
     pending: dict[int, set[str]] = {}
     fee = cost_bps / 10000
@@ -66,7 +73,7 @@ def _run(
         nonlocal trades, turnover
         qty, _, _ = positions.pop(s)
         notional = qty * price
-        cash["pool" if rotation else s] += notional * (1 - fee)
+        cash["pool" if pooled else s] += notional * (1 - fee)
         turnover += notional
         trades += 1
         closed.add(s)
@@ -77,7 +84,7 @@ def _run(
 
         for s, (_, entry, opened) in list(positions.items()):
             if t == end or (
-                not rotation
+                not pooled
                 and (
                     t - opened >= 24 * HOUR
                     or prices[s] <= 0.98 * entry
@@ -90,7 +97,9 @@ def _run(
             # Phase 2 feature keys are already one hour after closed bar.
             obs = [panel[s][t] for s in names if t in panel[s]]
             due = t + extra_delay_hours * HOUR
-            if obs and due < end:
+            if passive and t == start:
+                pending[t] = set(names)
+            elif not passive and obs and due < end:
                 if rotation:
                     # The timestamp of a midnight close is 01:00 in the feature panel.
                     if t % (24 * HOUR) == HOUR and len(obs) == len(names):
@@ -104,12 +113,15 @@ def _run(
                     for s in positions.keys() - desired:
                         close(s, prices[s], closed)
                 for s in sorted(desired - positions.keys() - closed):
-                    sleeve = "pool" if rotation else s
+                    sleeve = "pool" if pooled else s
+                    stake = min(cash[sleeve], allocation_cap) if allocation_cap else cash[sleeve]
+                    if stake <= 0:
+                        continue
                     price = prices[s]
-                    qty = cash[sleeve] / (price * (1 + fee))
+                    qty = stake / (price * (1 + fee))
                     positions[s] = (qty, price, t)
                     turnover += qty * price
-                    cash[sleeve] = 0.0
+                    cash[sleeve] -= stake
         marked = {s: qty * prices[s] * (1 - fee) for s, (qty, _, _) in positions.items()}
         equity = sum(cash.values()) + sum(marked.values())
         peak = max(peak, equity)
@@ -129,7 +141,9 @@ def _run(
     )
 
 
-def compare(market: dict[str, list[Hour]], start: int, end: int) -> dict[str, Score]:
+def compare(
+    market: dict[str, list[Hour]], start: int, end: int, *, development: bool = False
+) -> dict[str, Score]:
     """Compare caller-supplied candles without archive, network, or trading I/O."""
     if len(market) < 2 or start % HOUR or end % HOUR or end <= start:
         raise ValueError("at least two symbols and positive hourly window required")
@@ -152,8 +166,17 @@ def compare(market: dict[str, list[Hour]], start: int, end: int) -> dict[str, Sc
             raise ValueError(f"{symbol}: invalid or incomplete hourly inputs")
     panel = {s: features(s, bars) for s, bars in market.items()}
     return {
-        f"{name}/{cost}bps/+{delay}h": _run(lookup, panel, name, start, end, cost, delay)
-        for name in RULES
+        f"{name}/{cost}bps/+{delay}h": _run(
+            lookup,
+            panel,
+            name,
+            start,
+            end,
+            cost,
+            delay,
+            allocation_cap=0.25 if development else None,
+        )
+        for name in (DEVELOPMENT_RULES if development else RULES)
         for cost in COSTS
         for delay in DELAYS
     }

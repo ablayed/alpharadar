@@ -88,3 +88,34 @@ def test_rotation_does_not_churn_same_winner_and_switches_on_rebalance():
     assert scored.completed_trades == 2
     assert scored.net_return == pytest.approx((0.9985 / 1.0015) ** 2 - 1)
     assert scored.exposure_share_by_coin["A"] > scored.exposure_share_by_coin["B"] > 0
+
+
+def test_development_cap_matches_passive_and_active_in_three_and_four_coin_books():
+    for coins in (("A", "B", "C"), ("A", "B", "C", "D")):
+        prices = {s: dict.fromkeys(range(0, 4 * HOUR, HOUR), 100.0) for s in coins}
+        panel = {s: {HOUR: Context(s, True, True, 0.2 if s == "A" else 0.1, True)} for s in coins}
+        fee = 0.0015
+        debits = 0.25 * len(coins)
+        passive = _run(prices, panel, "passive", 0, 3 * HOUR, 15, 2, 0.25)
+        assert passive.turnover == pytest.approx(2 * debits / (1 + fee))
+        assert passive.net_return == pytest.approx(debits * ((1 - fee) / (1 + fee) - 1))
+        assert _run(prices, panel, "passive", 0, 3 * HOUR, 15, 0, 0.25) == passive
+        breakout = _run(prices, panel, "breakout", 0, 3 * HOUR, 15, 0, 0.25)
+        assert breakout.turnover == pytest.approx(passive.turnover)
+        rotation = _run(prices, panel, "rotation", 0, 3 * HOUR, 15, 0, 0.25)
+        assert rotation.turnover == pytest.approx(0.50 / (1 + fee))
+        assert rotation.peak_single_coin_equity_weight < 0.251
+
+
+def test_development_cap_allows_markup_but_does_not_increase_next_sale_proceeds_reentry():
+    end = 27 * HOUR
+    prices = {s: dict.fromkeys(range(0, end + HOUR, HOUR), 100.0) for s in ("A", "B")}
+    prices["A"][25 * HOUR] = 200.0
+    panel = {
+        "A": {HOUR: ctx("A", 0.2), 25 * HOUR: ctx("A", 0.1)},
+        "B": {HOUR: ctx("B", 0.1), 25 * HOUR: ctx("B", 0.2)},
+    }
+    prices["A"][24 * HOUR] = 200.0
+    scored = _run(prices, panel, "rotation", 0, end, 15, 0, 0.25)
+    assert scored.peak_single_coin_equity_weight > 0.39
+    assert scored.turnover == pytest.approx((0.25 + 0.50 + 0.25 + 0.25) / 1.0015)
