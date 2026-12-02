@@ -33,3 +33,23 @@ python -m scripts.research.phase3a_replay --cache .local/phase3a-cache --output 
 
 Before that date, the same command writes WAITING_FOR_PROSPECTIVE_DATA and exits 2
 without downloading. Use a private scratch/cache directory; do not commit raw data.
+## Known-data rehearsal (separate; no promotion)
+
+The companion runner only accepts June–December 2024 archive months plus the January 2025
+file's opening boundary. It verifies the 32 public archives against both the provider's
+checksums and the hashes recorded in the original Phase 2 comparison. The decision interval
+is July–December 2024, already-seen Phase 2 development data. It cannot load Phase 2's 2026
+holdout, the P5C research data, or the prospective Phase 3A window.
+
+    python -m scripts.research.phase3a_development --cache .local/phase3a-dev-cache --output .local/phase3a-dev-result.json --download
+
+Omit --download for a network-free rerun. Aggregate evidence, per-asset details and
+archive hashes are in artifacts/phase3a/development_rehearsal.json. No raw archives are
+committed. At 15 bps per side and one extra hour, the fixed breakout returned +4.30%
+from 181 closed trades; the buffered rule returned +16.40% from 150, with maximum
+drawdown falling from 12.81% to 10.49%. Cash returned 0%. Passive exposure rose
+75.52% with a 41.20% drawdown, illustrating the strongly directional known window.
+Under 35 bps and two extra hours the buffered rule lost 9.27% and the fixed breakout
+lost 13.13%; both failed to beat cash. This is not evidence of an edge or a reason to
+retune the prospective threshold. Next: inspect asset concentration and fill assumptions
+on development data while leaving the prospective study and paid deployment unchanged.

@@ -1,0 +1,453 @@
+{
+  "primary_by_asset": {
+    "AAVE": {
+      "breakout": {
+        "blocked_by_band": 0,
+        "drawdown": 0.09079349915214863,
+        "net_return": 0.6095979805069194,
+        "signals": 77,
+        "skipped_busy": 24,
+        "trades": 53,
+        "turnover": 127.59465456573572,
+        "unfilled_at_boundary": 0
+      },
+      "buffered": {
+        "blocked_by_band": 12,
+        "drawdown": 0.09079349915214863,
+        "net_return": 0.9308211581745369,
+        "signals": 77,
+        "skipped_busy": 17,
+        "trades": 48,
+        "turnover": 127.09889646783199,
+        "unfilled_at_boundary": 0
+      },
+      "cash": {
+        "blocked_by_band": 0,
+        "drawdown": 0.0,
+        "net_return": 0.0,
+        "signals": 0,
+        "skipped_busy": 0,
+        "trades": 0,
+        "turnover": 0.0,
+        "unfilled_at_boundary": 0
+      },
+      "passive": {
+        "blocked_by_band": 0,
+        "drawdown": 0.3287577798618808,
+        "net_return": 2.159516958528344,
+        "signals": 1,
+        "skipped_busy": 0,
+        "trades": 1,
+        "turnover": 4.162765600188736,
+        "unfilled_at_boundary": 0
+      }
+    },
+    "PENDLE": {
+      "breakout": {
+        "blocked_by_band": 0,
+        "drawdown": 0.17916620914021053,
+        "net_return": -0.08186613959138467,
+        "signals": 58,
+        "skipped_busy": 16,
+        "trades": 42,
+        "turnover": 81.78400931657089,
+        "unfilled_at_boundary": 0
+      },
+      "buffered": {
+        "blocked_by_band": 16,
+        "drawdown": 0.12050661214582692,
+        "net_return": 0.16230655901644764,
+        "signals": 58,
+        "skipped_busy": 10,
+        "trades": 32,
+        "turnover": 72.02653911421231,
+        "unfilled_at_boundary": 0
+      },
+      "cash": {
+        "blocked_by_band": 0,
+        "drawdown": 0.0,
+        "net_return": 0.0,
+        "signals": 0,
+        "skipped_busy": 0,
+        "trades": 0,
+        "turnover": 0.0,
+        "unfilled_at_boundary": 0
+      },
+      "passive": {
+        "blocked_by_band": 0,
+        "drawdown": 0.6318427139552814,
+        "net_return": -0.04216705543855992,
+        "signals": 1,
+        "skipped_busy": 0,
+        "trades": 1,
+        "turnover": 1.9577740989700048,
+        "unfilled_at_boundary": 0
+      }
+    },
+    "SOL": {
+      "breakout": {
+        "blocked_by_band": 0,
+        "drawdown": 0.20232498357122353,
+        "net_return": -0.1587620288612246,
+        "signals": 66,
+        "skipped_busy": 32,
+        "trades": 34,
+        "turnover": 62.449227876000315,
+        "unfilled_at_boundary": 0
+      },
+      "buffered": {
+        "blocked_by_band": 26,
+        "drawdown": 0.13974888346244707,
+        "net_return": -0.0748104545446403,
+        "signals": 66,
+        "skipped_busy": 12,
+        "trades": 28,
+        "turnover": 54.02597574805573,
+        "unfilled_at_boundary": 0
+      },
+      "cash": {
+        "blocked_by_band": 0,
+        "drawdown": 0.0,
+        "net_return": 0.0,
+        "signals": 0,
+        "skipped_busy": 0,
+        "trades": 0,
+        "turnover": 0.0,
+        "unfilled_at_boundary": 0
+      },
+      "passive": {
+        "blocked_by_band": 0,
+        "drawdown": 0.42233586445580873,
+        "net_return": 0.28738094685950055,
+        "signals": 1,
+        "skipped_busy": 0,
+        "trades": 1,
+        "turnover": 2.2878171658684128,
+        "unfilled_at_boundary": 0
+      }
+    },
+    "TAO": {
+      "breakout": {
+        "blocked_by_band": 0,
+        "drawdown": 0.2584518891594365,
+        "net_return": -0.19707633764804944,
+        "signals": 67,
+        "skipped_busy": 15,
+        "trades": 52,
+        "turnover": 96.57159070285367,
+        "unfilled_at_boundary": 0
+      },
+      "buffered": {
+        "blocked_by_band": 13,
+        "drawdown": 0.3946208328001678,
+        "net_return": -0.36250147881448147,
+        "signals": 67,
+        "skipped_busy": 12,
+        "trades": 42,
+        "turnover": 68.36973937113547,
+        "unfilled_at_boundary": 0
+      },
+      "cash": {
+        "blocked_by_band": 0,
+        "drawdown": 0.0,
+        "net_return": 0.0,
+        "signals": 0,
+        "skipped_busy": 0,
+        "trades": 0,
+        "turnover": 0.0,
+        "unfilled_at_boundary": 0
+      },
+      "passive": {
+        "blocked_by_band": 0,
+        "drawdown": 0.5225594749794914,
+        "net_return": 0.6158727729794502,
+        "signals": 1,
+        "skipped_busy": 0,
+        "trades": 1,
+        "turnover": 2.6168024699444765,
+        "unfilled_at_boundary": 0
+      }
+    }
+  },
+  "results": {
+    "breakout/15bps/0h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.1361669374521952,
+      "net_return": 0.05965160771647682,
+      "signals": 268,
+      "skipped_busy": 78,
+      "trades": 190,
+      "turnover": 95.6612580247716,
+      "unfilled_at_boundary": 0
+    },
+    "breakout/15bps/1h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.12810417605280466,
+      "net_return": 0.0429733686015652,
+      "signals": 268,
+      "skipped_busy": 87,
+      "trades": 181,
+      "turnover": 92.09987061529013,
+      "unfilled_at_boundary": 0
+    },
+    "breakout/15bps/2h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.12662880327170523,
+      "net_return": 0.0369509613996033,
+      "signals": 268,
+      "skipped_busy": 95,
+      "trades": 173,
+      "turnover": 86.19523914232373,
+      "unfilled_at_boundary": 0
+    },
+    "breakout/35bps/0h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.22530247677549586,
+      "net_return": -0.12844211669548855,
+      "signals": 268,
+      "skipped_busy": 78,
+      "trades": 190,
+      "turnover": 86.69040014493464,
+      "unfilled_at_boundary": 0
+    },
+    "breakout/35bps/1h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.20516547503906102,
+      "net_return": -0.13383492230838234,
+      "signals": 268,
+      "skipped_busy": 87,
+      "trades": 181,
+      "turnover": 83.82173819697692,
+      "unfilled_at_boundary": 0
+    },
+    "breakout/35bps/2h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.20031905278489326,
+      "net_return": -0.1312712301640766,
+      "signals": 268,
+      "skipped_busy": 95,
+      "trades": 173,
+      "turnover": 78.84003062725405,
+      "unfilled_at_boundary": 0
+    },
+    "buffered/15bps/0h": {
+      "blocked_by_band": 67,
+      "drawdown": 0.10537399874025155,
+      "net_return": 0.19196910783551635,
+      "signals": 268,
+      "skipped_busy": 45,
+      "trades": 156,
+      "turnover": 82.50865161058171,
+      "unfilled_at_boundary": 0
+    },
+    "buffered/15bps/1h": {
+      "blocked_by_band": 67,
+      "drawdown": 0.1048690726023983,
+      "net_return": 0.16395394595796575,
+      "signals": 268,
+      "skipped_busy": 51,
+      "trades": 150,
+      "turnover": 80.38028767530886,
+      "unfilled_at_boundary": 0
+    },
+    "buffered/15bps/2h": {
+      "blocked_by_band": 67,
+      "drawdown": 0.09850984926333106,
+      "net_return": 0.054616481381148496,
+      "signals": 268,
+      "skipped_busy": 54,
+      "trades": 147,
+      "turnover": 75.46293066824265,
+      "unfilled_at_boundary": 0
+    },
+    "buffered/35bps/0h": {
+      "blocked_by_band": 67,
+      "drawdown": 0.18670970107572382,
+      "net_return": 0.013980627809610846,
+      "signals": 268,
+      "skipped_busy": 45,
+      "trades": 156,
+      "turnover": 75.90463520266738,
+      "unfilled_at_boundary": 0
+    },
+    "buffered/35bps/1h": {
+      "blocked_by_band": 67,
+      "drawdown": 0.16223821480093903,
+      "net_return": -0.004438136250668245,
+      "signals": 268,
+      "skipped_busy": 51,
+      "trades": 150,
+      "turnover": 74.08041205137013,
+      "unfilled_at_boundary": 0
+    },
+    "buffered/35bps/2h": {
+      "blocked_by_band": 67,
+      "drawdown": 0.16163146605502932,
+      "net_return": -0.09271297712735138,
+      "signals": 268,
+      "skipped_busy": 54,
+      "trades": 147,
+      "turnover": 69.88243389589002,
+      "unfilled_at_boundary": 0
+    },
+    "cash/15bps/0h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.0,
+      "net_return": 0.0,
+      "signals": 0,
+      "skipped_busy": 0,
+      "trades": 0,
+      "turnover": 0.0,
+      "unfilled_at_boundary": 0
+    },
+    "cash/15bps/1h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.0,
+      "net_return": 0.0,
+      "signals": 0,
+      "skipped_busy": 0,
+      "trades": 0,
+      "turnover": 0.0,
+      "unfilled_at_boundary": 0
+    },
+    "cash/15bps/2h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.0,
+      "net_return": 0.0,
+      "signals": 0,
+      "skipped_busy": 0,
+      "trades": 0,
+      "turnover": 0.0,
+      "unfilled_at_boundary": 0
+    },
+    "cash/35bps/0h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.0,
+      "net_return": 0.0,
+      "signals": 0,
+      "skipped_busy": 0,
+      "trades": 0,
+      "turnover": 0.0,
+      "unfilled_at_boundary": 0
+    },
+    "cash/35bps/1h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.0,
+      "net_return": 0.0,
+      "signals": 0,
+      "skipped_busy": 0,
+      "trades": 0,
+      "turnover": 0.0,
+      "unfilled_at_boundary": 0
+    },
+    "cash/35bps/2h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.0,
+      "net_return": 0.0,
+      "signals": 0,
+      "skipped_busy": 0,
+      "trades": 0,
+      "turnover": 0.0,
+      "unfilled_at_boundary": 0
+    },
+    "passive/15bps/0h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.4120095813680619,
+      "net_return": 0.7551509057321837,
+      "signals": 4,
+      "skipped_busy": 0,
+      "trades": 4,
+      "turnover": 2.7562898337429074,
+      "unfilled_at_boundary": 0
+    },
+    "passive/15bps/1h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.4120095813680619,
+      "net_return": 0.7551509057321837,
+      "signals": 4,
+      "skipped_busy": 0,
+      "trades": 4,
+      "turnover": 2.7562898337429074,
+      "unfilled_at_boundary": 0
+    },
+    "passive/15bps/2h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.4120095813680619,
+      "net_return": 0.7551509057321837,
+      "signals": 4,
+      "skipped_busy": 0,
+      "trades": 4,
+      "turnover": 2.7562898337429074,
+      "unfilled_at_boundary": 0
+    },
+    "passive/35bps/0h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.4120095813680619,
+      "net_return": 0.7481442785787691,
+      "signals": 4,
+      "skipped_busy": 0,
+      "trades": 4,
+      "turnover": 2.750796480810685,
+      "unfilled_at_boundary": 0
+    },
+    "passive/35bps/1h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.4120095813680619,
+      "net_return": 0.7481442785787691,
+      "signals": 4,
+      "skipped_busy": 0,
+      "trades": 4,
+      "turnover": 2.750796480810685,
+      "unfilled_at_boundary": 0
+    },
+    "passive/35bps/2h": {
+      "blocked_by_band": 0,
+      "drawdown": 0.4120095813680619,
+      "net_return": 0.7481442785787691,
+      "signals": 4,
+      "skipped_busy": 0,
+      "trades": 4,
+      "turnover": 2.750796480810685,
+      "unfilled_at_boundary": 0
+    }
+  },
+  "sha256": {
+    "AAVE:2024-06": "52fb177d1c6ed45c9ffce43d813b00cb744b59d39dba8a2c700be2215502a1cf",
+    "AAVE:2024-07": "3fdd046fe4b7dd857e1971a0ee643722d5e218bc8b5258c7675e252abfb6261d",
+    "AAVE:2024-08": "c39a8654d5086eaf66794f40b3eb0f60b942ef0f52815260e49df047a857fa30",
+    "AAVE:2024-09": "a6631c9ecbb2df4812f341d1070513b6939dcb2c7117235ea19a39e786a0f6c9",
+    "AAVE:2024-10": "bef6a7955e2242fe90eeb63439d02da82ed5c977aec020b0c1f10e86daba8012",
+    "AAVE:2024-11": "97cf0cc5f11ffbddbf2806d8e63b2b8fcb4798d295c5219de66f6429d53c5ef2",
+    "AAVE:2024-12": "7d78653efb75a8b8269566931b78553e20c8a7d220eb58c3b1438768cea7a998",
+    "AAVE:2025-01": "2c01b4f291e22ac268ae529ff30f92894f7ff2bce85c1ff4383cab7d8c9caa1a",
+    "PENDLE:2024-06": "69cefb79b204aceaaa577b8c128a5e0dd642fba8dbb4ca79b3177e31ee222cb9",
+    "PENDLE:2024-07": "d47fab68c3353631ff9eddf2432ca0159db7db32738915e86e18bccddc4d4f39",
+    "PENDLE:2024-08": "7f927eb1766d8067215e8f1163ce25bcb6b092163bf75d3d883b17ab003ac68b",
+    "PENDLE:2024-09": "424849329e8d248b906a911f5a2da0b5aec2f5ff4102b22b488dcd41526ed99c",
+    "PENDLE:2024-10": "cf7a375e34e8e8dd10a4036bb0f1f02a4b5108d754cf20511c7f21a09a8f882f",
+    "PENDLE:2024-11": "2f1db2eebe90988234547a94166340de1c59eacdfeaa79212021201cf55c2ba7",
+    "PENDLE:2024-12": "740a0d36f59a763108b1f7785768c67d52a72e15c9a212c06c08c6eb1f1f62e9",
+    "PENDLE:2025-01": "5a3ffa17a905b0b74db7bed2fd74e6375fbe242407c05a477f8a79a1a05dd69f",
+    "SOL:2024-06": "578fd34d382d7663934a9556c3316a28ac504cffa9a53434b2909f241271898f",
+    "SOL:2024-07": "828f2a8814662d3bcff915eec19fd1771ec996a4a024317fda3f2d2ba61fb310",
+    "SOL:2024-08": "4f9d4d80f237b67b7038f6d2fc4e131daf8ca65f679359a92ba33574014b1c2a",
+    "SOL:2024-09": "70641e992419a4003519e06094c68b2e13971341e92559e307a38d7215d94b63",
+    "SOL:2024-10": "3b5d4eb1f9049f8030a01886d2d9ca346da66163fd1fa81ba145fca5fa085edd",
+    "SOL:2024-11": "62fd1843a47ec177849a68faf0a5c33ae11bc33b462f664657a6a68246743080",
+    "SOL:2024-12": "af4ab37dbb738e3ee0c168fe9b55366111e4ad112a905f4740a6efbd810e752d",
+    "SOL:2025-01": "8a40f8d5eb6e28b0c57c830ccb76e49046c1bdc631ec840e32576808f62ad466",
+    "TAO:2024-06": "ad086f6798d23ea1fefffb1b502124cffb8e5e0e46643cbce781730b2fa0d5fc",
+    "TAO:2024-07": "2bbc0d3def1ffcafd3b70c82cb66837cad8016e746b1788eb902da57c4aa29cf",
+    "TAO:2024-08": "6c4ab5346056ef7f57a523ebc2c007a2ae50ab9e3dda6db06e51a2eab075d7d2",
+    "TAO:2024-09": "97f59fdad0e8395c08b6a478bda3e682ce976fc20926744f00797cb9e6e020ed",
+    "TAO:2024-10": "c05048b7b25769bb3fbcd1c70ca1b067b70ca0b37482c5c43784767c7188b7f9",
+    "TAO:2024-11": "567e4004f45373b123a21bbbabcf74a7ca825110438ff991c056bf21aac88580",
+    "TAO:2024-12": "0f7971f4ca99d751164e49c8de4cf32afb230787dc10c25eb69acdbe4811e9fe",
+    "TAO:2025-01": "86150b8bf3df2d2b47c6ad97fad451f961200a077a64a275f705cddef9293840"
+  },
+  "status": "DEVELOPMENT_REHEARSAL_NO_PROMOTION",
+  "window": [
+    "2024-07-01",
+    "2025-01-01"
+  ]
+}
