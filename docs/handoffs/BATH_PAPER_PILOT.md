@@ -18,3 +18,5 @@ the laptop and Azure pollers simultaneously. Azure must use a secure environment
 variable for credentials and a never-restart container with a hard 24h process timeout.
 Offline validation uses fake credentials and does not contact Telegram.
 Local verification: Ruff clean; 11 focused paper/launcher tests passed; missing-config startup refused before polling.
+
+Automatic path verification: the integration test calls the registered 300-second job without a user command, verifies silence without a signal, one prompt for a qualifying synthetic signal, no fill before owner approval, and a simulated fill using a fresh quote after approval. Twelve focused tests pass. The current Azure image is unchanged; no live candidate was forced.
