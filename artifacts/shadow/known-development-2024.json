@@ -1,0 +1,1107 @@
+{
+  "base_delay_hours": 1,
+  "drop_one_sensitivity": {
+    "AAVE": {
+      "breakout/15bps/+1h": {
+        "completed_trades": 134,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.27776797891606986,
+          "SOL": 0.45148708371351653,
+          "TAO": 0.2707449373704136
+        },
+        "max_drawdown": 0.14984064238492933,
+        "net_return": -0.12181180767699162,
+        "peak_single_coin_equity_weight": 0.272088356426129,
+        "turnover": 62.061814129034666
+      },
+      "breakout/35bps/+2h": {
+        "completed_trades": 129,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.2668023789555737,
+          "SOL": 0.460997190051406,
+          "TAO": 0.2722004309930204
+        },
+        "max_drawdown": 0.20167012192399258,
+        "net_return": -0.20144907637834253,
+        "peak_single_coin_equity_weight": 0.28391519865424664,
+        "turnover": 55.29361973647038
+      },
+      "cash/15bps/+1h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.0,
+          "SOL": 0.0,
+          "TAO": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "cash/35bps/+2h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.0,
+          "SOL": 0.0,
+          "TAO": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "momentum/15bps/+1h": {
+        "completed_trades": 482,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.32769008462291804,
+          "SOL": 0.2937901340958721,
+          "TAO": 0.3785197812812097
+        },
+        "max_drawdown": 0.22134248170708537,
+        "net_return": -0.14085632174243146,
+        "peak_single_coin_equity_weight": 0.29276007891728223,
+        "turnover": 212.74483828269217
+      },
+      "momentum/35bps/+2h": {
+        "completed_trades": 489,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.3032375639362882,
+          "SOL": 0.3086419364717993,
+          "TAO": 0.3881204995919125
+        },
+        "max_drawdown": 0.5176474104327986,
+        "net_return": -0.5002602899505003,
+        "peak_single_coin_equity_weight": 0.28884893466530687,
+        "turnover": 156.6984628632297
+      },
+      "passive/15bps/+1h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.23485733181160334,
+          "SOL": 0.32537214377343904,
+          "TAO": 0.4397705244149577
+        },
+        "max_drawdown": 0.3664431787856949,
+        "net_return": 0.21527166610009774,
+        "peak_single_coin_equity_weight": 0.4687921786213189,
+        "turnover": 1.7155984336957235
+      },
+      "passive/35bps/+2h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.23485733181160298,
+          "SOL": 0.32537214377343787,
+          "TAO": 0.43977052441495923
+        },
+        "max_drawdown": 0.3661123036924414,
+        "net_return": 0.21141826600553593,
+        "peak_single_coin_equity_weight": 0.4684383522861686,
+        "turnover": 1.7121792041318056
+      },
+      "reversion/15bps/+1h": {
+        "completed_trades": 15,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.4217894505565328,
+          "SOL": 0.46012829474755457,
+          "TAO": 0.11808225469591264
+        },
+        "max_drawdown": 0.036578036966627536,
+        "net_return": -0.03292067057599446,
+        "peak_single_coin_equity_weight": 0.2598236768093229,
+        "turnover": 7.292950784117755
+      },
+      "reversion/35bps/+2h": {
+        "completed_trades": 15,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.5051614546922039,
+          "SOL": 0.34514385079059884,
+          "TAO": 0.14969469451719722
+        },
+        "max_drawdown": 0.056498154585115534,
+        "net_return": -0.0388214594337527,
+        "peak_single_coin_equity_weight": 0.26246946577287844,
+        "turnover": 7.151763230697146
+      },
+      "rotation/15bps/+1h": {
+        "completed_trades": 53,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.3620275321149143,
+          "SOL": 0.213738059175862,
+          "TAO": 0.4242344087092237
+        },
+        "max_drawdown": 0.14265248015745524,
+        "net_return": 0.05184673729606937,
+        "peak_single_coin_equity_weight": 0.3750283671361605,
+        "turnover": 26.55198424936656
+      },
+      "rotation/35bps/+2h": {
+        "completed_trades": 53,
+        "exposure_share_by_coin": {
+          "PENDLE": 0.36332000774740975,
+          "SOL": 0.21328206759193538,
+          "TAO": 0.4233979246606548
+        },
+        "max_drawdown": 0.16967385672145885,
+        "net_return": -0.002421585466103049,
+        "peak_single_coin_equity_weight": 0.3780895198064318,
+        "turnover": 26.497894538192842
+      }
+    },
+    "PENDLE": {
+      "breakout/15bps/+1h": {
+        "completed_trades": 146,
+        "exposure_share_by_coin": {
+          "AAVE": 0.40211634951162817,
+          "SOL": 0.3737535000924823,
+          "TAO": 0.22413015039588946
+        },
+        "max_drawdown": 0.11044676362126438,
+        "net_return": 0.016602159806883954,
+        "peak_single_coin_equity_weight": 0.27416893545552906,
+        "turnover": 68.97618925832576
+      },
+      "breakout/35bps/+2h": {
+        "completed_trades": 146,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4100514535037298,
+          "SOL": 0.3709294935003789,
+          "TAO": 0.21901905299589133
+        },
+        "max_drawdown": 0.18392885185389773,
+        "net_return": -0.15101346401784277,
+        "peak_single_coin_equity_weight": 0.301793146474876,
+        "turnover": 63.42607408526567
+      },
+      "cash/15bps/+1h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "AAVE": 0.0,
+          "SOL": 0.0,
+          "TAO": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "cash/35bps/+2h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "AAVE": 0.0,
+          "SOL": 0.0,
+          "TAO": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "momentum/15bps/+1h": {
+        "completed_trades": 495,
+        "exposure_share_by_coin": {
+          "AAVE": 0.36814182188638944,
+          "SOL": 0.3023414929242956,
+          "TAO": 0.3295166851893151
+        },
+        "max_drawdown": 0.14494329207305234,
+        "net_return": -0.014268480890294755,
+        "peak_single_coin_equity_weight": 0.26847652155502705,
+        "turnover": 234.55343206190003
+      },
+      "momentum/35bps/+2h": {
+        "completed_trades": 501,
+        "exposure_share_by_coin": {
+          "AAVE": 0.3341151255695352,
+          "SOL": 0.2989562984967313,
+          "TAO": 0.3669285759337335
+        },
+        "max_drawdown": 0.4867326172478166,
+        "net_return": -0.45519697022504224,
+        "peak_single_coin_equity_weight": 0.2894777384718759,
+        "turnover": 170.33193956659812
+      },
+      "passive/15bps/+1h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "AAVE": 0.38084016875487614,
+          "SOL": 0.26329385356016116,
+          "TAO": 0.3558659776849627
+        },
+        "max_drawdown": 0.29959611093596483,
+        "net_return": 0.7656926695918238,
+        "peak_single_coin_equity_weight": 0.49082539157129557,
+        "turnover": 2.2668463090004067
+      },
+      "passive/35bps/+2h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "AAVE": 0.38084016875487603,
+          "SOL": 0.26329385356016016,
+          "TAO": 0.3558659776849639
+        },
+        "max_drawdown": 0.2993366807687897,
+        "net_return": 0.759641968549361,
+        "peak_single_coin_equity_weight": 0.4905794249806098,
+        "turnover": 2.262328428962538
+      },
+      "reversion/15bps/+1h": {
+        "completed_trades": 14,
+        "exposure_share_by_coin": {
+          "AAVE": 0.29096014357741334,
+          "SOL": 0.5642396188685828,
+          "TAO": 0.14480023755400398
+        },
+        "max_drawdown": 0.06011506399734934,
+        "net_return": -0.06011506399734934,
+        "peak_single_coin_equity_weight": 0.2603144948495834,
+        "turnover": 6.7643448808240745
+      },
+      "reversion/35bps/+2h": {
+        "completed_trades": 13,
+        "exposure_share_by_coin": {
+          "AAVE": 0.3384365399498809,
+          "SOL": 0.4614324456111711,
+          "TAO": 0.20013101443894804
+        },
+        "max_drawdown": 0.06847736597898413,
+        "net_return": -0.05353697426552961,
+        "peak_single_coin_equity_weight": 0.26235066339580737,
+        "turnover": 6.143338354868616
+      },
+      "rotation/15bps/+1h": {
+        "completed_trades": 41,
+        "exposure_share_by_coin": {
+          "AAVE": 0.42950295017064577,
+          "SOL": 0.22296172141044168,
+          "TAO": 0.34753532841891255
+        },
+        "max_drawdown": 0.1068229838248479,
+        "net_return": 0.29545325103082787,
+        "peak_single_coin_equity_weight": 0.4273778856732552,
+        "turnover": 20.795943221779613
+      },
+      "rotation/35bps/+2h": {
+        "completed_trades": 41,
+        "exposure_share_by_coin": {
+          "AAVE": 0.42880203463223565,
+          "SOL": 0.22230651345006236,
+          "TAO": 0.348891451917702
+        },
+        "max_drawdown": 0.10842629496375777,
+        "net_return": 0.2649856459461637,
+        "peak_single_coin_equity_weight": 0.43345119786365865,
+        "turnover": 20.766167481258616
+      }
+    },
+    "SOL": {
+      "breakout/15bps/+1h": {
+        "completed_trades": 156,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4696575596934221,
+          "PENDLE": 0.26856641549063315,
+          "TAO": 0.26177602481594486
+        },
+        "max_drawdown": 0.10862238244154643,
+        "net_return": 0.02903185032574407,
+        "peak_single_coin_equity_weight": 0.273071419701205,
+        "turnover": 74.53938982406832
+      },
+      "breakout/35bps/+2h": {
+        "completed_trades": 155,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4859891218275785,
+          "PENDLE": 0.2544315587492483,
+          "TAO": 0.25957931942317314
+        },
+        "max_drawdown": 0.1865373613766107,
+        "net_return": -0.11266746550528073,
+        "peak_single_coin_equity_weight": 0.29259936275164855,
+        "turnover": 68.46157224836814
+      },
+      "cash/15bps/+1h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "AAVE": 0.0,
+          "PENDLE": 0.0,
+          "TAO": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "cash/35bps/+2h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "AAVE": 0.0,
+          "PENDLE": 0.0,
+          "TAO": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "momentum/15bps/+1h": {
+        "completed_trades": 535,
+        "exposure_share_by_coin": {
+          "AAVE": 0.39284127783723105,
+          "PENDLE": 0.25999440607161317,
+          "TAO": 0.3471643160911559
+        },
+        "max_drawdown": 0.2684952905288578,
+        "net_return": -0.22972613115104878,
+        "peak_single_coin_equity_weight": 0.30390506196763883,
+        "turnover": 227.23988441731865
+      },
+      "momentum/35bps/+2h": {
+        "completed_trades": 540,
+        "exposure_share_by_coin": {
+          "AAVE": 0.37193624068083225,
+          "PENDLE": 0.27835691830201964,
+          "TAO": 0.34970684101714816
+        },
+        "max_drawdown": 0.5528126750339544,
+        "net_return": -0.5286082322738703,
+        "peak_single_coin_equity_weight": 0.2876672186188885,
+        "turnover": 162.13885096743692
+      },
+      "passive/15bps/+1h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4109395783291923,
+          "PENDLE": 0.20506885037810124,
+          "TAO": 0.38399157129270634
+        },
+        "max_drawdown": 0.33249563112521296,
+        "net_return": 0.6833056690173085,
+        "peak_single_coin_equity_weight": 0.5069426550411976,
+        "turnover": 2.1843355422758046
+      },
+      "passive/35bps/+2h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "AAVE": 0.41093957832919187,
+          "PENDLE": 0.20506885037810077,
+          "TAO": 0.38399157129270733
+        },
+        "max_drawdown": 0.3321828726994811,
+        "net_return": 0.6775838599199364,
+        "peak_single_coin_equity_weight": 0.5066802739090819,
+        "turnover": 2.1799821082104813
+      },
+      "reversion/15bps/+1h": {
+        "completed_trades": 13,
+        "exposure_share_by_coin": {
+          "AAVE": 0.30531406154271457,
+          "PENDLE": 0.54274228013901,
+          "TAO": 0.15194365831827544
+        },
+        "max_drawdown": 0.048469999326032354,
+        "net_return": -0.04668092282453018,
+        "peak_single_coin_equity_weight": 0.25737520979565737,
+        "turnover": 6.29745455982968
+      },
+      "reversion/35bps/+2h": {
+        "completed_trades": 12,
+        "exposure_share_by_coin": {
+          "AAVE": 0.2787936556020051,
+          "PENDLE": 0.5563445445372746,
+          "TAO": 0.16486179986072047
+        },
+        "max_drawdown": 0.03457653134630312,
+        "net_return": -0.008546734443563353,
+        "peak_single_coin_equity_weight": 0.25787504167260566,
+        "turnover": 5.8651006293912
+      },
+      "rotation/15bps/+1h": {
+        "completed_trades": 44,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4500962060148451,
+          "PENDLE": 0.21232746325879107,
+          "TAO": 0.3375763307263638
+        },
+        "max_drawdown": 0.1091354126853803,
+        "net_return": 0.15472627078535428,
+        "peak_single_coin_equity_weight": 0.3858013482968401,
+        "turnover": 22.15500820895999
+      },
+      "rotation/35bps/+2h": {
+        "completed_trades": 44,
+        "exposure_share_by_coin": {
+          "AAVE": 0.44960608614737235,
+          "PENDLE": 0.21313032870574722,
+          "TAO": 0.3372635851468803
+        },
+        "max_drawdown": 0.14084051695153266,
+        "net_return": 0.1136414690626788,
+        "peak_single_coin_equity_weight": 0.38776676789422604,
+        "turnover": 22.11431011450329
+      }
+    },
+    "TAO": {
+      "breakout/15bps/+1h": {
+        "completed_trades": 134,
+        "exposure_share_by_coin": {
+          "AAVE": 0.39979201148462357,
+          "PENDLE": 0.2286148817370334,
+          "SOL": 0.371593106778343
+        },
+        "max_drawdown": 0.10817985407780706,
+        "net_return": 0.045084307010050395,
+        "peak_single_coin_equity_weight": 0.2737001662105548,
+        "turnover": 64.84577977536595
+      },
+      "breakout/35bps/+2h": {
+        "completed_trades": 137,
+        "exposure_share_by_coin": {
+          "AAVE": 0.41184024176134554,
+          "PENDLE": 0.21561214019144767,
+          "SOL": 0.3725476180472068
+        },
+        "max_drawdown": 0.14064814131555103,
+        "net_return": -0.08283630435828493,
+        "peak_single_coin_equity_weight": 0.27932902690011935,
+        "turnover": 63.61216216856541
+      },
+      "cash/15bps/+1h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "AAVE": 0.0,
+          "PENDLE": 0.0,
+          "SOL": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "cash/35bps/+2h": {
+        "completed_trades": 0,
+        "exposure_share_by_coin": {
+          "AAVE": 0.0,
+          "PENDLE": 0.0,
+          "SOL": 0.0
+        },
+        "max_drawdown": 0.0,
+        "net_return": 0.0,
+        "peak_single_coin_equity_weight": 0.0,
+        "turnover": 0.0
+      },
+      "momentum/15bps/+1h": {
+        "completed_trades": 480,
+        "exposure_share_by_coin": {
+          "AAVE": 0.401989184467198,
+          "PENDLE": 0.28643373949405276,
+          "SOL": 0.3115770760387493
+        },
+        "max_drawdown": 0.22118351496558197,
+        "net_return": -0.16311713870574018,
+        "peak_single_coin_equity_weight": 0.30412497682795336,
+        "turnover": 205.7666528258355
+      },
+      "momentum/35bps/+2h": {
+        "completed_trades": 485,
+        "exposure_share_by_coin": {
+          "AAVE": 0.3908340698877266,
+          "PENDLE": 0.28913450630522863,
+          "SOL": 0.3200314238070448
+        },
+        "max_drawdown": 0.49331860020361573,
+        "net_return": -0.48292162417066287,
+        "peak_single_coin_equity_weight": 0.2972957595337869,
+        "turnover": 148.63116666364147
+      },
+      "passive/15bps/+1h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "AAVE": 0.45654296615583295,
+          "PENDLE": 0.2278260507260911,
+          "SOL": 0.3156309831180759
+        },
+        "max_drawdown": 0.29708316306851223,
+        "net_return": 0.6011827124873212,
+        "peak_single_coin_equity_weight": 0.5416319889412924,
+        "turnover": 2.1020892162567884
+      },
+      "passive/35bps/+2h": {
+        "completed_trades": 3,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4565429661558337,
+          "PENDLE": 0.22782605072609113,
+          "SOL": 0.3156309831180753
+        },
+        "max_drawdown": 0.2967989554750936,
+        "net_return": 0.5957887412614746,
+        "peak_single_coin_equity_weight": 0.5413363259840182,
+        "turnover": 2.0978997011272282
+      },
+      "reversion/15bps/+1h": {
+        "completed_trades": 15,
+        "exposure_share_by_coin": {
+          "AAVE": 0.21200428531211846,
+          "PENDLE": 0.3768699306810099,
+          "SOL": 0.41112578400687166
+        },
+        "max_drawdown": 0.04510476234101768,
+        "net_return": -0.04510476234101768,
+        "peak_single_coin_equity_weight": 0.2604771231718239,
+        "turnover": 7.244502076901168
+      },
+      "reversion/35bps/+2h": {
+        "completed_trades": 14,
+        "exposure_share_by_coin": {
+          "AAVE": 0.22941219523913126,
+          "PENDLE": 0.45780174945520835,
+          "SOL": 0.31278605530566045
+        },
+        "max_drawdown": 0.051069062214032956,
+        "net_return": -0.028314835200760724,
+        "peak_single_coin_equity_weight": 0.26222000752571734,
+        "turnover": 6.641547713928891
+      },
+      "rotation/15bps/+1h": {
+        "completed_trades": 47,
+        "exposure_share_by_coin": {
+          "AAVE": 0.46386285263204424,
+          "PENDLE": 0.2967460425647092,
+          "SOL": 0.23939110480324655
+        },
+        "max_drawdown": 0.1454795372491522,
+        "net_return": 0.0809085121001103,
+        "peak_single_coin_equity_weight": 0.3647670685081217,
+        "turnover": 23.581082932304845
+      },
+      "rotation/35bps/+2h": {
+        "completed_trades": 47,
+        "exposure_share_by_coin": {
+          "AAVE": 0.4633652776238065,
+          "PENDLE": 0.29759938422750143,
+          "SOL": 0.23903533814869196
+        },
+        "max_drawdown": 0.14645993256715129,
+        "net_return": 0.05034731508260881,
+        "peak_single_coin_equity_weight": 0.3740340752637482,
+        "turnover": 23.55081202813273
+      }
+    }
+  },
+  "initial_equity_cap_per_entry": 0.25,
+  "primary": "15bps/+1h",
+  "results": {
+    "breakout/15bps/+0h": {
+      "completed_trades": 190,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32564266833012,
+        "PENDLE": 0.19661108586181036,
+        "SOL": 0.289766171819628,
+        "TAO": 0.1879800739884416
+      },
+      "max_drawdown": 0.12913184209003103,
+      "net_return": 0.03649596205490968,
+      "peak_single_coin_equity_weight": 0.28045379668638026,
+      "turnover": 88.78216408796952
+    },
+    "breakout/15bps/+1h": {
+      "completed_trades": 190,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3269387414879707,
+        "PENDLE": 0.18695486546359283,
+        "SOL": 0.3038784647661454,
+        "TAO": 0.18222792828229112
+      },
+      "max_drawdown": 0.1344617188355539,
+      "net_return": -0.010364496844771032,
+      "peak_single_coin_equity_weight": 0.27948321719538655,
+      "turnover": 90.14105766226479
+    },
+    "breakout/15bps/+2h": {
+      "completed_trades": 189,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3331911946125471,
+        "PENDLE": 0.17476245899341245,
+        "SOL": 0.30557696409118706,
+        "TAO": 0.18646938230285343
+      },
+      "max_drawdown": 0.13892663937735594,
+      "net_return": -0.013440246055486993,
+      "peak_single_coin_equity_weight": 0.2795177558976492,
+      "turnover": 89.0813563644996
+    },
+    "breakout/35bps/+0h": {
+      "completed_trades": 190,
+      "exposure_share_by_coin": {
+        "AAVE": 0.33777968491650184,
+        "PENDLE": 0.1984978700735773,
+        "SOL": 0.2839557496612973,
+        "TAO": 0.17976669534862366
+      },
+      "max_drawdown": 0.22201201710440455,
+      "net_return": -0.1315492842688969,
+      "peak_single_coin_equity_weight": 0.30466570019032924,
+      "turnover": 84.37689975424782
+    },
+    "breakout/35bps/+1h": {
+      "completed_trades": 190,
+      "exposure_share_by_coin": {
+        "AAVE": 0.33744461500027784,
+        "PENDLE": 0.18435728653959668,
+        "SOL": 0.3031648900388218,
+        "TAO": 0.1750332084213036
+      },
+      "max_drawdown": 0.22704904821506333,
+      "net_return": -0.17441861916064394,
+      "peak_single_coin_equity_weight": 0.3153880198545194,
+      "turnover": 84.10850916345696
+    },
+    "breakout/35bps/+2h": {
+      "completed_trades": 189,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3375810271657494,
+        "PENDLE": 0.17673495781748558,
+        "SOL": 0.3053732851133281,
+        "TAO": 0.18031072990343683
+      },
+      "max_drawdown": 0.22437126967303112,
+      "net_return": -0.18265543675325036,
+      "peak_single_coin_equity_weight": 0.3134942706962959,
+      "turnover": 83.59780941288973
+    },
+    "cash/15bps/+0h": {
+      "completed_trades": 0,
+      "exposure_share_by_coin": {
+        "AAVE": 0.0,
+        "PENDLE": 0.0,
+        "SOL": 0.0,
+        "TAO": 0.0
+      },
+      "max_drawdown": 0.0,
+      "net_return": 0.0,
+      "peak_single_coin_equity_weight": 0.0,
+      "turnover": 0.0
+    },
+    "cash/15bps/+1h": {
+      "completed_trades": 0,
+      "exposure_share_by_coin": {
+        "AAVE": 0.0,
+        "PENDLE": 0.0,
+        "SOL": 0.0,
+        "TAO": 0.0
+      },
+      "max_drawdown": 0.0,
+      "net_return": 0.0,
+      "peak_single_coin_equity_weight": 0.0,
+      "turnover": 0.0
+    },
+    "cash/15bps/+2h": {
+      "completed_trades": 0,
+      "exposure_share_by_coin": {
+        "AAVE": 0.0,
+        "PENDLE": 0.0,
+        "SOL": 0.0,
+        "TAO": 0.0
+      },
+      "max_drawdown": 0.0,
+      "net_return": 0.0,
+      "peak_single_coin_equity_weight": 0.0,
+      "turnover": 0.0
+    },
+    "cash/35bps/+0h": {
+      "completed_trades": 0,
+      "exposure_share_by_coin": {
+        "AAVE": 0.0,
+        "PENDLE": 0.0,
+        "SOL": 0.0,
+        "TAO": 0.0
+      },
+      "max_drawdown": 0.0,
+      "net_return": 0.0,
+      "peak_single_coin_equity_weight": 0.0,
+      "turnover": 0.0
+    },
+    "cash/35bps/+1h": {
+      "completed_trades": 0,
+      "exposure_share_by_coin": {
+        "AAVE": 0.0,
+        "PENDLE": 0.0,
+        "SOL": 0.0,
+        "TAO": 0.0
+      },
+      "max_drawdown": 0.0,
+      "net_return": 0.0,
+      "peak_single_coin_equity_weight": 0.0,
+      "turnover": 0.0
+    },
+    "cash/35bps/+2h": {
+      "completed_trades": 0,
+      "exposure_share_by_coin": {
+        "AAVE": 0.0,
+        "PENDLE": 0.0,
+        "SOL": 0.0,
+        "TAO": 0.0
+      },
+      "max_drawdown": 0.0,
+      "net_return": 0.0,
+      "peak_single_coin_equity_weight": 0.0,
+      "turnover": 0.0
+    },
+    "momentum/15bps/+0h": {
+      "completed_trades": 572,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3092993975447381,
+        "PENDLE": 0.18891558673472755,
+        "SOL": 0.22075869637950463,
+        "TAO": 0.28102631934102973
+      },
+      "max_drawdown": 0.22295324031862218,
+      "net_return": -0.10766730155477267,
+      "peak_single_coin_equity_weight": 0.294492084942608,
+      "turnover": 259.26328394367937
+    },
+    "momentum/15bps/+1h": {
+      "completed_trades": 593,
+      "exposure_share_by_coin": {
+        "AAVE": 0.29111060342160094,
+        "PENDLE": 0.22541993509562758,
+        "SOL": 0.19563854688045124,
+        "TAO": 0.2878309146023202
+      },
+      "max_drawdown": 0.3393154106748698,
+      "net_return": -0.32385222547849357,
+      "peak_single_coin_equity_weight": 0.3342440204280011,
+      "turnover": 252.38470754240393
+    },
+    "momentum/15bps/+2h": {
+      "completed_trades": 587,
+      "exposure_share_by_coin": {
+        "AAVE": 0.27611521624246144,
+        "PENDLE": 0.22892950975158735,
+        "SOL": 0.2052173294207914,
+        "TAO": 0.2897379445851597
+      },
+      "max_drawdown": 0.39419471183450616,
+      "net_return": -0.3526966894848129,
+      "peak_single_coin_equity_weight": 0.3311203747308638,
+      "turnover": 247.11329042881093
+    },
+    "momentum/35bps/+0h": {
+      "completed_trades": 572,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3236875724866719,
+        "PENDLE": 0.18300722648515422,
+        "SOL": 0.2217957442949684,
+        "TAO": 0.27150945673320537
+      },
+      "max_drawdown": 0.5421730707228123,
+      "net_return": -0.5236398787383761,
+      "peak_single_coin_equity_weight": 0.36556305983066867,
+      "turnover": 212.7798114059907
+    },
+    "momentum/35bps/+1h": {
+      "completed_trades": 593,
+      "exposure_share_by_coin": {
+        "AAVE": 0.2839512376599643,
+        "PENDLE": 0.22644011507582207,
+        "SOL": 0.21161920704810494,
+        "TAO": 0.27798944021610866
+      },
+      "max_drawdown": 0.6356992314645302,
+      "net_return": -0.6334755100461154,
+      "peak_single_coin_equity_weight": 0.3462776302206353,
+      "turnover": 195.23047598242292
+    },
+    "momentum/35bps/+2h": {
+      "completed_trades": 587,
+      "exposure_share_by_coin": {
+        "AAVE": 0.2717961173776319,
+        "PENDLE": 0.23228620718812917,
+        "SOL": 0.22266814254310377,
+        "TAO": 0.27324953289113524
+      },
+      "max_drawdown": 0.6492910291395744,
+      "net_return": -0.6439276195749134,
+      "peak_single_coin_equity_weight": 0.3337700178948333,
+      "turnover": 188.27073664839372
+    },
+    "passive/15bps/+0h": {
+      "completed_trades": 4,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32002070903673485,
+        "PENDLE": 0.15969812196277833,
+        "SOL": 0.22124631962226066,
+        "TAO": 0.2990348493782262
+      },
+      "max_drawdown": 0.4120095813680619,
+      "net_return": 0.7551509057321839,
+      "peak_single_coin_equity_weight": 0.48845856625584294,
+      "turnover": 2.7562898337429074
+    },
+    "passive/15bps/+1h": {
+      "completed_trades": 4,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32002070903673485,
+        "PENDLE": 0.15969812196277833,
+        "SOL": 0.22124631962226066,
+        "TAO": 0.2990348493782262
+      },
+      "max_drawdown": 0.4120095813680619,
+      "net_return": 0.7551509057321839,
+      "peak_single_coin_equity_weight": 0.48845856625584294,
+      "turnover": 2.7562898337429074
+    },
+    "passive/15bps/+2h": {
+      "completed_trades": 4,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32002070903673485,
+        "PENDLE": 0.15969812196277833,
+        "SOL": 0.22124631962226066,
+        "TAO": 0.2990348493782262
+      },
+      "max_drawdown": 0.4120095813680619,
+      "net_return": 0.7551509057321839,
+      "peak_single_coin_equity_weight": 0.48845856625584294,
+      "turnover": 2.7562898337429074
+    },
+    "passive/35bps/+0h": {
+      "completed_trades": 4,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32002070903673485,
+        "PENDLE": 0.1596981219627781,
+        "SOL": 0.22124631962225985,
+        "TAO": 0.2990348493782273
+      },
+      "max_drawdown": 0.4120095813680619,
+      "net_return": 0.7481442785787693,
+      "peak_single_coin_equity_weight": 0.488458566255843,
+      "turnover": 2.750796480810685
+    },
+    "passive/35bps/+1h": {
+      "completed_trades": 4,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32002070903673485,
+        "PENDLE": 0.1596981219627781,
+        "SOL": 0.22124631962225985,
+        "TAO": 0.2990348493782273
+      },
+      "max_drawdown": 0.4120095813680619,
+      "net_return": 0.7481442785787693,
+      "peak_single_coin_equity_weight": 0.488458566255843,
+      "turnover": 2.750796480810685
+    },
+    "passive/35bps/+2h": {
+      "completed_trades": 4,
+      "exposure_share_by_coin": {
+        "AAVE": 0.32002070903673485,
+        "PENDLE": 0.1596981219627781,
+        "SOL": 0.22124631962225985,
+        "TAO": 0.2990348493782273
+      },
+      "max_drawdown": 0.4120095813680619,
+      "net_return": 0.7481442785787693,
+      "peak_single_coin_equity_weight": 0.488458566255843,
+      "turnover": 2.750796480810685
+    },
+    "reversion/15bps/+0h": {
+      "completed_trades": 19,
+      "exposure_share_by_coin": {
+        "AAVE": 0.20164555261328376,
+        "PENDLE": 0.3393936579611023,
+        "SOL": 0.29602918256133454,
+        "TAO": 0.16293160686427935
+      },
+      "max_drawdown": 0.04492191618860997,
+      "net_return": -0.043053246088225694,
+      "peak_single_coin_equity_weight": 0.2603034311855964,
+      "turnover": 9.190817109579402
+    },
+    "reversion/15bps/+1h": {
+      "completed_trades": 19,
+      "exposure_share_by_coin": {
+        "AAVE": 0.19177112900442952,
+        "PENDLE": 0.34090241142114847,
+        "SOL": 0.3718889721769331,
+        "TAO": 0.09543748739748888
+      },
+      "max_drawdown": 0.06160713991296385,
+      "net_return": -0.06160713991296385,
+      "peak_single_coin_equity_weight": 0.2620041990424286,
+      "turnover": 9.199750767224227
+    },
+    "reversion/15bps/+2h": {
+      "completed_trades": 18,
+      "exposure_share_by_coin": {
+        "AAVE": 0.20142226462637913,
+        "PENDLE": 0.4014468372061085,
+        "SOL": 0.2778449463213692,
+        "TAO": 0.11928595184614312
+      },
+      "max_drawdown": 0.051788395372649454,
+      "net_return": -0.02594768372258316,
+      "peak_single_coin_equity_weight": 0.2628574450280039,
+      "turnover": 8.66384865155725
+    },
+    "reversion/35bps/+0h": {
+      "completed_trades": 19,
+      "exposure_share_by_coin": {
+        "AAVE": 0.2023511727904674,
+        "PENDLE": 0.34047624001396715,
+        "SOL": 0.29378329924906715,
+        "TAO": 0.1633892879464983
+      },
+      "max_drawdown": 0.06194213978263852,
+      "net_return": -0.0610502880709618,
+      "peak_single_coin_equity_weight": 0.2636203216032724,
+      "turnover": 9.12922580308651
+    },
+    "reversion/35bps/+1h": {
+      "completed_trades": 19,
+      "exposure_share_by_coin": {
+        "AAVE": 0.1922424805586774,
+        "PENDLE": 0.34047007160165943,
+        "SOL": 0.37128984499503537,
+        "TAO": 0.09599760284462788
+      },
+      "max_drawdown": 0.079467644588738,
+      "net_return": -0.079467644588738,
+      "peak_single_coin_equity_weight": 0.2632646312940643,
+      "turnover": 9.120540429355419
+    },
+    "reversion/35bps/+2h": {
+      "completed_trades": 18,
+      "exposure_share_by_coin": {
+        "AAVE": 0.20200771290311523,
+        "PENDLE": 0.4031149445830211,
+        "SOL": 0.27542213086981593,
+        "TAO": 0.11945521164404771
+      },
+      "max_drawdown": 0.05828401920474957,
+      "net_return": -0.04307333444786887,
+      "peak_single_coin_equity_weight": 0.26416717067713424,
+      "turnover": 8.600583309628615
+    },
+    "rotation/15bps/+0h": {
+      "completed_trades": 50,
+      "exposure_share_by_coin": {
+        "AAVE": 0.38873253854405815,
+        "PENDLE": 0.1820035940176857,
+        "SOL": 0.15513751075088916,
+        "TAO": 0.274126356687367
+      },
+      "max_drawdown": 0.11085307114564769,
+      "net_return": 0.21244087211032348,
+      "peak_single_coin_equity_weight": 0.3862925665712252,
+      "turnover": 25.21281626225506
+    },
+    "rotation/15bps/+1h": {
+      "completed_trades": 50,
+      "exposure_share_by_coin": {
+        "AAVE": 0.39172016137616356,
+        "PENDLE": 0.18061047635742483,
+        "SOL": 0.15443267105979921,
+        "TAO": 0.2732366912066124
+      },
+      "max_drawdown": 0.10685617213751286,
+      "net_return": 0.18639859983675322,
+      "peak_single_coin_equity_weight": 0.3911623501884618,
+      "turnover": 25.186734867889953
+    },
+    "rotation/15bps/+2h": {
+      "completed_trades": 50,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3912398138067379,
+        "PENDLE": 0.1814210663416553,
+        "SOL": 0.15401240779357184,
+        "TAO": 0.2733267120580349
+      },
+      "max_drawdown": 0.10896150085857725,
+      "net_return": 0.19962266828633735,
+      "peak_single_coin_equity_weight": 0.38798040549178436,
+      "turnover": 25.199978802241056
+    },
+    "rotation/35bps/+0h": {
+      "completed_trades": 50,
+      "exposure_share_by_coin": {
+        "AAVE": 0.38873253854405815,
+        "PENDLE": 0.18200359401768548,
+        "SOL": 0.15513751075088922,
+        "TAO": 0.2741263566873672
+      },
+      "max_drawdown": 0.11941925736621273,
+      "net_return": 0.1616923392577907,
+      "peak_single_coin_equity_weight": 0.39220555267482926,
+      "turnover": 25.162566503884854
+    },
+    "rotation/35bps/+1h": {
+      "completed_trades": 50,
+      "exposure_share_by_coin": {
+        "AAVE": 0.391720161376163,
+        "PENDLE": 0.18061047635742467,
+        "SOL": 0.1544326710597995,
+        "TAO": 0.2732366912066128
+      },
+      "max_drawdown": 0.11658765232739399,
+      "net_return": 0.1357540286956893,
+      "peak_single_coin_equity_weight": 0.3972536432814543,
+      "turnover": 25.136537090375473
+    },
+    "rotation/35bps/+2h": {
+      "completed_trades": 50,
+      "exposure_share_by_coin": {
+        "AAVE": 0.3912398138067379,
+        "PENDLE": 0.1814210663416552,
+        "SOL": 0.15401240779357214,
+        "TAO": 0.27332671205803477
+      },
+      "max_drawdown": 0.1202320783439147,
+      "net_return": 0.14892530617626076,
+      "peak_single_coin_equity_weight": 0.3940293987582231,
+      "turnover": 25.14975462924207
+    }
+  },
+  "sha256": {
+    "AAVE:2024-06": "52fb177d1c6ed45c9ffce43d813b00cb744b59d39dba8a2c700be2215502a1cf",
+    "AAVE:2024-07": "3fdd046fe4b7dd857e1971a0ee643722d5e218bc8b5258c7675e252abfb6261d",
+    "AAVE:2024-08": "c39a8654d5086eaf66794f40b3eb0f60b942ef0f52815260e49df047a857fa30",
+    "AAVE:2024-09": "a6631c9ecbb2df4812f341d1070513b6939dcb2c7117235ea19a39e786a0f6c9",
+    "AAVE:2024-10": "bef6a7955e2242fe90eeb63439d02da82ed5c977aec020b0c1f10e86daba8012",
+    "AAVE:2024-11": "97cf0cc5f11ffbddbf2806d8e63b2b8fcb4798d295c5219de66f6429d53c5ef2",
+    "AAVE:2024-12": "7d78653efb75a8b8269566931b78553e20c8a7d220eb58c3b1438768cea7a998",
+    "AAVE:2025-01": "2c01b4f291e22ac268ae529ff30f92894f7ff2bce85c1ff4383cab7d8c9caa1a",
+    "PENDLE:2024-06": "69cefb79b204aceaaa577b8c128a5e0dd642fba8dbb4ca79b3177e31ee222cb9",
+    "PENDLE:2024-07": "d47fab68c3353631ff9eddf2432ca0159db7db32738915e86e18bccddc4d4f39",
+    "PENDLE:2024-08": "7f927eb1766d8067215e8f1163ce25bcb6b092163bf75d3d883b17ab003ac68b",
+    "PENDLE:2024-09": "424849329e8d248b906a911f5a2da0b5aec2f5ff4102b22b488dcd41526ed99c",
+    "PENDLE:2024-10": "cf7a375e34e8e8dd10a4036bb0f1f02a4b5108d754cf20511c7f21a09a8f882f",
+    "PENDLE:2024-11": "2f1db2eebe90988234547a94166340de1c59eacdfeaa79212021201cf55c2ba7",
+    "PENDLE:2024-12": "740a0d36f59a763108b1f7785768c67d52a72e15c9a212c06c08c6eb1f1f62e9",
+    "PENDLE:2025-01": "5a3ffa17a905b0b74db7bed2fd74e6375fbe242407c05a477f8a79a1a05dd69f",
+    "SOL:2024-06": "578fd34d382d7663934a9556c3316a28ac504cffa9a53434b2909f241271898f",
+    "SOL:2024-07": "828f2a8814662d3bcff915eec19fd1771ec996a4a024317fda3f2d2ba61fb310",
+    "SOL:2024-08": "4f9d4d80f237b67b7038f6d2fc4e131daf8ca65f679359a92ba33574014b1c2a",
+    "SOL:2024-09": "70641e992419a4003519e06094c68b2e13971341e92559e307a38d7215d94b63",
+    "SOL:2024-10": "3b5d4eb1f9049f8030a01886d2d9ca346da66163fd1fa81ba145fca5fa085edd",
+    "SOL:2024-11": "62fd1843a47ec177849a68faf0a5c33ae11bc33b462f664657a6a68246743080",
+    "SOL:2024-12": "af4ab37dbb738e3ee0c168fe9b55366111e4ad112a905f4740a6efbd810e752d",
+    "SOL:2025-01": "8a40f8d5eb6e28b0c57c830ccb76e49046c1bdc631ec840e32576808f62ad466",
+    "TAO:2024-06": "ad086f6798d23ea1fefffb1b502124cffb8e5e0e46643cbce781730b2fa0d5fc",
+    "TAO:2024-07": "2bbc0d3def1ffcafd3b70c82cb66837cad8016e746b1788eb902da57c4aa29cf",
+    "TAO:2024-08": "6c4ab5346056ef7f57a523ebc2c007a2ae50ab9e3dda6db06e51a2eab075d7d2",
+    "TAO:2024-09": "97f59fdad0e8395c08b6a478bda3e682ce976fc20926744f00797cb9e6e020ed",
+    "TAO:2024-10": "c05048b7b25769bb3fbcd1c70ca1b067b70ca0b37482c5c43784767c7188b7f9",
+    "TAO:2024-11": "567e4004f45373b123a21bbbabcf74a7ca825110438ff991c056bf21aac88580",
+    "TAO:2024-12": "0f7971f4ca99d751164e49c8de4cf32afb230787dc10c25eb69acdbe4811e9fe",
+    "TAO:2025-01": "86150b8bf3df2d2b47c6ad97fad451f961200a077a64a275f705cddef9293840"
+  },
+  "status": "KNOWN_DEVELOPMENT_ONLY_NO_PROMOTION",
+  "stress": "35bps/+2h",
+  "verified_hours_per_coin_including_warmup_and_terminal": {
+    "AAVE": 5137,
+    "PENDLE": 5137,
+    "SOL": 5137,
+    "TAO": 5137
+  },
+  "window_utc": [
+    "2024-07-01",
+    "2025-01-01"
+  ]
+}
