@@ -1,0 +1,4 @@
+{"ts":100,"type":"propose","id":"sample","symbol":"TAO","expires":160,"entry_low":"99","entry_high":"102","stop":"95","target":"105","source":"synthetic"}
+{"ts":102,"type":"approve","id":"sample"}
+{"ts":103,"type":"quote","symbol":"TAO","bid":"100","ask":"100.1"}
+{"ts":104,"type":"quote","symbol":"TAO","bid":"107","ask":"107.1"}

@@ -50,6 +50,11 @@ from src.bot.handlers import (
     trades_command,
     watchlist_command,
 )
+from src.bot.paper import (
+    paper_callback, paper_exit_job, paper_scan_command, paper_scan_job,
+    paper_status_command, parse_symbols,
+)
+from src.paper import PaperBook
 from src.bot.scheduler import _schedule_trade_scans, setup_scheduler
 from src.briefing.formatter import BriefingFormatter
 from src.config import settings
@@ -115,6 +120,17 @@ async def post_init(application: Application[Any, Any, Any, Any, Any, Any]) -> N
     await _start_alert_streams(application)
     await setup_scheduler(application)
     await _schedule_trade_scans(application)
+    if settings.paper_enabled:
+        owner = _telegram_chat_id()
+        if not isinstance(owner, int) or owner <= 0 or application.job_queue is None:
+            raise ValueError("Paper trading requires a numeric private Telegram chat and job queue")
+        symbols = parse_symbols(settings.paper_symbols)
+        Path(settings.paper_db_path).parent.mkdir(parents=True, exist_ok=True)
+        book = PaperBook(settings.paper_db_path)
+        await asyncio.to_thread(book.initialize)
+        application.bot_data.update(paper_book=book, paper_owner_id=owner, paper_symbols=symbols)
+        application.job_queue.run_repeating(paper_scan_job, interval=300, first=30, name="paper_scan")
+        application.job_queue.run_repeating(paper_exit_job, interval=60, first=60, name="paper_exit")
     application.create_task(_run_initial_ml_training(application), name="initial_ml_training")
     await application.bot.set_my_commands([
         ("briefing", "Daily market briefing"),
@@ -302,6 +318,10 @@ def main() -> None:
     application.add_handler(
         CallbackQueryHandler(handle_asset_type_callback, pattern=r"^asset_type:")
     )
+    if settings.paper_enabled:
+        application.add_handler(CommandHandler("paper_scan", paper_scan_command))
+        application.add_handler(CommandHandler("paper_status", paper_status_command))
+        application.add_handler(CallbackQueryHandler(paper_callback, pattern=r"^paper:"))
     application.add_error_handler(error_handler)
 
     application.run_polling(allowed_updates=["message", "callback_query"])

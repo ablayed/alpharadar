@@ -147,3 +147,7 @@ docker stats --no-stream
 - `/funding`
 - `/alerts`
 - `/help`
+
+## Experimental paper trading
+
+See the [roadmap](docs/ALPHA_RADAR_ROADMAP.md) and [Phase 1 handoff](docs/handoffs/PHASE_01_PAPER_TRADING.md). Paper approvals are **off by default**. To opt in on a locally running bot, set `PAPER_ENABLED=true` and use your numeric private Telegram chat ID. `PAPER_SYMBOLS` selects 1–10 Binance USDT base symbols, default `TAO,PENDLE`. `PAPER_DB_PATH` defaults to `data/alpharadar-paper.db`. No Binance credentials are used. Use `/paper_scan` to scan and `/paper_status` to see results. No exchange orders are placed.

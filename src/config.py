@@ -24,6 +24,10 @@ class Settings(BaseSettings):
 
     db_path: str = "data/alpharadar.db"
 
+    paper_enabled: bool = False
+    paper_db_path: str = "data/alpharadar-paper.db"
+    paper_symbols: str = "TAO,PENDLE"
+
     finnhub_rpm: int = 45
     coingecko_rpm: int = 25
     defillama_rpm: int = 400
