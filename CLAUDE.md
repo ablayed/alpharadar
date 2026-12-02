@@ -11,3 +11,5 @@ The approval flow and existing Telegram bot are unchanged. Read
 Phase 2 ran against checksum-verified Binance archives. See
 `docs/handoffs/PHASE_02_RESULTS.md`; no tested rule cleared the holdout screen.
 Do not tune on that holdout and then use it to claim out-of-sample performance.
+
+For the Bath paper-only pilot, see docs/handoffs/BATH_PAPER_PILOT.md.
