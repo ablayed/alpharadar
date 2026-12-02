@@ -151,3 +151,16 @@ docker stats --no-stream
 ## Experimental paper trading
 
 See the [roadmap](docs/ALPHA_RADAR_ROADMAP.md) and [Phase 1 handoff](docs/handoffs/PHASE_01_PAPER_TRADING.md). Paper approvals are **off by default**. To opt in on a locally running bot, set `PAPER_ENABLED=true` and use your numeric private Telegram chat ID. `PAPER_SYMBOLS` selects 1–10 Binance USDT base symbols, default `TAO,PENDLE`. `PAPER_DB_PATH` defaults to `data/alpharadar-paper.db`. No Binance credentials are used. Use `/paper_scan` to scan and `/paper_status` to see results. No exchange orders are placed.
+
+## Historical strategy research
+
+Run the fixed historical comparison offline from verified local archives:
+
+```sh
+python scripts/research/phase2_backtest.py --cache ./data/phase2 --output ./data/phase2-result.json
+```
+
+Add `--download` to fetch the required public monthly files and their SHA-256
+checksums with curl. This uses no account, credentials, AI model, or order endpoint.
+Missing data stops the comparison rather than silently discarding an asset or period.
+See [the frozen protocol](docs/handoffs/PHASE_02_PROTOCOL.md).

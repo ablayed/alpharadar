@@ -95,18 +95,22 @@ def read_archive(payload: bytes, checksum: str, symbol: str, month: str) -> list
     expected_name = f"{symbol}USDT-1h-{month}.csv"
     with zipfile.ZipFile(io.BytesIO(payload)) as archive:
         members = archive.infolist()
-        if len(members) != 1 or members[0].filename != expected_name or members[0].file_size > 2_000_000:
+        if (
+            len(members) != 1
+            or members[0].filename != expected_name
+            or members[0].file_size > 2_000_000
+        ):
             raise ValueError("unexpected archive member")
         rows = csv.reader(io.StringIO(archive.read(members[0]).decode("utf-8")))
         start, end = epoch(month + "-01"), epoch(next_month(month) + "-01")
-        out = []
+        out: list[Hour] = []
         for row in rows:
             if len(row) != 12:
                 raise ValueError("unexpected kline schema")
             ts = utc_epoch(int(row[0]))
             raw_close = int(row[6])
             close_unit = 1_000_000 if int(row[0]) >= 10**15 else 1000
-            if ts != start + len(out)*HOUR or raw_close != (ts + HOUR) * close_unit - 1:
+            if ts != start + len(out) * HOUR or raw_close != (ts + HOUR) * close_unit - 1:
                 raise ValueError("missing, duplicate, or mistimed hour")
             o, h, low, c, v = map(float, [*row[1:5], row[7]])
             if not all(map(math.isfinite, (o, h, low, c, v))) or not (
@@ -114,16 +118,27 @@ def read_archive(payload: bytes, checksum: str, symbol: str, month: str) -> list
             ):
                 raise ValueError("invalid OHLC or volume")
             out.append(Hour(ts, o, h, low, c, v))
-        if len(out) != (end-start)//HOUR:
+        if len(out) != (end - start) // HOUR:
             raise ValueError("incomplete UTC month")
         return out
 
 
 def _fetch(url: str, size: int) -> bytes:
     run = subprocess.run(
-        ["curl", "-fsSL", "--connect-timeout", "6", "--max-time", "12",
-         "--max-filesize", str(size), url],
-        capture_output=True, check=False, timeout=15,
+        [
+            "curl",
+            "-fsSL",
+            "--connect-timeout",
+            "6",
+            "--max-time",
+            "12",
+            "--max-filesize",
+            str(size),
+            url,
+        ],
+        capture_output=True,
+        check=False,
+        timeout=15,
     )
     if run.returncode or len(run.stdout) > size:
         raise ValueError(run.stderr.decode(errors="replace").strip() or "archive request failed")
@@ -158,8 +173,11 @@ def dataset(cache: Path, download: bool) -> tuple[dict[str, list[Hour]], dict[st
     payload: dict[str, list[Hour]] = {s: [] for s in SYMBOLS}
     hashes, failures = {}, {}
     with ThreadPoolExecutor(max_workers=4) as pool:
-        tasks = {(s, m): pool.submit(archive_month, cache, s, m, download)
-                 for s in SYMBOLS for m in periods()}
+        tasks = {
+            (s, m): pool.submit(archive_month, cache, s, m, download)
+            for s in SYMBOLS
+            for m in periods()
+        }
         for (s, m), task in tasks.items():
             try:
                 bars, digest = task.result()
@@ -167,20 +185,29 @@ def dataset(cache: Path, download: bool) -> tuple[dict[str, list[Hour]], dict[st
                 hashes[f"{s}:{m}"] = digest
             except (OSError, ValueError, subprocess.SubprocessError, zipfile.BadZipFile) as error:
                 failures[f"{s}:{m}"] = str(error)
-    return payload, {"sha256": hashes, "failures": failures,
-                     "hour_count": {s: len(b) for s, b in payload.items()}}
+    return payload, {
+        "sha256": hashes,
+        "failures": failures,
+        "hour_count": {s: len(b) for s, b in payload.items()},
+    }
 
 
 def features(symbol: str, hours: list[Hour]) -> dict[int, Context]:
     candles: list[Hour] = []
     result: dict[int, Context] = {}
-    for i in range(0, len(hours)-3, 4):
-        block = hours[i:i+4]
+    for i in range(0, len(hours) - 3, 4):
+        block = hours[i : i + 4]
         first = block[0]
-        if first.ts % BAR or any(b.ts != first.ts + k*HOUR for k, b in enumerate(block)):
+        if first.ts % BAR or any(b.ts != first.ts + k * HOUR for k, b in enumerate(block)):
             raise ValueError(f"{symbol}: four-hour group not contiguous and UTC-aligned")
-        candle = Hour(first.ts, first.open, max(b.high for b in block), min(b.low for b in block),
-                      block[-1].close, sum(b.quote_volume for b in block))
+        candle = Hour(
+            first.ts,
+            first.open,
+            max(b.high for b in block),
+            min(b.low for b in block),
+            block[-1].close,
+            sum(b.quote_volume for b in block),
+        )
         if len(candles) >= 180:
             past20 = candles[-20:]
             past50 = candles[-50:]
@@ -188,9 +215,12 @@ def features(symbol: str, hours: list[Hour]) -> dict[int, Context]:
             std = statistics.pstdev(b.close for b in past20)
             eligible = sum(b.quote_volume for b in candles[-180:]) / 30 >= 1_000_000
             result[candle.ts + BAR + HOUR] = Context(
-                symbol, eligible, candle.close > max(b.high for b in past20),
+                symbol,
+                eligible,
+                candle.close > max(b.high for b in past20),
                 candle.close / candles[-28].close - 1,
-                candle.close < mean - 2*std and candle.close > statistics.mean(b.close for b in past50),
+                candle.close < mean - 2 * std
+                and candle.close > statistics.mean(b.close for b in past50),
             )
         candles.append(candle)
     return result
@@ -211,27 +241,36 @@ def candidates(contexts: list[Context], strategy: str) -> set[str]:
 
 
 def simulate(
-    market: dict[str, list[Hour]], contexts: dict[str, dict[int, Context]],
-    strategy: str, start: int, end: int, cost_bps: int,
+    market: dict[str, list[Hour]],
+    contexts: dict[str, dict[int, Context]],
+    strategy: str,
+    start: int,
+    end: int,
+    cost_bps: int,
 ) -> Result:
     symbols = sorted(market)
     if not symbols or end <= start or cost_bps < 0:
         raise ValueError("invalid simulation parameters")
     lookups = {s: {bar.ts: bar for bar in market[s]} for s in symbols}
-    cash = dict.fromkeys(symbols, 1.0/len(symbols))
+    cash = dict.fromkeys(symbols, 1.0 / len(symbols))
     positions: dict[str, tuple[float, float, float, int]] = {}
     returns: list[float] = []
-    cost, peak, dd, turnover = cost_bps/10_000, 1.0, 0.0, 0.0
+    cost, peak, dd, turnover = cost_bps / 10_000, 1.0, 0.0, 0.0
     for t in range(start, end + 1, HOUR):
         # The boundary open is the liquidation sample; no fresh entry at the boundary.
         opening = {s: lookups[s][t].open for s in symbols}
         closed = set()
         for s, (qty, reference, stake, entered) in list(positions.items()):
             price = opening[s]
-            if t == end or t-entered >= 24*HOUR or price <= .98*reference or price >= 1.04*reference:
-                cash[s] = qty*price*(1-cost)
-                returns.append(cash[s]/stake-1)
-                turnover += qty*price
+            if (
+                t == end
+                or t - entered >= 24 * HOUR
+                or price <= 0.98 * reference
+                or price >= 1.04 * reference
+            ):
+                cash[s] = qty * price * (1 - cost)
+                returns.append(cash[s] / stake - 1)
+                turnover += qty * price
                 positions.pop(s)
                 closed.add(s)
         if t < end:
@@ -239,16 +278,21 @@ def simulate(
             for s in sorted(candidates(obs, strategy) - positions.keys() - closed):
                 stake = cash[s]
                 price = opening[s]
-                positions[s] = (stake/(price*(1+cost)), price, stake, t)
-                turnover += positions[s][0]*price
+                positions[s] = (stake / (price * (1 + cost)), price, stake, t)
+                turnover += positions[s][0] * price
                 cash[s] = 0
         equity = sum(cash.values()) + sum(
-            qty*opening[s]*(1-cost) for s, (qty, _, _, _) in positions.items()
+            qty * opening[s] * (1 - cost) for s, (qty, _, _, _) in positions.items()
         )
         peak = max(peak, equity)
-        dd = max(dd, 1-equity/peak)
-    return Result(sum(cash.values())-1, dd, len(returns),
-                  statistics.mean(returns) if returns else None, turnover)
+        dd = max(dd, 1 - equity / peak)
+    return Result(
+        sum(cash.values()) - 1,
+        dd,
+        len(returns),
+        statistics.mean(returns) if returns else None,
+        turnover,
+    )
 
 
 def comparison(market: dict[str, list[Hour]]) -> dict[str, Any]:
@@ -261,7 +305,8 @@ def comparison(market: dict[str, list[Hour]]) -> dict[str, Any]:
             strategy: {
                 str(cost): asdict(simulate(market, context, strategy, epoch(first), end, cost))
                 for cost in COSTS
-            } for strategy in STRATEGIES
+            }
+            for strategy in STRATEGIES
         }
     return analysis
 
