@@ -1,0 +1,314 @@
+{
+  "provenance": {
+    "failures": {},
+    "hour_count": {
+      "AAVE": 18240,
+      "PENDLE": 18240,
+      "SOL": 18240,
+      "TAO": 18240
+    },
+    "sha256": {
+      "AAVE:2024-06": "52fb177d1c6ed45c9ffce43d813b00cb744b59d39dba8a2c700be2215502a1cf",
+      "AAVE:2024-07": "3fdd046fe4b7dd857e1971a0ee643722d5e218bc8b5258c7675e252abfb6261d",
+      "AAVE:2024-08": "c39a8654d5086eaf66794f40b3eb0f60b942ef0f52815260e49df047a857fa30",
+      "AAVE:2024-09": "a6631c9ecbb2df4812f341d1070513b6939dcb2c7117235ea19a39e786a0f6c9",
+      "AAVE:2024-10": "bef6a7955e2242fe90eeb63439d02da82ed5c977aec020b0c1f10e86daba8012",
+      "AAVE:2024-11": "97cf0cc5f11ffbddbf2806d8e63b2b8fcb4798d295c5219de66f6429d53c5ef2",
+      "AAVE:2024-12": "7d78653efb75a8b8269566931b78553e20c8a7d220eb58c3b1438768cea7a998",
+      "AAVE:2025-01": "2c01b4f291e22ac268ae529ff30f92894f7ff2bce85c1ff4383cab7d8c9caa1a",
+      "AAVE:2025-02": "798506ce0ddcb17d443887e6ecf8415f8728e9dbfe0757209e55a7d35072df5f",
+      "AAVE:2025-03": "924d8714659fee298a2b6ae72ebae717824d4487f8d8344db6f174a059fca2ef",
+      "AAVE:2025-04": "7e30ef52a2e16a813549eb71a19327a524a8436ad1e90e92415e9b8d574d1728",
+      "AAVE:2025-05": "5bbe02ff48d212259246bff4a652ae929d55b9ca5afd6431cc2c2badc8ace8c5",
+      "AAVE:2025-06": "a122b2ec2cc5dec0087bc67f3decb6bc53d0f8597193eb700e7bedd9eb00c254",
+      "AAVE:2025-07": "4162e1a7f4f8d25b10ebb1ba2701d0fd919e7a0418e80d1bd5f05b1326c06129",
+      "AAVE:2025-08": "321ff2bd76e10f6701b0956051757feefe35620be00909f2ed0493c8c0da1444",
+      "AAVE:2025-09": "fbec2f2a4eeb2c4780a4f32377e90b8dcd0f071211af82595e17565db537bc8f",
+      "AAVE:2025-10": "27196469cca933d85d6871520d552412fe0b5de390aeb647120029c03bd4c18a",
+      "AAVE:2025-11": "5a0b3f0d21188ec49f9e1748cac0ccb948a45ba4401edcdcfe05649eb7eb7736",
+      "AAVE:2025-12": "b037c72acb30dc45da5de66e3a58483b0167fdf0bdf4fc1d72f9f5700e460900",
+      "AAVE:2026-01": "dcbf9743fb8899294b89c134ddd066952d2ceceea22ae8282878d5c60934623b",
+      "AAVE:2026-02": "9db89ff095ed257c96599260393b6bed649716265245239f87052bb77a3b0121",
+      "AAVE:2026-03": "6336648367e05d31864d995d810e7a008a577e15ff25d96581be5e0670e275b0",
+      "AAVE:2026-04": "72c441d9da9e623d2c8d92bb6b5857e351ef13dea2c88517c28d6bab1e9a5459",
+      "AAVE:2026-05": "51e80d5ff1cc151c29f6cf56a41ab192c87744401a486a06633906e07e790fce",
+      "AAVE:2026-06": "2bf6b85c85c614cde7cd64bbb17bc3124665790c4f8cb604563c8dbfc010956f",
+      "PENDLE:2024-06": "69cefb79b204aceaaa577b8c128a5e0dd642fba8dbb4ca79b3177e31ee222cb9",
+      "PENDLE:2024-07": "d47fab68c3353631ff9eddf2432ca0159db7db32738915e86e18bccddc4d4f39",
+      "PENDLE:2024-08": "7f927eb1766d8067215e8f1163ce25bcb6b092163bf75d3d883b17ab003ac68b",
+      "PENDLE:2024-09": "424849329e8d248b906a911f5a2da0b5aec2f5ff4102b22b488dcd41526ed99c",
+      "PENDLE:2024-10": "cf7a375e34e8e8dd10a4036bb0f1f02a4b5108d754cf20511c7f21a09a8f882f",
+      "PENDLE:2024-11": "2f1db2eebe90988234547a94166340de1c59eacdfeaa79212021201cf55c2ba7",
+      "PENDLE:2024-12": "740a0d36f59a763108b1f7785768c67d52a72e15c9a212c06c08c6eb1f1f62e9",
+      "PENDLE:2025-01": "5a3ffa17a905b0b74db7bed2fd74e6375fbe242407c05a477f8a79a1a05dd69f",
+      "PENDLE:2025-02": "e4584571a1f51b1ab497ee292a0b1ee5c7bbe6e4a548acfe406366147dd8a2d9",
+      "PENDLE:2025-03": "4d0ed4cd54440a613e1b0691c763c50ab6fea1248ec27cdb3ea0a20fae2ad846",
+      "PENDLE:2025-04": "3fb9d07a216d9525e7d374fc397313608e715a89c970c0c9c5ed4f418943c508",
+      "PENDLE:2025-05": "e2f2e9681e0cc88932374265970f0bfac004e0a5c7dad0d816bf70d95354e94e",
+      "PENDLE:2025-06": "62efc316e7a884a2bc10763b50155b44586fa3783e28edd3003ee4f9be6aee51",
+      "PENDLE:2025-07": "7fa394d3ebaff3fcdacd8e5b9136496a98a07dfe7f4c8946e8818ec3115722b8",
+      "PENDLE:2025-08": "d9aa8104e3c7048150d2775b97fb0f71f07fe13d6cbbceccb7e9973733dba280",
+      "PENDLE:2025-09": "a1e6b6dce5de83920aebbc822f307997fb0f267efe09d96675e5163364e548c4",
+      "PENDLE:2025-10": "151ef090bae68757350313eea2f1da21d9ba8c2bbae7297f7b33b7a3a128caff",
+      "PENDLE:2025-11": "387b40a86f67e4c6a2b29ae279472afa0bd07243dc6ac46dff763a37ad325160",
+      "PENDLE:2025-12": "5c50e376b32bec6ab7f689bcd7ec1996e58108a2eef79bb6a36176c7bc6508c0",
+      "PENDLE:2026-01": "c22d3e567227993ca64ac5b85e8f189893575a43c8fe231cbd31c4f27c46815a",
+      "PENDLE:2026-02": "73462e6c346e3435c35f03514d7382f9c83dc2cc2662cbc7ea530a352190c7da",
+      "PENDLE:2026-03": "aeae9578afa2aa83ed95b3db8f000995fd898cba55eb0513d5aa54c4b2069ce5",
+      "PENDLE:2026-04": "c126d194f34f1de585102bb28fc51e0b614520ae8906017ee00957341977b13b",
+      "PENDLE:2026-05": "4c14eef5cd5dd8a9a8912fe13353ae9d2fdcac1275472e34d7ca3a76182d301f",
+      "PENDLE:2026-06": "affc7789d88cb1bf4738c8decb09c91858538e8626bb790d76c8433a9f9139c9",
+      "SOL:2024-06": "578fd34d382d7663934a9556c3316a28ac504cffa9a53434b2909f241271898f",
+      "SOL:2024-07": "828f2a8814662d3bcff915eec19fd1771ec996a4a024317fda3f2d2ba61fb310",
+      "SOL:2024-08": "4f9d4d80f237b67b7038f6d2fc4e131daf8ca65f679359a92ba33574014b1c2a",
+      "SOL:2024-09": "70641e992419a4003519e06094c68b2e13971341e92559e307a38d7215d94b63",
+      "SOL:2024-10": "3b5d4eb1f9049f8030a01886d2d9ca346da66163fd1fa81ba145fca5fa085edd",
+      "SOL:2024-11": "62fd1843a47ec177849a68faf0a5c33ae11bc33b462f664657a6a68246743080",
+      "SOL:2024-12": "af4ab37dbb738e3ee0c168fe9b55366111e4ad112a905f4740a6efbd810e752d",
+      "SOL:2025-01": "8a40f8d5eb6e28b0c57c830ccb76e49046c1bdc631ec840e32576808f62ad466",
+      "SOL:2025-02": "8b7af1c42f8d8ac9bff2b2c8bc8a098150364947d93b363df0ab51e280aea544",
+      "SOL:2025-03": "7ddd11cb34dca5c6815cce34107d1bfc4a492c65b5f1def1d80419b04cb4b838",
+      "SOL:2025-04": "6f5a34a5482fa8abddfa2205df55605993b4c458315f613567eadfbd2062a0c3",
+      "SOL:2025-05": "cb07bdbbed3f21db679ea6944805a4282f121440abf0415905fe4fdc05f480f2",
+      "SOL:2025-06": "082af5c4634055a860eb765f2b0549344ae6dfd9274eaa09b06859eb7125ad0f",
+      "SOL:2025-07": "c2e17bfe68c0ae9ac8c12162c7a64534d91f56a9f9ec0560f300fa6414fc8f19",
+      "SOL:2025-08": "7ea49f6b1196a1c26473433850dfe139b775380cc4cdf03bf853fb553ee6c4e0",
+      "SOL:2025-09": "87ad6a05fe9d7fa90d4abd08cc3e6806759e9f3dcab69869fa3566d43bc876da",
+      "SOL:2025-10": "3cbcc4ed883fe75c9b095cb5981c810b39196b015940bff7cdd7fb6d68cb0865",
+      "SOL:2025-11": "311effa24632be0dfc523980554d876d5516e6acd6c08c7aa7daa3000ba393b9",
+      "SOL:2025-12": "d8259dd2f6758b7cd4166564bf8aa7219d6aa140ecf68a3667749da41d4c2560",
+      "SOL:2026-01": "949d8838cf48d6bd348762534e6307601574f82d58126dc26f0d91740622c27c",
+      "SOL:2026-02": "5e219b1a7d7384327e40b27b8accb7f1ae797f3c6ee628441de3035bc1fa3964",
+      "SOL:2026-03": "5bfab930f6e73e8a486ad1281de8df114d2c6a71cc08f7a449e6c6697af369b6",
+      "SOL:2026-04": "7266fae3d30b6b693bb731e7d392cdf132066b2e71a86b1695b0ab0c8a6b8507",
+      "SOL:2026-05": "bc33dc72343c662cb0614d4afe2ce7030ec7a4648d7c9a2dd1e99477e0001101",
+      "SOL:2026-06": "feb36f4d0a5bb0c13596b57d9477f60e7331cec8762b23102cb5ea188eddcdaf",
+      "TAO:2024-06": "ad086f6798d23ea1fefffb1b502124cffb8e5e0e46643cbce781730b2fa0d5fc",
+      "TAO:2024-07": "2bbc0d3def1ffcafd3b70c82cb66837cad8016e746b1788eb902da57c4aa29cf",
+      "TAO:2024-08": "6c4ab5346056ef7f57a523ebc2c007a2ae50ab9e3dda6db06e51a2eab075d7d2",
+      "TAO:2024-09": "97f59fdad0e8395c08b6a478bda3e682ce976fc20926744f00797cb9e6e020ed",
+      "TAO:2024-10": "c05048b7b25769bb3fbcd1c70ca1b067b70ca0b37482c5c43784767c7188b7f9",
+      "TAO:2024-11": "567e4004f45373b123a21bbbabcf74a7ca825110438ff991c056bf21aac88580",
+      "TAO:2024-12": "0f7971f4ca99d751164e49c8de4cf32afb230787dc10c25eb69acdbe4811e9fe",
+      "TAO:2025-01": "86150b8bf3df2d2b47c6ad97fad451f961200a077a64a275f705cddef9293840",
+      "TAO:2025-02": "30f592cb11d063c8e67fe43df597f7b1b8047a8ad809b3868e1db52880ba5d8f",
+      "TAO:2025-03": "538f2c02a180df136b809afe67e9432a0fd1313cc81f858febc9c50b9e49d9ec",
+      "TAO:2025-04": "0c1c789c333b8ad820e7691f35840cb95e15f8d2b89c3e6c9e273d8df96ec17e",
+      "TAO:2025-05": "847be193042f901f6dd2f034c043481f9680a51cd7219dc812babecfbd4a5fd9",
+      "TAO:2025-06": "581c70581b2fa1435acfd81178d3cf275d4882f88757b098a95fe89cf46bff7c",
+      "TAO:2025-07": "6de56ca864e35860d6533e9c43b9560d1d0882f5535a0ab389d02402e2721617",
+      "TAO:2025-08": "b510668c18912559aec0855fc70e13ba04f8aef808151832d0da54e8bf91835a",
+      "TAO:2025-09": "ba6f9d41bcd6f50b9b0cc3b6820070b5e601d825dba806b1c2169be71743aa11",
+      "TAO:2025-10": "97aa93e2698d43d2542897cf3f4c9da0859fb05eee668ddee54aa084915814ee",
+      "TAO:2025-11": "05de0938d956e72e0178b39710585de268761a6ec959843a912bddc1c826ea6b",
+      "TAO:2025-12": "764e7d2a4d4757ecc4e16723c3e7e021c2d31f3d8c6ed3cb1731484e3e88bb19",
+      "TAO:2026-01": "ec25d013849ff32a174a120c400ae9fe9b5104d89b055194d075c4ede67e8d4f",
+      "TAO:2026-02": "fb2609ca7394e0dad15d82bc4ac7d587a4505a21ea36afb56c44cded81323f1c",
+      "TAO:2026-03": "39a4eed8af4e4b0374d13203055c859ec22288eb3a1a66916d373927571ac706",
+      "TAO:2026-04": "f1e328c11e932e8da8a2f8a7039892c862729159f22f9124c88347a21443b903",
+      "TAO:2026-05": "adcd78da21b1b262b5002c2642e5fc6634a55490fc32f1ff961c83e1b548cbb9",
+      "TAO:2026-06": "0cd203662d9a1463e5217bbd74f7f0288ef33e44e333f0966b3b6e3a6e3d9b9c"
+    }
+  },
+  "results": {
+    "development": {
+      "breakout": {
+        "15": {
+          "max_drawdown": 0.1361669374521952,
+          "mean_trade_return": 0.0006598253155619332,
+          "net_return": 0.05965160771647682,
+          "trades": 190,
+          "turnover": 95.6612580247716
+        },
+        "35": {
+          "max_drawdown": 0.22530247677549586,
+          "mean_trade_return": -0.0033348456158598726,
+          "net_return": -0.12844211669548855,
+          "trades": 190,
+          "turnover": 86.69040014493464
+        }
+      },
+      "cash": {
+        "15": {
+          "max_drawdown": 0.0,
+          "mean_trade_return": null,
+          "net_return": 0.0,
+          "trades": 0,
+          "turnover": 0.0
+        },
+        "35": {
+          "max_drawdown": 0.0,
+          "mean_trade_return": null,
+          "net_return": 0.0,
+          "trades": 0,
+          "turnover": 0.0
+        }
+      },
+      "momentum": {
+        "15": {
+          "max_drawdown": 0.2642801938912841,
+          "mean_trade_return": -0.0010831727916607368,
+          "net_return": -0.16407308674834353,
+          "trades": 572,
+          "turnover": 282.6495817063697
+        },
+        "35": {
+          "max_drawdown": 0.547742945879046,
+          "mean_trade_return": -0.005070885610349027,
+          "net_return": -0.5303060978988943,
+          "trades": 572,
+          "turnover": 213.63461812759004
+        }
+      },
+      "reversion": {
+        "15": {
+          "max_drawdown": 0.045320553805372144,
+          "mean_trade_return": -0.009200098436373786,
+          "net_return": -0.0434526636644571,
+          "trades": 19,
+          "turnover": 9.250116926656675
+        },
+        "35": {
+          "max_drawdown": 0.06239861215415732,
+          "mean_trade_return": -0.013155408188500145,
+          "net_return": -0.06150719443027941,
+          "trades": 19,
+          "turnover": 9.157257545669342
+        }
+      }
+    },
+    "holdout": {
+      "breakout": {
+        "15": {
+          "max_drawdown": 0.16696253013488427,
+          "mean_trade_return": -0.0033178940017868724,
+          "net_return": -0.09959361063774008,
+          "trades": 138,
+          "turnover": 67.4795657633345
+        },
+        "35": {
+          "max_drawdown": 0.2695679313761129,
+          "mean_trade_return": -0.007296685730977938,
+          "net_return": -0.21694810453533553,
+          "trades": 138,
+          "turnover": 63.050274005423894
+        }
+      },
+      "cash": {
+        "15": {
+          "max_drawdown": 0.0,
+          "mean_trade_return": null,
+          "net_return": 0.0,
+          "trades": 0,
+          "turnover": 0.0
+        },
+        "35": {
+          "max_drawdown": 0.0,
+          "mean_trade_return": null,
+          "net_return": 0.0,
+          "trades": 0,
+          "turnover": 0.0
+        }
+      },
+      "momentum": {
+        "15": {
+          "max_drawdown": 0.45885914677627115,
+          "mean_trade_return": -0.00410215647765735,
+          "net_return": -0.38639235823197704,
+          "trades": 451,
+          "turnover": 193.15739653143362
+        },
+        "35": {
+          "max_drawdown": 0.6512689426811193,
+          "mean_trade_return": -0.008077817402117668,
+          "net_return": -0.6126211230551311,
+          "trades": 451,
+          "turnover": 155.3147207672343
+        }
+      },
+      "reversion": {
+        "15": {
+          "max_drawdown": 0.027170933261852603,
+          "mean_trade_return": -0.010381266606909221,
+          "net_return": -0.01735034336653629,
+          "trades": 7,
+          "turnover": 3.4336333669362054
+        },
+        "35": {
+          "max_drawdown": 0.03175524316105405,
+          "mean_trade_return": -0.014331861092132168,
+          "net_return": -0.023998398302159663,
+          "trades": 7,
+          "turnover": 3.4095312246141707
+        }
+      }
+    },
+    "validation": {
+      "breakout": {
+        "15": {
+          "max_drawdown": 0.1970637463372098,
+          "mean_trade_return": -0.0018049590086421112,
+          "net_return": -0.13902989600975735,
+          "trades": 288,
+          "turnover": 141.11238742858114
+        },
+        "35": {
+          "max_drawdown": 0.37465001044067414,
+          "mean_trade_return": -0.00578979043012954,
+          "net_return": -0.3544671598809179,
+          "trades": 288,
+          "turnover": 122.81006733432913
+        }
+      },
+      "cash": {
+        "15": {
+          "max_drawdown": 0.0,
+          "mean_trade_return": null,
+          "net_return": 0.0,
+          "trades": 0,
+          "turnover": 0.0
+        },
+        "35": {
+          "max_drawdown": 0.0,
+          "mean_trade_return": null,
+          "net_return": 0.0,
+          "trades": 0,
+          "turnover": 0.0
+        }
+      },
+      "momentum": {
+        "15": {
+          "max_drawdown": 0.6026019928491422,
+          "mean_trade_return": -0.0033500198290761386,
+          "net_return": -0.5609680292876658,
+          "trades": 906,
+          "turnover": 314.73284705627066
+        },
+        "35": {
+          "max_drawdown": 0.8237252215658466,
+          "mean_trade_return": -0.0073286833107797066,
+          "net_return": -0.8145404310940004,
+          "trades": 906,
+          "turnover": 218.76491142159176
+        }
+      },
+      "reversion": {
+        "15": {
+          "max_drawdown": 0.03659982382959126,
+          "mean_trade_return": 0.0037439415442959726,
+          "net_return": 0.01862896322569374,
+          "trades": 21,
+          "turnover": 10.48871313380383
+        },
+        "35": {
+          "max_drawdown": 0.039266294766757026,
+          "mean_trade_return": -0.0002630412928667635,
+          "net_return": -0.0023878622484271306,
+          "trades": 21,
+          "turnover": 10.356793521350864
+        }
+      }
+    }
+  },
+  "status": "COMPLETE"
+}

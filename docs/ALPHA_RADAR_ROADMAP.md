@@ -24,3 +24,7 @@
 **Cost:** Phase 1 uses Python, SQLite, existing Telegram tooling and public venue data. The offline replay has no paid inference or hosting. Later phases start with CPU and a capped inference budget, using local FinBERT and small models before any large model. X API access and cost need checking before integration. No account signup or spend without authorization.
 
 See [research and product comparisons](research/ALPHA_RADAR_EXECUTION_REVIEW.md) and [Phase 1 handoff](handoffs/PHASE_01_PAPER_TRADING.md).
+
+**Phase 2 outcome:** the [locked historical holdout](handoffs/PHASE_02_RESULTS.md)
+did not qualify any tested rule for live or forward paper promotion. Keep the
+simulator separate from unproven entry logic.

@@ -7,3 +7,7 @@ Current work: opt-in, spot long-only paper execution, chronological replay, and 
 Phase 2 extends the local research path with a frozen chronological comparison.
 The approval flow and existing Telegram bot are unchanged. Read
 `docs/handoffs/PHASE_02_PROTOCOL.md` before modifying strategy rules or split dates.
+
+Phase 2 ran against checksum-verified Binance archives. See
+`docs/handoffs/PHASE_02_RESULTS.md`; no tested rule cleared the holdout screen.
+Do not tune on that holdout and then use it to claim out-of-sample performance.
