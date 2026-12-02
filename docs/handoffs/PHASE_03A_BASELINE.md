@@ -53,3 +53,21 @@ Under 35 bps and two extra hours the buffered rule lost 9.27% and the fixed brea
 lost 13.13%; both failed to beat cash. This is not evidence of an edge or a reason to
 retune the prospective threshold. Next: inspect asset concentration and fill assumptions
 on development data while leaving the prospective study and paid deployment unchanged.
+
+## Known-data slower-cadence check
+
+The 8h variants keep the 4h bars and indicator calculation unchanged and observe only
+alternating 4h close slots. Offset 0 uses 00:00/08:00/16:00 UTC closes and offset 4
+uses 04:00/12:00/20:00. Both offsets were included; neither was selected from results.
+Cash and the full 4h reference share the same 15/35 bps cost and 0/1/2h extra-delay grid.
+
+At 15 bps per side and one extra hour, 4h returned +4.30% (181 trades), 8h offset 0
+returned -0.06% (120), and 8h offset 4 returned +3.79% (116). All 8h variants
+reduced turnover in that cell but neither improved the 4h net return. At 35 bps
+and two extra hours the same returns were -13.13%, -16.54% and -10.55%; cash
+was flat. The lower frequency alone does not survive execution stress. This
+development comparison is not a reason to choose an offset or change the forward protocol.
+
+    python -m scripts.research.phase3a_development --cache .local/phase3a-dev-cache --output .local/phase3a-cadence.json --cadence
+
+See artifacts/phase3a/development_cadence.json for all scenarios and input hashes.
