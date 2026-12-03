@@ -13,3 +13,7 @@ Phase 2 ran against checksum-verified Binance archives. See
 Do not tune on that holdout and then use it to claim out-of-sample performance.
 
 Phase 3A prospective baseline code and research boundary are documented in docs/handoffs/PHASE_03A_BASELINE.md.
+
+A synthetic-only offline RL smoke harness is described in
+`docs/handoffs/RL_SYNTHETIC_SMOKE.md`. It is a support-gated tabular engineering
+prototype, not IQL and not an approved live or market-data evaluation.
