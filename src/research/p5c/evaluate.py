@@ -1,8 +1,9 @@
 """Shared evaluator for REHEARSAL and HOLDOUT plus result serialisation and the entrypoints.
 
 The mode only chooses the approved data source and the evaluation dates; every calculation is the
-same function call in both modes. ``rehearsal_main`` hard-codes REHEARSAL. ``holdout_entrypoint`` is
-implemented and unit-tested with fixtures but must never be executed during P5C-1.
+same function call in both modes. ``rehearsal_main`` hard-codes REHEARSAL. HOLDOUT mode is reachable only
+through ``open_holdout`` (the user-run launcher) and ``runner.run_and_record``, which call the same
+``evaluate_ha`` / ``evaluate_hb`` / ``overall`` and add only ordering, gates and durable writes.
 """
 from __future__ import annotations
 
@@ -96,13 +97,6 @@ def rehearsal_main(out_dir: Path = K.OUT) -> dict[str, str]:
     """P5C-1 command: REHEARSAL only. There is deliberately no option that selects HOLDOUT."""
     result = run_evaluation(Mode.REHEARSAL)
     return write_outputs(result, out_dir, "rehearsal")
-
-
-def holdout_entrypoint(token: str, requested: dict[str, Any], **guard_kwargs: Any) -> dict[str, Any]:
-    """P5C-2 only: durable one-time claim, then the same evaluation. NEVER run in P5C-1."""
-    from .guard import open_holdout
-    claim = open_holdout(token, requested, **guard_kwargs)
-    return run_evaluation(Mode.HOLDOUT, claim)
 
 
 if __name__ == "__main__":

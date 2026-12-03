@@ -1,0 +1,93 @@
+{
+  "G1_exception_locked_label_identity": {
+    "expected": "artifacts/p4a/holdout_protocol_v1.json::locked_file_content_sha256",
+    "function": "src.research.targets.labels.table_hash applied to the columns read from the Parquet file (the same function P4a used; round-trip reproduction verified on the development file)",
+    "on_mismatch": "DEFICIENCY",
+    "output_boundary": "only the digest and a boolean leave the reader; no row, count, statistic or value outside the authorised evaluation window is passed to the evaluator, logged or reported",
+    "role": "HA_IDENTITY",
+    "scope": "narrow exception to G1; the H_A evaluation read caps are unchanged",
+    "what": "one read of the COMPLETE frozen locked label file (every row, every column, all horizons, including decision days after 2026-09-30) solely to reproduce P4a's original table_hash",
+    "when": "after the durable claim only"
+  },
+  "G2_exception_bar_content_identity": {
+    "consumed_set": "BTCUSDT, ETHUSDT and every symbol of the authorised horizon-14 label rows (the symbols whose partitions the H_A feature builder reads)",
+    "expected": "data/research/manifests/content/dataset_candles_1h_v4.json::symbol_hashes (hashed in the manifest); the registered dataset digest is also re-derived from the registered symbol hashes",
+    "function": "src.research.history.store.content_hash with DATASET_COLUMNS['candles_1h_v4'] over read_parquet rows (the P3b-4 build function; reproduced on 25 of 25 development-only symbols)",
+    "not_verified": "symbols outside the consumed set",
+    "on_mismatch_or_unverifiable": "DEFICIENCY",
+    "reads_beyond_caps": "partitions at or after 2026-10-01 are digested because the registered hash covers them; their values are discarded and never reach features, H_B or any evaluation role",
+    "role": "BAR_IDENTITY",
+    "what": "recompute the registered per-symbol content hash over every partition of each consumed symbol",
+    "when": "after the durable claim and after the locked-label identity gate"
+  },
+  "accepted_risk_text": "1. The final h14 model is coarse (best_iteration=1, three class trees): the rehearsal showed a median of 4 distinct candidate scores per date over about 100 rows, and about 87% of controlled picks are decided by the deterministic alphabetical-symbol tie rule. This is unchanged and was accepted before opening.\n2. H_B compares two nearly identical policies (TB1 vs BTC-TREND; development B13 -0.0003). Its low power was known and is accepted. Neither alpha (0.025 each) is transferable.\n3. A non-rejection is not evidence of equivalence or of no harm.\n4. Any post-claim deficiency (identity mismatch, insufficient coverage, IMMATURE outcome tail, missing BTC decision-date record, H_B final-mark tail) consumes the single claim: no result is produced, the window is never shortened, nothing is retried, and any further opening needs a new decision.\n5. A hypothesis result persisted before a later failure is kept, but the attempt is then labelled INCOMPLETE_POST_CLAIM and is not a two-hypothesis confirmation.\n6. After the claim, integrity-only reads digest the whole locked label file and every partition of the consumed symbols (including months after 2026-09) solely to reproduce registered hashes; those values are never given to the evaluator. Bar content of symbols outside the consumed set is not verified.\n7. HOLDOUT-mode code cannot run end to end without protected data; it shares every calculation with the development rehearsal and is covered by synthetic fixtures. A forced kill or power loss may prevent the deficiency record from being written; the durable claim file is then the final fail-closed evidence.\n8. The typed confirmation phrase is a local human acknowledgement, not a cryptographic identity check.",
+  "approved_by": "user (explicit written instruction after the P5C-2 pre-opening audit: GAP 1 approved; GAP 2 conditionally approved subject to the source audit recorded here; GAP 3 approved only as an after-claim integrity-only verification)",
+  "bar_coverage_gate": {
+    "fatal": [
+      "series cannot be loaded",
+      "a loaded bar opens at or after 2026-10-01 00:00Z",
+      "no as-of mark on the first decision day 2026-03-01"
+    ],
+    "lookback_days": {
+      "BTCUSDT": 260,
+      "ETHUSDT": 10
+    },
+    "no_new_contract": true,
+    "not_fatal": "interior gaps, STALE marks, short lookback (moving averages use full windows only), censoring",
+    "reported_only": [
+      "bar count",
+      "missing hour slots",
+      "STALE-mark days",
+      "first-bar offset",
+      "BTC MA200 availability on the first day"
+    ],
+    "tail_gate": "the frozen H_B final-mark check at last_day+1 runs as its own later gate"
+  },
+  "eth_history_source_audit": {
+    "conclusion": "ETH needs no history beyond the 10-day preload",
+    "evidence": [
+      "p5b.engine.candidate_signal: TB1 always selects asset=BTC; rel_pred/REL is used only by TB4-TB6",
+      "economics.policies.BtcSwitch (BTC-TREND) reads BTC moving averages only",
+      "ETH is never held by TB1 or BTC-TREND; it appears only in ASSETS for marks, execution bars and the stranded/equity integrity checks",
+      "economics.market.Market.median_qv uses liq_lookback_days=7 (168 hours) <= 10 days",
+      "btc_moving_averages and rolling_sigma use the BTC series only (d0 = first_day - 260)"
+    ]
+  },
+  "gate_order": [
+    "locked_label_identity",
+    "bar_identity",
+    "bar_coverage",
+    "value_gate",
+    "tail_gate",
+    "evaluation"
+  ],
+  "kind": "PROSPECTIVE_SPECIFICATION_AMENDMENT",
+  "launcher": {
+    "authorisation": "exact phrase through input(); 256-bit token generated in memory only (never printed, logged, stored, or passed through argv/environment); exactly one HOLDOUT_AUTHORISATION record bound to this run's nonce and PID and appended after every pre-claim check passed",
+    "authorised_no_claim": "if a crash leaves an authorisation record without a claim, the state is reported AUTHORISED_NO_CLAIM, no second authorisation is created, and reopening needs a new approved freeze",
+    "command": "python -m src.research.p5c.open_holdout [--dry-run]",
+    "dry_run": "writes nothing; authorisation-record validation and post-claim gates are reported NOT_EXECUTED; PRECLAIM_TECHNICAL_CHECKS_PASS does not mean the protected data are complete",
+    "limitation": "the phrase is a local human acknowledgement, not a cryptographic identity check",
+    "single_record_rule": "the guard refuses unless exactly one authorisation record exists and it was written by this process run; a later record can never shadow it"
+  },
+  "persistence": {
+    "failure": "sanitised deficiency_record.json + HOLDOUT_DEFICIENCY row; saved hypothesis files are preserved; the claim remains; no retry",
+    "order": "H_A -> persist -> H_B -> persist -> summary -> persist -> HOLDOUT_RESULT_RECORDED",
+    "states": [
+      "COMPLETE_TWO_HYPOTHESES",
+      "INCOMPLETE_POST_CLAIM",
+      "DEFICIENCY_POST_CLAIM",
+      "RESULTS_PERSISTED_REGISTRY_RECORD_FAILED"
+    ],
+    "write": "temporary file, flush, fsync, atomic replace, LF JSON, never overwrite"
+  },
+  "protected_data_accessed_for_this_document": false,
+  "spec_sha256_unchanged": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "spec_wording_superseded": {
+    "no_other_change": true,
+    "reason": "the frozen H_B engine preloads 260 days for BTC and 10 days for ETH (p5b.engine.build_world and p5c.hb.load_world); nothing else in the registered path needs more ETH history",
+    "replacement": "BTCUSDT bars from first_day-260d and ETHUSDT bars from first_day-10d through 2026-09-30 23:00, as the registered engine loads them, under the STALE rules",
+    "spec_text": "BTCUSDT/ETHUSDT bars cover first_day-260d .. 2026-09-30 23:00 under the STALE rules"
+  },
+  "version": "p5c_spec_amendment_v1"
+}

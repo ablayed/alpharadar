@@ -304,7 +304,11 @@ def test_t146_one_calculation_path_for_both_modes() -> None:
     calls = {n.name: [c.func.attr if isinstance(c.func, ast.Attribute) else getattr(c.func, "id", "")
                       for c in ast.walk(n) if isinstance(c, ast.Call)]
              for n in src.body if isinstance(n, ast.FunctionDef)}
-    assert "run_evaluation" in calls["rehearsal_main"] and "run_evaluation" in calls["holdout_entrypoint"]
+    assert "run_evaluation" in calls["rehearsal_main"] and "holdout_entrypoint" not in calls
+    from src.research.p5c import runner as RN
+    rcalls = {c.func.attr if isinstance(c.func, ast.Attribute) else getattr(c.func, "id", "")
+              for c in ast.walk(ast.parse(inspect.getsource(RN.run_and_record))) if isinstance(c, ast.Call)}
+    assert {"evaluate_ha", "evaluate_hb", "overall"} <= rcalls          # the same frozen calculation functions
     assert "evaluate_ha" in calls["run_evaluation"] and "evaluate_hb" in calls["run_evaluation"]
     assert list(inspect.signature(EV.rehearsal_main).parameters) == ["out_dir"]      # no holdout option
     assert "Mode.HOLDOUT" not in inspect.getsource(RH)
@@ -317,7 +321,7 @@ def test_t146_run_evaluation_refuses_holdout_without_claim() -> None:
 
 @pytest.mark.artifact
 def test_t146_artifact_rehearsal_determinism_and_benchmark_identity() -> None:
-    v = _load(K.OUT / "rehearsal_verification_v2.json")
+    v = _load(K.OUT / f"rehearsal_verification_{K.FREEZE_VERSION}.json")
     assert v["evidence_label"] == "REHEARSAL_NOT_EVIDENCE" and v["pass"] is True
     assert v["deterministic_repeat"]["identical"] is True
     assert v["deterministic_repeat"]["first"] == v["deterministic_repeat"]["second"]
@@ -326,11 +330,11 @@ def test_t146_artifact_rehearsal_determinism_and_benchmark_identity() -> None:
     for run in ref["runs"].values():
         assert run["max_abs_equity_diff_overlap"] <= 1e-9 and run["fills_identical_to_saved"]
     assert ref["explicit_bar_cap_vs_frozen_default_loader_identical"] is True
-    hb = _load(K.OUT / "rehearsal_HB_v2.json")
+    hb = _load(K.OUT / f"rehearsal_HB_{K.FREEZE_VERSION}.json")
     saved = pd.read_parquet(ROOT / "artifacts/p5b/daily_equity.parquet")
     june = saved[(saved.run == "BTC-TREND") & (saved.date == "2025-06-02")]["equity"].iloc[0]
     assert hb["tb1"]["initial_equity"] == 2000.0 and abs(june - 2000.0) > 1.0   # fresh start is never compared absolutely
-    for name in ("rehearsal_HA_v2.json", "rehearsal_HB_v2.json", "rehearsal_summary_v2.json"):
+    for name in tuple(f"rehearsal_{k}_{K.FREEZE_VERSION}.json" for k in ("HA", "HB", "summary")):
         assert _load(K.OUT / name)["evidence_label"] == "REHEARSAL_NOT_EVIDENCE"
     assert v["access"]["protected_value_reads"] == 0 and v["access"]["classifications_seen"] == ["DEVELOPMENT"]
 
@@ -348,7 +352,8 @@ def test_t147_registered_freeze_is_required(tmp_path: Path, monkeypatch: pytest.
 def test_t147_artifact_hashes_registered_before_rehearsal_run_started() -> None:
     rows = [json.loads(x) for x in K.REGISTRY.read_text("utf-8").splitlines() if x.strip()]
     idx = {r.get("status", "") + ":" + r.get("run_id", ""): i for i, r in enumerate(rows)}
-    reg_i, start_i = idx["P5C_FREEZE_REGISTRATION:p5c1-freeze-v2"], idx["RUN_STARTED:p5c1-rehearsal-v2"]
+    reg_i, start_i = (idx[f"P5C_FREEZE_REGISTRATION:p5c1-freeze-{K.FREEZE_VERSION}"],
+                      idx[f"RUN_STARTED:p5c1-rehearsal-{K.FREEZE_VERSION}"])
     assert reg_i < start_i
     assert rows[reg_i]["timestamp_utc"] <= rows[start_i]["timestamp_utc"]
     cfg = rows[reg_i]["config"]
@@ -359,7 +364,9 @@ def test_t147_artifact_hashes_registered_before_rehearsal_run_started() -> None:
 
 def _runtime_closure() -> set[str]:
     code = ("import sys; import src.research.p5c.evaluate, src.research.p5c.rehearse, src.research.p5c.guard, "
-            "src.research.p5c.freeze, src.research.p5c.readiness; "
+            "src.research.p5c.freeze, src.research.p5c.readiness, src.research.p5c.open_holdout, "
+            "src.research.p5c.runner, src.research.p5c.integrity, src.research.p5c.preclaim, "
+            "src.research.p5c.opening, src.research.p5c.amend; "
             "print('\\n'.join(sorted(m.__file__ for m in sys.modules.values() "
             "if getattr(m, '__file__', None) and 'src' in m.__file__.replace('\\\\','/').split('/'))))")
     out = subprocess.run([sys.executable, "-I", "-c", code], cwd=ROOT, capture_output=True, text=True,
@@ -400,7 +407,9 @@ def test_t151_artifact_manifest_hashes_coverage_and_no_cycles() -> None:
     assert str(K.MANIFEST_PATH).replace("\\", "/") not in manifest["files"]
     assert "artifacts/p5/experiment_registry_v1.jsonl" not in manifest["files"]
     assert manifest["spec_sha256"] == hashlib.sha256(K.SPEC_PATH.read_bytes()).hexdigest()
-    assert manifest["supersedes"]["manifest_sha256"] == hashlib.sha256(K.MANIFEST_V1_PATH.read_bytes()).hexdigest()
+    assert manifest["supersedes"]["manifest_sha256"] == hashlib.sha256(K.MANIFEST_V2_PATH.read_bytes()).hexdigest()
+    assert manifest["supersedes"]["amendment_sha256"] == hashlib.sha256(K.SPEC_AMENDMENT_PATH.read_bytes()).hexdigest()
+    assert "src/__init__.py" in manifest["files"] and str(K.SPEC_AMENDMENT_PATH).replace("\\", "/") in manifest["files"]
     assert manifest["frozen_models"]["track_b"]["REL"] == "NOT_USED_BY_SELECTED_CANDIDATE"
     assert manifest["frozen_models"]["track_b"]["tau"] == "NOT_USED_BY_SELECTED_CANDIDATE"
     spec = _load(K.SPEC_PATH)
@@ -430,22 +439,26 @@ def test_t151_artifact_changing_evaluation_code_invalidates_the_manifest(tmp_pat
 
 
 @pytest.mark.artifact
-def test_v1_freeze_is_explicitly_superseded_and_history_retained() -> None:
+def test_earlier_freezes_are_explicitly_superseded_and_history_retained() -> None:
     rows = [json.loads(x) for x in K.REGISTRY.read_text("utf-8").splitlines() if x.strip()]
     v1 = next(r["config"] for r in rows if r.get("run_id") == "p5c1-freeze-v1")
-    sup = [r for r in rows if r.get("status") == "P5C_FREEZE_SUPERSEDED"]
-    assert len(sup) == 1 and sup[0]["config"]["superseded_manifest_sha256"] == v1["manifest_sha256"]
+    v2 = next(r["config"] for r in rows if r.get("run_id") == "p5c1-freeze-v2")
+    superseded = {r["config"]["superseded_manifest_sha256"] for r in rows if r.get("status") == "P5C_FREEZE_SUPERSEDED"}
+    assert superseded == {v1["manifest_sha256"], v2["manifest_sha256"]}
     assert hashlib.sha256(K.MANIFEST_V1_PATH.read_bytes()).hexdigest() == v1["manifest_sha256"]   # retained unchanged
-    assert hashlib.sha256(K.SPEC_PATH.read_bytes()).hexdigest() == v1["spec_sha256"]              # spec preserved
+    assert hashlib.sha256(K.MANIFEST_V2_PATH.read_bytes()).hexdigest() == v2["manifest_sha256"]   # retained unchanged
+    assert hashlib.sha256(K.SPEC_PATH.read_bytes()).hexdigest() == v1["spec_sha256"] == v2["spec_sha256"]   # spec preserved
     from src.research.p5c.guard import authoritative_freeze
     live = authoritative_freeze(K.REGISTRY)
-    assert live is not None and live["manifest_path"].endswith("holdout_model_manifest_v2.json")
+    assert live is not None and live["manifest_path"].endswith("holdout_model_manifest_v3.json")
     assert live["manifest_sha256"] == hashlib.sha256(K.MANIFEST_PATH.read_bytes()).hexdigest()
 
 
 @pytest.mark.artifact
 def test_corrected_rehearsal_matches_previous_rehearsal_byte_for_byte() -> None:
-    v = _load(K.OUT / "rehearsal_verification_v2.json")["comparison_with_previous_rehearsal"]
+    v = _load(K.OUT / f"rehearsal_verification_{K.FREEZE_VERSION}.json")["comparison_with_previous_rehearsal"]
     assert v["all_identical"] is True
     for key in ("HA", "HB", "summary"):
-        assert (K.OUT / f"rehearsal_{key}_v1.json").read_bytes() == (K.OUT / f"rehearsal_{key}_v2.json").read_bytes()
+        assert ((K.OUT / f"rehearsal_{key}_{K.PREVIOUS_FREEZE_VERSION}.json").read_bytes()
+                == (K.OUT / f"rehearsal_{key}_{K.FREEZE_VERSION}.json").read_bytes())
+        assert (K.OUT / f"rehearsal_{key}_v1.json").read_bytes() == (K.OUT / f"rehearsal_{key}_{K.FREEZE_VERSION}.json").read_bytes()

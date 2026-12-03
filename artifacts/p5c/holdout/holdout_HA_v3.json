@@ -1,0 +1,113 @@
+{
+  "alpha_one_sided": 0.025,
+  "bootstrap": {
+    "block_positions": 28,
+    "evaluation": "evaluation_v1.1",
+    "grid": "np.unique(day) of the full scored daily panel before the episode mask",
+    "grid_length": 214,
+    "replicates": 1000,
+    "seed": 20274201,
+    "seed_base": 20260101
+  },
+  "candidate": "lgb_l15_m1000_l20_raw",
+  "cell": {
+    "N": 100,
+    "coverage": 0.1,
+    "horizon": 14
+  },
+  "comparator": "in-house B3 (h14)",
+  "controlled": {
+    "bootstrap_se": 0.02221511862783612,
+    "calls_per_selector": 412,
+    "ci95": [
+      -0.04596801723230761,
+      0.04111364830026878
+    ],
+    "dates": 16,
+    "diagnostic": null,
+    "lift": -0.0024271844660194173,
+    "p": 0.5435011607554772,
+    "selected_b3": 412,
+    "selected_candidate": 412
+  },
+  "counts": {
+    "b3_selected_natural": 412,
+    "candidate_selected_natural": 294,
+    "episode_dates": 16,
+    "episode_rows": 1589,
+    "paired_rows": 1589,
+    "quality_ok_rows": 21252,
+    "scoreable_population_share": 1.0,
+    "scored_dates": 214,
+    "scored_rows": 21252
+  },
+  "decision": "DO_NOT_REJECT",
+  "evidence_label": "HOLDOUT_CONFIRMATORY_RESULT",
+  "hypothesis": "H_A",
+  "mode": "HOLDOUT",
+  "natural": {
+    "bootstrap_se": 0.13075802826477595,
+    "calls_b3": 412,
+    "calls_x": 294,
+    "ci95": [
+      -0.2719834255737833,
+      0.2405786306461034
+    ],
+    "coverage_b3_full_eligible": 0.2592825676526117,
+    "coverage_x_full_eligible": 0.18502202643171806,
+    "diagnostic": null,
+    "lift": -0.015702397463839946,
+    "p": 0.5477930608799431
+  },
+  "p_joint": 0.5477930608799431,
+  "p_joint_rule": "max(p_controlled, p_natural)",
+  "population": {
+    "feature_nan_share": 0.0016845473367212498,
+    "label_rows_h14": 21400,
+    "scoreable_rows": 21252
+  },
+  "thresholds": {
+    "b3": 0.23790325353392375,
+    "candidate": 0.22826034624717878
+  },
+  "tie_diagnostics": {
+    "controlled_boundary_ties_b3": {
+      "dates_with_boundary_tie": 0,
+      "dates_with_k_positive": 16,
+      "pct_selected_affected": 0.0,
+      "rows_tied_at_boundary": 0,
+      "selected_rows_affected_by_boundary_ties": 0,
+      "selected_rows_total": 412
+    },
+    "controlled_boundary_ties_candidate": {
+      "dates_with_boundary_tie": 16,
+      "dates_with_k_positive": 16,
+      "pct_selected_affected": 58.25242718446602,
+      "rows_tied_at_boundary": 925,
+      "selected_rows_affected_by_boundary_ties": 240,
+      "selected_rows_total": 412
+    },
+    "distinct_b3_scores_per_date": {
+      "max": 100,
+      "median": 99.0,
+      "min": 98
+    },
+    "distinct_candidate_scores_per_date": {
+      "max": 16,
+      "median": 4.0,
+      "min": 3,
+      "rows_per_date_median": 99.0,
+      "scored_dates": 214
+    },
+    "realised_natural_coverage_b3": 0.2592825676526117,
+    "realised_natural_coverage_candidate": 0.18502202643171806,
+    "rows_exactly_at_natural_threshold_b3": 0,
+    "rows_exactly_at_natural_threshold_candidate": 0,
+    "tie_rule": "stable_sort_by_input_row_order_with_rows_ordered_day_then_symbol_codepoint"
+  },
+  "window": {
+    "end": "2026-09-30",
+    "start": "2026-03-01"
+  },
+  "wording": "Insufficient evidence that the selected Track A model exceeds B3 in the primary cell (p_joint >= 0.025). This is not evidence of equivalence."
+}

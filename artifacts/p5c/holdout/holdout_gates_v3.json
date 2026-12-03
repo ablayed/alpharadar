@@ -1,0 +1,80 @@
+{
+  "bar_coverage": {
+    "deficiencies": [],
+    "gate": "bar_coverage",
+    "last_permitted_bar_open_slot": 497447,
+    "ok": true,
+    "symbols": {
+      "BTCUSDT": {
+        "bars": 11376,
+        "first_bar_offset_hours_informational": 0,
+        "lookback_days": 260,
+        "ma200_available_on_first_day_informational": true,
+        "missing_hour_slots_informational": 0,
+        "stale_mark_days_informational": 0
+      },
+      "ETHUSDT": {
+        "bars": 5376,
+        "first_bar_offset_hours_informational": 0,
+        "lookback_days": 10,
+        "missing_hour_slots_informational": 0,
+        "stale_mark_days_informational": 0
+      }
+    }
+  },
+  "bar_identity": {
+    "function": "history.store.content_hash(candles_1h_v4 columns)",
+    "gate": "bar_identity",
+    "mismatched": [],
+    "not_in_dataset_not_consumed": [],
+    "not_verified": "symbols outside the consumed set (their registered hashes are not recomputed)",
+    "ok": true,
+    "registered_dataset_digest_consistent": true,
+    "registered_without_partitions": [],
+    "symbols_verified": 188,
+    "unregistered_with_partitions": []
+  },
+  "locked_label_identity": {
+    "computed_table_hash": "c0e2d8dbe116eee7afc46b76fcf2723e435409d6c804450c40b35247b154db03",
+    "expected_table_hash": "c0e2d8dbe116eee7afc46b76fcf2723e435409d6c804450c40b35247b154db03",
+    "function": "targets.labels.table_hash",
+    "gate": "locked_label_identity",
+    "ok": true
+  },
+  "note": "hashes, booleans and in-window counts only",
+  "order": [
+    "locked_label_identity",
+    "bar_identity",
+    "bar_coverage",
+    "value_gate",
+    "tail_gate"
+  ],
+  "tail_gate": {
+    "final_mark_day": 20727,
+    "ok": true,
+    "symbols": {
+      "BTCUSDT": {
+        "age_hours": 0,
+        "mark_available": true,
+        "ok": true,
+        "stranded": false
+      },
+      "ETHUSDT": {
+        "age_hours": 0,
+        "mark_available": true,
+        "ok": true,
+        "stranded": false
+      }
+    }
+  },
+  "value_gate": {
+    "btc_rows_present_but_censored_informational": 0,
+    "decision_days_expected": 214,
+    "deficiencies": [],
+    "immature_eligible_rows": 0,
+    "last_decision_endpoint_bar_open_slot": 497759,
+    "missing_btc_days": [],
+    "ok": true,
+    "tail_cap_slot": 497760
+  }
+}

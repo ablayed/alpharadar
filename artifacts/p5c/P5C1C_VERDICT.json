@@ -1,0 +1,112 @@
+{
+  "checks": {
+    "243_frozen_files_match": true,
+    "complete_suite": true,
+    "full_suite_only_known_failure": true,
+    "holdout_unopened": true,
+    "immutable_spec": true,
+    "manifest_verified": true,
+    "p5c_focused_passed": 162,
+    "registry_append_only_vs_head": true,
+    "rehearsal_artifacts_byte_identical": true,
+    "ruff_passed": true,
+    "strict_mypy_passed": true,
+    "three_frozen_protocols_match": true
+  },
+  "dry_run_executed_by_this_work": false,
+  "head": "5e44ef8b4c5b5ceaa4af58af4a216bc904661075",
+  "holdout_claims_created_by_this_work": 0,
+  "integrity_report": "artifacts/p5c/manifest_integrity_v3.json",
+  "limits": [
+    "The known LLM JSON parser failure is outside P5C.",
+    "Real post-claim data gates have not run.",
+    "Readiness is not a holdout result, a performance claim or authority to open."
+  ],
+  "manifest_sha256": "86f9209493d96df1f8e6297c9f0a7fcea8cc283a8f1a3e0fcbb03dd3079a1da7",
+  "mypy_source_files": 117,
+  "next": "Operator runs the documented --dry-run. The one-time opening is a distinct operator action.",
+  "phase": "P5C-1c pre-opening engineering verification",
+  "protected_values_read_by_this_work": 0,
+  "registry_rows_before_handover": 199,
+  "spec_sha256": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "status": "READY_FOR_USER_DRY_RUN",
+  "suite": {
+    "batches": [
+      {
+        "cases": 63,
+        "file": "suite-0.xml"
+      },
+      {
+        "cases": 103,
+        "file": "suite-1.xml"
+      },
+      {
+        "cases": 108,
+        "file": "suite-2.xml"
+      },
+      {
+        "cases": 21,
+        "file": "suite-3.xml"
+      },
+      {
+        "cases": 39,
+        "file": "suite-4.xml"
+      },
+      {
+        "cases": 28,
+        "file": "suite-5.xml"
+      },
+      {
+        "cases": 14,
+        "file": "suite-6.xml"
+      },
+      {
+        "cases": 36,
+        "file": "suite-7.xml"
+      },
+      {
+        "cases": 21,
+        "file": "suite-8.xml"
+      },
+      {
+        "cases": 33,
+        "file": "suite-9.xml"
+      },
+      {
+        "cases": 54,
+        "file": "suite-10.xml"
+      },
+      {
+        "cases": 38,
+        "file": "suite-11.xml"
+      }
+    ],
+    "complete": true,
+    "counts": {
+      "cases": 720,
+      "errors": 0,
+      "failed": 1,
+      "passed": 717,
+      "skipped": 2
+    },
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "failed": [
+      "tests/test_llm.py::test_parse_llm_json_extracts_wrapped_array"
+    ],
+    "files": 76
+  },
+  "timestamp_utc": "2026-12-02T20:36:13Z"
+}

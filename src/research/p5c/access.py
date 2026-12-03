@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import builtins
 import contextlib
+import glob
 import pathlib
 import re
 from collections.abc import Iterator
@@ -20,7 +21,9 @@ import numpy as np
 import pyarrow.parquet as pq  # type: ignore[import-untyped]
 
 from ..economics import market as MK
-from ..history.store import Layout
+from ..history.archive import CANONICAL_COLUMNS
+from ..history.store import DATASET_COLUMNS, Layout, content_hash, read_parquet
+from ..targets.labels import table_hash
 from . import constants as K
 
 
@@ -85,9 +88,10 @@ def check_outcome_cap(end_hour: np.ndarray[Any, Any]) -> None:
 
 class DataAccess:
     def __init__(self, mode: Mode, log: AccessLog | None = None, claim: Any = None,
-                 layout: Layout | None = None) -> None:
+                 layout: Layout | None = None, labels_locked: Path | None = None) -> None:
         self.mode, self.log, self.claim = mode, log or AccessLog(), claim
         self.layout = layout or Layout(Path("data/research"))
+        self.labels_locked = labels_locked or K.LABELS_LOCKED
         if mode is Mode.HOLDOUT and claim is None:
             raise AccessDenied("HOLDOUT mode requires a durable opening claim")
 
@@ -133,7 +137,7 @@ class DataAccess:
             if last_day + horizon >= K.PROTECTED_FIRST_DAY:
                 raise AccessDenied("REHEARSAL: label maturity on or after 2026-03-01 is protected")
         else:
-            path = K.LABELS_LOCKED
+            path = self.labels_locked
             if last_day > K.day_idx(K.HOLDOUT_END) or first_day < K.PROTECTED_FIRST_DAY:
                 raise AccessDenied("HOLDOUT labels: decision days must lie in 2026-03-01..2026-09-30")
         cls = self.check_path(path, "HA_POPULATION")
@@ -145,6 +149,53 @@ class DataAccess:
         if "end_hour" in out and self.mode is Mode.HOLDOUT:
             check_outcome_cap(out["end_hour"])
         return out
+
+    # ---- integrity-only reads (P5C-1c amendment: narrowly scoped G1/G2 exceptions) -------------
+    def _require_claimed_holdout(self) -> None:
+        if self.mode is not Mode.HOLDOUT or self.claim is None:
+            raise AccessDenied("integrity reads exist only after a durable opening claim")
+
+    def integrity_labels_hash(self) -> str:
+        """Role HA_IDENTITY: P4a's original ``table_hash`` over the WHOLE locked label file.
+
+        Reads every row and column (including decision days after the window and all horizons) solely
+        to reproduce the registered digest. Only the digest leaves this method: no row, count or
+        statistic is returned, logged or passed to the evaluator."""
+        self._require_claimed_holdout()
+        path = self.labels_locked
+        cls = classify_path(path)
+        if cls != "PROTECTED":
+            raise AccessDenied(f"unexpected classification {cls} for the locked label file")
+        self.log.add(kind="integrity_labels", role="HA_IDENTITY", path=str(path), mode=self.mode.value,
+                     classification=cls)
+        table = pq.read_table(path)
+        columns = {c: table.column(c).to_numpy(zero_copy_only=False) for c in table.column_names}
+        digest = table_hash(columns)
+        del columns, table
+        return digest
+
+    def integrity_symbol_hash(self, symbol: str) -> str | None:
+        """Role BAR_IDENTITY: the registered per-symbol content hash over every partition of the symbol.
+
+        Includes partitions at or after 2026-10-01 because the registered hash covers them; the values
+        are digested here and discarded, never passed to features, H_B or any evaluation role."""
+        self._require_claimed_holdout()
+        root = self.layout.dataset_dir("candles_1h_v4") / f"symbol={symbol}"
+        paths = sorted(glob.glob(str(root / "year=*" / "month=*" / "part.parquet")))
+        if not paths:
+            return None
+        classes = {classify_path(p) for p in paths}
+        if "MIXED_UNKNOWN" in classes:
+            raise AccessDenied(f"{symbol}: partition path is never read by the evaluation engine")
+        self.log.add(kind="integrity_bars", role="BAR_IDENTITY", symbol=symbol, path=str(root),
+                     n_partitions=len(paths), mode=self.mode.value,
+                     classification="PROTECTED" if "PROTECTED" in classes else "DEVELOPMENT")
+        rows: list[dict[str, Any]] = []
+        for p in paths:
+            rows.extend(read_parquet(Path(p)))
+        digest = content_hash(rows, DATASET_COLUMNS.get("candles_1h_v4", CANONICAL_COLUMNS))
+        del rows
+        return digest
 
 
 # ------------------------------------------------------------------------------------------

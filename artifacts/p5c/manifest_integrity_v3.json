@@ -1,0 +1,50 @@
+{
+  "base_commit": "5e44ef8b4c5b5ceaa4af58af4a216bc904661075",
+  "claim_exists": false,
+  "evaluation_spec_unchanged": true,
+  "frozen_files_hashed": 243,
+  "frozen_files_without_baseline": [],
+  "frozen_hashes_changed_vs_v2": [],
+  "frozen_workspace_changes": [],
+  "holdout_opened_by_this_verification": false,
+  "holdout_records": 0,
+  "manifest_files_checked": 91,
+  "manifest_identities_match": true,
+  "manifest_mismatches": [],
+  "manifest_sha256s": {
+    "v1": "9c44ec32e128e8049e4c3fed9f61532b743141402606f6becd91950d9b0ae5b2",
+    "v2": "b456869c9f3645047abeaedfe3f0135052d80b3904fb644cd7315875f6ec5c26",
+    "v3": "86f9209493d96df1f8e6297c9f0a7fcea8cc283a8f1a3e0fcbb03dd3079a1da7"
+  },
+  "one_authoritative_v3": true,
+  "protocols_match": {
+    "artifacts/p5/holdout_final_protocol_v1.json": true,
+    "artifacts/p5/track_a_protocol_v1.json": true,
+    "artifacts/p5/track_b_protocol_v1.json": true
+  },
+  "recorded_rehearsal_protected_reads": 0,
+  "registry_append_only_vs_head": true,
+  "registry_rows_at_verification": 199,
+  "rehearsal_artifacts_byte_identical": {
+    "HA": true,
+    "HB": true,
+    "summary": true
+  },
+  "separate_access_log_exists": false,
+  "spec_sha256": "b31b850752bfee2d46433c4d6b3c9e4ec98eb1e33b863ec973309615f9a9c5a5",
+  "v1_and_v2_superseded": true,
+  "version": "p5c_manifest_integrity_v3",
+  "environment_contract": {
+    "spec_unchanged_since_v1": true,
+    "environment_contract_pass": true,
+    "python": "3.14.2",
+    "research_packages": {
+      "numpy": "2.4.2",
+      "pandas": "3.0.1",
+      "pyarrow": "23.0.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "scipy": "1.18.1"
+    }
+  }
+}

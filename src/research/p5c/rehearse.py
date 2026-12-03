@@ -117,17 +117,17 @@ def reference_reproduction() -> dict[str, Any]:
 
 
 def previous_comparison(out_dir: Path, hashes: dict[str, str]) -> dict[str, Any]:
-    """Byte comparison with the v1 rehearsal outputs (value_gate runs only in HOLDOUT mode)."""
+    """Byte comparison with the previous freeze's rehearsal outputs (gates run only in HOLDOUT mode)."""
     out: dict[str, Any] = {}
     for key in ("HA", "HB", "summary"):
-        prev = out_dir / f"rehearsal_{key}_v1.json"
+        prev = out_dir / f"rehearsal_{key}_{K.PREVIOUS_FREEZE_VERSION}.json"
         now = hashes[f"rehearsal_{key}_{V}.json"]
         out[key] = {"previous_sha256": hashlib.sha256(prev.read_bytes()).hexdigest() if prev.exists() else None,
                     "current_sha256": now,
                     "identical": bool(prev.exists() and hashlib.sha256(prev.read_bytes()).hexdigest() == now)}
     out["all_identical"] = all(v["identical"] for v in out.values())
-    out["explanation"] = ("value_gate is evaluated only in HOLDOUT mode, so the corrected gate cannot change any "
-                          "rehearsal number; identical bytes are the expected result")
+    out["explanation"] = ("the post-claim gates, the launcher and the durable writers exist only in HOLDOUT mode, so "
+                          "they cannot change any rehearsal number; identical bytes are the expected result")
     return out
 
 

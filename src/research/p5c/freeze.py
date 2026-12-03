@@ -189,6 +189,7 @@ def build_manifest(spec_sha: str, supersedes: dict[str, Any] | None = None) -> d
                     ("artifacts/p5b/protocol_clarification_v2.json", "p5b_clarification"),
                     (K.AMENDMENT_PATH, "p5c_prospective_clarifications"),
                     (K.CORRECTION_PATH, "p5c_value_gate_correction"),
+                    (K.SPEC_AMENDMENT_PATH, "p5c_spec_amendment"),
                     (K.SPEC_PATH, "holdout_evaluation_spec"),
                     ("artifacts/p4a/holdout_protocol_v1.json", "locked_file_identity_record"),
                     ("data/research/features/features_v1_manifest.json", "feature_definition_manifest"),
@@ -197,13 +198,14 @@ def build_manifest(spec_sha: str, supersedes: dict[str, Any] | None = None) -> d
                     ("data/research/manifests/content/dataset_candles_1h_v4.json", "hourly_dataset_manifest"),
                     ("requirements-research.lock.txt", "dependency_lock")):
         add(p, role)
+    add("src/__init__.py", "source")
     for mod in import_closure(entry_modules()):
         add(mod, "source")
     a5m = json.loads((a5 / "final_models_manifest_v1.json").read_text("utf-8"))
     b5m = json.loads((b5 / "final_models_manifest_v1.json").read_text("utf-8"))
     meta = json.loads(K.META_H14.read_text("utf-8"))
     return {
-        "version": "p5c_holdout_model_manifest_v1", "created_utc": P.utc_now(),
+        "version": f"p5c_holdout_model_manifest_{K.FREEZE_VERSION}", "created_utc": P.utc_now(),
         "spec_sha256": spec_sha, "files": dict(sorted(files.items())),
         "environment": P.verify_locked_environment(),
         "frozen_models": {"track_a": {"candidate": K.HA["candidate"], "h14_model": str(K.MODEL_H14).replace("\\", "/"),
@@ -213,10 +215,14 @@ def build_manifest(spec_sha: str, supersedes: dict[str, Any] | None = None) -> d
                                       "tau": "NOT_USED_BY_SELECTED_CANDIDATE"}},
         "training_windows": {"track_a": a5m["training_windows"], "track_b": b5m["training_windows"]},
         "protected_inputs_not_hashed": {
-            "labels_v1_holdout_locked.parquet": "content identity checked after the claim against "
-                                                "artifacts/p4a/holdout_protocol_v1.json",
-            "candles_1h_v4 partitions 2026-03..2026-09": "dataset/symbol hashes recorded in "
-                                                         "dataset_candles_1h_v4.json; verified after the claim"},
+            "labels_v1_holdout_locked.parquet": "after the claim, an integrity-only read (role HA_IDENTITY) reproduces "
+                                                "P4a's table_hash over the whole file and compares it with "
+                                                "artifacts/p4a/holdout_protocol_v1.json; only the digest is used",
+            "candles_1h_v4 partitions": "after the claim, an integrity-only read (role BAR_IDENTITY) recomputes the "
+                                        "registered per-symbol content hash of every consumed symbol (BTCUSDT, ETHUSDT "
+                                        "and all symbols of the authorised h14 labels) against "
+                                        "dataset_candles_1h_v4.json; symbols outside that set are not verified",
+            "amendment": "artifacts/p5c/spec_amendment_v1.json records both exceptions and the coverage rule"},
         "excluded_from_hashing": ["this manifest (no self-hash)",
                                   "artifacts/p5/experiment_registry_v1.jsonl (append-only, changing)"],
         "supersedes": supersedes}
@@ -248,24 +254,29 @@ def register_freeze(spec_sha: str, manifest_sha: str, version: str = K.FREEZE_VE
 
 
 def freeze_main() -> dict[str, str]:
-    """v2 freeze: the evaluation spec is preserved byte for byte; v1 manifest is explicitly superseded."""
+    """v3 freeze: the evaluation spec is preserved byte for byte; the v2 manifest is explicitly superseded."""
     spec_sha = P.sha256_file(K.SPEC_PATH)
-    v1_sha = P.sha256_file(K.MANIFEST_V1_PATH)
-    registered = [r["config"] for r in P.registry_rows(K.REGISTRY)
-                  if r.get("status") == "P5C_FREEZE_REGISTRATION" and r["config"].get("manifest_sha256") == v1_sha]
+    v2_sha = P.sha256_file(K.MANIFEST_V2_PATH)
+    rows = P.registry_rows(K.REGISTRY)
+    registered = [r["config"] for r in rows
+                  if r.get("status") == "P5C_FREEZE_REGISTRATION" and r["config"].get("manifest_sha256") == v2_sha]
     if not registered or registered[-1]["spec_sha256"] != spec_sha:
-        raise RuntimeError("the preserved spec or the v1 manifest differs from its registered hash")
-    supersedes = {"manifest_path": str(K.MANIFEST_V1_PATH).replace("\\", "/"), "manifest_sha256": v1_sha,
-                  "reason": "value_gate correction (BTC censor codes are excluded, not fatal)",
-                  "correction_sha256": P.sha256_file(K.CORRECTION_PATH)}
+        raise RuntimeError("the preserved spec or the v2 manifest differs from its registered hash")
+    amendment_sha = P.sha256_file(K.SPEC_AMENDMENT_PATH)
+    if not any(r.get("run_id") == "p5c1c-spec-amendment-v1" and r["config"]["sha256"] == amendment_sha for r in rows):
+        raise RuntimeError("the specification amendment must be registered before manifest v3")
+    supersedes = {"manifest_path": str(K.MANIFEST_V2_PATH).replace("\\", "/"), "manifest_sha256": v2_sha,
+                  "reason": "P5C-1c: single user-run launcher, post-claim identity and coverage gates, durable "
+                            "staged outputs (scientific specification unchanged)",
+                  "amendment_sha256": amendment_sha}
     manifest_sha = write_manifest(spec_sha, supersedes)
     register_freeze(spec_sha, manifest_sha, K.FREEZE_VERSION, supersedes)
-    P.append_registry({"run_id": "p5c1-freeze-v1-superseded", "status": "P5C_FREEZE_SUPERSEDED", "track": "P5C",
+    P.append_registry({"run_id": "p5c1c-freeze-v2-superseded", "status": "P5C_FREEZE_SUPERSEDED", "track": "P5C",
                        "timestamp_utc": P.utc_now(), "git_sha": P.git_sha(),
-                       "config": {"superseded_manifest_sha256": v1_sha, "superseded_by_manifest_sha256": manifest_sha,
+                       "config": {"superseded_manifest_sha256": v2_sha, "superseded_by_manifest_sha256": manifest_sha,
                                   "spec_sha256_unchanged": spec_sha, "retained_artifact": supersedes["manifest_path"],
-                                  "for_p5c2": "the v1 manifest must not be used"}})
-    return {"spec_sha256": spec_sha, "manifest_sha256": manifest_sha, "superseded_manifest_sha256": v1_sha}
+                                  "for_p5c2": "the v2 manifest must not be used"}})
+    return {"spec_sha256": spec_sha, "manifest_sha256": manifest_sha, "superseded_manifest_sha256": v2_sha}
 
 
 if __name__ == "__main__":

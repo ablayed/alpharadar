@@ -1,0 +1,1696 @@
+{
+  "entries": [
+    {
+      "classification": "DEVELOPMENT",
+      "first_day": 20241,
+      "horizon": 14,
+      "kind": "labels",
+      "last_day": 20453,
+      "mode": "REHEARSAL",
+      "path": "data\\research\\labels\\labels_v1.parquet",
+      "role": "HA_POPULATION"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=1000SATSUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "1000SATSUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=AAVEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ACTUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ACTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ADAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=AIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "AIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=AIXBTUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "AIXBTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ALGOUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ALGOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ALICEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ALPINEUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ALPINEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ALTUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ALTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ANIMEUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ANIMEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=APEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "APEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=APTUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "APTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ARBUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ARBUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ARKMUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ARKMUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ARUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ARUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ASRUSDT\\year=2024\\month=10\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ASRUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ATOMUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ATOMUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 8,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=AUSDT\\year=2025\\month=05\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "AUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=AVAXUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 8,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=AWEUSDT\\year=2025\\month=05\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "AWEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BANANAS31USDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BANANAS31USDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BATUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BATUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BBUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BBUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BCHUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BERAUSDT\\year=2025\\month=02\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BERAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BIOUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BIOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 7,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BMTUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BMTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BNBUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BOMEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BOMEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BONKUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BONKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BTCUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=CAKEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "CAKEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=CETUSUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "CETUSUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=CFXUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "CFXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=COMPUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "COMPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=COOKIEUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "COOKIEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=CRVUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "CRVUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=CVXUSDT\\year=2024\\month=12\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "CVXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=CYBERUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "CYBERUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=DASHUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "DASHUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=DCRUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "DCRUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=DEGOUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "DEGOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=DOGEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=DOTUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=DYDXUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "DYDXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=EDUUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "EDUUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 15,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=EIGENUSDT\\year=2024\\month=10\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "EIGENUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ENAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ENAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ENSUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ENSUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ETCUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ETCUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ETHFIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ETHFIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ETHUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=FETUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "FETUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=FILUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "FILUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=FLOKIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "FLOKIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=FORMUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "FORMUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=FUNUSDT\\year=2024\\month=09\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "FUNUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=GALAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "GALAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=GRTUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "GRTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=GUNUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "GUNUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=HBARUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "HBARUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 8,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=HUMAUSDT\\year=2025\\month=05\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "HUMAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 8,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=HYPERUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "HYPERUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ICPUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ICPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=IMXUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "IMXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=INITUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "INITUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=INJUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "INJUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 15,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=IOTAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "IOTAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=IOUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "IOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=JASMYUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "JASMYUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=JTOUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "JTOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=JUPUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "JUPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=KAIAUSDT\\year=2024\\month=10\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "KAIAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=KAITOUSDT\\year=2025\\month=02\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=KERNELUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "KERNELUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=LAYERUSDT\\year=2025\\month=02\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "LAYERUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=LDOUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "LDOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=LINKUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=LPTUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "LPTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=LQTYUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "LQTYUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=LTCUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "LTCUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MAGICUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MANTAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MANTAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MASKUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MASKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MAVUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MAVUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MEMEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MEMEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MINAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MINAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MKRUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MKRUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MOVEUSDT\\year=2024\\month=12\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MOVEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=MUBARAKUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "MUBARAKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=NEARUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=NEIROUSDT\\year=2024\\month=09\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "NEIROUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=NEOUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "NEOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=NMRUSDT\\year=2025\\month=02\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "NMRUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=NOTUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "NOTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=OGUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "OGUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=OMNIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "OMNIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=OMUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "OMUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ONDOUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ONDOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=OPUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "OPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ORDIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ORDIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PAXGUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PAXGUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PENDLEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PENDLEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PENGUUSDT\\year=2024\\month=12\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PENGUUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PEOPLEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PEOPLEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PEPEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PEPEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 5,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PLUMEUSDT\\year=2025\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PLUMEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PNUTUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PNUTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=POLUSDT\\year=2024\\month=09\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "POLUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 5,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PROVEUSDT\\year=2025\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PROVEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=PYTHUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "PYTHUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=RAYUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "RAYUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=RENDERUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "RENDERUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 7,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=RESOLVUSDT\\year=2025\\month=06\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "RESOLVUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=REZUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "REZUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 15,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ROSEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ROSEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=RUNEUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "RUNEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=RVNUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "RVNUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SAGAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SAGAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SANDUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SANDUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SEIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SEIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SHIBUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SHIBUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SKLUSDT\\year=2025\\month=02\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SKLUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SNXUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SNXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SOLUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SOLVUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SOLVUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 7,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SPKUSDT\\year=2025\\month=06\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SPKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SSVUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SSVUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=STRKUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "STRKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=STXUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "STXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SUIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SUSHIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SUSHIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 8,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=SYRUPUSDT\\year=2025\\month=05\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "SYRUPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TAOUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=THETAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "THETAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=THEUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "THEUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TIAUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TIAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TONUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TONUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TRBUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TRBUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 12,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TRUMPUSDT\\year=2025\\month=01\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TRUMPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TRXUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TRXUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TSTUSDT\\year=2025\\month=02\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TSTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 16,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TURBOUSDT\\year=2024\\month=09\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TURBOUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TUTUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TUTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 10,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=TWTUSDT\\year=2025\\month=03\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "TWTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=UNIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=USUALUSDT\\year=2024\\month=11\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "USUALUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 11,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=VANAUSDT\\year=2024\\month=12\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "VANAUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=VETUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "VETUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=VIRTUALUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "VIRTUALUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 9,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=WCTUSDT\\year=2025\\month=04\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "WCTUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=WIFUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "WIFUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=WLDUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 4,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=WLFIUSDT\\year=2025\\month=09\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "WLFIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=WUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "WUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 13,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=XAIUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "XAIUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=XLMUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "XLMUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=XRPUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=XVGUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "XVGUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=YGGUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "YGGUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 14,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ZECUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ZENUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ZENUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ZKUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ZKUSDT"
+    },
+    {
+      "cap_open_ms": 1767225600000,
+      "classification": "DEVELOPMENT",
+      "kind": "hourly",
+      "mode": "REHEARSAL",
+      "n_partitions": 17,
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ZROUSDT\\year=2024\\month=08\\part.parquet",
+      "role": "HA_FEATURES",
+      "symbol": "ZROUSDT"
+    },
+    {
+      "classification": "DEVELOPMENT",
+      "first_slot": 479544,
+      "kind": "hourly",
+      "last_slot": 490895,
+      "mode": "REHEARSAL",
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=BTCUSDT",
+      "role": "HB_MARKET",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "classification": "DEVELOPMENT",
+      "first_slot": 485544,
+      "kind": "hourly",
+      "last_slot": 490895,
+      "mode": "REHEARSAL",
+      "path": "data\\research\\canonical\\candles_1h_v4\\symbol=ETHUSDT",
+      "role": "HB_MARKET",
+      "symbol": "ETHUSDT"
+    }
+  ],
+  "label": "REHEARSAL_NOT_EVIDENCE",
+  "mode": "REHEARSAL"
+}
