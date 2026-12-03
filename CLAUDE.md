@@ -15,3 +15,5 @@ Do not tune on that holdout and then use it to claim out-of-sample performance.
 Phase 3A prospective baseline code and research boundary are documented in docs/handoffs/PHASE_03A_BASELINE.md.
 
 The separately frozen rotation benchmark is in docs/handoffs/ROTATION_PROSPECTIVE_MATCHED_CONTROLS.md. It is an offline research boundary, not a tighter rule for the deployed paper pilot.
+
+The offline prospective rotation adapter and exact archive requirements are in docs/handoffs/ROTATION_ARCHIVE_GATE.md. The synthetic command remains separate.
