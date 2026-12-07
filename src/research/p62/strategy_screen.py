@@ -23,6 +23,13 @@ VOLUME_CAP = 0.001
 AVAILABILITY_LAG = timedelta(minutes=15)
 POLICIES = ("momentum_4h", "momentum_24h", "relative_strength", "mean_reversion",
             "momentum_24h_regime")
+ABLATION_POLICIES = ("momentum_24h", "relative_strength")
+ABLATION_SETTINGS = {
+    "baseline": (4, 0.0),
+    "cadence_only": (24, 0.0),
+    "band_only": (4, 0.05),
+    "both": (24, 0.05),
+}
 
 
 @dataclass(frozen=True)
@@ -110,6 +117,8 @@ class _Portfolio:
         weights: Mapping[str, float],
         feature: Mapping[str, Features],
         quotes: Mapping[str, ReplayBar],
+        *,
+        weight_band: float = 0.0,
     ) -> None:
         self.target_weights.append(sum(weights.values()))
         if not all(s in feature for s in self.units):
@@ -123,6 +132,9 @@ class _Portfolio:
         # Fixed planned quantities come only from decision-time prices. Sells before buys.
         for s, delta in sorted(deltas.items(), key=lambda item: (item[1] > 0, item[0])):
             if abs(delta) <= 1e-12:
+                continue
+            if weight_band and abs(delta) * feature[s].previous_close / equity <= weight_band:
+                self.events["weight_band_suppressed_orders"] += 1
                 continue
             row = quotes.get(s)
             volume = feature[s].previous_quote_volume
@@ -204,10 +216,14 @@ def _simulate(
     start: datetime,
     end: datetime,
     rates: Mapping[str, float],
+    *,
+    policies: tuple[str, ...],
+    cadence_hours: int,
+    weight_band: float,
 ) -> dict[str, object]:
     portfolios = {p: _Portfolio(rates) for p in (
-        "cash", "static_five_equal", *POLICIES,
-        *(f"{p}_planned_exposure_dynamic_equal_weight" for p in POLICIES),
+        "cash", "static_five_equal", *policies,
+        *(f"{p}_planned_exposure_dynamic_equal_weight" for p in policies),
     )}
     decision = start + AVAILABILITY_LAG
     static_initiated = False
@@ -216,32 +232,36 @@ def _simulate(
         execution = decision.replace(minute=0, second=0, microsecond=0) + HOUR
         if execution >= terminal:
             break
-        features = {s: f for s in SYMBOLS if (f := _features(index[s], decision)) is not None}
         opens = {s: b for s in SYMBOLS if (b := index[s].get(execution)) is not None}
-        for p in portfolios.values():
+        scheduled = (decision - start - AVAILABILITY_LAG) % (cadence_hours * HOUR) == timedelta(0)
+        features = {s: f for s in SYMBOLS if (f := _features(index[s], decision)) is not None}
+        for name, p in portfolios.items():
+            if not scheduled and name not in ("cash", "static_five_equal"):
+                continue
             p.events["decision_ticks"] += 1
-        if len(features) != len(SYMBOLS):
-            for name, p in portfolios.items():
-                if name != "cash":
-                    p.events["feature_abstentions"] += 1
-                    for s in SYMBOLS:
-                        if s not in features:
-                            p.events[f"missing_feature_{s}"] += 1
-        else:
+            if len(features) != len(SYMBOLS) and name != "cash":
+                p.events["feature_abstentions"] += 1
+                for s in SYMBOLS:
+                    if s not in features:
+                        p.events[f"missing_feature_{s}"] += 1
+        if len(features) == len(SYMBOLS):
             if not static_initiated:
                 portfolios["static_five_equal"].rebalance(_weights(SYMBOLS), features, opens)
                 # A frozen first opportunity: never recover missing fills by hindsight.
                 static_initiated = True
-            # A common base cost hurdle freezes signals across execution stress scenarios.
-            base = COSTS["base"]
-            hurdles = {s: (base[0] if s in SYMBOLS[:2] else base[1]) / 10_000 for s in SYMBOLS}
-            targets = _policy_targets(features, hurdles)
-            for name, weights in targets.items():
-                if not weights:
-                    portfolios[name].events["signal_cash_ticks"] += 1
-                portfolios[name].rebalance(weights, features, opens)
-                matched = {s: sum(weights.values()) / len(SYMBOLS) for s in SYMBOLS} if weights else {}
-                portfolios[f"{name}_planned_exposure_dynamic_equal_weight"].rebalance(matched, features, opens)
+            if scheduled:
+                # A common base cost hurdle freezes signals across execution stress scenarios.
+                base = COSTS["base"]
+                hurdles = {s: (base[0] if s in SYMBOLS[:2] else base[1]) / 10_000 for s in SYMBOLS}
+                targets = _policy_targets(features, hurdles)
+                for name in policies:
+                    weights = targets[name]
+                    if not weights:
+                        portfolios[name].events["signal_cash_ticks"] += 1
+                    portfolios[name].rebalance(weights, features, opens, weight_band=weight_band)
+                    matched = dict.fromkeys(SYMBOLS, sum(weights.values()) / len(SYMBOLS))
+                    control = portfolios[f"{name}_planned_exposure_dynamic_equal_weight"]
+                    control.rebalance(matched if weights else {}, features, opens)
         for p in portfolios.values():
             p.mark(opens)
         decision += 4 * HOUR
@@ -249,7 +269,7 @@ def _simulate(
     for p in portfolios.values():
         p.mark(final)
     reports = {p: portfolio.report() for p, portfolio in portfolios.items()}
-    for p in POLICIES:
+    for p in policies:
         report = reports[p]
         matched = portfolios[f"{p}_planned_exposure_dynamic_equal_weight"].last
         static = portfolios["static_five_equal"].last
@@ -265,6 +285,39 @@ def run_screen(
     folds: Iterable[tuple[str, datetime, datetime]] = FOLDS,
 ) -> dict[str, object]:
     """Return fold/scenario/portfolio diagnostics. The frozen rules have no training."""
+    return _screen(bars, folds, policies=POLICIES, cadence_hours=4, weight_band=0.0)
+
+
+def run_lower_turnover_ablation(
+    bars: Iterable[ReplayBar],
+    *,
+    folds: Iterable[tuple[str, datetime, datetime]] = FOLDS,
+) -> dict[str, object]:
+    """Same development data; the four retrospective variants are fixed, not a search."""
+    frozen_bars, frozen_folds = tuple(bars), tuple(folds)
+    return {
+        "experiment": "retrospective_lower_turnover_2025",
+        "confirmatory": False,
+        "variants": {
+            name: {
+                "decision_cadence_hours": cadence,
+                "no_trade_weight_band_pct_points": band * 100,
+                "screen": _screen(frozen_bars, frozen_folds, policies=ABLATION_POLICIES,
+                                  cadence_hours=cadence, weight_band=band),
+            }
+            for name, (cadence, band) in ABLATION_SETTINGS.items()
+        },
+    }
+
+
+def _screen(
+    bars: Iterable[ReplayBar],
+    folds: Iterable[tuple[str, datetime, datetime]],
+    *,
+    policies: tuple[str, ...],
+    cadence_hours: int,
+    weight_band: float,
+) -> dict[str, object]:
     index: dict[str, dict[datetime, ReplayBar]] = {s: {} for s in SYMBOLS}
     for bar in bars:
         if bar.opened_at in index[bar.symbol]:
@@ -287,7 +340,7 @@ def run_screen(
             "scenarios": {
                 scenario: _simulate(index, start, end, {
                     s: (cost[0] if s in SYMBOLS[:2] else cost[1]) / 10_000 for s in SYMBOLS
-                })
+                }, policies=policies, cadence_hours=cadence_hours, weight_band=weight_band)
                 for scenario, cost in COSTS.items()
             },
         }
