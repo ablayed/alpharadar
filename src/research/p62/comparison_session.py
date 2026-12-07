@@ -8,9 +8,12 @@ import os
 import re
 from time import monotonic, sleep as default_sleep
 
-from .comparison import Frame, MAX_MINUTE_VOL, MOMENTUM_CANDLES, ROUND_TRIP_HURDLE, compare
+from .comparison import (
+    COMMON_MARK_UNITS, MARK_WINDOW_SECONDS, MAX_MINUTE_VOL, MOMENTUM_CANDLES,
+    ROUND_TRIP_HURDLE, Frame, compare, valuation_rejection,
+)
 from .market import Book, Candle, MarketError, check_book, check_history
-from .paper import CLIP, CONFIG_ID, DEPTH_FRACTION, EXECUTION, SYMBOL
+from .paper import CONFIG_ID, EXECUTION, SYMBOL
 from .trial import TrialStop, _Guard, _normalized
 
 MAX_CYCLES = 12
@@ -20,8 +23,6 @@ MAX_BOOK_READS = 3
 READ_BUDGET = 10
 MAX_MARK_READS = 3
 MARK_DELAY_SECONDS = 1
-MARK_WINDOW_SECONDS = 8
-COMMON_MARK_UNITS = 2 * CLIP
 
 
 def _utcnow():
@@ -71,7 +72,7 @@ def _config(commit_sha, cycles):
     if type(cycles) is not int or not 1 <= cycles <= MAX_CYCLES:
         raise ValueError("comparison cycle cap exceeded")
     return {
-        "schema": "p62-btc-shared-comparison-v2", "commit_sha": commit_sha,
+        "schema": "p62-btc-shared-comparison-v3", "commit_sha": commit_sha,
         "cycles": cycles, "symbol": SYMBOL, "venue": "Bitget public spot",
         "cadence_seconds": CADENCE, "inner_deadline_seconds": INNER_SECONDS,
         "maximum_execution_reads": MAX_BOOK_READS, "paper_policy": CONFIG_ID,
@@ -146,11 +147,7 @@ def _valuation(spot, guard, deadline, attempts):
             if mark.symbol != SYMBOL or mark.available_at > observed:
                 attempts.append("invalid-valuation-quote-provenance")
                 raise ValueError("invalid valuation quote provenance")
-            reason = check_book(mark, observed)
-            if reason is None and mark.event_at < deadline:
-                reason = "pre-valuation-window-book"
-            if reason is None and mark.bid_size * DEPTH_FRACTION < COMMON_MARK_UNITS:
-                reason = "insufficient-common-valuation-depth"
+            reason = valuation_rejection(mark, observed, deadline)
         if reason is None and observed > cutoff:
             reason = "valuation-window-expired"
         attempts.append(reason or "accepted")

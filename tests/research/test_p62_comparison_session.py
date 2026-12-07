@@ -121,6 +121,15 @@ class ComparisonCaptureTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "frame integrity"):
             verify_capture(self.output)
 
+    def test_old_capture_schema_must_be_replayed_on_its_original_code(self):
+        self.execute(cycles=1)
+        config = self.output / "config.json"
+        payload = json.loads(config.read_text("utf-8"))
+        payload["schema"] = "p62-btc-shared-comparison-v2"
+        config.write_text(json.dumps(payload, sort_keys=True, separators=(",", ":")) + "\n", "utf-8")
+        with self.assertRaisesRegex(ValueError, "capture config mismatch"):
+            verify_capture(self.output)
+
     def test_prefix_integrity_failure_prevents_another_network_cycle(self):
         def first_fails(*args):
             if len(self.feed.calls) == 5 and not getattr(first_fails, "failed", False):
