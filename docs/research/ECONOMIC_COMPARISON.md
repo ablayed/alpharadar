@@ -74,3 +74,12 @@ Use monitorable cycle/time caps, ledger reconciliation and no catch-up decisions
 Longer-horizon radar sampling is a distinct read-only proposal; the native
 legacy benchmarks need separate permitted warm-up data and checks before
 claiming any comparable P&L.
+
+## Approved supervised capture entry point
+
+Run only from a clean verified commit and with a 900-second process watchdog:
+`python -B -m src.research.p62 --supervised-btc-comparison --comparison-commit SHA`.
+The directory is reserved exclusively and must never be replaced to get
+a second session. The frozen manifest precedes the first network request.
+Keep all capture files ignored and local. `--verify-btc-comparison` is an
+offline integrity and deterministic replay check; it does not start a session.
