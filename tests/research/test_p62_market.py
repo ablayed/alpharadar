@@ -66,6 +66,40 @@ class CandlesTest(unittest.TestCase):
         with self.assertRaisesRegex(market.MarketError, "market-conflicting-candle"):
             adapter.candles("ETHUSDT")
 
+    def test_request_metadata_skew_does_not_shift_observation_clock(self):
+        server = RX + timedelta(milliseconds=40)
+        rows = fixture(encode([bar(BASE - market.MINUTE)], server))[0].candles("BTCUSDT")
+        self.assertEqual(
+            [(r.event_at, r.received_at, r.available_at) for r in rows],
+            [(BASE, RX, AVAIL)],
+        )
+        event = RX - timedelta(milliseconds=34)
+        book = fixture(encode(book_data(event), server))[0].top("BTCUSDT")
+        self.assertEqual((book.event_at, book.received_at, book.available_at), (event, RX, AVAIL))
+
+    def test_clock_skew_boundary_never_admits_candle_before_local_close(self):
+        receive = BASE - timedelta(milliseconds=250)
+        adapter, _ = fixture(
+            encode([bar(BASE - 2 * market.MINUTE), bar(BASE - market.MINUTE)], BASE),
+            start=receive - timedelta(seconds=1),
+            receive=receive,
+            available=BASE + timedelta(milliseconds=1),
+        )
+        self.assertEqual([r.event_at for r in adapter.candles("BTCUSDT")], [BASE - market.MINUTE])
+        for fn, payload in (("candles", []), ("top", book_data())):
+            adapter, _ = fixture(encode(payload, RX + timedelta(milliseconds=251)))
+            with self.subTest(fn=fn), self.assertRaisesRegex(
+                market.MarketError, "market-invalid-clock"
+            ):
+                getattr(adapter, fn)("BTCUSDT")
+
+    def test_request_skew_never_admits_future_book(self):
+        adapter, _ = fixture(encode(
+            book_data(RX + timedelta(milliseconds=1)), RX + timedelta(milliseconds=40)
+        ))
+        with self.assertRaisesRegex(market.MarketError, "market-invalid-clock"):
+            adapter.top("BTCUSDT")
+
     def test_vendor_clock_and_alignment(self):
         for row, reason in [
             (bar(BASE + market.MINUTE), "market-invalid-clock"),
@@ -78,6 +112,17 @@ class CandlesTest(unittest.TestCase):
                 market.MarketError, "market-invalid-clock"
             ):
                 fixture(encode([], dt))[0].candles("BTCUSDT")
+
+    def test_delayed_response_rejected_even_with_fresh_provider_clock(self):
+        received = BASE + market.MAX_AGE + timedelta(milliseconds=1)
+        for method, payload in (("candles", []), ("top", book_data(received))):
+            adapter, _ = fixture(
+                encode(payload, received), receive=received, available=received,
+            )
+            with self.subTest(method=method), self.assertRaisesRegex(
+                market.MarketError, "^market-invalid-clock$"
+            ):
+                getattr(adapter, method)("BTCUSDT")
 
     def test_strict_schema_and_invalid_amounts(self):
         start = BASE - market.MINUTE

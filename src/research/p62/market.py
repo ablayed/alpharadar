@@ -15,6 +15,7 @@ ORDERBOOK = "/api/v2/spot/market/orderbook"
 SYMBOLS = frozenset({"BTCUSDT", "ETHUSDT", "TAOUSDT", "PENDLEUSDT", "AAVEUSDT"})
 MINUTE = timedelta(minutes=1)
 MAX_AGE = timedelta(seconds=10)
+MAX_REQUEST_LEAD = timedelta(milliseconds=250)
 MAX_ROWS = 128
 MAX_BYTES = 65536
 TIMEOUT = 5.0
@@ -282,7 +283,8 @@ class BitgetSpot:
         if type(packet.get("requestTime")) is not int or "data" not in packet:
             raise MarketError("market-schema")
         server = _timestamp(packet["requestTime"])
-        if not timedelta(0) <= received - server <= MAX_AGE:
+        # Request metadata can lead the local clock slightly; market events cannot.
+        if not -MAX_REQUEST_LEAD <= received - server <= MAX_AGE:
             raise MarketError("market-invalid-clock")
         return packet["data"], server, received
 
@@ -295,6 +297,7 @@ class BitgetSpot:
         )
         if not isinstance(data, list) or len(data) > limit:
             raise MarketError("market-schema")
+        cutoff = min(server, received)
         rows: dict[datetime, tuple[Decimal, ...]] = {}
         for row in data:
             if not isinstance(row, list) or len(row) != 8:
@@ -305,14 +308,15 @@ class BitgetSpot:
             if start.second or start.microsecond:
                 raise MarketError("market-misaligned-candle")
             end = start + MINUTE
-            if end > server:
+            if end > cutoff:
                 continue  # Never tag an incomplete vendor bar as known.
             values = tuple(_amount(value, positive=i < 4) for i, value in enumerate(row[1:]))
             if end in rows and rows[end] != values:
                 raise MarketError("market-conflicting-candle")
             rows[end] = values
         available = _utc(self._clock())
-        _order(server, received, available)
+        if available < received:
+            raise MarketError("market-invalid-clock")
         return tuple(Candle(symbol, end, received, available, vals[3], vals[0],
                             vals[1], vals[2], vals[4]) for end, vals in sorted(rows.items()))
 
