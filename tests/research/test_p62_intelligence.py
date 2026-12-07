@@ -154,3 +154,27 @@ class LongerHorizonTests(unittest.TestCase):
         self.assertTrue(all(s["horizons"]["168"]["status"] == "descriptive-only"
                             for s in out["symbols"].values()))
         self.assertEqual(len(out["ranking"]["relative_to_btc"]["168"]["rows"]), 4)
+
+    def test_context_is_opt_in_and_uses_leave_one_out_common_horizon(self):
+        prices = {s: series(s, j) for j, s in enumerate(WATCH)}
+        standard = intelligence_report(prices, {}, NOW)
+        contextual = intelligence_report(prices, {}, NOW, include_context=True)
+        context = contextual.pop("opportunity_context")
+        self.assertEqual(standard, contextual)
+        self.assertEqual(context["status"], "descriptive-only")
+        winner = WATCH[-1]
+        row = context["symbols"][winner]["24"]
+        self.assertEqual(row["return_minus_peer_mean_pct_points"], D(60))
+        self.assertEqual(row["peer_count"], 4)
+        self.assertIn("above-peer-mean", row["observations"])
+        self.assertIn("market-missing-book", row["counterevidence"])
+        self.assertEqual(context["peer_ranking"]["24"]["rows"][0]["symbol"], winner)
+
+    def test_peer_context_does_not_rank_a_partial_peer_set(self):
+        prices = {s: series(s, 1) for s in WATCH}
+        del prices["BTCUSDT"][4]
+        context = intelligence_report(prices, {}, NOW, include_context=True)["opportunity_context"]
+        self.assertFalse(context["peer_ranking"]["24"]["rows"])
+        self.assertEqual(context["symbols"]["ETHUSDT"]["24"]["missing_peers"], ("BTCUSDT",))
+        self.assertEqual(context["symbols"]["BTCUSDT"]["24"]["reason"], "missing-hourly-close")
+        self.assertEqual(len(context["peer_ranking"]["4"]["rows"]), 5)

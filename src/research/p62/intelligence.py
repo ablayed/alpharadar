@@ -137,9 +137,45 @@ def _concentration(exposure):
             "largest_weight": max(weights.values()), "effective_assets": 1 / hhi}
 
 
+def _peer_context(samples, hours_by_horizon):
+    """Compare like-for-like windows without substituting a changing peer basket."""
+    by_symbol = {symbol: {} for symbol in samples}
+    ranks = {}
+    field = "return_minus_peer_mean_pct_points"
+    for hours in hours_by_horizon:
+        label = str(hours)
+        aligned = {symbol: item["horizons"][label].get("return_pct") for symbol, item in samples.items()}
+        ranks[label] = {"rows": [], "unranked": {}}
+        for symbol, value in aligned.items():
+            item = samples[symbol]
+            record = {"counterevidence": tuple(item["counterevidence"])}
+            by_symbol[symbol][label] = record
+            missing = tuple(peer for peer, ret in aligned.items() if peer != symbol and ret is None)
+            if value is None or missing:
+                reason = item["horizons"][label].get("reason", "incomplete-peer-basket")
+                record.update(status="unavailable", reason=reason, missing_peers=missing)
+                ranks[label]["unranked"][symbol] = reason
+                continue
+            peers = [ret for peer, ret in aligned.items() if peer != symbol]
+            delta = value - sum(peers) / len(peers)
+            observations = []
+            if delta > ZERO:
+                observations.append("above-peer-mean")
+            if item["horizons"][label]["volume"].get("unusual_volume"):
+                observations.append("unusual-reported-volume")
+            if delta < ZERO:
+                record["counterevidence"] += ("below-peer-mean",)
+            record.update(status="descriptive-only", peer_count=len(peers),
+                          observations=tuple(observations), **{field: delta})
+            ranks[label]["rows"].append({"symbol": symbol, "value": delta})
+        ranks[label]["rows"].sort(key=lambda row: (-row["value"], row["symbol"]))
+    return {"status": "descriptive-only", "metric": field, "symbols": by_symbol,
+            "peer_ranking": ranks, "limit": "fixed watchlist, not sector performance or an entry signal"}
+
+
 def intelligence_report(
     candles_by_symbol, books_by_symbol, as_of, *,
-    target_notional=Decimal("50"), exposure_by_symbol=None, include_weekly=False,
+    target_notional=Decimal("50"), exposure_by_symbol=None, include_weekly=False, include_context=False,
 ):
     """Observe hourly closes; optional 7d needs 169 causal slots including both endpoints."""
     if not isinstance(as_of, datetime) or as_of.utcoffset() != timedelta(0):
@@ -236,6 +272,7 @@ def intelligence_report(
                 "cost_reference": _ranking(samples, 24, "observed_return_less_hurdle_pct_points"),
             },
             "correlations_24h": correlations, "concentration": _concentration(exposure_by_symbol),
+            **({"opportunity_context": _peer_context(samples, horizons_hours)} if include_context else {}),
             "limits": ("historical observations, not a prediction",
                        "cost hurdle uses one top-of-book snapshot, not realized fills",
                        "no sector or investment inference from five symbols"),
