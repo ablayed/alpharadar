@@ -126,21 +126,25 @@ def _wait_until(guard, at):
         guard.sleep(seconds)
 
 
-def _valuation(spot, guard, deadline):
+def _valuation(spot, guard, deadline, attempts):
     # A distinct request after the execution interval; never reuse an execution
     # quote to make a conveniently available mark. The local cap bounds attempt
     # starts and quote admission; the global watchdog bounds blocked I/O.
     _wait_until(guard, deadline + timedelta(milliseconds=10))
     cutoff = deadline + timedelta(seconds=MARK_WINDOW_SECONDS)
-    attempts = []
     reason = "valuation-window-expired"
     for _ in range(MAX_MARK_READS):
         if guard.clock() >= cutoff:
             break
-        mark, reason = _try(guard, spot.top)
-        observed = guard.clock()
+        try:
+            mark, reason = _try(guard, spot.top)
+            observed = guard.clock()
+        except TrialStop as exc:
+            attempts.append(str(exc))
+            raise
         if mark is not None:
             if mark.symbol != SYMBOL or mark.available_at > observed:
+                attempts.append("invalid-valuation-quote-provenance")
                 raise ValueError("invalid valuation quote provenance")
             reason = check_book(mark, observed)
             if reason is None and mark.event_at < deadline:
@@ -159,7 +163,7 @@ def _valuation(spot, guard, deadline):
     return None, guard.clock(), reason, attempts
 
 
-def _frame(spot, guard):
+def _frame(spot, guard, mark_attempts):
     candles, feed_reason = _try(guard, spot.candles)
     decision = guard.clock()
     candles = tuple(candles or ())
@@ -191,7 +195,7 @@ def _frame(spot, guard):
         diagnostics["execution_reads"].append(reason or "accepted")
         if observed < deadline:
             guard.sleep(min(1, (deadline - observed).total_seconds()))
-    mark, mark_at, mark_reason, mark_reads = _valuation(spot, guard, deadline)
+    mark, mark_at, mark_reason, mark_reads = _valuation(spot, guard, deadline, mark_attempts)
     diagnostics["mark_reason"] = mark_reason
     diagnostics["mark_reads"] = mark_reads
     return Frame(decision, candles, tuple(books[t] for t in sorted(books)), mark_at, mark), diagnostics
@@ -249,12 +253,16 @@ def capture_session(
     _write(folder / "config.json", config)
     previous = _digest(config)
     reason = "completed"
+    mark_attempts = []
+    cycle = 0
     try:
         for i in range(1, cycles + 1):
+            mark_attempts = []
+            cycle = i
             if not guard.fits(35):
                 raise TrialStop("comparison-time-limit")
             started = guard.clock()
-            frame, diagnostics = _frame(spot, guard)
+            frame, diagnostics = _frame(spot, guard, mark_attempts)
             diagnostics["elapsed_ms"] = guard.elapsed_ms
             payload = {"index": i, "previous": previous, "frame": frame, "diagnostics": diagnostics}
             previous = _digest(payload)
@@ -272,5 +280,7 @@ def capture_session(
     verified = verify_capture(folder)
     output = {"mode": "supervised-paper-comparison", "stop_reason": reason,
               "elapsed_ms": guard.elapsed_ms, **verified}
+    if cycle > verified["completed_cycles"] and mark_attempts:
+        output["incomplete_cycle_mark_reads"] = {"cycle": cycle, "reasons": mark_attempts}
     _write(folder / "report.json", output)
     return output

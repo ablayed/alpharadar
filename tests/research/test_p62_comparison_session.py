@@ -191,6 +191,23 @@ class ComparisonCaptureTests(unittest.TestCase):
         self.assertEqual(result["stop_reason"], "trial-clock-discrepancy")
         self.assertEqual(result["completed_cycles"], 0)
         self.assertEqual(self.feed.book_count, 4)
+        self.assertEqual(result["incomplete_cycle_mark_reads"], {
+            "cycle": 1, "reasons": ["trial-clock-discrepancy"],
+        })
+
+    def test_terminal_mark_error_preserves_earlier_rejection_and_stops(self):
+        def malformed(_symbol, _at):
+            raise MarketError("market-schema")
+
+        self.feed.fail_book = {4}
+        self.feed.book_fixtures = {5: malformed}
+        result = self.execute(cycles=2)
+        self.assertEqual(result["stop_reason"], "comparison-market-schema")
+        self.assertEqual(result["completed_cycles"], 0)
+        self.assertEqual(result["incomplete_cycle_mark_reads"], {
+            "cycle": 1, "reasons": ["market-transport", "comparison-market-schema"],
+        })
+        self.assertEqual(self.feed.book_count, 5)
 
     def test_excessive_cycles_or_bad_code_id_do_not_touch_transport(self):
         for cycles, sha in ((13, SHA), (0, SHA), (1, "short")):
