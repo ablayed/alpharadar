@@ -55,13 +55,37 @@ class OrchestrationTests(unittest.TestCase):
 
     def test_cli_rejects_unscoped_or_implicit_inputs(self):
         for args in ([], ["--live"], ["--credentials", "fixture-only"],
-                     ["--public-once", "--url", "invalid"], ["--public"]):
+                     ["--public-once", "--url", "invalid"], ["--public"],
+                     ["--synthetic", "--session-steps", "2"],
+                     ["--public-session", "--session-steps", "1"],
+                     ["--public-session", "--session-steps", "9"]):
             with self.subTest(args=args), contextlib.redirect_stderr(io.StringIO()):
                 with patch("src.research.p62.__main__.BitgetSpot",
                            side_effect=AssertionError("network")):
                     with self.assertRaises(SystemExit) as exc:
                         main(args)
                     self.assertEqual(exc.exception.code, 2)
+
+    def test_new_public_modes_use_only_scoped_injected_services(self):
+        stdout = io.StringIO()
+        with (contextlib.redirect_stdout(stdout),
+              patch("src.research.p62.__main__.BitgetSpot") as provider,
+              patch("src.research.p62.__main__._local_database") as database,
+              patch("src.research.p62.operations.supervised_session",
+                    return_value={"mode": "paper-only"}) as session,
+              patch("src.research.p62.radar.radar_report",
+                    return_value={"mode": "descriptive-only"}) as radar):
+            self.assertEqual(main(["--descriptive-radar"]), 0)
+            database.assert_not_called()
+            radar.assert_called_once()
+            self.assertIs(radar.call_args.args[0], provider.return_value)
+            self.assertEqual(main(["--public-session", "--session-steps", "2"]), 0)
+            database.assert_called_once()
+            session.assert_called_once()
+            self.assertIs(session.call_args.args[0], database.return_value)
+            self.assertEqual(session.call_args.kwargs["steps"], 2)
+        self.assertEqual([json.loads(row)["mode"] for row in stdout.getvalue().splitlines()],
+                         ["descriptive-only", "paper-only"])
 
 
 if __name__ == "__main__":

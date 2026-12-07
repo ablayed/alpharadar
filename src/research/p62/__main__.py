@@ -1,4 +1,4 @@
-"""One bounded AlphaRadar P6.2 paper step; never connects to private APIs."""
+"""Supervised AlphaRadar paper operations; never connects to private APIs."""
 import argparse
 import json
 import time
@@ -142,11 +142,28 @@ def main(argv=None):
     mode.add_argument("--synthetic", action="store_true")
     mode.add_argument("--public-once", action="store_true")
     mode.add_argument("--descriptive-watchlist", action="store_true")
+    mode.add_argument("--public-session", action="store_true")
+    mode.add_argument("--descriptive-radar", action="store_true")
+    parser.add_argument("--session-steps", type=int, choices=range(2, 9))
     args = parser.parse_args(argv)
+    if args.session_steps is not None and not args.public_session:
+        parser.error("--session-steps requires --public-session")
     if args.synthetic:
         result = fixture_smoke()
     elif args.descriptive_watchlist:
         result = {"mode": "descriptive-only", "watchlist": descriptive_watchlist(BitgetSpot())}
+    elif args.descriptive_radar:
+        from .radar import radar_report
+
+        result = radar_report(BitgetSpot(), utc_now)
+    elif args.public_session:
+        from .operations import supervised_session
+
+        steps = args.session_steps or 4
+        result = supervised_session(
+            _local_database(), BitgetSpot(), run_once, utc_now, time.sleep,
+            steps=steps, max_seconds=steps * 65 + 40,
+        )
     else:
         with PaperAccount(_local_database()) as account:
             result = run_once(account, BitgetSpot())
