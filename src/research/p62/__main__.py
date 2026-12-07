@@ -149,12 +149,22 @@ def main(argv=None):
     mode.add_argument("--descriptive-radar", action="store_true")
     mode.add_argument("--unattended-trial", action="store_true")
     mode.add_argument("--trial-status", action="store_true")
+    mode.add_argument("--synthetic-comparison", action="store_true")
+    mode.add_argument("--synthetic-intelligence", action="store_true")
     parser.add_argument("--session-steps", type=int, choices=range(2, 9))
     args = parser.parse_args(argv)
     if args.session_steps is not None and not args.public_session:
         parser.error("--session-steps requires --public-session")
     if args.synthetic:
         result = fixture_smoke()
+    elif args.synthetic_comparison:
+        from .comparison import synthetic_comparison
+
+        result = synthetic_comparison()
+    elif args.synthetic_intelligence:
+        from .intelligence import synthetic_intelligence
+
+        result = synthetic_intelligence()
     elif args.descriptive_watchlist:
         result = {"mode": "descriptive-only", "watchlist": descriptive_watchlist(BitgetSpot())}
     elif args.descriptive_radar:
