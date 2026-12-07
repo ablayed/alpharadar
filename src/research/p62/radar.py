@@ -6,7 +6,10 @@ from decimal import Context, Decimal, localcontext
 from .market import MarketError, check_book, check_history, visible_history
 
 WATCH = ("BTCUSDT", "ETHUSDT", "TAOUSDT", "PENDLEUSDT", "AAVEUSDT")
-WINDOW = 11  # Ten one-minute close-to-close returns.
+HORIZONS = (5, 10, 30)
+BASELINE_MINUTES = 10
+WINDOW = BASELINE_MINUTES + 1  # 10 close-to-close returns need 11 closes.
+CANDLE_LIMIT = max(HORIZONS) + 2  # Includes one potentially open bar.
 HUNDRED = Decimal(100)
 BPS = Decimal(10000)
 VOLUME_MULTIPLE = Decimal(2)
@@ -72,64 +75,140 @@ def _liquidity(book, symbol, as_of):
     }
 
 
+def _window_metrics(rows, as_of):
+    return {
+        "status": "descriptive-only",
+        "window_first_close": rows[0].event_at,
+        "window_last_close": rows[-1].event_at,
+        "last_close_received_at": rows[-1].received_at,
+        "last_close_available_at": rows[-1].available_at,
+        "candles_as_of": as_of,
+        **_price_metrics(rows),
+        **_volume_metrics(rows),
+    }
+
+
+def _regime(horizons):
+    # Agreement of 5m and 30m directions is a snapshot descriptor, not a model.
+    short, long = (horizons[str(m)].get("window_direction") for m in (5, 30))
+    if short is None or long is None:
+        return {"status": "unavailable", "reason": "incomplete-5m-or-30m"}
+    return {
+        "status": "descriptive-only",
+        "rule": "agreement of 5m and 30m close direction",
+        "label": f"aligned-{short}" if short == long else "mixed-directions",
+    }
+
+
+def _relative(metric, rows, btc):
+    if btc is None:
+        metric["relative_btc_reason"] = "btc-unavailable"
+    elif tuple(c.event_at for c in rows) != tuple(c.event_at for c in btc):
+        metric["relative_btc_reason"] = "unaligned-btc-window"
+    else:
+        with localcontext(METRIC_CONTEXT):
+            metric["relative_btc_return_pct"] = HUNDRED * (
+                (rows[-1].close * btc[0].close) / (rows[0].close * btc[-1].close) - 1
+            )
+
+
+def _relative_ranking(samples):
+    # A descriptive sort only. No weighting, liquidity screen, or recommendations.
+    values = []
+    unranked = {}
+    for symbol, item in samples.items():
+        if symbol == "BTCUSDT":
+            continue
+        baseline = item["horizons"][str(BASELINE_MINUTES)]
+        if "relative_btc_return_pct" not in baseline:
+            unranked[symbol] = baseline.get("relative_btc_reason", baseline.get("reason"))
+        else:
+            values.append((symbol, baseline["relative_btc_return_pct"]))
+    # Stable two-pass sort avoids applying ambient Decimal context via unary minus.
+    values.sort(key=lambda x: x[0])
+    values.sort(key=lambda x: x[1], reverse=True)
+    return {
+        "mode": "descriptive-only",
+        "benchmark": "BTCUSDT",
+        "metric": "relative_btc_return_pct",
+        "horizon_minutes": BASELINE_MINUTES,
+        "direction": "descending",
+        "tie_break": "symbol-ascending",
+        "ranked": [
+            {"rank": i, "symbol": symbol, "relative_btc_return_pct": value}
+            for i, (symbol, value) in enumerate(values, start=1)
+        ],
+        "unranked": unranked,
+    }
+
+
 def radar_report(spot, clock):
     """Read independent snapshots; compare only identical UTC close windows."""
     samples = {}
     rows_by_symbol = {}
     for symbol in WATCH:
         try:
-            candles = tuple(spot.candles(symbol))
+            candles = tuple(spot.candles(symbol, limit=CANDLE_LIMIT))
         except MarketError as exc:
-            samples[symbol] = {"status": "unavailable", "reason": exc.reason}
-            continue
-
-        # Evaluate at actual reception; never backdate a symbol to a prior request.
-        decision_at: datetime = clock()
-        reason = check_history(candles, decision_at, required=WINDOW)
-        rows = visible_history(candles, decision_at)[-WINDOW:]
-        if reason is None and any(row.symbol != symbol for row in rows):
-            reason = "market-mixed-symbols"
-        if reason:
-            samples[symbol] = {"status": "unavailable", "reason": reason}
-            continue
-
-        with localcontext(METRIC_CONTEXT):
-            item = {
-                "status": "descriptive-only",
-                "window_first_close": rows[0].event_at,
-                "window_last_close": rows[-1].event_at,
-                "last_close_received_at": rows[-1].received_at,
-                "last_close_available_at": rows[-1].available_at,
-                "candles_as_of": decision_at,
-                **_price_metrics(rows),
-                **_volume_metrics(rows),
+            samples[symbol] = {
+                "status": "unavailable",
+                "reason": exc.reason,
+                "horizons": {str(m): {"status": "unavailable", "reason": exc.reason}
+                             for m in HORIZONS},
+                "regime": {"status": "unavailable", "reason": "incomplete-5m-or-30m"},
             }
-            try:
-                book = spot.top(symbol)
-                item.update(_liquidity(book, symbol, clock()))
-            except MarketError as exc:
-                item.update(liquidity_status="unavailable", liquidity_reason=exc.reason)
-        rows_by_symbol[symbol] = rows
+            continue
+
+        # Evaluate at actual observation time; never backdate to a prior request.
+        decision_at: datetime = clock()
+        visible = visible_history(candles, decision_at)
+        horizons = {}
+        selected = {}
+        with localcontext(METRIC_CONTEXT):
+            for minutes in HORIZONS:
+                count = minutes + 1
+                reason = check_history(visible, decision_at, required=count)
+                rows = visible[-count:]
+                if reason is None and any(row.symbol != symbol for row in rows):
+                    reason = "market-mixed-symbols"
+                if reason:
+                    horizons[str(minutes)] = {"status": "unavailable", "reason": reason}
+                else:
+                    horizons[str(minutes)] = _window_metrics(rows, decision_at)
+                    selected[minutes] = rows
+
+            # Keep the original top-level 10m metrics for existing consumers.
+            baseline = horizons[str(BASELINE_MINUTES)]
+            item = {**baseline, "horizons": horizons, "regime": _regime(horizons)}
+            if selected:
+                # If only shorter coverage passes, retain the 10m reason inside the horizon.
+                item["status"] = "descriptive-only"
+                item.pop("reason", None)
+                try:
+                    book = spot.top(symbol)
+                    item.update(_liquidity(book, symbol, clock()))
+                except MarketError as exc:
+                    item.update(liquidity_status="unavailable", liquidity_reason=exc.reason)
+        rows_by_symbol[symbol] = selected
         samples[symbol] = item
 
-    btc = rows_by_symbol.get("BTCUSDT")
-    btc_window = None if btc is None else tuple(c.event_at for c in btc)
-    for symbol, rows in rows_by_symbol.items():
+    btc = rows_by_symbol.get("BTCUSDT", {})
+    for symbol, selected in rows_by_symbol.items():
         item = samples[symbol]
-        if btc is None:
-            item["relative_btc_reason"] = "btc-unavailable"
-        elif tuple(c.event_at for c in rows) != btc_window:
-            item["relative_btc_reason"] = "unaligned-btc-window"
-        else:
-            with localcontext(METRIC_CONTEXT):
-                item["relative_btc_return_pct"] = HUNDRED * (
-                    (rows[-1].close * btc[0].close) / (rows[0].close * btc[-1].close) - 1
-                )
+        for minutes, rows in selected.items():
+            metric = item["horizons"][str(minutes)]
+            _relative(metric, rows, btc.get(minutes))
+            if minutes == BASELINE_MINUTES:
+                for key in ("relative_btc_return_pct", "relative_btc_reason"):
+                    if key in metric:
+                        item[key] = metric[key]
 
     return {
         "mode": "descriptive-only",
         "venue": "Bitget spot",
-        "window_one_minute_returns": WINDOW - 1,
+        "window_one_minute_returns": BASELINE_MINUTES,
+        "horizons_minutes": HORIZONS,
         "volume_flag_multiple": VOLUME_MULTIPLE,
+        "ranking": _relative_ranking(samples),
         "symbols": samples,
     }

@@ -79,13 +79,16 @@ def descriptive_watchlist(spot, clock=utc_now):
     return report
 
 
-def _local_database():
+def _local_database(name="pilot.db", *, create=True):
+    if name not in {"pilot.db", "trial-v1-paper.db", "trial-v1-health.db"}:
+        raise ValueError("unsupported local simulation state")
     root = Path(__file__).resolve().parents[3]
     folder = root / ".tmp" / "p62-paper"
-    file = folder / "pilot.db"
+    file = folder / name
     if folder.resolve() != folder or file.resolve() != file:
         raise RuntimeError("linked paper state is not permitted")
-    folder.mkdir(parents=True, exist_ok=True)
+    if create:
+        folder.mkdir(parents=True, exist_ok=True)
     return file
 
 
@@ -144,6 +147,8 @@ def main(argv=None):
     mode.add_argument("--descriptive-watchlist", action="store_true")
     mode.add_argument("--public-session", action="store_true")
     mode.add_argument("--descriptive-radar", action="store_true")
+    mode.add_argument("--unattended-trial", action="store_true")
+    mode.add_argument("--trial-status", action="store_true")
     parser.add_argument("--session-steps", type=int, choices=range(2, 9))
     args = parser.parse_args(argv)
     if args.session_steps is not None and not args.public_session:
@@ -156,16 +161,45 @@ def main(argv=None):
         from .radar import radar_report
 
         result = radar_report(BitgetSpot(), utc_now)
+    elif args.trial_status:
+        from .trial import trial_status
+
+        result = trial_status(_local_database("trial-v1-health.db", create=False))
+    elif args.unattended_trial:
+        from .economics import economic_report
+        from .trial import unattended_trial
+
+        path = _local_database("trial-v1-paper.db")
+        result = unattended_trial(
+            path, _local_database("trial-v1-health.db"),
+            BitgetSpot(), run_once, utc_now, time.sleep, steps=5, max_seconds=390,
+            require_fresh_account=True,
+        )
+        if result["health"]["state"] == "finished" and result["stop_reason"] in {
+            "completed", "trial-time-limit",
+        } and result["account"] is not None and result["account"]["pending"] is None:
+            mark = result["terminal_mark"]
+            result["economics"] = economic_report(
+                path, result["account"], None if mark is None else mark["book"],
+            )
+        else:
+            result["economics"] = None
     elif args.public_session:
         from .operations import supervised_session
+        from .trial import paper_process_lock
 
         steps = args.session_steps or 4
-        result = supervised_session(
-            _local_database(), BitgetSpot(), run_once, utc_now, time.sleep,
-            steps=steps, max_seconds=steps * 65 + 40,
-        )
+        path = _local_database()
+        with paper_process_lock(path):
+            result = supervised_session(
+                path, BitgetSpot(), run_once, utc_now, time.sleep,
+                steps=steps, max_seconds=steps * 65 + 40,
+            )
     else:
-        with PaperAccount(_local_database()) as account:
+        from .trial import paper_process_lock
+
+        path = _local_database()
+        with paper_process_lock(path), PaperAccount(path) as account:
             result = run_once(account, BitgetSpot())
     print(json.dumps(result, default=_json_default, sort_keys=True, separators=(",", ":")))
     return 0

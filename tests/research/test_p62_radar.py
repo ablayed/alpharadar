@@ -5,7 +5,7 @@ from decimal import Decimal, localcontext
 import unittest
 
 from src.research.p62.market import Book, Candle, MarketError
-from src.research.p62.radar import WATCH, WINDOW, radar_report
+from src.research.p62.radar import CANDLE_LIMIT, WATCH, WINDOW, radar_report
 
 D = Decimal
 END = datetime(2040, 1, 1, 0, 10, tzinfo=UTC)
@@ -16,9 +16,9 @@ MIN = timedelta(minutes=1)
 def rows(symbol, *, end=END, price_range=None, last_volume=3, volume=1):
     prices = price_range or [100] * WINDOW
     return tuple(
-        Candle(symbol, end - (WINDOW - 1 - i) * MIN,
+        Candle(symbol, end - (len(prices) - 1 - i) * MIN,
                max(END, end), max(END, end), D(p), D(p), D(p), D(p),
-               D(last_volume if i == WINDOW - 1 else volume))
+               D(last_volume if i == len(prices) - 1 else volume))
         for i, p in enumerate(prices)
     )
 
@@ -28,8 +28,10 @@ class Spot:
         self.rows = {symbol: rows(symbol) for symbol in WATCH}
         self.books = {s: Book(s, END, END, END, D(99), D(101), D(2), D(3)) for s in WATCH}
         self.top_calls = []
+        self.candle_calls = []
 
-    def candles(self, symbol):
+    def candles(self, symbol, *, limit):
+        self.candle_calls.append((symbol, limit))
         if isinstance(self.rows[symbol], MarketError):
             raise self.rows[symbol]
         return self.rows[symbol]
@@ -83,11 +85,51 @@ class RadarTest(unittest.TestCase):
         )
         report = radar_report(s, lambda: NOW)
         self.assertEqual(
-            [report["symbols"][x]["reason"] for x in WATCH],
+            [report["symbols"][x]["horizons"]["10"]["reason"] for x in WATCH],
             ["market-missing-candles", "market-stale-candles", "market-candle-gap",
              "market-duplicate-candle", "market-missing-candles"],
         )
-        self.assertEqual(s.top_calls, [])
+        self.assertEqual(s.top_calls, ["TAOUSDT"])
+        self.assertEqual(report["symbols"]["TAOUSDT"]["horizons"]["5"]["status"],
+                         "descriptive-only")
+
+    def test_coverage_and_direction_agreement_are_per_horizon(self):
+        s = Spot()
+        s.rows["BTCUSDT"] = rows("BTCUSDT", price_range=[100] * 25 + [120] * 5 + [110])
+        report = radar_report(s, lambda: NOW)
+        btc = report["symbols"]["BTCUSDT"]
+        self.assertEqual(s.candle_calls, [(symbol, CANDLE_LIMIT) for symbol in WATCH])
+        self.assertEqual(report["horizons_minutes"], (5, 10, 30))
+        self.assertEqual(btc["horizons"]["5"]["window_first_close"], END - 5 * MIN)
+        self.assertEqual(btc["horizons"]["10"]["window_first_close"], END - 10 * MIN)
+        self.assertEqual(btc["horizons"]["30"]["window_first_close"], END - 30 * MIN)
+        self.assertEqual(btc["horizons"]["5"]["window_direction"], "falling")
+        self.assertEqual(btc["horizons"]["30"]["window_direction"], "rising")
+        self.assertEqual(btc["regime"]["label"], "mixed-directions")
+        eth = report["symbols"]["ETHUSDT"]
+        self.assertEqual(eth["horizons"]["30"]["reason"], "market-insufficient-candles")
+        self.assertEqual(eth["regime"]["status"], "unavailable")
+        self.assertIn("relative_btc_return_pct", eth["horizons"]["5"])
+        self.assertNotIn("relative_btc_return_pct", eth["horizons"]["30"])
+
+    def test_ranking_relative_baseline_ties_and_explicit_missing(self):
+        s = Spot()
+        s.rows["TAOUSDT"] = rows("TAOUSDT", price_range=[100] * 10 + [150])
+        for symbol in ("ETHUSDT", "AAVEUSDT"):
+            s.rows[symbol] = rows(symbol, price_range=[100] * 10 + [125])
+        s.rows["PENDLEUSDT"] = rows("PENDLEUSDT", end=END - MIN)
+        ranking = radar_report(s, lambda: NOW)["ranking"]
+        self.assertEqual(ranking["horizon_minutes"], 10)
+        self.assertEqual([v["symbol"] for v in ranking["ranked"]],
+                         ["TAOUSDT", "AAVEUSDT", "ETHUSDT"])
+        self.assertEqual([v["rank"] for v in ranking["ranked"]], [1, 2, 3])
+        self.assertEqual([v["relative_btc_return_pct"] for v in ranking["ranked"]],
+                         [D(50), D(25), D(25)])
+        self.assertEqual(ranking["unranked"], {"PENDLEUSDT": "unaligned-btc-window"})
+        s.rows["BTCUSDT"] = ()
+        ranking = radar_report(s, lambda: NOW)["ranking"]
+        self.assertEqual(ranking["ranked"], [])
+        self.assertEqual(set(ranking["unranked"].values()), {"btc-unavailable"})
 
     def test_misaligned_btc_relative_rejected_but_own_window_usable(self):
         s = Spot()

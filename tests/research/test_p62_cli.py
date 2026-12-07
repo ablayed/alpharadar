@@ -71,6 +71,7 @@ class OrchestrationTests(unittest.TestCase):
         with (contextlib.redirect_stdout(stdout),
               patch("src.research.p62.__main__.BitgetSpot") as provider,
               patch("src.research.p62.__main__._local_database") as database,
+              patch("src.research.p62.trial.paper_process_lock") as lock,
               patch("src.research.p62.operations.supervised_session",
                     return_value={"mode": "paper-only"}) as session,
               patch("src.research.p62.radar.radar_report",
@@ -84,8 +85,27 @@ class OrchestrationTests(unittest.TestCase):
             session.assert_called_once()
             self.assertIs(session.call_args.args[0], database.return_value)
             self.assertEqual(session.call_args.kwargs["steps"], 2)
+            lock.assert_called_once_with(database.return_value)
         self.assertEqual([json.loads(row)["mode"] for row in stdout.getvalue().splitlines()],
                          ["descriptive-only", "paper-only"])
+
+    def test_one_shot_trial_uses_separate_fixed_paths_and_limits(self):
+        mock_result = {"mode": "unattended-paper-only", "health": {"state": "interrupted-cycle"},
+                       "stop_reason": "trial-interrupted"}
+        with (contextlib.redirect_stdout(io.StringIO()),
+              patch("src.research.p62.__main__._local_database", side_effect=lambda name, **_: name),
+              patch("src.research.p62.__main__.BitgetSpot") as feed,
+              patch("src.research.p62.trial.trial_status", return_value={"state": "absent"}) as status,
+              patch("src.research.p62.trial.unattended_trial", return_value=mock_result) as trial):
+            self.assertEqual(main(["--trial-status"]), 0)
+            feed.assert_not_called()
+            status.assert_called_once_with("trial-v1-health.db")
+            self.assertEqual(main(["--unattended-trial"]), 0)
+            self.assertEqual(trial.call_args.args[:2], ("trial-v1-paper.db", "trial-v1-health.db"))
+            self.assertEqual(trial.call_args.kwargs, {
+                "steps": 5, "max_seconds": 390, "require_fresh_account": True,
+            })
+            self.assertIsNone(mock_result["economics"])
 
 
 if __name__ == "__main__":
