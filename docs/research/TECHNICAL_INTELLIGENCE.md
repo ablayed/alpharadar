@@ -51,6 +51,21 @@ math and causality, not market profitability. No new data access, credentials,
 orders, spending, paper promotion, unattended operation or deployment.
 
 
+### Asset report and reference checks
+
+Run `python -B -m src.research.p62 --synthetic-asset-report` for one fixture.
+It separates coverage, trends and trend strength, structure, secondary
+momentum/volatility/participation, technical levels and their availability,
+market friction, supporting/contradictory conditions and typed synthetic
+catalysts. Unavailable positioning, valuation and forecasts stay unavailable.
+Nothing computes confidence probabilities or sends orders.
+
+The independent NumPy equations use nonlinear synthetic prefixes to verify
+20 equivalent numeric outputs, and verify nine warm-up boundaries. This
+is not blanket TA-Lib runtime parity: MACD seeds, flat RSI, OBV origin and
+rolling typical-price VWAP conventions can differ. Preserve these contracts
+and test external versions only when available without changing dependencies.
+
 ### Local milestone evidence
 
 The independently reviewed V1 is deliberately offline. A 120-bar sliding seed

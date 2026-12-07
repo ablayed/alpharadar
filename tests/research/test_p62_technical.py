@@ -108,3 +108,37 @@ class TechnicalReportTests(TestCase):
         self.assertEqual(annual["closed_bars"], 1)
         self.assertIsNone(annual["indicator_values"]["ema_20"])
         self.assertNotIn("order", report)
+
+    def test_incomplete_four_hour_is_not_used(self):
+        data = hours(24)
+        point = ANCHOR + 3*HOUR
+        extra = [candle(ANCHOR + i*HOUR, 600 + i) for i in (1, 2, 3)]
+        before = technical_snapshot(data, "BTCUSDT", ANCHOR, timeframes=("4h",))
+        after = technical_snapshot([*data, *extra], "BTCUSDT", point, timeframes=("4h",))
+        a, b = (x["timeframes"]["4h"] for x in (before, after))
+        for field in ("last_close_at", "last_available_at", "closed_bars",
+                      "indicator_values", "structure"):
+            self.assertEqual(a[field], b[field])
+        self.assertEqual(b["last_close_at"], ANCHOR)
+
+    def test_leap_month_requires_february_29_and_does_not_bridge_missing_day(self):
+        end = datetime(2040, 3, 1, tzinfo=UTC)
+        data = hours(29*24, end=end)
+        february = technical_snapshot(data, "BTCUSDT", end, timeframes=("1mo",))
+        self.assertEqual(february["timeframes"]["1mo"]["closed_bars"], 1)
+        hole = technical_snapshot(data[:-24] + data[-23:], "BTCUSDT", end,
+                                  timeframes=("1mo",))
+        self.assertEqual(hole["timeframes"]["1mo"]["reason"], "gap-or-delayed-source-close")
+
+    def test_swing_availability_includes_confirmation_receipt_delay(self):
+        values = [100, 101, 110, 101, 102]
+        data = [candle(ANCHOR - (4-i)*HOUR, v) for i, v in enumerate(values)]
+        data[-1] = candle(ANCHOR, values[-1], delay=timedelta(seconds=2))
+        before = technical_snapshot(data, "BTCUSDT", ANCHOR-HOUR, timeframes=("1h",))
+        self.assertIsNone(before["timeframes"]["1h"]["structure"]["swing_high"])
+        after = technical_snapshot(data, "BTCUSDT", ANCHOR+timedelta(seconds=2),
+                                   timeframes=("1h",))["timeframes"]["1h"]
+        self.assertEqual(after["structure"]["swing_high"], 111)
+        self.assertEqual(after["event_clocks"]["swing_high_anchor_close_at"], ANCHOR-2*HOUR)
+        self.assertEqual(after["event_clocks"]["swing_high_known_at_available_at"],
+                         ANCHOR+timedelta(seconds=2))
