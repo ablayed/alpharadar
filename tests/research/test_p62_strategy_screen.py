@@ -72,7 +72,7 @@ class StrategyScreenTests(TestCase):
 
     def test_rank_match_uses_common_planned_exposure(self):
         r = scenarios(tape())["base"]
-        rank, matched = r["relative_strength"], r["relative_strength_planned_exposure_passive"]
+        rank, matched = r["relative_strength"], r["relative_strength_planned_exposure_dynamic_equal_weight"]
         self.assertEqual(len(rank["open_units"]), 2)
         self.assertEqual(len(matched["open_units"]), 5)
         self.assertAlmostEqual(rank["mean_planned_exposure"], matched["mean_planned_exposure"])

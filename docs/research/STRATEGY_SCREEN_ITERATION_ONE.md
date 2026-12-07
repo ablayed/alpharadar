@@ -6,9 +6,9 @@ quality-gated historical observations. A result is not a confirmation.
 - Separate 1,000 USDT simulated sleeves for cash, frozen first-opportunity
   five-way equal-weight static hold, and each rule. Every target is at most 16%
   per asset and 80% total; valuation drift can differ from targets. Each rule
-  has an equal-weight passive basket scaled to its contemporaneous planned
+  has a dynamic equal-weight comparison basket scaled to its contemporaneous planned
   total target. That comparator deliberately removes selection, not timing;
-  its realized exposure may differ and is reported.
+  its realized exposure may differ and is reported, including maximum and cap breaches.
 - Q2/Q3/Q4 2025 are stand-alone evaluation folds with expanding development
   boundary January 1. The fixed rules do not fit model parameters. Each fold
   starts cash; 25 contiguous hours form features. Exposure is sampled every

@@ -186,6 +186,8 @@ class _Portfolio:
             "modeled_terminal_exit_friction": self.last[1] if self.last is not None else None,
             "turnover_quote": self.turnover,
             "mean_marked_exposure": sum(self.exposures) / marks if marks else None,
+            "max_marked_exposure": max(self.exposures) if marks else None,
+            "marks_above_exposure_target_cap": sum(v > MAX_EXPOSURE for v in self.exposures),
             "mean_planned_exposure": (
                 sum(self.target_weights) / len(self.target_weights) if self.target_weights else 0.0
             ),
@@ -205,7 +207,7 @@ def _simulate(
 ) -> dict[str, object]:
     portfolios = {p: _Portfolio(rates) for p in (
         "cash", "static_five_equal", *POLICIES,
-        *(f"{p}_planned_exposure_passive" for p in POLICIES),
+        *(f"{p}_planned_exposure_dynamic_equal_weight" for p in POLICIES),
     )}
     decision = start + AVAILABILITY_LAG
     static_initiated = False
@@ -239,7 +241,7 @@ def _simulate(
                     portfolios[name].events["signal_cash_ticks"] += 1
                 portfolios[name].rebalance(weights, features, opens)
                 matched = {s: sum(weights.values()) / len(SYMBOLS) for s in SYMBOLS} if weights else {}
-                portfolios[f"{name}_planned_exposure_passive"].rebalance(matched, features, opens)
+                portfolios[f"{name}_planned_exposure_dynamic_equal_weight"].rebalance(matched, features, opens)
         for p in portfolios.values():
             p.mark(opens)
         decision += 4 * HOUR
@@ -249,7 +251,7 @@ def _simulate(
     reports = {p: portfolio.report() for p, portfolio in portfolios.items()}
     for p in POLICIES:
         report = reports[p]
-        matched = portfolios[f"{p}_planned_exposure_passive"].last
+        matched = portfolios[f"{p}_planned_exposure_dynamic_equal_weight"].last
         static = portfolios["static_five_equal"].last
         equity = portfolios[p].last
         report["net_pnl_vs_matched"] = equity[0] - matched[0] if equity and matched else None
