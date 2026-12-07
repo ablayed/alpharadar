@@ -24,6 +24,7 @@ class Feed:
         self.fail_book = set()
         self.book_count = 0
         self.jump_clock = False
+        self.book_fixtures = {}
 
     def clock(self):
         return BASE + timedelta(seconds=self.wall)
@@ -54,6 +55,8 @@ class Feed:
             raise MarketError("market-transport")
         at = self.clock()
         self.calls.append(("book", at))
+        if self.book_count in self.book_fixtures:
+            return self.book_fixtures[self.book_count](symbol, at)
         return Book(symbol, at, at, at, D(59_999), D(60_001), D(1), D(1))
 
 
@@ -90,12 +93,13 @@ class ComparisonCaptureTests(unittest.TestCase):
 
     def test_network_failures_remain_visible_as_missing_not_fabricated(self):
         self.feed.fail_candles = True
-        self.feed.fail_book = {1, 2, 3, 4}
+        self.feed.fail_book = {1, 2, 3, 4, 5, 6}
         result = self.execute(cycles=1)
         diag = result["diagnostics"][0]
         self.assertEqual(diag["feed_reason"], "market-transport")
         self.assertEqual(diag["execution_reads"], ["market-transport"] * 3)
         self.assertEqual(diag["mark_reason"], "market-transport")
+        self.assertEqual(diag["mark_reads"], ["market-transport"] * 3)
         report = result["report"]
         self.assertEqual(report["shadow"]["counts"], {"data_quality_excluded": 1})
         self.assertIsNone(report["variants"]["p62-ewma"]["equity"])
@@ -136,6 +140,74 @@ class ComparisonCaptureTests(unittest.TestCase):
         self.assertEqual(result["stop_reason"], "comparison-market-schema")
         self.assertEqual(result["completed_cycles"], 0)
         self.assertEqual(self.feed.book_count, 0)
+
+    def test_mark_retry_admits_fresh_post_window_quote_on_third_read(self):
+        def stale(symbol, at):
+            return Book(symbol, at - timedelta(seconds=6), at, at,
+                        D(59_999), D(60_001), D(1), D(1))
+
+        def prewindow(symbol, at):
+            return Book(symbol, at - timedelta(seconds=2), at, at,
+                        D(59_999), D(60_001), D(1), D(1))
+
+        self.feed.book_fixtures = {4: stale, 5: prewindow}
+        result = self.execute(cycles=1)
+        self.assertEqual(result["diagnostics"][0]["mark_reads"], [
+            "market-stale-book", "pre-valuation-window-book", "accepted",
+        ])
+        self.assertEqual(result["report"]["variants"]["btc-hold-0.002"]["valuation_coverage"],
+                         {"admitted": 1, "scheduled": 1})
+
+    def test_depth_exhaustion_preserves_common_missing_valuation(self):
+        def thin(symbol, at):
+            return Book(symbol, at, at, at, D(59_999), D(60_001), D("0.01"), D(1))
+
+        self.feed.book_fixtures = dict.fromkeys((4, 5, 6), thin)
+        result = self.execute(cycles=1)
+        self.assertEqual(result["diagnostics"][0]["mark_reads"],
+                         ["insufficient-common-valuation-depth"] * 3)
+        self.assertIsNone(result["report"]["variants"]["cash"]["equity"])
+        self.assertEqual(self.feed.book_count, 6)
+
+    def test_mark_arriving_past_local_deadline_is_not_admitted(self):
+        def delayed(symbol, _at):
+            self.feed.sleep(8)
+            at = self.feed.clock()
+            return Book(symbol, at, at, at, D(59_999), D(60_001), D(1), D(1))
+
+        self.feed.book_fixtures = {4: delayed}
+        result = self.execute(cycles=1)
+        self.assertEqual(result["diagnostics"][0]["mark_reads"], ["valuation-window-expired"])
+        self.assertEqual(self.feed.book_count, 4)
+
+    def test_mark_clock_adjustment_aborts_without_retaining_invalid_frame(self):
+        def clock_step(symbol, _at):
+            self.feed.wall += 5
+            at = self.feed.clock()
+            return Book(symbol, at, at, at, D(59_999), D(60_001), D(1), D(1))
+
+        self.feed.book_fixtures = {4: clock_step}
+        result = self.execute(cycles=2)
+        self.assertEqual(result["stop_reason"], "trial-clock-discrepancy")
+        self.assertEqual(result["completed_cycles"], 0)
+        self.assertEqual(self.feed.book_count, 4)
+        self.assertEqual(result["incomplete_cycle_mark_reads"], {
+            "cycle": 1, "reasons": ["trial-clock-discrepancy"],
+        })
+
+    def test_terminal_mark_error_preserves_earlier_rejection_and_stops(self):
+        def malformed(_symbol, _at):
+            raise MarketError("market-schema")
+
+        self.feed.fail_book = {4}
+        self.feed.book_fixtures = {5: malformed}
+        result = self.execute(cycles=2)
+        self.assertEqual(result["stop_reason"], "comparison-market-schema")
+        self.assertEqual(result["completed_cycles"], 0)
+        self.assertEqual(result["incomplete_cycle_mark_reads"], {
+            "cycle": 1, "reasons": ["market-transport", "comparison-market-schema"],
+        })
+        self.assertEqual(self.feed.book_count, 5)
 
     def test_excessive_cycles_or_bad_code_id_do_not_touch_transport(self):
         for cycles, sha in ((13, SHA), (0, SHA), (1, "short")):

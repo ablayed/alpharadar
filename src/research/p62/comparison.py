@@ -115,7 +115,8 @@ def _mark(frame, balance, fill=None):
     book = frame.mark_book
     if book is None or book.symbol != SYMBOL or check_book(book, frame.mark_at):
         return None
-    if (fill is not None and book.event_at < fill.at
+    if (book.event_at < frame.at + EXECUTION.delay + EXECUTION.gap_limit
+            or fill is not None and book.event_at < fill.at
             or book.bid_size * DEPTH_FRACTION < balance.units):
         return None
     return _liquidate(balance.cash, balance.units, book.bid)

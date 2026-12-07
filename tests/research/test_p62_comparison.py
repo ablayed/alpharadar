@@ -86,6 +86,13 @@ class ComparisonTests(unittest.TestCase):
         self.assertEqual(result["valuation_coverage"], {"admitted": 1, "scheduled": 2})
         self.assertIsNone(result["trace"][-1]["equity"])
 
+    def test_pre_deadline_quote_never_marks_even_without_an_execution(self):
+        frame = _frame()
+        book = replace(frame.mark_book, event_at=frame.mark_at - timedelta(milliseconds=1))
+        result = compare([replace(frame, execution_books=(), mark_book=book)])
+        self.assertIsNone(result["variants"]["cash"]["equity"])
+        self.assertIsNone(result["variants"]["p62-ewma"]["equity"])
+
     def test_frame_ordering_and_quote_conflicts_fail_closed(self):
         frame = _frame()
         with self.assertRaisesRegex(ValueError, "overlapping"):

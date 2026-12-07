@@ -10,7 +10,7 @@ from time import monotonic, sleep as default_sleep
 
 from .comparison import Frame, MAX_MINUTE_VOL, MOMENTUM_CANDLES, ROUND_TRIP_HURDLE, compare
 from .market import Book, Candle, MarketError, check_book, check_history
-from .paper import CONFIG_ID, EXECUTION, SYMBOL
+from .paper import CLIP, CONFIG_ID, DEPTH_FRACTION, EXECUTION, SYMBOL
 from .trial import TrialStop, _Guard, _normalized
 
 MAX_CYCLES = 12
@@ -18,6 +18,10 @@ CADENCE = 65
 INNER_SECONDS = 885
 MAX_BOOK_READS = 3
 READ_BUDGET = 10
+MAX_MARK_READS = 3
+MARK_DELAY_SECONDS = 1
+MARK_WINDOW_SECONDS = 8
+COMMON_MARK_UNITS = 2 * CLIP
 
 
 def _utcnow():
@@ -67,10 +71,13 @@ def _config(commit_sha, cycles):
     if type(cycles) is not int or not 1 <= cycles <= MAX_CYCLES:
         raise ValueError("comparison cycle cap exceeded")
     return {
-        "schema": "p62-btc-shared-comparison-v1", "commit_sha": commit_sha,
+        "schema": "p62-btc-shared-comparison-v2", "commit_sha": commit_sha,
         "cycles": cycles, "symbol": SYMBOL, "venue": "Bitget public spot",
         "cadence_seconds": CADENCE, "inner_deadline_seconds": INNER_SECONDS,
         "maximum_execution_reads": MAX_BOOK_READS, "paper_policy": CONFIG_ID,
+        "maximum_mark_reads": MAX_MARK_READS, "mark_retry_seconds": MARK_DELAY_SECONDS,
+        "mark_window_seconds": MARK_WINDOW_SECONDS,
+        "common_mark_depth_units": str(COMMON_MARK_UNITS),
         "momentum_candles": MOMENTUM_CANDLES, "momentum_hurdle": str(ROUND_TRIP_HURDLE),
         "momentum_volatility_cap": str(MAX_MINUTE_VOL),
         "variant_ids": [
@@ -119,7 +126,44 @@ def _wait_until(guard, at):
         guard.sleep(seconds)
 
 
-def _frame(spot, guard):
+def _valuation(spot, guard, deadline, attempts):
+    # A distinct request after the execution interval; never reuse an execution
+    # quote to make a conveniently available mark. The local cap bounds attempt
+    # starts and quote admission; the global watchdog bounds blocked I/O.
+    _wait_until(guard, deadline + timedelta(milliseconds=10))
+    cutoff = deadline + timedelta(seconds=MARK_WINDOW_SECONDS)
+    reason = "valuation-window-expired"
+    for _ in range(MAX_MARK_READS):
+        if guard.clock() >= cutoff:
+            break
+        try:
+            mark, reason = _try(guard, spot.top)
+            observed = guard.clock()
+        except TrialStop as exc:
+            attempts.append(str(exc))
+            raise
+        if mark is not None:
+            if mark.symbol != SYMBOL or mark.available_at > observed:
+                attempts.append("invalid-valuation-quote-provenance")
+                raise ValueError("invalid valuation quote provenance")
+            reason = check_book(mark, observed)
+            if reason is None and mark.event_at < deadline:
+                reason = "pre-valuation-window-book"
+            if reason is None and mark.bid_size * DEPTH_FRACTION < COMMON_MARK_UNITS:
+                reason = "insufficient-common-valuation-depth"
+        if reason is None and observed > cutoff:
+            reason = "valuation-window-expired"
+        attempts.append(reason or "accepted")
+        if reason is None:
+            return mark, observed, None, attempts
+        if observed + timedelta(seconds=MARK_DELAY_SECONDS) >= cutoff:
+            break
+        if len(attempts) < MAX_MARK_READS:
+            guard.sleep(MARK_DELAY_SECONDS)
+    return None, guard.clock(), reason, attempts
+
+
+def _frame(spot, guard, mark_attempts):
     candles, feed_reason = _try(guard, spot.candles)
     decision = guard.clock()
     candles = tuple(candles or ())
@@ -151,20 +195,9 @@ def _frame(spot, guard):
         diagnostics["execution_reads"].append(reason or "accepted")
         if observed < deadline:
             guard.sleep(min(1, (deadline - observed).total_seconds()))
-    # A distinct request after the execution interval; never reuse an execution
-    # quote to make a conveniently available mark.
-    _wait_until(guard, deadline + timedelta(milliseconds=10))
-    mark, mark_reason = _try(guard, spot.top)
-    mark_at = guard.clock()
-    if mark is not None:
-        if mark.symbol != SYMBOL or mark.available_at > mark_at:
-            raise ValueError("invalid valuation quote provenance")
-        mark_reason = check_book(mark, mark_at)
-        if mark_reason is None and mark.event_at < deadline:
-            mark_reason = "pre-valuation-window-book"
-    if mark_reason is not None:
-        mark = None
+    mark, mark_at, mark_reason, mark_reads = _valuation(spot, guard, deadline, mark_attempts)
     diagnostics["mark_reason"] = mark_reason
+    diagnostics["mark_reads"] = mark_reads
     return Frame(decision, candles, tuple(books[t] for t in sorted(books)), mark_at, mark), diagnostics
 
 
@@ -220,12 +253,16 @@ def capture_session(
     _write(folder / "config.json", config)
     previous = _digest(config)
     reason = "completed"
+    mark_attempts = []
+    cycle = 0
     try:
         for i in range(1, cycles + 1):
+            mark_attempts = []
+            cycle = i
             if not guard.fits(35):
                 raise TrialStop("comparison-time-limit")
             started = guard.clock()
-            frame, diagnostics = _frame(spot, guard)
+            frame, diagnostics = _frame(spot, guard, mark_attempts)
             diagnostics["elapsed_ms"] = guard.elapsed_ms
             payload = {"index": i, "previous": previous, "frame": frame, "diagnostics": diagnostics}
             previous = _digest(payload)
@@ -243,5 +280,7 @@ def capture_session(
     verified = verify_capture(folder)
     output = {"mode": "supervised-paper-comparison", "stop_reason": reason,
               "elapsed_ms": guard.elapsed_ms, **verified}
+    if cycle > verified["completed_cycles"] and mark_attempts:
+        output["incomplete_cycle_mark_reads"] = {"cycle": cycle, "reasons": mark_attempts}
     _write(folder / "report.json", output)
     return output
