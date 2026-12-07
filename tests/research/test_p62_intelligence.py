@@ -115,3 +115,42 @@ class LongerHorizonTests(unittest.TestCase):
                             for s in out["symbols"].values() for h in s["horizons"].values()))
         self.assertEqual(len(out["ranking"]["relative_to_btc"]["24"]["rows"]), 4)
         self.assertEqual(len(out["ranking"]["cost_reference"]["rows"]), 5)
+
+    def test_weekly_is_opt_in_with_169_aligned_closes_and_no_snapshot_cost_hurdle(self):
+        prices = {s: [candle(s, h, 100) for h in range(-168, 1)] for s in WATCH}
+        prices["BTCUSDT"][-1] = candle("BTCUSDT", 0, 120)
+        prices["ETHUSDT"][-1] = candle("ETHUSDT", 0, 150)
+        quotes = {s: book(s) for s in WATCH}
+        default = intelligence_report(prices, quotes, NOW)
+        weekly = intelligence_report(prices, quotes, NOW, include_weekly=True)
+        self.assertEqual(default["horizons_hours"], (4, 24))
+        self.assertNotIn("168", default["symbols"]["ETHUSDT"]["horizons"])
+        self.assertEqual(weekly["horizons_hours"], (4, 24, 168))
+        h = weekly["symbols"]["ETHUSDT"]["horizons"]["168"]
+        self.assertEqual(h["first_close_at"], ANCHOR - timedelta(days=7))
+        self.assertEqual(h["last_close_at"], ANCHOR)
+        self.assertEqual(h["relative_btc_return_pct"], 25)
+        self.assertNotIn("observed_return_less_hurdle_pct_points", h)
+        self.assertEqual(weekly["ranking"]["cost_reference"], default["ranking"]["cost_reference"])
+        self.assertEqual(weekly["regime"], default["regime"])
+        self.assertEqual(weekly["ranking"]["relative_to_btc"]["168"]["rows"][0]["symbol"], "ETHUSDT")
+
+    def test_weekly_refuses_missing_asset_close_or_btc_reference_available_only_later(self):
+        prices = {s: [candle(s, h, 100) for h in range(-168, 1)] for s in WATCH}
+        del prices["AAVEUSDT"][0]
+        prices["BTCUSDT"][0] = candle("BTCUSDT", -168, 120, delay=168 * 3600 + 3)
+        out = intelligence_report(prices, {}, NOW, include_weekly=True)
+        eth = out["symbols"]["ETHUSDT"]["horizons"]["168"]
+        self.assertEqual(eth["status"], "descriptive-only")
+        self.assertEqual(eth["benchmark_window_reason"], "missing-hourly-close")
+        rank = out["ranking"]["relative_to_btc"]["168"]
+        self.assertFalse(rank["rows"])
+        self.assertEqual(rank["unranked"]["AAVEUSDT"], "missing-hourly-close")
+        self.assertEqual(rank["unranked"]["ETHUSDT"], "btc-common-window-unavailable")
+        self.assertEqual(out["symbols"]["AAVEUSDT"]["horizons"]["24"]["status"], "descriptive-only")
+
+    def test_weekly_synthetic_fixture_has_expected_horizons(self):
+        out = synthetic_intelligence(include_weekly=True)
+        self.assertTrue(all(s["horizons"]["168"]["status"] == "descriptive-only"
+                            for s in out["symbols"].values()))
+        self.assertEqual(len(out["ranking"]["relative_to_btc"]["168"]["rows"]), 4)
