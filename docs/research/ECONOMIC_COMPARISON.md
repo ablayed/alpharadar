@@ -13,10 +13,11 @@ BTC-50/200 uses SMA50 > SMA200. The switch makes decisions Mondays at
 00:15 UTC. Daily reference is the close of the previous 23:00 UTC-open
 hourly bar, falling back to the 22:00 UTC-open bar. Both means use full
 windows, the slow window requires all 200 references, and the data source
-loader requests 260 days of warm-up. The original policy's all-in sizing
-and native simulator are not equivalent to a one-clip minute replay.
-This phase verifies a synthetic signal witness, not economics under the
-original simulator. Minute fixtures never silently shorten the warm-up,
+loader requests 260 days of warm-up. The original policy requests all
+available cash subject to the native liquidity, cash and minimum-size
+constraints; this is not equivalent to a one-clip minute replay.
+This phase verifies a synthetic signal witness, not bit-level NumPy parity
+or economics under the original simulator. Minute fixtures never silently shorten the warm-up,
 change the clock or substitute a one-clip proxy for either benchmark.
 
 ## Hypotheses, not promoted signals
