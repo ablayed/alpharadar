@@ -149,12 +149,38 @@ def main(argv=None):
     mode.add_argument("--descriptive-radar", action="store_true")
     mode.add_argument("--unattended-trial", action="store_true")
     mode.add_argument("--trial-status", action="store_true")
+    mode.add_argument("--synthetic-comparison", action="store_true")
+    mode.add_argument("--synthetic-intelligence", action="store_true")
+    mode.add_argument("--supervised-btc-comparison", action="store_true")
+    mode.add_argument("--verify-btc-comparison", action="store_true")
+    parser.add_argument("--comparison-commit")
     parser.add_argument("--session-steps", type=int, choices=range(2, 9))
     args = parser.parse_args(argv)
     if args.session_steps is not None and not args.public_session:
         parser.error("--session-steps requires --public-session")
+    if args.supervised_btc_comparison != (args.comparison_commit is not None):
+        parser.error("--comparison-commit is required only for supervised capture")
     if args.synthetic:
         result = fixture_smoke()
+    elif args.synthetic_comparison:
+        from .comparison import synthetic_comparison
+
+        result = synthetic_comparison()
+    elif args.synthetic_intelligence:
+        from .intelligence import synthetic_intelligence
+
+        result = synthetic_intelligence()
+    elif args.supervised_btc_comparison or args.verify_btc_comparison:
+        from .comparison_session import capture_session, verify_capture
+
+        directory = _local_database(create=False).parent / "btc-comparison-v1"
+        if args.verify_btc_comparison:
+            result = verify_capture(directory)
+        else:
+            parent = _local_database().parent
+            if parent != directory.parent:
+                raise RuntimeError("comparison output path changed")
+            result = capture_session(directory, commit_sha=args.comparison_commit, spot=BitgetSpot())
     elif args.descriptive_watchlist:
         result = {"mode": "descriptive-only", "watchlist": descriptive_watchlist(BitgetSpot())}
     elif args.descriptive_radar:

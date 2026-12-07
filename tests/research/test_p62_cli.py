@@ -57,6 +57,8 @@ class OrchestrationTests(unittest.TestCase):
         for args in ([], ["--live"], ["--credentials", "fixture-only"],
                      ["--public-once", "--url", "invalid"], ["--public"],
                      ["--synthetic", "--session-steps", "2"],
+                     ["--supervised-btc-comparison"],
+                     ["--verify-btc-comparison", "--comparison-commit", "not-supported"],
                      ["--public-session", "--session-steps", "1"],
                      ["--public-session", "--session-steps", "9"]):
             with self.subTest(args=args), contextlib.redirect_stderr(io.StringIO()):
@@ -106,6 +108,15 @@ class OrchestrationTests(unittest.TestCase):
                 "steps": 5, "max_seconds": 390, "require_fresh_account": True,
             })
             self.assertIsNone(mock_result["economics"])
+
+    def test_comparison_replay_does_not_construct_public_feed(self):
+        with (contextlib.redirect_stdout(io.StringIO()),
+              patch("src.research.p62.__main__.BitgetSpot") as provider,
+              patch("src.research.p62.comparison_session.verify_capture",
+                    return_value={"completed_cycles": 0}) as verify):
+            self.assertEqual(main(["--verify-btc-comparison"]), 0)
+            provider.assert_not_called()
+            self.assertEqual(verify.call_args.args[0].name, "btc-comparison-v1")
 
 
 if __name__ == "__main__":
