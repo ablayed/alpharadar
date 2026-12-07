@@ -175,7 +175,8 @@ def _peer_context(samples, hours_by_horizon):
 
 def intelligence_report(
     candles_by_symbol, books_by_symbol, as_of, *,
-    target_notional=Decimal("50"), exposure_by_symbol=None, include_weekly=False, include_context=False,
+    target_notional=Decimal("50"), exposure_by_symbol=None, include_weekly=False,
+    include_context=False, include_technical=False,
 ):
     """Observe hourly closes; optional 7d needs 169 causal slots including both endpoints."""
     if not isinstance(as_of, datetime) or as_of.utcoffset() != timedelta(0):
@@ -187,9 +188,14 @@ def intelligence_report(
     anchor = as_of.replace(minute=0, second=0, microsecond=0)
     horizons_hours = (*HORIZONS, WEEKLY_HOURS) if include_weekly else HORIZONS
     samples, returns = {}, {}
+    technical = {}
+    if include_technical:
+        from .technical import technical_snapshot
     with localcontext(Context(prec=40)):
         for symbol in WATCH:
             rows = tuple(candles_by_symbol.get(symbol, ()))
+            if include_technical:
+                technical[symbol] = technical_snapshot(rows, symbol, as_of)
             book = _book_metrics(books_by_symbol.get(symbol), symbol, as_of, target_notional)
             horizons, risk = {}, []
             for hours in horizons_hours:
@@ -273,20 +279,22 @@ def intelligence_report(
             },
             "correlations_24h": correlations, "concentration": _concentration(exposure_by_symbol),
             **({"opportunity_context": _peer_context(samples, horizons_hours)} if include_context else {}),
+            **({"technical": technical} if include_technical else {}),
             "limits": ("historical observations, not a prediction",
                        "cost hurdle uses one top-of-book snapshot, not realized fills",
                        "no sector or investment inference from five symbols"),
         }
 
 
-def synthetic_intelligence(*, include_weekly=False):
+def synthetic_intelligence(*, include_weekly=False, include_technical=False):
     """One repeatable fixture with distinct returns, volumes and two-sided depth."""
     anchor = datetime(2040, 1, 2, tzinfo=UTC)
     as_of = anchor + timedelta(seconds=2)
     candles, books = {}, {}
     for j, symbol in enumerate(WATCH):
         rows = []
-        for i in range(24 - WEEKLY_HOURS if include_weekly else 0, 25):
+        start = -960 if include_technical else 24 - WEEKLY_HOURS if include_weekly else 0
+        for i in range(start, 25):
             at = anchor - (24 - i) * HOUR
             close = Decimal(100 + max(i, -16) * (j - 1) + i % (2 + j))
             rows.append(Candle(symbol, at, at, at, close, close, close, close,
@@ -294,4 +302,5 @@ def synthetic_intelligence(*, include_weekly=False):
         bid, ask = rows[-1].close, rows[-1].close + Decimal("0.1")
         candles[symbol] = rows
         books[symbol] = Book(symbol, as_of, as_of, as_of, bid, ask, Decimal(20), Decimal(20))
-    return intelligence_report(candles, books, as_of, include_weekly=include_weekly)
+    return intelligence_report(candles, books, as_of, include_weekly=include_weekly,
+                               include_technical=include_technical)
