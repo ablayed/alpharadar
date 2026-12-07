@@ -93,6 +93,30 @@ class ComparisonTests(unittest.TestCase):
         self.assertIsNone(result["variants"]["cash"]["equity"])
         self.assertIsNone(result["variants"]["p62-ewma"]["equity"])
 
+    def test_replay_checks_actual_mark_clock_against_complete_window(self):
+        frame = _frame()
+        cap = frame.at + timedelta(seconds=18)
+        at_cap = replace(frame, mark_at=cap, mark_book=_book(cap))
+        valid = compare([at_cap])["variants"]
+        self.assertEqual(valid["cash"]["equity"], D(1000))
+        # The quote itself was fresh and available in-window. Receiving the
+        # mark later still breaches the common valuation clock.
+        late_observation = replace(at_cap, mark_at=cap + timedelta(microseconds=1))
+        rejected = compare([late_observation])["variants"]
+        self.assertIsNone(rejected["cash"]["equity"])
+        self.assertIsNone(rejected["btc-hold-0.001"]["equity"])
+
+    def test_replay_rejects_thin_shared_mark_even_for_cash_and_smaller_clip(self):
+        frame = _frame()
+        thin = replace(frame.mark_book, bid_size=D("0.015"))
+        rejected = compare([replace(frame, mark_book=thin)])["variants"]
+        for name in ("cash", "btc-hold-0.001", "btc-hold-0.002", "p62-ewma"):
+            self.assertIsNone(rejected[name]["equity"])
+            self.assertEqual(rejected[name]["valuation_coverage"], {"admitted": 0, "scheduled": 1})
+        boundary = replace(frame.mark_book, bid_size=D("0.020"))
+        accepted = compare([replace(frame, mark_book=boundary)])["variants"]
+        self.assertIsNotNone(accepted["btc-hold-0.002"]["equity"])
+
     def test_frame_ordering_and_quote_conflicts_fail_closed(self):
         frame = _frame()
         with self.assertRaisesRegex(ValueError, "overlapping"):

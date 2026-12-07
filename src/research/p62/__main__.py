@@ -173,7 +173,7 @@ def main(argv=None):
     elif args.supervised_btc_comparison or args.verify_btc_comparison:
         from .comparison_session import capture_session, verify_capture
 
-        directory = _local_database(create=False).parent / "btc-comparison-v2"
+        directory = _local_database(create=False).parent / "btc-comparison-v3"
         if args.verify_btc_comparison:
             result = verify_capture(directory)
         else:

@@ -116,7 +116,7 @@ class OrchestrationTests(unittest.TestCase):
                     return_value={"completed_cycles": 0}) as verify):
             self.assertEqual(main(["--verify-btc-comparison"]), 0)
             provider.assert_not_called()
-            self.assertEqual(verify.call_args.args[0].name, "btc-comparison-v2")
+            self.assertEqual(verify.call_args.args[0].name, "btc-comparison-v3")
 
 
 if __name__ == "__main__":

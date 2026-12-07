@@ -18,6 +18,8 @@ D = Decimal
 MOMENTUM_CANDLES = 6
 ROUND_TRIP_HURDLE = 2 * (EXECUTION.fee_rate + SLIPPAGE) + MAX_SPREAD
 MAX_MINUTE_VOL = D("0.002")
+MARK_WINDOW_SECONDS = 8
+COMMON_MARK_UNITS = 2 * CLIP
 
 
 @dataclass(frozen=True)
@@ -111,12 +113,30 @@ def _execution(frame, target, balance, books, name):
     return balance, None, None, issue
 
 
+def valuation_rejection(book, mark_at, deadline):
+    """Gate the shared valuation before any portfolio-specific accounting."""
+    if book is None:
+        return "missing-valuation-book"
+    if book.symbol != SYMBOL:
+        return "invalid-valuation-quote-provenance"
+    quality = check_book(book, mark_at)
+    if quality is not None:
+        return quality
+    if book.event_at < deadline:
+        return "pre-valuation-window-book"
+    if mark_at > deadline + timedelta(seconds=MARK_WINDOW_SECONDS):
+        return "valuation-window-expired"
+    if book.bid_size * DEPTH_FRACTION < COMMON_MARK_UNITS:
+        return "insufficient-common-valuation-depth"
+    return None
+
+
 def _mark(frame, balance, fill=None):
     book = frame.mark_book
-    if book is None or book.symbol != SYMBOL or check_book(book, frame.mark_at):
+    deadline = frame.at + EXECUTION.delay + EXECUTION.gap_limit
+    if valuation_rejection(book, frame.mark_at, deadline) is not None:
         return None
-    if (book.event_at < frame.at + EXECUTION.delay + EXECUTION.gap_limit
-            or fill is not None and book.event_at < fill.at
+    if (fill is not None and book.event_at < fill.at
             or book.bid_size * DEPTH_FRACTION < balance.units):
         return None
     return _liquidate(balance.cash, balance.units, book.bid)
