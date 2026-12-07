@@ -151,6 +151,8 @@ def main(argv=None):
     mode.add_argument("--trial-status", action="store_true")
     mode.add_argument("--synthetic-comparison", action="store_true")
     mode.add_argument("--synthetic-intelligence", action="store_true")
+    mode.add_argument("--synthetic-technical", action="store_true")
+    mode.add_argument("--synthetic-asset-report", action="store_true")
     mode.add_argument("--supervised-btc-comparison", action="store_true")
     mode.add_argument("--verify-btc-comparison", action="store_true")
     parser.add_argument("--comparison-commit")
@@ -166,10 +168,14 @@ def main(argv=None):
         from .comparison import synthetic_comparison
 
         result = synthetic_comparison()
-    elif args.synthetic_intelligence:
+    elif args.synthetic_asset_report:
+        from .asset_report import synthetic_asset_report
+
+        result = synthetic_asset_report()
+    elif args.synthetic_intelligence or args.synthetic_technical:
         from .intelligence import synthetic_intelligence
 
-        result = synthetic_intelligence()
+        result = synthetic_intelligence(include_technical=args.synthetic_technical)
     elif args.supervised_btc_comparison or args.verify_btc_comparison:
         from .comparison_session import capture_session, verify_capture
 

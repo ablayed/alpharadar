@@ -8,6 +8,7 @@ from .paper import DEPTH_FRACTION, EXECUTION, MAX_SPREAD, SLIPPAGE
 from .radar import WATCH
 
 HORIZONS = (4, 24)
+WEEKLY_HOURS = 7 * 24
 HOUR = timedelta(hours=1)
 HUNDRED = Decimal(100)
 ZERO = Decimal(0)
@@ -136,11 +137,48 @@ def _concentration(exposure):
             "largest_weight": max(weights.values()), "effective_assets": 1 / hhi}
 
 
+def _peer_context(samples, hours_by_horizon):
+    """Compare like-for-like windows without substituting a changing peer basket."""
+    by_symbol = {symbol: {} for symbol in samples}
+    ranks = {}
+    field = "return_minus_peer_mean_pct_points"
+    for hours in hours_by_horizon:
+        label = str(hours)
+        aligned = {symbol: item["horizons"][label].get("return_pct") for symbol, item in samples.items()}
+        ranks[label] = {"rows": [], "unranked": {}}
+        for symbol, value in aligned.items():
+            item = samples[symbol]
+            record = {"counterevidence": tuple(item["counterevidence"])}
+            by_symbol[symbol][label] = record
+            missing = tuple(peer for peer, ret in aligned.items() if peer != symbol and ret is None)
+            if value is None or missing:
+                reason = item["horizons"][label].get("reason", "incomplete-peer-basket")
+                record.update(status="unavailable", reason=reason, missing_peers=missing)
+                ranks[label]["unranked"][symbol] = reason
+                continue
+            peers = [ret for peer, ret in aligned.items() if peer != symbol]
+            delta = value - sum(peers) / len(peers)
+            observations = []
+            if delta > ZERO:
+                observations.append("above-peer-mean")
+            if item["horizons"][label]["volume"].get("unusual_volume"):
+                observations.append("unusual-reported-volume")
+            if delta < ZERO:
+                record["counterevidence"] += ("below-peer-mean",)
+            record.update(status="descriptive-only", peer_count=len(peers),
+                          observations=tuple(observations), **{field: delta})
+            ranks[label]["rows"].append({"symbol": symbol, "value": delta})
+        ranks[label]["rows"].sort(key=lambda row: (-row["value"], row["symbol"]))
+    return {"status": "descriptive-only", "metric": field, "symbols": by_symbol,
+            "peer_ranking": ranks, "limit": "fixed watchlist, not sector performance or an entry signal"}
+
+
 def intelligence_report(
     candles_by_symbol, books_by_symbol, as_of, *,
-    target_notional=Decimal("50"), exposure_by_symbol=None,
+    target_notional=Decimal("50"), exposure_by_symbol=None, include_weekly=False,
+    include_context=False, include_technical=False,
 ):
-    """Observe closed hourly candles, with explicit common windows and no provider calls."""
+    """Observe hourly closes; optional 7d needs 169 causal slots including both endpoints."""
     if not isinstance(as_of, datetime) or as_of.utcoffset() != timedelta(0):
         raise ValueError("as_of must be UTC")
     if not isinstance(target_notional, Decimal) or not target_notional.is_finite() or not (
@@ -148,13 +186,19 @@ def intelligence_report(
     ):
         raise ValueError("target_notional must be a positive finite Decimal")
     anchor = as_of.replace(minute=0, second=0, microsecond=0)
+    horizons_hours = (*HORIZONS, WEEKLY_HOURS) if include_weekly else HORIZONS
     samples, returns = {}, {}
+    technical = {}
+    if include_technical:
+        from .technical import technical_snapshot
     with localcontext(Context(prec=40)):
         for symbol in WATCH:
             rows = tuple(candles_by_symbol.get(symbol, ()))
+            if include_technical:
+                technical[symbol] = technical_snapshot(rows, symbol, as_of)
             book = _book_metrics(books_by_symbol.get(symbol), symbol, as_of, target_notional)
             horizons, risk = {}, []
-            for hours in HORIZONS:
+            for hours in horizons_hours:
                 window, reason = _window(rows, symbol, anchor, as_of, hours)
                 if reason:
                     horizons[str(hours)] = {"status": "unavailable", "reason": reason}
@@ -165,7 +209,11 @@ def intelligence_report(
                 if hours == 24:
                     returns[symbol] = changes
                 hurdle = book.get("round_trip_break_even_pct")
-                if hurdle is None or not book["displayed_depth_pass"]:
+                if hours == WEEKLY_HOURS:
+                    values["observed_return_less_hurdle_pct_points_reason"] = (
+                        "not-applied-to-weekly-descriptive-window"
+                    )
+                elif hurdle is None or not book["displayed_depth_pass"]:
                     values["observed_return_less_hurdle_pct_points_reason"] = (
                         book.get("reason", "sampled-top-depth-below-target")
                     )
@@ -189,7 +237,7 @@ def intelligence_report(
             samples[symbol] = {"horizons": horizons, "book": book, "counterevidence": risk}
 
         for symbol, item in samples.items():
-            for hours in HORIZONS:
+            for hours in horizons_hours:
                 h = str(hours)
                 asset, btc = item["horizons"][h], samples["BTCUSDT"]["horizons"][h]
                 if "return_pct" in asset and "return_pct" in btc:
@@ -201,6 +249,8 @@ def intelligence_report(
                         item["counterevidence"].append(f"{hours}h:underperformed-btc")
                 elif "return_pct" in asset:
                     asset["relative_btc_return_pct_reason"] = "btc-common-window-unavailable"
+                    if hours == WEEKLY_HOURS:
+                        asset["benchmark_window_reason"] = btc["reason"]
         correlations = []
         for left, right in combinations(WATCH, 2):
             value = _corr(returns[left], returns[right]) if left in returns and right in returns else None
@@ -221,32 +271,36 @@ def intelligence_report(
                       ), "24h_covered_symbols": len(returns)}
         return {
             "mode": "descriptive-only", "as_of": as_of, "common_hourly_close": anchor,
-            "horizons_hours": HORIZONS, "symbols": samples, "regime": regime,
+            "horizons_hours": horizons_hours, "symbols": samples, "regime": regime,
             "ranking": {
                 "relative_to_btc": {str(h): _ranking(samples, h, "relative_btc_return_pct",
-                                                     exclude=("BTCUSDT",)) for h in HORIZONS},
+                                                     exclude=("BTCUSDT",)) for h in horizons_hours},
                 "cost_reference": _ranking(samples, 24, "observed_return_less_hurdle_pct_points"),
             },
             "correlations_24h": correlations, "concentration": _concentration(exposure_by_symbol),
+            **({"opportunity_context": _peer_context(samples, horizons_hours)} if include_context else {}),
+            **({"technical": technical} if include_technical else {}),
             "limits": ("historical observations, not a prediction",
                        "cost hurdle uses one top-of-book snapshot, not realized fills",
                        "no sector or investment inference from five symbols"),
         }
 
 
-def synthetic_intelligence():
+def synthetic_intelligence(*, include_weekly=False, include_technical=False):
     """One repeatable fixture with distinct returns, volumes and two-sided depth."""
     anchor = datetime(2040, 1, 2, tzinfo=UTC)
     as_of = anchor + timedelta(seconds=2)
     candles, books = {}, {}
     for j, symbol in enumerate(WATCH):
         rows = []
-        for i in range(25):
+        start = -960 if include_technical else 24 - WEEKLY_HOURS if include_weekly else 0
+        for i in range(start, 25):
             at = anchor - (24 - i) * HOUR
-            close = Decimal(100 + i * (j - 1) + i % (2 + j))
+            close = Decimal(100 + max(i, -16) * (j - 1) + i % (2 + j))
             rows.append(Candle(symbol, at, at, at, close, close, close, close,
                                Decimal(3 if i == 24 else 1)))
         bid, ask = rows[-1].close, rows[-1].close + Decimal("0.1")
         candles[symbol] = rows
         books[symbol] = Book(symbol, as_of, as_of, as_of, bid, ask, Decimal(20), Decimal(20))
-    return intelligence_report(candles, books, as_of)
+    return intelligence_report(candles, books, as_of, include_weekly=include_weekly,
+                               include_technical=include_technical)
